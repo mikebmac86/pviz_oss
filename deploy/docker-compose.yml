@@ -1,0 +1,275 @@
+# deploy/docker-compose.yml - production deployment, version-controlled.
+#
+# Lives on the droplet at /home/pviz/pviz/deploy/docker-compose.yml. Lines marked "VERIFY
+# AGAINST LIVE" reproduce settings this repository has not seen in the live file. Resolve
+# them before the first use: on the droplet run ops/live_inventory.sh (sanitized: names,
+# mounts, commands, limits; no values), then
+# `ops/compare_live.py live-inventory.json --render . releases/<id>.env`.
+#
+# Every image and policy switch comes from a release manifest (releases/<id>.env, see
+# releases/release.env.example), used for ${...} interpolation only:
+#            docker compose --env-file ../releases/current.env ...      (deploy.sh does this)
+# Secrets stay in ../env/prod.env (env_file), never in the manifest or this file.
+#
+# Free-service topology (PVIZ-RELAUNCH-007, validation/P4b/BACKEND_ARCHITECTURE.md):
+#   caddy -> api, frontend; worker (analysis), worker_slice, reconciler; migrate (one-off).
+#   PostgreSQL 16, Valkey and the S3-compatible store are external (prod.env).
+# Retired with the S2 backend: worker_llm, worker_llm_export, pviz-mcp-server (the separate
+# MCP service and its DNS are outside this file and were not touched), Stripe/billing and
+# token grants, engine selection, and the in-worker recovery switches (replaced by the
+# reconciler service).
+#
+# Order of a deploy (deploy.sh): `run --rm migrate` (S0 migration + admission slot sync)
+# MUST succeed before any application service starts; the API and the workers refuse to
+# start against a database that is not at the migration head (they never create tables).
+#
+# Deliberate changes vs live: images by digest; memory limits / reservations (Phase 6 §6.5,
+# P3 capacity); stop_grace_period so RQ's warm shutdown finishes running jobs; log
+# rotation; health checks; the obsolete ./Caddyfile.mcp mount removed.
+#
+# Container hardening (REMEDIATION Phase 2, item 2). In this file, for every service:
+#   cap_drop ALL, no-new-privileges, a pid limit; health checks for the workers and the
+#   reconciler (services/process_health.py). Measured 2026-11-12: the engine suite (546 tests)
+#   and three corpus analyses give identical results with these settings; peak 49 pids.
+# NOT in this file: read-only root filesystems. They change where scratch data lives, so
+# they are the overlay docker-compose.readonly.yml, switched on per release with
+#   PVIZ_COMPOSE_FILES=docker-compose.yml:docker-compose.readonly.yml     (deploy.sh)
+# dev/ci/compose_hardening_check.sh checks both shapes; dev/phase2/hardening_probe.sh boots them.
+
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "20m"
+    max-file: "5"
+
+# The backend image runs as the unprivileged `appuser`: it needs no Linux capability, and
+# nothing in it should gain one through a setuid binary.
+x-hardening: &hardening
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+
+x-backend: &backend
+  image: ${PVIZ_BACKEND_IMAGE:?release manifest required}
+  restart: unless-stopped
+  env_file:
+    - ../env/prod.env
+  logging: *logging
+  <<: *hardening
+
+# Non-secret settings every backend process receives from the manifest.
+x-backend-env: &backend-env
+  PVIZ_RATE_LIMIT_CLIENT_IP: ${PVIZ_RATE_LIMIT_CLIENT_IP:-xff-first}
+  PVIZ_RATE_LIMIT_ROUTE_KEYS: ${PVIZ_RATE_LIMIT_ROUTE_KEYS:-1}  # 1 since 2026-12-09 (s2-06a)
+  # P2a (AP-A02-04): peers whose X-Forwarded-For the API believes (Caddy). The fallback equals
+  # the code default (loopback + private ranges); narrow it to Caddy's network in the edge window.
+  PVIZ_TRUSTED_PROXY_CIDRS: ${PVIZ_TRUSTED_PROXY_CIDRS:-127.0.0.0/8,::1/128,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,fc00::/7}
+  PVIZ_JOB_RATE_LIMIT: ${PVIZ_JOB_RATE_LIMIT:-}
+  PVIZ_SLICE_RATE_LIMIT: ${PVIZ_SLICE_RATE_LIMIT:-}
+  # Global admission (003 §2): the number of slots per pool, applied by the migrate step.
+  # One analysis slot per worker memory budget (P3 capacity); never more slots than the
+  # worker processes can run, or admitted jobs wait in the queue holding a slot.
+  PVIZ_ADMISSION_SLOTS_ANALYSIS: ${PVIZ_ADMISSION_SLOTS_ANALYSIS:-1}
+  PVIZ_ADMISSION_SLOTS_SLICES: ${PVIZ_ADMISSION_SLOTS_SLICES:-2}
+  # Per-user usage defaults (services/usage_policy.py). Empty = the code default; these are
+  # provisional relaunch values, not final policy; per-user overrides live in the database.
+  PVIZ_QUOTA_CONCURRENT_ANALYSES: ${PVIZ_QUOTA_CONCURRENT_ANALYSES:-}
+  PVIZ_QUOTA_ANALYSES_PER_DAY: ${PVIZ_QUOTA_ANALYSES_PER_DAY:-}
+  PVIZ_QUOTA_ANALYSES_PER_30D: ${PVIZ_QUOTA_ANALYSES_PER_30D:-}
+  PVIZ_QUOTA_NEW_ACCOUNT_ANALYSES_PER_DAY: ${PVIZ_QUOTA_NEW_ACCOUNT_ANALYSES_PER_DAY:-}
+  PVIZ_QUOTA_MAX_SLOC: ${PVIZ_QUOTA_MAX_SLOC:-}
+  PVIZ_QUOTA_MAX_FILES: ${PVIZ_QUOTA_MAX_FILES:-}
+  PVIZ_QUOTA_MAX_REPO_BYTES: ${PVIZ_QUOTA_MAX_REPO_BYTES:-}
+  PVIZ_GLOBAL_DAILY_ANALYSIS: ${PVIZ_GLOBAL_DAILY_ANALYSIS:-}
+  PVIZ_GLOBAL_DAILY_SLICES: ${PVIZ_GLOBAL_DAILY_SLICES:-}
+  PVIZ_ARTIFACT_RETENTION_DAYS: ${PVIZ_ARTIFACT_RETENTION_DAYS:-7}
+  # Per-user budgets on minting presigned download URLs (storage egress). Empty = the code
+  # default (bundles 10/3600,30/86400; slices 60/3600,300/86400); "times/seconds[,times/seconds]".
+  PVIZ_ARTIFACT_LINK_RATE_LIMIT: ${PVIZ_ARTIFACT_LINK_RATE_LIMIT-10/3600,30/86400}
+  PVIZ_SLICE_LINK_RATE_LIMIT: ${PVIZ_SLICE_LINK_RATE_LIMIT-60/3600,300/86400}
+  # Lifetime of presigned download links (AP-A02-08). The P6 frontend requests a fresh link
+  # per download, so 15 minutes is enough; the API accepts 60..86400.
+  PVIZ_ARTIFACT_URL_TTL_SECONDS: ${PVIZ_ARTIFACT_URL_TTL_SECONDS:-900}
+  # How long a private repository's access token waits for its job (services/job_secrets.py;
+  # empty = 4 h, clamped to 10 min .. 24 h). The encryption key PVIZ_GITHUB_TOKEN_KEY is a SECRET:
+  # ../env/prod.env only (see README "Private repositories").
+  PVIZ_GITHUB_TOKEN_TTL_SECONDS: ${PVIZ_GITHUB_TOKEN_TTL_SECONDS:-}
+  # Anti-abuse (PVIZ-RELAUNCH-009, services/challenge.py, services/auth_guard.py). Production
+  # always enforces Turnstile: the API refuses to start without PVIZ_TURNSTILE_SECRET_KEY
+  # (a SECRET: ../env/prod.env only) and PVIZ_TURNSTILE_SITE_KEY, and refuses Cloudflare's test keys.
+  PVIZ_DEPLOYMENT_ENV: ${PVIZ_DEPLOYMENT_ENV:-production}
+  PVIZ_TURNSTILE_SITE_KEY: ${PVIZ_TURNSTILE_SITE_KEY:-}
+  PVIZ_TURNSTILE_HOSTNAMES: ${PVIZ_TURNSTILE_HOSTNAMES:-}
+  PVIZ_SIGNUP_RATE_LIMIT: ${PVIZ_SIGNUP_RATE_LIMIT:-}
+  PVIZ_SIGNUP_PER_NETWORK_PER_DAY: ${PVIZ_SIGNUP_PER_NETWORK_PER_DAY:-}
+  PVIZ_LOGIN_CHALLENGE_AFTER_FAILURES: ${PVIZ_LOGIN_CHALLENGE_AFTER_FAILURES:-}
+  PVIZ_FEEDBACK_DAILY_LIMIT: ${PVIZ_FEEDBACK_DAILY_LIMIT:-}
+
+services:
+  caddy:
+    image: ${PVIZ_CADDY_IMAGE:?}
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      # VERIFY AGAINST LIVE: the live Caddyfile mount. A directory mount (./caddy) avoids the
+      # stale single-file bind mount seen when an editor replaces the file; adopt it only
+      # in an approved edge window.
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - /var/log/caddy:/var/log/caddy
+      - caddy_data:/data
+      - caddy_config:/config
+      # Removed: ./Caddyfile.mcp (an empty root-owned directory, never imported).
+    depends_on:
+      - api
+      - frontend
+    mem_limit: 128m
+    logging: *logging
+    # Caddy starts as root to bind 80/443 and needs nothing else. VERIFY AGAINST LIVE before the
+    # first deploy: /var/log/caddy on the host must be writable by the container's user without
+    # CAP_DAC_OVERRIDE (owned by root, or by the uid the live Caddy image runs as).
+    cap_drop: [ALL]
+    cap_add: [NET_BIND_SERVICE]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: ${PVIZ_CADDY_PIDS_LIMIT:-256}
+
+  # One-off: S0 migration to head + admission slot sync. deploy.sh runs
+  # `docker compose run --rm migrate` before `up`; it never runs as a long-lived service.
+  migrate:
+    <<: *backend
+    restart: "no"
+    profiles: ["migrate"]
+    command: ["python", "-m", "s0.migrate"]
+    environment:
+      <<: *backend-env
+    mem_limit: 256m
+    pids_limit: 256
+
+  api:
+    <<: *backend
+    command: ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
+    expose:
+      - "8000"
+    environment:
+      <<: *backend-env
+    mem_limit: 512m
+    mem_reservation: 256m
+    pids_limit: ${PVIZ_API_PIDS_LIMIT:-512}
+    stop_grace_period: 30s
+    healthcheck:
+      # /health/ready (database + Valkey) on images that have it; the rollback manifest for
+      # older images sets /live. Internal only: the edge blocks /health and /health/*.
+      test: ["CMD-SHELL", "curl -fsS --max-time 10 http://localhost:8000${PVIZ_API_HEALTH_PATH:-/health/ready} >/dev/null"]
+      interval: 60s
+      timeout: 15s
+      retries: 3
+      start_period: 40s
+
+  worker:
+    <<: *backend
+    command: ["python", "worker_analysis.py"]
+    depends_on:
+      - api
+    environment:
+      <<: *backend-env
+      # the TypeScript type-checker oracle (engine analyzer/ts/ts_oracle.py; owner decision 2026-12-11): sized by the memory
+      # the analysis container has left, skipped when too little is left. Set to "0" to switch it off.
+      PVIZ_TS_ORACLE: "1"
+    # PID 1 reaps orphaned processes: the analyzer runs in its own process group under the
+    # RQ work-horse (services/analyzer_process.py, P7-optimize), whose leftovers must not
+    # accumulate as zombies when a work-horse dies.
+    init: true
+    # Single engine (P3): see validation/P3/capacity for measured peaks per repository size;
+    # the former legacy-engine figure (1.25 M SLOC -> 1,289 MiB, Phase 6A) no longer applies.
+    mem_limit: ${PVIZ_WORKER_MEM_LIMIT:-1792m}
+    mem_reservation: 512m
+    # ENGINE-EFFICIENCY-01 (D1): optional CPU limit for the analysis worker, e.g. PVIZ_WORKER_CPUS=2 on a host with
+    # more CPUs, so the analysis cannot take the web tier's CPU. 0 (the default) = no limit, as before. The engine
+    # sizes its process pools to the CPUs the container is given (fork patch 0017), so the limit also bounds the
+    # number of pool workers inside the same memory limit.
+    cpus: ${PVIZ_WORKER_CPUS:-0}
+    # Processes AND threads of the worker, its work-horse, the analyzer and the helper pools
+    # (JVM, .NET, Go, Rust, PHP, Ruby). Measured peak on the corpus: 49. The limit stops a fork
+    # bomb in a helper from exhausting the host, it is not a tuning knob.
+    pids_limit: ${PVIZ_WORKER_PIDS_LIMIT:-1024}
+    # RQ warm shutdown: SIGTERM lets the running job finish; must exceed the 1,800 s job timeout.
+    stop_grace_period: 35m
+    healthcheck: &worker-health
+      # Healthy while this container's RQ worker is registered on its queue (it refreshes the
+      # registration with every heartbeat; RQ expires it after the worker TTL, 420 s).
+      test: ["CMD", "python", "-m", "services.process_health", "worker", "--queue", "${ANALYSIS_QUEUE_NAME:-analysis}"]
+      interval: 60s
+      timeout: 20s
+      retries: 3
+      start_period: 120s          # grammar + engine preflight before the worker registers
+
+  worker_slice:
+    <<: *backend
+    # VERIFY AGAINST LIVE: the live worker_slice command (E-C5). worker_slice.py runs the
+    # slicer preflight and exits 78 if the configured slicer cannot serve every public id.
+    command: ["python", "worker_slice.py"]
+    depends_on:
+      - api
+    environment:
+      <<: *backend-env
+    init: true
+    mem_limit: ${PVIZ_SLICE_MEM_LIMIT:-1024m}
+    mem_reservation: 192m
+    pids_limit: ${PVIZ_SLICE_PIDS_LIMIT:-512}
+    stop_grace_period: 16m          # > 900 s slice job timeout (the slicer budget is 480 s)
+    healthcheck:
+      <<: *worker-health
+      test: ["CMD", "python", "-m", "services.process_health", "worker", "--queue", "${PVIZ_SLICE_QUEUE_NAME:-slices}"]
+
+  # Lease recovery, deferred dispatch, consistency and retention (services/reconciler.py).
+  # Exactly one instance; a PostgreSQL advisory lock makes a second instance a no-op.
+  reconciler:
+    <<: *backend
+    command: ["python", "-m", "services.reconciler", "--loop", "--interval", "${PVIZ_RECONCILE_INTERVAL_SECONDS:-30}"]
+    environment:
+      <<: *backend-env
+    mem_limit: 192m
+    pids_limit: 256
+    init: true
+    stop_grace_period: 30s
+    healthcheck:
+      # Healthy while the loop finished a pass within three intervals (it touches a heartbeat
+      # file after each pass): a reconciler blocked on the database is unhealthy.
+      test: ["CMD", "python", "-m", "services.process_health", "reconciler", "--interval", "${PVIZ_RECONCILE_INTERVAL_SECONDS:-30}"]
+      interval: 60s
+      timeout: 20s
+      retries: 3
+      start_period: 60s
+
+  frontend:
+    image: ${PVIZ_FRONTEND_IMAGE:?}
+    restart: unless-stopped
+    env_file:
+      # The frontend server needs only the signing secret it verifies sessions with and a few URLs, never the database,
+      # storage, OAuth, SMTP or token-key secrets of ../env/prod.env (2026-12 security review: it used to read all of
+      # them). ../env/frontend.env holds exactly the variables listed in ops/frontend_env_check.sh;
+      # `ops/make_frontend_env.sh` creates it from prod.env, and deploy.sh refuses to run without it, or with a
+      # file that holds anything else. PVIZ_FRONTEND_ENV_FILE in the release manifest chooses another file.
+      - ${PVIZ_FRONTEND_ENV_FILE:-../env/frontend.env}
+    expose:
+      - "3000"
+    depends_on:
+      - api
+    mem_limit: 512m
+    mem_reservation: 192m
+    pids_limit: ${PVIZ_FRONTEND_PIDS_LIMIT:-256}
+    stop_grace_period: 30s
+    logging: *logging
+    <<: *hardening
+    healthcheck:
+      # Next.js standalone listens on $HOSTNAME (Docker sets it to the container id, so
+      # not on 127.0.0.1 unless HOSTNAME=0.0.0.0): check that address.
+      test: ["CMD-SHELL", "curl -fsS --max-time 10 -o /dev/null \"http://$${HOSTNAME:-127.0.0.1}:3000/\""]
+      interval: 60s
+      timeout: 15s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  caddy_data:
+  caddy_config:

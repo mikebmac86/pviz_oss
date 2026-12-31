@@ -1,0 +1,328 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "call_diagnostics",
+  "generated_at": "2026-12-12T13:17:11.963659+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "eshop",
+    "node_count": 566,
+    "edge_count": 1484
+  },
+  "params": {
+    "command": "call-diagnostics",
+    "language": null,
+    "status": [
+      "RESOLVED_INTERNAL"
+    ],
+    "reason": null,
+    "symbol": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs#eShop.Ordering.Domain.AggregatesModel.OrderAggregate.IOrderRepository.GetAsync",
+    "match": "exact",
+    "identity_only": false,
+    "max_rows": 200,
+    "diagnostics_source": "auto"
+  },
+  "result": {
+    "schema": "pviz.slice.call_diagnostics.v1",
+    "format": {
+      "encoding": "call-diagnostics",
+      "notes": [
+        "UNRESOLVED/AMBIGUOUS/EXTERNAL rows are call_graph.diagnostics samples; RESOLVED_INTERNAL rows are aggregated caller->callee call_graph.edges (summary.count_units; opt-in: --status all).",
+        "dispatch_owner names the interface/owner of a dynamic-dispatch site; possible_callee_symbols are POSSIBLE targets, never resolved edges; external_symbol/external_source give a proven external callee identity.",
+        "Symbol matching (shared with symbol-detail): identity fields match on the full id, the qualified name after '<file>#', or -- for unqualified queries only -- the trailing member leaf; callee_name matches only as 'spelling'. rows[].match_basis names each matching field and its basis.",
+        "PVIZ-236: Go package-level initializers call as '<file>#<pkgvar:NAME>'; query the exact qualified '<pkgvar:NAME>' (query_suggestions offers it for a bare name).",
+        "bundle_coverage.*.bundle_sampled / bundle_truncated: the bundle itself is bounded; summary.rows_truncated: this output is bounded by --max-rows.",
+        "PVIZ-231: with the bundle's full-population sidecar present (diagnostics_population.state 'used'), UNRESOLVED/AMBIGUOUS/EXTERNAL rows are EVERY call site (bundle_coverage.*.rows_source 'sidecar', rows_complete); otherwise they are the bundle samples (rows_source 'bundle_sample')."
+      ]
+    },
+    "filters": {
+      "language": [],
+      "status": [
+        "RESOLVED_INTERNAL"
+      ],
+      "reason": [],
+      "symbol": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs#eShop.Ordering.Domain.AggregatesModel.OrderAggregate.IOrderRepository.GetAsync",
+      "match": "exact",
+      "identity_only": false,
+      "diagnostics_source": "auto"
+    },
+    "summary": {
+      "rows_source": "bundle",
+      "rows_in_bundle_scope": 1090,
+      "rows_in_source_scope": 1090,
+      "rows_matched": 12,
+      "rows_emitted": 12,
+      "rows_total": 12,
+      "rows_truncated": false,
+      "max_rows": 200,
+      "resolved_internal_rows": 12,
+      "resolved_internal_call_sites_total": 12,
+      "resolved_internal_incoming_rows": 12,
+      "resolved_internal_incoming_call_sites_total": 12,
+      "count_units": "*_rows: aggregated caller->callee rows; *_call_sites_total: concrete call sites = sum(call_site_count), not len(lines)",
+      "rows_with_external_symbol": 0,
+      "rows_with_dispatch_owner": 0,
+      "rows_with_possible_callees": 0
+    },
+    "bundle_coverage": {
+      "RESOLVED_INTERNAL": {
+        "call_sites_total": 1266,
+        "edge_rows_in_bundle": 1090,
+        "bundle_truncated": false
+      }
+    },
+    "diagnostics_population": {
+      "state": "not_published"
+    },
+    "by_status": {
+      "RESOLVED_INTERNAL": 12
+    },
+    "by_status_total": 1,
+    "by_status_truncated": false,
+    "by_language": {
+      "csharp": 12
+    },
+    "by_language_total": 1,
+    "by_language_truncated": false,
+    "by_reason": {
+      "csharp_semantic_target": 12
+    },
+    "by_reason_total": 1,
+    "by_reason_truncated": false,
+    "rows": [
+      {
+        "language": "csharp",
+        "caller_file": "src/Ordering.API/Application/Commands/CancelOrderCommandHandler.cs",
+        "caller_symbol": "src/Ordering.API/Application/Commands/CancelOrderCommandHandler.cs#eShop.Ordering.API.Application.Commands.CancelOrderCommandHandler.Handle",
+        "callee_file": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs",
+        "callee_symbol": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs#eShop.Ordering.Domain.AggregatesModel.OrderAggregate.IOrderRepository.GetAsync",
+        "confidence": 0.95,
+        "reason": "csharp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          21
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "csharp",
+        "caller_file": "src/Ordering.API/Application/Commands/SetAwaitingValidationOrderStatusCommandHandler.cs",
+        "caller_symbol": "src/Ordering.API/Application/Commands/SetAwaitingValidationOrderStatusCommandHandler.cs#eShop.Ordering.API.Application.Commands.SetAwaitingValidationOrderStatusCommandHandler.Handle",
+        "callee_file": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs",
+        "callee_symbol": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs#eShop.Ordering.Domain.AggregatesModel.OrderAggregate.IOrderRepository.GetAsync",
+        "confidence": 0.95,
+        "reason": "csharp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          21
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "csharp",
+        "caller_file": "src/Ordering.API/Application/Commands/SetPaidOrderStatusCommandHandler.cs",
+        "caller_symbol": "src/Ordering.API/Application/Commands/SetPaidOrderStatusCommandHandler.cs#eShop.Ordering.API.Application.Commands.SetPaidOrderStatusCommandHandler.Handle",
+        "callee_file": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs",
+        "callee_symbol": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs#eShop.Ordering.Domain.AggregatesModel.OrderAggregate.IOrderRepository.GetAsync",
+        "confidence": 0.95,
+        "reason": "csharp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          24
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "csharp",
+        "caller_file": "src/Ordering.API/Application/Commands/SetStockConfirmedOrderStatusCommandHandler.cs",
+        "caller_symbol": "src/Ordering.API/Application/Commands/SetStockConfirmedOrderStatusCommandHandler.cs#eShop.Ordering.API.Application.Commands.SetStockConfirmedOrderStatusCommandHandler.Handle",
+        "callee_file": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs",
+        "callee_symbol": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs#eShop.Ordering.Domain.AggregatesModel.OrderAggregate.IOrderRepository.GetAsync",
+        "confidence": 0.95,
+        "reason": "csharp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          24
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "csharp",
+        "caller_file": "src/Ordering.API/Application/Commands/SetStockRejectedOrderStatusCommandHandler.cs",
+        "caller_symbol": "src/Ordering.API/Application/Commands/SetStockRejectedOrderStatusCommandHandler.cs#eShop.Ordering.API.Application.Commands.SetStockRejectedOrderStatusCommandHandler.Handle",
+        "callee_file": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs",
+        "callee_symbol": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs#eShop.Ordering.Domain.AggregatesModel.OrderAggregate.IOrderRepository.GetAsync",
+        "confidence": 0.95,
+        "reason": "csharp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          24
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "csharp",
+        "caller_file": "src/Ordering.API/Application/Commands/ShipOrderCommandHandler.cs",
+        "caller_symbol": "src/Ordering.API/Application/Commands/ShipOrderCommandHandler.cs#eShop.Ordering.API.Application.Commands.ShipOrderCommandHandler.Handle",
+        "callee_file": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs",
+        "callee_symbol": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs#eShop.Ordering.Domain.AggregatesModel.OrderAggregate.IOrderRepository.GetAsync",
+        "confidence": 0.95,
+        "reason": "csharp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          21
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "csharp",
+        "caller_file": "src/Ordering.API/Application/DomainEventHandlers/OrderCancelledDomainEventHandler.cs",
+        "caller_symbol": "src/Ordering.API/Application/DomainEventHandlers/OrderCancelledDomainEventHandler.cs#eShop.Ordering.API.Application.DomainEventHandlers.OrderCancelledDomainEventHandler.Handle",
+        "callee_file": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs",
+        "callee_symbol": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs#eShop.Ordering.Domain.AggregatesModel.OrderAggregate.IOrderRepository.GetAsync",
+        "confidence": 0.95,
+        "reason": "csharp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          27
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "csharp",
+        "caller_file": "src/Ordering.API/Application/DomainEventHandlers/OrderShippedDomainEventHandler.cs",
+        "caller_symbol": "src/Ordering.API/Application/DomainEventHandlers/OrderShippedDomainEventHandler.cs#eShop.Ordering.API.Application.DomainEventHandlers.OrderShippedDomainEventHandler.Handle",
+        "callee_file": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs",
+        "callee_symbol": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs#eShop.Ordering.Domain.AggregatesModel.OrderAggregate.IOrderRepository.GetAsync",
+        "confidence": 0.95,
+        "reason": "csharp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          27
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "csharp",
+        "caller_file": "src/Ordering.API/Application/DomainEventHandlers/OrderStatusChangedToAwaitingValidationDomainEventHandler.cs",
+        "caller_symbol": "src/Ordering.API/Application/DomainEventHandlers/OrderStatusChangedToAwaitingValidationDomainEventHandler.cs#eShop.Ordering.API.Application.DomainEventHandlers.OrderStatusChangedToAwaitingValidationDomainEventHandler.Handle",
+        "callee_file": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs",
+        "callee_symbol": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs#eShop.Ordering.Domain.AggregatesModel.OrderAggregate.IOrderRepository.GetAsync",
+        "confidence": 0.95,
+        "reason": "csharp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          27
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "csharp",
+        "caller_file": "src/Ordering.API/Application/DomainEventHandlers/OrderStatusChangedToPaidDomainEventHandler.cs",
+        "caller_symbol": "src/Ordering.API/Application/DomainEventHandlers/OrderStatusChangedToPaidDomainEventHandler.cs#eShop.Ordering.API.Application.DomainEventHandlers.OrderStatusChangedToPaidDomainEventHandler.Handle",
+        "callee_file": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs",
+        "callee_symbol": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs#eShop.Ordering.Domain.AggregatesModel.OrderAggregate.IOrderRepository.GetAsync",
+        "confidence": 0.95,
+        "reason": "csharp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          26
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "csharp",
+        "caller_file": "src/Ordering.API/Application/DomainEventHandlers/OrderStatusChangedToStockConfirmedDomainEventHandler.cs",
+        "caller_symbol": "src/Ordering.API/Application/DomainEventHandlers/OrderStatusChangedToStockConfirmedDomainEventHandler.cs#eShop.Ordering.API.Application.DomainEventHandlers.OrderStatusChangedToStockConfirmedDomainEventHandler.Handle",
+        "callee_file": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs",
+        "callee_symbol": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs#eShop.Ordering.Domain.AggregatesModel.OrderAggregate.IOrderRepository.GetAsync",
+        "confidence": 0.95,
+        "reason": "csharp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          27
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "csharp",
+        "caller_file": "src/Ordering.API/Application/DomainEventHandlers/UpdateOrderWhenBuyerAndPaymentMethodVerifiedDomainEventHandler.cs",
+        "caller_symbol": "src/Ordering.API/Application/DomainEventHandlers/UpdateOrderWhenBuyerAndPaymentMethodVerifiedDomainEventHandler.cs#eShop.Ordering.API.Application.DomainEventHandlers.UpdateOrderWhenBuyerAndPaymentMethodVerifiedDomainEventHandler.Handle",
+        "callee_file": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs",
+        "callee_symbol": "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs#eShop.Ordering.Domain.AggregatesModel.OrderAggregate.IOrderRepository.GetAsync",
+        "confidence": 0.95,
+        "reason": "csharp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          21
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      }
+    ],
+    "warnings": [],
+    "match_resolution": {
+      "query_qualified": true,
+      "identities_matched": 1,
+      "leaf_only_identities_matched": 0,
+      "name_level_union": false,
+      "identities": [
+        "src/Ordering.Domain/AggregatesModel/OrderAggregate/IOrderRepository.cs#eShop.Ordering.Domain.AggregatesModel.OrderAggregate.IOrderRepository.GetAsync"
+      ],
+      "identities_total": 1,
+      "identities_truncated": false,
+      "leaf_only_identities": [],
+      "leaf_only_identities_total": 0,
+      "leaf_only_identities_truncated": false,
+      "rows_matched_by_callee_spelling_only": 0
+    },
+    "query_suggestions": []
+  }
+}

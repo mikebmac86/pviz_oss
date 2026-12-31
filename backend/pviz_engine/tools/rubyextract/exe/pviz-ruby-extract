@@ -1,0 +1,10 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+script_path = File.realpath(__FILE__)
+root = File.expand_path("../lib", File.dirname(script_path))
+$LOAD_PATH.unshift(root) unless $LOAD_PATH.include?(root)
+
+require "pviz_ruby_extract"
+
+exit PVizRubyExtract::CLI.run(ARGV)

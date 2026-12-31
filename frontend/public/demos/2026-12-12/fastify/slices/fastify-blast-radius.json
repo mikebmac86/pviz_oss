@@ -1,0 +1,4883 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "blast_radius",
+  "generated_at": "2026-12-12T13:16:38.696221+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "fastify",
+    "node_count": 288,
+    "edge_count": 484
+  },
+  "params": {
+    "command": "blast-radius",
+    "target": "fastify.js",
+    "direction": "incoming",
+    "depth": 2,
+    "max_nodes": 300,
+    "max_edges": 1500
+  },
+  "result": {
+    "schema": "pviz.slice.blast_radius.v1",
+    "target": {
+      "input": "fastify.js",
+      "resolved": "fastify.js",
+      "found": true,
+      "node": {
+        "id": "fastify.js",
+        "directory": "",
+        "file": "fastify.js",
+        "name": "fastify.js",
+        "language": "js",
+        "loc": 1043,
+        "sloc": 813,
+        "scc_id": "fastify.js",
+        "scc_size": 1,
+        "scc_id_runtime": "fastify.js",
+        "scc_size_runtime": 1
+      }
+    },
+    "params": {
+      "direction": "incoming",
+      "depth": 2,
+      "max_nodes": 300,
+      "max_edges": 1500
+    },
+    "summary": {
+      "reachable_nodes": 226,
+      "reachable_edges": 262,
+      "max_depth_reached": 2,
+      "touched_directories": 16,
+      "touched_sccs": 226,
+      "touched_nontrivial_sccs": 0,
+      "touched_runtime_sccs": 226,
+      "touched_nontrivial_runtime_sccs": 0,
+      "truncated": false,
+      "cross_runtime_edges": 0,
+      "reachable_nodes_total": 226,
+      "reachable_nodes_truncated": false,
+      "reachable_edges_total": 262,
+      "reachable_edges_truncated": false
+    },
+    "layers": {
+      "0": [
+        {
+          "id": "fastify.js",
+          "directory": "",
+          "file": "fastify.js",
+          "name": "fastify.js",
+          "language": "js",
+          "loc": 1043,
+          "sloc": 813,
+          "scc_id": "fastify.js",
+          "scc_size": 1,
+          "scc_id_runtime": "fastify.js",
+          "scc_size_runtime": 1
+        }
+      ],
+      "1": [
+        {
+          "id": "examples/asyncawait.js",
+          "directory": "examples",
+          "file": "examples/asyncawait.js",
+          "name": "asyncawait.js",
+          "language": "js",
+          "loc": 38,
+          "sloc": 33,
+          "scc_id": "examples/asyncawait.js",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/asyncawait.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/benchmark/hooks-benchmark-async-await.js",
+          "directory": "examples/benchmark",
+          "file": "examples/benchmark/hooks-benchmark-async-await.js",
+          "name": "hooks-benchmark-async-await.js",
+          "language": "js",
+          "loc": 44,
+          "sloc": 37,
+          "scc_id": "examples/benchmark/hooks-benchmark-async-await.js",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/benchmark/hooks-benchmark-async-await.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/benchmark/hooks-benchmark.js",
+          "directory": "examples/benchmark",
+          "file": "examples/benchmark/hooks-benchmark.js",
+          "name": "hooks-benchmark.js",
+          "language": "js",
+          "loc": 52,
+          "sloc": 45,
+          "scc_id": "examples/benchmark/hooks-benchmark.js",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/benchmark/hooks-benchmark.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/benchmark/parser.js",
+          "directory": "examples/benchmark",
+          "file": "examples/benchmark/parser.js",
+          "name": "parser.js",
+          "language": "js",
+          "loc": 47,
+          "sloc": 34,
+          "scc_id": "examples/benchmark/parser.js",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/benchmark/parser.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/benchmark/simple.js",
+          "directory": "examples/benchmark",
+          "file": "examples/benchmark/simple.js",
+          "name": "simple.js",
+          "language": "js",
+          "loc": 30,
+          "sloc": 26,
+          "scc_id": "examples/benchmark/simple.js",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/benchmark/simple.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/benchmark/webstream.js",
+          "directory": "examples/benchmark",
+          "file": "examples/benchmark/webstream.js",
+          "name": "webstream.js",
+          "language": "js",
+          "loc": 27,
+          "sloc": 23,
+          "scc_id": "examples/benchmark/webstream.js",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/benchmark/webstream.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/hooks.js",
+          "directory": "examples",
+          "file": "examples/hooks.js",
+          "name": "hooks.js",
+          "language": "js",
+          "loc": 91,
+          "sloc": 84,
+          "scc_id": "examples/hooks.js",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/hooks.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/http2.js",
+          "directory": "examples",
+          "file": "examples/http2.js",
+          "name": "http2.js",
+          "language": "js",
+          "loc": 39,
+          "sloc": 35,
+          "scc_id": "examples/http2.js",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/http2.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/https.js",
+          "directory": "examples",
+          "file": "examples/https.js",
+          "name": "https.js",
+          "language": "js",
+          "loc": 38,
+          "sloc": 34,
+          "scc_id": "examples/https.js",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/https.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/parser.js",
+          "directory": "examples",
+          "file": "examples/parser.js",
+          "name": "parser.js",
+          "language": "js",
+          "loc": 53,
+          "sloc": 35,
+          "scc_id": "examples/parser.js",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/parser.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/route-prefix.js",
+          "directory": "examples",
+          "file": "examples/route-prefix.js",
+          "name": "route-prefix.js",
+          "language": "js",
+          "loc": 38,
+          "sloc": 31,
+          "scc_id": "examples/route-prefix.js",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/route-prefix.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/shared-schema.js",
+          "directory": "examples",
+          "file": "examples/shared-schema.js",
+          "name": "shared-schema.js",
+          "language": "js",
+          "loc": 38,
+          "sloc": 33,
+          "scc_id": "examples/shared-schema.js",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/shared-schema.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/simple-stream.js",
+          "directory": "examples",
+          "file": "examples/simple-stream.js",
+          "name": "simple-stream.js",
+          "language": "js",
+          "loc": 20,
+          "sloc": 16,
+          "scc_id": "examples/simple-stream.js",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/simple-stream.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/simple.js",
+          "directory": "examples",
+          "file": "examples/simple.js",
+          "name": "simple.js",
+          "language": "js",
+          "loc": 32,
+          "sloc": 28,
+          "scc_id": "examples/simple.js",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/simple.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/simple.mjs",
+          "directory": "examples",
+          "file": "examples/simple.mjs",
+          "name": "simple.mjs",
+          "language": "mjs",
+          "loc": 27,
+          "sloc": 22,
+          "scc_id": "examples/simple.mjs",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/simple.mjs",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/typescript-server.ts",
+          "directory": "examples",
+          "file": "examples/typescript-server.ts",
+          "name": "typescript-server.ts",
+          "language": "ts",
+          "loc": 79,
+          "sloc": 50,
+          "scc_id": "examples/typescript-server.ts",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/typescript-server.ts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/use-plugin.js",
+          "directory": "examples",
+          "file": "examples/use-plugin.js",
+          "name": "use-plugin.js",
+          "language": "js",
+          "loc": 29,
+          "sloc": 26,
+          "scc_id": "examples/use-plugin.js",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/use-plugin.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "integration/server.js",
+          "directory": "integration",
+          "file": "integration/server.js",
+          "name": "server.js",
+          "language": "js",
+          "loc": 29,
+          "sloc": 22,
+          "scc_id": "integration/server.js",
+          "scc_size": 1,
+          "scc_id_runtime": "integration/server.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/404s.test.js",
+          "directory": "test",
+          "file": "test/404s.test.js",
+          "name": "404s.test.js",
+          "language": "js",
+          "loc": 2084,
+          "sloc": 1698,
+          "scc_id": "test/404s.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/404s.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/500s.test.js",
+          "directory": "test",
+          "file": "test/500s.test.js",
+          "name": "500s.test.js",
+          "language": "js",
+          "loc": 422,
+          "sloc": 353,
+          "scc_id": "test/500s.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/500s.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/allow-unsafe-regex.test.js",
+          "directory": "test",
+          "file": "test/allow-unsafe-regex.test.js",
+          "name": "allow-unsafe-regex.test.js",
+          "language": "js",
+          "loc": 100,
+          "sloc": 78,
+          "scc_id": "test/allow-unsafe-regex.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/allow-unsafe-regex.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/als.test.js",
+          "directory": "test",
+          "file": "test/als.test.js",
+          "name": "als.test.js",
+          "language": "js",
+          "loc": 65,
+          "sloc": 52,
+          "scc_id": "test/als.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/als.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/async-await.test.js",
+          "directory": "test",
+          "file": "test/async-await.test.js",
+          "name": "async-await.test.js",
+          "language": "js",
+          "loc": 705,
+          "sloc": 566,
+          "scc_id": "test/async-await.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/async-await.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/async-dispose.test.js",
+          "directory": "test",
+          "file": "test/async-dispose.test.js",
+          "name": "async-dispose.test.js",
+          "language": "js",
+          "loc": 20,
+          "sloc": 11,
+          "scc_id": "test/async-dispose.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/async-dispose.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/async_hooks.test.js",
+          "directory": "test",
+          "file": "test/async_hooks.test.js",
+          "name": "async_hooks.test.js",
+          "language": "js",
+          "loc": 52,
+          "sloc": 41,
+          "scc_id": "test/async_hooks.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/async_hooks.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/body-limit.test.js",
+          "directory": "test",
+          "file": "test/body-limit.test.js",
+          "name": "body-limit.test.js",
+          "language": "js",
+          "loc": 224,
+          "sloc": 186,
+          "scc_id": "test/body-limit.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/body-limit.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/buffer.test.js",
+          "directory": "test",
+          "file": "test/buffer.test.js",
+          "name": "buffer.test.js",
+          "language": "js",
+          "loc": 74,
+          "sloc": 62,
+          "scc_id": "test/buffer.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/buffer.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/build/version.test.js",
+          "directory": "test/build",
+          "file": "test/build/version.test.js",
+          "name": "version.test.js",
+          "language": "js",
+          "loc": 14,
+          "sloc": 10,
+          "scc_id": "test/build/version.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/build/version.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/bundler/esbuild/src/fail-plugin-version.js",
+          "directory": "test/bundler/esbuild/src",
+          "file": "test/bundler/esbuild/src/fail-plugin-version.js",
+          "name": "fail-plugin-version.js",
+          "language": "js",
+          "loc": 14,
+          "sloc": 10,
+          "scc_id": "test/bundler/esbuild/src/fail-plugin-version.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/bundler/esbuild/src/fail-plugin-version.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/bundler/esbuild/src/index.js",
+          "directory": "test/bundler/esbuild/src",
+          "file": "test/bundler/esbuild/src/index.js",
+          "name": "index.js",
+          "language": "js",
+          "loc": 9,
+          "sloc": 6,
+          "scc_id": "test/bundler/esbuild/src/index.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/bundler/esbuild/src/index.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/bundler/webpack/src/fail-plugin-version.js",
+          "directory": "test/bundler/webpack/src",
+          "file": "test/bundler/webpack/src/fail-plugin-version.js",
+          "name": "fail-plugin-version.js",
+          "language": "js",
+          "loc": 14,
+          "sloc": 10,
+          "scc_id": "test/bundler/webpack/src/fail-plugin-version.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/bundler/webpack/src/fail-plugin-version.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/bundler/webpack/src/index.js",
+          "directory": "test/bundler/webpack/src",
+          "file": "test/bundler/webpack/src/index.js",
+          "name": "index.js",
+          "language": "js",
+          "loc": 9,
+          "sloc": 6,
+          "scc_id": "test/bundler/webpack/src/index.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/bundler/webpack/src/index.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/case-insensitive.test.js",
+          "directory": "test",
+          "file": "test/case-insensitive.test.js",
+          "name": "case-insensitive.test.js",
+          "language": "js",
+          "loc": 110,
+          "sloc": 74,
+          "scc_id": "test/case-insensitive.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/case-insensitive.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/chainable.test.js",
+          "directory": "test",
+          "file": "test/chainable.test.js",
+          "name": "chainable.test.js",
+          "language": "js",
+          "loc": 40,
+          "sloc": 35,
+          "scc_id": "test/chainable.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/chainable.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/child-logger-factory.test.js",
+          "directory": "test",
+          "file": "test/child-logger-factory.test.js",
+          "name": "child-logger-factory.test.js",
+          "language": "js",
+          "loc": 153,
+          "sloc": 126,
+          "scc_id": "test/child-logger-factory.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/child-logger-factory.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/client-timeout.test.js",
+          "directory": "test",
+          "file": "test/client-timeout.test.js",
+          "name": "client-timeout.test.js",
+          "language": "js",
+          "loc": 38,
+          "sloc": 30,
+          "scc_id": "test/client-timeout.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/client-timeout.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/close-disposable.test.js",
+          "directory": "test",
+          "file": "test/close-disposable.test.js",
+          "name": "close-disposable.test.js",
+          "language": "js",
+          "loc": 154,
+          "sloc": 121,
+          "scc_id": "test/close-disposable.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/close-disposable.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/close-pipelining.test.js",
+          "directory": "test",
+          "file": "test/close-pipelining.test.js",
+          "name": "close-pipelining.test.js",
+          "language": "js",
+          "loc": 77,
+          "sloc": 57,
+          "scc_id": "test/close-pipelining.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/close-pipelining.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/close.test.js",
+          "directory": "test",
+          "file": "test/close.test.js",
+          "name": "close.test.js",
+          "language": "js",
+          "loc": 779,
+          "sloc": 609,
+          "scc_id": "test/close.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/close.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/conditional-pino.test.js",
+          "directory": "test",
+          "file": "test/conditional-pino.test.js",
+          "name": "conditional-pino.test.js",
+          "language": "js",
+          "loc": 47,
+          "sloc": 33,
+          "scc_id": "test/conditional-pino.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/conditional-pino.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/connection-timeout.test.js",
+          "directory": "test",
+          "file": "test/connection-timeout.test.js",
+          "name": "connection-timeout.test.js",
+          "language": "js",
+          "loc": 42,
+          "sloc": 34,
+          "scc_id": "test/connection-timeout.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/connection-timeout.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/constrained-routes.test.js",
+          "directory": "test",
+          "file": "test/constrained-routes.test.js",
+          "name": "constrained-routes.test.js",
+          "language": "js",
+          "loc": 1140,
+          "sloc": 995,
+          "scc_id": "test/constrained-routes.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/constrained-routes.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/content-length.test.js",
+          "directory": "test",
+          "file": "test/content-length.test.js",
+          "name": "content-length.test.js",
+          "language": "js",
+          "loc": 174,
+          "sloc": 148,
+          "scc_id": "test/content-length.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/content-length.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/content-parser.test.js",
+          "directory": "test",
+          "file": "test/content-parser.test.js",
+          "name": "content-parser.test.js",
+          "language": "js",
+          "loc": 868,
+          "sloc": 690,
+          "scc_id": "test/content-parser.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/content-parser.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/content-type-parser-async-context.test.js",
+          "directory": "test",
+          "file": "test/content-type-parser-async-context.test.js",
+          "name": "content-type-parser-async-context.test.js",
+          "language": "js",
+          "loc": 76,
+          "sloc": 68,
+          "scc_id": "test/content-type-parser-async-context.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/content-type-parser-async-context.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/content-type.test.js",
+          "directory": "test",
+          "file": "test/content-type.test.js",
+          "name": "content-type.test.js",
+          "language": "js",
+          "loc": 232,
+          "sloc": 189,
+          "scc_id": "test/content-type.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/content-type.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/context-config.test.js",
+          "directory": "test",
+          "file": "test/context-config.test.js",
+          "name": "context-config.test.js",
+          "language": "js",
+          "loc": 164,
+          "sloc": 131,
+          "scc_id": "test/context-config.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/context-config.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/custom-http-server.test.js",
+          "directory": "test",
+          "file": "test/custom-http-server.test.js",
+          "name": "custom-http-server.test.js",
+          "language": "js",
+          "loc": 156,
+          "sloc": 125,
+          "scc_id": "test/custom-http-server.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/custom-http-server.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/custom-parser-async.test.js",
+          "directory": "test",
+          "file": "test/custom-parser-async.test.js",
+          "name": "custom-parser-async.test.js",
+          "language": "js",
+          "loc": 59,
+          "sloc": 46,
+          "scc_id": "test/custom-parser-async.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/custom-parser-async.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/custom-parser.0.test.js",
+          "directory": "test",
+          "file": "test/custom-parser.0.test.js",
+          "name": "custom-parser.0.test.js",
+          "language": "js",
+          "loc": 701,
+          "sloc": 560,
+          "scc_id": "test/custom-parser.0.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/custom-parser.0.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/custom-parser.1.test.js",
+          "directory": "test",
+          "file": "test/custom-parser.1.test.js",
+          "name": "custom-parser.1.test.js",
+          "language": "js",
+          "loc": 266,
+          "sloc": 216,
+          "scc_id": "test/custom-parser.1.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/custom-parser.1.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/custom-parser.2.test.js",
+          "directory": "test",
+          "file": "test/custom-parser.2.test.js",
+          "name": "custom-parser.2.test.js",
+          "language": "js",
+          "loc": 91,
+          "sloc": 75,
+          "scc_id": "test/custom-parser.2.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/custom-parser.2.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/custom-parser.3.test.js",
+          "directory": "test",
+          "file": "test/custom-parser.3.test.js",
+          "name": "custom-parser.3.test.js",
+          "language": "js",
+          "loc": 208,
+          "sloc": 175,
+          "scc_id": "test/custom-parser.3.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/custom-parser.3.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/custom-parser.4.test.js",
+          "directory": "test",
+          "file": "test/custom-parser.4.test.js",
+          "name": "custom-parser.4.test.js",
+          "language": "js",
+          "loc": 258,
+          "sloc": 208,
+          "scc_id": "test/custom-parser.4.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/custom-parser.4.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/custom-parser.5.test.js",
+          "directory": "test",
+          "file": "test/custom-parser.5.test.js",
+          "name": "custom-parser.5.test.js",
+          "language": "js",
+          "loc": 130,
+          "sloc": 98,
+          "scc_id": "test/custom-parser.5.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/custom-parser.5.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/custom-querystring-parser.test.js",
+          "directory": "test",
+          "file": "test/custom-querystring-parser.test.js",
+          "name": "custom-querystring-parser.test.js",
+          "language": "js",
+          "loc": 113,
+          "sloc": 92,
+          "scc_id": "test/custom-querystring-parser.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/custom-querystring-parser.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/decorator-instance-properties.test.js",
+          "directory": "test",
+          "file": "test/decorator-instance-properties.test.js",
+          "name": "decorator-instance-properties.test.js",
+          "language": "js",
+          "loc": 112,
+          "sloc": 100,
+          "scc_id": "test/decorator-instance-properties.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/decorator-instance-properties.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/decorator.test.js",
+          "directory": "test",
+          "file": "test/decorator.test.js",
+          "name": "decorator.test.js",
+          "language": "js",
+          "loc": 1359,
+          "sloc": 1112,
+          "scc_id": "test/decorator.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/decorator.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/delete.test.js",
+          "directory": "test",
+          "file": "test/delete.test.js",
+          "name": "delete.test.js",
+          "language": "js",
+          "loc": 344,
+          "sloc": 306,
+          "scc_id": "test/delete.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/delete.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/diagnostics-channel/404.test.js",
+          "directory": "test/diagnostics-channel",
+          "file": "test/diagnostics-channel/404.test.js",
+          "name": "404.test.js",
+          "language": "js",
+          "loc": 49,
+          "sloc": 41,
+          "scc_id": "test/diagnostics-channel/404.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/diagnostics-channel/404.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/diagnostics-channel/async-delay-request.test.js",
+          "directory": "test/diagnostics-channel",
+          "file": "test/diagnostics-channel/async-delay-request.test.js",
+          "name": "async-delay-request.test.js",
+          "language": "js",
+          "loc": 65,
+          "sloc": 54,
+          "scc_id": "test/diagnostics-channel/async-delay-request.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/diagnostics-channel/async-delay-request.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/diagnostics-channel/async-error-handler.test.js",
+          "directory": "test/diagnostics-channel",
+          "file": "test/diagnostics-channel/async-error-handler.test.js",
+          "name": "async-error-handler.test.js",
+          "language": "js",
+          "loc": 74,
+          "sloc": 61,
+          "scc_id": "test/diagnostics-channel/async-error-handler.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/diagnostics-channel/async-error-handler.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/diagnostics-channel/async-request.test.js",
+          "directory": "test/diagnostics-channel",
+          "file": "test/diagnostics-channel/async-request.test.js",
+          "name": "async-request.test.js",
+          "language": "js",
+          "loc": 64,
+          "sloc": 53,
+          "scc_id": "test/diagnostics-channel/async-request.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/diagnostics-channel/async-request.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/diagnostics-channel/error-request.test.js",
+          "directory": "test/diagnostics-channel",
+          "file": "test/diagnostics-channel/error-request.test.js",
+          "name": "error-request.test.js",
+          "language": "js",
+          "loc": 53,
+          "sloc": 45,
+          "scc_id": "test/diagnostics-channel/error-request.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/diagnostics-channel/error-request.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/diagnostics-channel/error-status.test.js",
+          "directory": "test/diagnostics-channel",
+          "file": "test/diagnostics-channel/error-status.test.js",
+          "name": "error-status.test.js",
+          "language": "js",
+          "loc": 156,
+          "sloc": 123,
+          "scc_id": "test/diagnostics-channel/error-status.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/diagnostics-channel/error-status.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/diagnostics-channel/sync-delay-request.test.js",
+          "directory": "test/diagnostics-channel",
+          "file": "test/diagnostics-channel/sync-delay-request.test.js",
+          "name": "sync-delay-request.test.js",
+          "language": "js",
+          "loc": 49,
+          "sloc": 40,
+          "scc_id": "test/diagnostics-channel/sync-delay-request.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/diagnostics-channel/sync-delay-request.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/diagnostics-channel/sync-request-reply.test.js",
+          "directory": "test/diagnostics-channel",
+          "file": "test/diagnostics-channel/sync-request-reply.test.js",
+          "name": "sync-request-reply.test.js",
+          "language": "js",
+          "loc": 51,
+          "sloc": 43,
+          "scc_id": "test/diagnostics-channel/sync-request-reply.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/diagnostics-channel/sync-request-reply.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/diagnostics-channel/sync-request.test.js",
+          "directory": "test/diagnostics-channel",
+          "file": "test/diagnostics-channel/sync-request.test.js",
+          "name": "sync-request.test.js",
+          "language": "js",
+          "loc": 54,
+          "sloc": 46,
+          "scc_id": "test/diagnostics-channel/sync-request.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/diagnostics-channel/sync-request.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/encapsulated-child-logger-factory.test.js",
+          "directory": "test",
+          "file": "test/encapsulated-child-logger-factory.test.js",
+          "name": "encapsulated-child-logger-factory.test.js",
+          "language": "js",
+          "loc": 69,
+          "sloc": 57,
+          "scc_id": "test/encapsulated-child-logger-factory.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/encapsulated-child-logger-factory.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/encapsulated-error-handler.test.js",
+          "directory": "test",
+          "file": "test/encapsulated-error-handler.test.js",
+          "name": "encapsulated-error-handler.test.js",
+          "language": "js",
+          "loc": 237,
+          "sloc": 141,
+          "scc_id": "test/encapsulated-error-handler.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/encapsulated-error-handler.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/esm/errorCodes.test.mjs",
+          "directory": "test/esm",
+          "file": "test/esm/errorCodes.test.mjs",
+          "name": "errorCodes.test.mjs",
+          "language": "mjs",
+          "loc": 10,
+          "sloc": 8,
+          "scc_id": "test/esm/errorCodes.test.mjs",
+          "scc_size": 1,
+          "scc_id_runtime": "test/esm/errorCodes.test.mjs",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/esm/esm.test.mjs",
+          "directory": "test/esm",
+          "file": "test/esm/esm.test.mjs",
+          "name": "esm.test.mjs",
+          "language": "mjs",
+          "loc": 13,
+          "sloc": 9,
+          "scc_id": "test/esm/esm.test.mjs",
+          "scc_size": 1,
+          "scc_id_runtime": "test/esm/esm.test.mjs",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/esm/named-exports.mjs",
+          "directory": "test/esm",
+          "file": "test/esm/named-exports.mjs",
+          "name": "named-exports.mjs",
+          "language": "mjs",
+          "loc": 14,
+          "sloc": 9,
+          "scc_id": "test/esm/named-exports.mjs",
+          "scc_size": 1,
+          "scc_id_runtime": "test/esm/named-exports.mjs",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/fastify-instance.test.js",
+          "directory": "test",
+          "file": "test/fastify-instance.test.js",
+          "name": "fastify-instance.test.js",
+          "language": "js",
+          "loc": 300,
+          "sloc": 240,
+          "scc_id": "test/fastify-instance.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/fastify-instance.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/find-route.test.js",
+          "directory": "test",
+          "file": "test/find-route.test.js",
+          "name": "find-route.test.js",
+          "language": "js",
+          "loc": 187,
+          "sloc": 154,
+          "scc_id": "test/find-route.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/find-route.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/fix-6411.test.js",
+          "directory": "test",
+          "file": "test/fix-6411.test.js",
+          "name": "fix-6411.test.js",
+          "language": "js",
+          "loc": 65,
+          "sloc": 53,
+          "scc_id": "test/fix-6411.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/fix-6411.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/fix-root-primitive-coercion.test.js",
+          "directory": "test",
+          "file": "test/fix-root-primitive-coercion.test.js",
+          "name": "fix-root-primitive-coercion.test.js",
+          "language": "js",
+          "loc": 35,
+          "sloc": 29,
+          "scc_id": "test/fix-root-primitive-coercion.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/fix-root-primitive-coercion.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/fluent-schema.test.js",
+          "directory": "test",
+          "file": "test/fluent-schema.test.js",
+          "name": "fluent-schema.test.js",
+          "language": "js",
+          "loc": 209,
+          "sloc": 175,
+          "scc_id": "test/fluent-schema.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/fluent-schema.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/genReqId.test.js",
+          "directory": "test",
+          "file": "test/genReqId.test.js",
+          "name": "genReqId.test.js",
+          "language": "js",
+          "loc": 450,
+          "sloc": 379,
+          "scc_id": "test/genReqId.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/genReqId.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/handler-context.test.js",
+          "directory": "test",
+          "file": "test/handler-context.test.js",
+          "name": "handler-context.test.js",
+          "language": "js",
+          "loc": 45,
+          "sloc": 35,
+          "scc_id": "test/handler-context.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/handler-context.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/handler-timeout.test.js",
+          "directory": "test",
+          "file": "test/handler-timeout.test.js",
+          "name": "handler-timeout.test.js",
+          "language": "js",
+          "loc": 367,
+          "sloc": 268,
+          "scc_id": "test/handler-timeout.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/handler-timeout.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/has-route.test.js",
+          "directory": "test",
+          "file": "test/has-route.test.js",
+          "name": "has-route.test.js",
+          "language": "js",
+          "loc": 88,
+          "sloc": 73,
+          "scc_id": "test/has-route.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/has-route.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/header-overflow.test.js",
+          "directory": "test",
+          "file": "test/header-overflow.test.js",
+          "name": "header-overflow.test.js",
+          "language": "js",
+          "loc": 55,
+          "sloc": 41,
+          "scc_id": "test/header-overflow.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/header-overflow.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/helper.js",
+          "directory": "test",
+          "file": "test/helper.js",
+          "name": "helper.js",
+          "language": "js",
+          "loc": 568,
+          "sloc": 482,
+          "scc_id": "test/helper.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/helper.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/hooks-async.test.js",
+          "directory": "test",
+          "file": "test/hooks-async.test.js",
+          "name": "hooks-async.test.js",
+          "language": "js",
+          "loc": 1098,
+          "sloc": 925,
+          "scc_id": "test/hooks-async.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/hooks-async.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/hooks.on-listen.test.js",
+          "directory": "test",
+          "file": "test/hooks.on-listen.test.js",
+          "name": "hooks.on-listen.test.js",
+          "language": "js",
+          "loc": 1162,
+          "sloc": 971,
+          "scc_id": "test/hooks.on-listen.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/hooks.on-listen.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/hooks.on-ready.test.js",
+          "directory": "test",
+          "file": "test/hooks.on-ready.test.js",
+          "name": "hooks.on-ready.test.js",
+          "language": "js",
+          "loc": 421,
+          "sloc": 334,
+          "scc_id": "test/hooks.on-ready.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/hooks.on-ready.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/hooks.test.js",
+          "directory": "test",
+          "file": "test/hooks.test.js",
+          "name": "hooks.test.js",
+          "language": "js",
+          "loc": 3676,
+          "sloc": 3021,
+          "scc_id": "test/hooks.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/hooks.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http-methods/copy.test.js",
+          "directory": "test/http-methods",
+          "file": "test/http-methods/copy.test.js",
+          "name": "copy.test.js",
+          "language": "js",
+          "loc": 35,
+          "sloc": 29,
+          "scc_id": "test/http-methods/copy.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http-methods/copy.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http-methods/custom-http-methods.test.js",
+          "directory": "test/http-methods",
+          "file": "test/http-methods/custom-http-methods.test.js",
+          "name": "custom-http-methods.test.js",
+          "language": "js",
+          "loc": 170,
+          "sloc": 142,
+          "scc_id": "test/http-methods/custom-http-methods.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http-methods/custom-http-methods.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http-methods/get.test.js",
+          "directory": "test/http-methods",
+          "file": "test/http-methods/get.test.js",
+          "name": "get.test.js",
+          "language": "js",
+          "loc": 412,
+          "sloc": 363,
+          "scc_id": "test/http-methods/get.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http-methods/get.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http-methods/head.test.js",
+          "directory": "test/http-methods",
+          "file": "test/http-methods/head.test.js",
+          "name": "head.test.js",
+          "language": "js",
+          "loc": 263,
+          "sloc": 54,
+          "scc_id": "test/http-methods/head.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http-methods/head.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http-methods/lock.test.js",
+          "directory": "test/http-methods",
+          "file": "test/http-methods/lock.test.js",
+          "name": "lock.test.js",
+          "language": "js",
+          "loc": 108,
+          "sloc": 94,
+          "scc_id": "test/http-methods/lock.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http-methods/lock.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http-methods/mkcalendar.test.js",
+          "directory": "test/http-methods",
+          "file": "test/http-methods/mkcalendar.test.js",
+          "name": "mkcalendar.test.js",
+          "language": "js",
+          "loc": 143,
+          "sloc": 132,
+          "scc_id": "test/http-methods/mkcalendar.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http-methods/mkcalendar.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http-methods/mkcol.test.js",
+          "directory": "test/http-methods",
+          "file": "test/http-methods/mkcol.test.js",
+          "name": "mkcol.test.js",
+          "language": "js",
+          "loc": 35,
+          "sloc": 31,
+          "scc_id": "test/http-methods/mkcol.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http-methods/mkcol.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http-methods/move.test.js",
+          "directory": "test/http-methods",
+          "file": "test/http-methods/move.test.js",
+          "name": "move.test.js",
+          "language": "js",
+          "loc": 42,
+          "sloc": 38,
+          "scc_id": "test/http-methods/move.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http-methods/move.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http-methods/propfind.test.js",
+          "directory": "test/http-methods",
+          "file": "test/http-methods/propfind.test.js",
+          "name": "propfind.test.js",
+          "language": "js",
+          "loc": 136,
+          "sloc": 124,
+          "scc_id": "test/http-methods/propfind.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http-methods/propfind.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http-methods/proppatch.test.js",
+          "directory": "test/http-methods",
+          "file": "test/http-methods/proppatch.test.js",
+          "name": "proppatch.test.js",
+          "language": "js",
+          "loc": 105,
+          "sloc": 96,
+          "scc_id": "test/http-methods/proppatch.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http-methods/proppatch.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http-methods/report.test.js",
+          "directory": "test/http-methods",
+          "file": "test/http-methods/report.test.js",
+          "name": "report.test.js",
+          "language": "js",
+          "loc": 142,
+          "sloc": 125,
+          "scc_id": "test/http-methods/report.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http-methods/report.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http-methods/search.test.js",
+          "directory": "test/http-methods",
+          "file": "test/http-methods/search.test.js",
+          "name": "search.test.js",
+          "language": "js",
+          "loc": 233,
+          "sloc": 216,
+          "scc_id": "test/http-methods/search.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http-methods/search.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http-methods/trace.test.js",
+          "directory": "test/http-methods",
+          "file": "test/http-methods/trace.test.js",
+          "name": "trace.test.js",
+          "language": "js",
+          "loc": 21,
+          "sloc": 19,
+          "scc_id": "test/http-methods/trace.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http-methods/trace.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http-methods/unlock.test.js",
+          "directory": "test/http-methods",
+          "file": "test/http-methods/unlock.test.js",
+          "name": "unlock.test.js",
+          "language": "js",
+          "loc": 38,
+          "sloc": 34,
+          "scc_id": "test/http-methods/unlock.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http-methods/unlock.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http2/closing.test.js",
+          "directory": "test/http2",
+          "file": "test/http2/closing.test.js",
+          "name": "closing.test.js",
+          "language": "js",
+          "loc": 270,
+          "sloc": 219,
+          "scc_id": "test/http2/closing.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http2/closing.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http2/constraint.test.js",
+          "directory": "test/http2",
+          "file": "test/http2/constraint.test.js",
+          "name": "constraint.test.js",
+          "language": "js",
+          "loc": 109,
+          "sloc": 91,
+          "scc_id": "test/http2/constraint.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http2/constraint.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http2/head.test.js",
+          "directory": "test/http2",
+          "file": "test/http2/head.test.js",
+          "name": "head.test.js",
+          "language": "js",
+          "loc": 34,
+          "sloc": 27,
+          "scc_id": "test/http2/head.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http2/head.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http2/plain.test.js",
+          "directory": "test/http2",
+          "file": "test/http2/plain.test.js",
+          "name": "plain.test.js",
+          "language": "js",
+          "loc": 248,
+          "sloc": 203,
+          "scc_id": "test/http2/plain.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http2/plain.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http2/secure-with-fallback.test.js",
+          "directory": "test/http2",
+          "file": "test/http2/secure-with-fallback.test.js",
+          "name": "secure-with-fallback.test.js",
+          "language": "js",
+          "loc": 113,
+          "sloc": 89,
+          "scc_id": "test/http2/secure-with-fallback.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http2/secure-with-fallback.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http2/secure.test.js",
+          "directory": "test/http2",
+          "file": "test/http2/secure.test.js",
+          "name": "secure.test.js",
+          "language": "js",
+          "loc": 67,
+          "sloc": 55,
+          "scc_id": "test/http2/secure.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http2/secure.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/http2/unknown-http-method.test.js",
+          "directory": "test/http2",
+          "file": "test/http2/unknown-http-method.test.js",
+          "name": "unknown-http-method.test.js",
+          "language": "js",
+          "loc": 34,
+          "sloc": 27,
+          "scc_id": "test/http2/unknown-http-method.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/http2/unknown-http-method.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/https/custom-https-server.test.js",
+          "directory": "test/https",
+          "file": "test/https/custom-https-server.test.js",
+          "name": "custom-https-server.test.js",
+          "language": "js",
+          "loc": 58,
+          "sloc": 45,
+          "scc_id": "test/https/custom-https-server.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/https/custom-https-server.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/https/https.test.js",
+          "directory": "test/https",
+          "file": "test/https/https.test.js",
+          "name": "https.test.js",
+          "language": "js",
+          "loc": 135,
+          "sloc": 116,
+          "scc_id": "test/https/https.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/https/https.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/imports.test.js",
+          "directory": "test",
+          "file": "test/imports.test.js",
+          "name": "imports.test.js",
+          "language": "js",
+          "loc": 17,
+          "sloc": 14,
+          "scc_id": "test/imports.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/imports.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/inject.test.js",
+          "directory": "test",
+          "file": "test/inject.test.js",
+          "name": "inject.test.js",
+          "language": "js",
+          "loc": 502,
+          "sloc": 124,
+          "scc_id": "test/inject.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/inject.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/input-validation.js",
+          "directory": "test",
+          "file": "test/input-validation.js",
+          "name": "input-validation.js",
+          "language": "js",
+          "loc": 335,
+          "sloc": 292,
+          "scc_id": "test/input-validation.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/input-validation.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/internals/all.test.js",
+          "directory": "test/internals",
+          "file": "test/internals/all.test.js",
+          "name": "all.test.js",
+          "language": "js",
+          "loc": 44,
+          "sloc": 34,
+          "scc_id": "test/internals/all.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/internals/all.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/internals/context.test.js",
+          "directory": "test/internals",
+          "file": "test/internals/context.test.js",
+          "name": "context.test.js",
+          "language": "js",
+          "loc": 31,
+          "sloc": 24,
+          "scc_id": "test/internals/context.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/internals/context.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/internals/handle-request.test.js",
+          "directory": "test/internals",
+          "file": "test/internals/handle-request.test.js",
+          "name": "handle-request.test.js",
+          "language": "js",
+          "loc": 270,
+          "sloc": 230,
+          "scc_id": "test/internals/handle-request.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/internals/handle-request.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/internals/hooks.test.js",
+          "directory": "test/internals",
+          "file": "test/internals/hooks.test.js",
+          "name": "hooks.test.js",
+          "language": "js",
+          "loc": 96,
+          "sloc": 81,
+          "scc_id": "test/internals/hooks.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/internals/hooks.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/internals/initial-config.test.js",
+          "directory": "test/internals",
+          "file": "test/internals/initial-config.test.js",
+          "name": "initial-config.test.js",
+          "language": "js",
+          "loc": 403,
+          "sloc": 339,
+          "scc_id": "test/internals/initial-config.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/internals/initial-config.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/internals/logger.test.js",
+          "directory": "test/internals",
+          "file": "test/internals/logger.test.js",
+          "name": "logger.test.js",
+          "language": "js",
+          "loc": 498,
+          "sloc": 441,
+          "scc_id": "test/internals/logger.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/internals/logger.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/internals/reply-serialize.test.js",
+          "directory": "test/internals",
+          "file": "test/internals/reply-serialize.test.js",
+          "name": "reply-serialize.test.js",
+          "language": "js",
+          "loc": 734,
+          "sloc": 618,
+          "scc_id": "test/internals/reply-serialize.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/internals/reply-serialize.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/internals/reply.test.js",
+          "directory": "test/internals",
+          "file": "test/internals/reply.test.js",
+          "name": "reply.test.js",
+          "language": "js",
+          "loc": 2077,
+          "sloc": 1689,
+          "scc_id": "test/internals/reply.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/internals/reply.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/internals/request-validate.test.js",
+          "directory": "test/internals",
+          "file": "test/internals/request-validate.test.js",
+          "name": "request-validate.test.js",
+          "language": "js",
+          "loc": 1402,
+          "sloc": 1137,
+          "scc_id": "test/internals/request-validate.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/internals/request-validate.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/internals/schema-controller-perf.test.js",
+          "directory": "test/internals",
+          "file": "test/internals/schema-controller-perf.test.js",
+          "name": "schema-controller-perf.test.js",
+          "language": "js",
+          "loc": 73,
+          "sloc": 59,
+          "scc_id": "test/internals/schema-controller-perf.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/internals/schema-controller-perf.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/internals/server.test.js",
+          "directory": "test/internals",
+          "file": "test/internals/server.test.js",
+          "name": "server.test.js",
+          "language": "js",
+          "loc": 93,
+          "sloc": 85,
+          "scc_id": "test/internals/server.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/internals/server.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/issue-4959.test.js",
+          "directory": "test",
+          "file": "test/issue-4959.test.js",
+          "name": "issue-4959.test.js",
+          "language": "js",
+          "loc": 118,
+          "sloc": 85,
+          "scc_id": "test/issue-4959.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/issue-4959.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/keep-alive-timeout.test.js",
+          "directory": "test",
+          "file": "test/keep-alive-timeout.test.js",
+          "name": "keep-alive-timeout.test.js",
+          "language": "js",
+          "loc": 42,
+          "sloc": 34,
+          "scc_id": "test/keep-alive-timeout.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/keep-alive-timeout.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/listen.1.test.js",
+          "directory": "test",
+          "file": "test/listen.1.test.js",
+          "name": "listen.1.test.js",
+          "language": "js",
+          "loc": 119,
+          "sloc": 99,
+          "scc_id": "test/listen.1.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/listen.1.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/listen.2.test.js",
+          "directory": "test",
+          "file": "test/listen.2.test.js",
+          "name": "listen.2.test.js",
+          "language": "js",
+          "loc": 113,
+          "sloc": 102,
+          "scc_id": "test/listen.2.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/listen.2.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/listen.3.test.js",
+          "directory": "test",
+          "file": "test/listen.3.test.js",
+          "name": "listen.3.test.js",
+          "language": "js",
+          "loc": 83,
+          "sloc": 71,
+          "scc_id": "test/listen.3.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/listen.3.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/listen.4.test.js",
+          "directory": "test",
+          "file": "test/listen.4.test.js",
+          "name": "listen.4.test.js",
+          "language": "js",
+          "loc": 168,
+          "sloc": 134,
+          "scc_id": "test/listen.4.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/listen.4.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/listen.5.test.js",
+          "directory": "test",
+          "file": "test/listen.5.test.js",
+          "name": "listen.5.test.js",
+          "language": "js",
+          "loc": 119,
+          "sloc": 103,
+          "scc_id": "test/listen.5.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/listen.5.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/logger/instantiation.test.js",
+          "directory": "test/logger",
+          "file": "test/logger/instantiation.test.js",
+          "name": "instantiation.test.js",
+          "language": "js",
+          "loc": 341,
+          "sloc": 276,
+          "scc_id": "test/logger/instantiation.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/logger/instantiation.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/logger/logging.test.js",
+          "directory": "test/logger",
+          "file": "test/logger/logging.test.js",
+          "name": "logging.test.js",
+          "language": "js",
+          "loc": 397,
+          "sloc": 332,
+          "scc_id": "test/logger/logging.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/logger/logging.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/logger/options.test.js",
+          "directory": "test/logger",
+          "file": "test/logger/options.test.js",
+          "name": "options.test.js",
+          "language": "js",
+          "loc": 616,
+          "sloc": 499,
+          "scc_id": "test/logger/options.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/logger/options.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/logger/request.test.js",
+          "directory": "test/logger",
+          "file": "test/logger/request.test.js",
+          "name": "request.test.js",
+          "language": "js",
+          "loc": 257,
+          "sloc": 219,
+          "scc_id": "test/logger/request.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/logger/request.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/logger/response.test.js",
+          "directory": "test/logger",
+          "file": "test/logger/response.test.js",
+          "name": "response.test.js",
+          "language": "js",
+          "loc": 183,
+          "sloc": 149,
+          "scc_id": "test/logger/response.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/logger/response.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/max-requests-per-socket.test.js",
+          "directory": "test",
+          "file": "test/max-requests-per-socket.test.js",
+          "name": "max-requests-per-socket.test.js",
+          "language": "js",
+          "loc": 113,
+          "sloc": 87,
+          "scc_id": "test/max-requests-per-socket.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/max-requests-per-socket.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/middleware.test.js",
+          "directory": "test",
+          "file": "test/middleware.test.js",
+          "name": "middleware.test.js",
+          "language": "js",
+          "loc": 37,
+          "sloc": 31,
+          "scc_id": "test/middleware.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/middleware.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/nullable-validation.test.js",
+          "directory": "test",
+          "file": "test/nullable-validation.test.js",
+          "name": "nullable-validation.test.js",
+          "language": "js",
+          "loc": 187,
+          "sloc": 167,
+          "scc_id": "test/nullable-validation.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/nullable-validation.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/output-validation.test.js",
+          "directory": "test",
+          "file": "test/output-validation.test.js",
+          "name": "output-validation.test.js",
+          "language": "js",
+          "loc": 140,
+          "sloc": 125,
+          "scc_id": "test/output-validation.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/output-validation.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/plugin.1.test.js",
+          "directory": "test",
+          "file": "test/plugin.1.test.js",
+          "name": "plugin.1.test.js",
+          "language": "js",
+          "loc": 230,
+          "sloc": 182,
+          "scc_id": "test/plugin.1.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/plugin.1.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/plugin.2.test.js",
+          "directory": "test",
+          "file": "test/plugin.2.test.js",
+          "name": "plugin.2.test.js",
+          "language": "js",
+          "loc": 314,
+          "sloc": 255,
+          "scc_id": "test/plugin.2.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/plugin.2.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/plugin.3.test.js",
+          "directory": "test",
+          "file": "test/plugin.3.test.js",
+          "name": "plugin.3.test.js",
+          "language": "js",
+          "loc": 287,
+          "sloc": 226,
+          "scc_id": "test/plugin.3.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/plugin.3.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/plugin.4.test.js",
+          "directory": "test",
+          "file": "test/plugin.4.test.js",
+          "name": "plugin.4.test.js",
+          "language": "js",
+          "loc": 505,
+          "sloc": 393,
+          "scc_id": "test/plugin.4.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/plugin.4.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/post-empty-body.test.js",
+          "directory": "test",
+          "file": "test/post-empty-body.test.js",
+          "name": "post-empty-body.test.js",
+          "language": "js",
+          "loc": 38,
+          "sloc": 30,
+          "scc_id": "test/post-empty-body.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/post-empty-body.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/pretty-print.test.js",
+          "directory": "test",
+          "file": "test/pretty-print.test.js",
+          "name": "pretty-print.test.js",
+          "language": "js",
+          "loc": 366,
+          "sloc": 130,
+          "scc_id": "test/pretty-print.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/pretty-print.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/promises.test.js",
+          "directory": "test",
+          "file": "test/promises.test.js",
+          "name": "promises.test.js",
+          "language": "js",
+          "loc": 125,
+          "sloc": 102,
+          "scc_id": "test/promises.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/promises.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/proto-poisoning.test.js",
+          "directory": "test",
+          "file": "test/proto-poisoning.test.js",
+          "name": "proto-poisoning.test.js",
+          "language": "js",
+          "loc": 145,
+          "sloc": 102,
+          "scc_id": "test/proto-poisoning.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/proto-poisoning.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/register.test.js",
+          "directory": "test",
+          "file": "test/register.test.js",
+          "name": "register.test.js",
+          "language": "js",
+          "loc": 184,
+          "sloc": 137,
+          "scc_id": "test/register.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/register.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/reply-code.test.js",
+          "directory": "test",
+          "file": "test/reply-code.test.js",
+          "name": "reply-code.test.js",
+          "language": "js",
+          "loc": 148,
+          "sloc": 127,
+          "scc_id": "test/reply-code.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/reply-code.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/reply-early-hints.test.js",
+          "directory": "test",
+          "file": "test/reply-early-hints.test.js",
+          "name": "reply-early-hints.test.js",
+          "language": "js",
+          "loc": 100,
+          "sloc": 77,
+          "scc_id": "test/reply-early-hints.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/reply-early-hints.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/reply-error.test.js",
+          "directory": "test",
+          "file": "test/reply-error.test.js",
+          "name": "reply-error.test.js",
+          "language": "js",
+          "loc": 879,
+          "sloc": 741,
+          "scc_id": "test/reply-error.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/reply-error.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/reply-media-type.test.js",
+          "directory": "test",
+          "file": "test/reply-media-type.test.js",
+          "name": "reply-media-type.test.js",
+          "language": "js",
+          "loc": 188,
+          "sloc": 151,
+          "scc_id": "test/reply-media-type.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/reply-media-type.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/reply-trailers.test.js",
+          "directory": "test",
+          "file": "test/reply-trailers.test.js",
+          "name": "reply-trailers.test.js",
+          "language": "js",
+          "loc": 761,
+          "sloc": 656,
+          "scc_id": "test/reply-trailers.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/reply-trailers.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/reply-web-stream-locked.test.js",
+          "directory": "test",
+          "file": "test/reply-web-stream-locked.test.js",
+          "name": "reply-web-stream-locked.test.js",
+          "language": "js",
+          "loc": 37,
+          "sloc": 29,
+          "scc_id": "test/reply-web-stream-locked.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/reply-web-stream-locked.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/request-error.test.js",
+          "directory": "test",
+          "file": "test/request-error.test.js",
+          "name": "request-error.test.js",
+          "language": "js",
+          "loc": 624,
+          "sloc": 526,
+          "scc_id": "test/request-error.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/request-error.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/request-header-host.test.js",
+          "directory": "test",
+          "file": "test/request-header-host.test.js",
+          "name": "request-header-host.test.js",
+          "language": "js",
+          "loc": 339,
+          "sloc": 294,
+          "scc_id": "test/request-header-host.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/request-header-host.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/request-id.test.js",
+          "directory": "test",
+          "file": "test/request-id.test.js",
+          "name": "request-id.test.js",
+          "language": "js",
+          "loc": 118,
+          "sloc": 91,
+          "scc_id": "test/request-id.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/request-id.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/request-media-type.test.js",
+          "directory": "test",
+          "file": "test/request-media-type.test.js",
+          "name": "request-media-type.test.js",
+          "language": "js",
+          "loc": 105,
+          "sloc": 88,
+          "scc_id": "test/request-media-type.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/request-media-type.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/request-timeout.test.js",
+          "directory": "test",
+          "file": "test/request-timeout.test.js",
+          "name": "request-timeout.test.js",
+          "language": "js",
+          "loc": 53,
+          "sloc": 42,
+          "scc_id": "test/request-timeout.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/request-timeout.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/rfc-10008.test.js",
+          "directory": "test",
+          "file": "test/rfc-10008.test.js",
+          "name": "rfc-10008.test.js",
+          "language": "js",
+          "loc": 144,
+          "sloc": 103,
+          "scc_id": "test/rfc-10008.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/rfc-10008.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/route-hooks.test.js",
+          "directory": "test",
+          "file": "test/route-hooks.test.js",
+          "name": "route-hooks.test.js",
+          "language": "js",
+          "loc": 635,
+          "sloc": 551,
+          "scc_id": "test/route-hooks.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/route-hooks.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/route-prefix.test.js",
+          "directory": "test",
+          "file": "test/route-prefix.test.js",
+          "name": "route-prefix.test.js",
+          "language": "js",
+          "loc": 998,
+          "sloc": 877,
+          "scc_id": "test/route-prefix.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/route-prefix.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/route-shorthand.test.js",
+          "directory": "test",
+          "file": "test/route-shorthand.test.js",
+          "name": "route-shorthand.test.js",
+          "language": "js",
+          "loc": 58,
+          "sloc": 50,
+          "scc_id": "test/route-shorthand.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/route-shorthand.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/route.1.test.js",
+          "directory": "test",
+          "file": "test/route.1.test.js",
+          "name": "route.1.test.js",
+          "language": "js",
+          "loc": 259,
+          "sloc": 217,
+          "scc_id": "test/route.1.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/route.1.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/route.2.test.js",
+          "directory": "test",
+          "file": "test/route.2.test.js",
+          "name": "route.2.test.js",
+          "language": "js",
+          "loc": 100,
+          "sloc": 84,
+          "scc_id": "test/route.2.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/route.2.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/route.3.test.js",
+          "directory": "test",
+          "file": "test/route.3.test.js",
+          "name": "route.3.test.js",
+          "language": "js",
+          "loc": 213,
+          "sloc": 177,
+          "scc_id": "test/route.3.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/route.3.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/route.4.test.js",
+          "directory": "test",
+          "file": "test/route.4.test.js",
+          "name": "route.4.test.js",
+          "language": "js",
+          "loc": 127,
+          "sloc": 106,
+          "scc_id": "test/route.4.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/route.4.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/route.5.test.js",
+          "directory": "test",
+          "file": "test/route.5.test.js",
+          "name": "route.5.test.js",
+          "language": "js",
+          "loc": 211,
+          "sloc": 179,
+          "scc_id": "test/route.5.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/route.5.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/route.6.test.js",
+          "directory": "test",
+          "file": "test/route.6.test.js",
+          "name": "route.6.test.js",
+          "language": "js",
+          "loc": 299,
+          "sloc": 250,
+          "scc_id": "test/route.6.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/route.6.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/route.7.test.js",
+          "directory": "test",
+          "file": "test/route.7.test.js",
+          "name": "route.7.test.js",
+          "language": "js",
+          "loc": 406,
+          "sloc": 346,
+          "scc_id": "test/route.7.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/route.7.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/route.8.test.js",
+          "directory": "test",
+          "file": "test/route.8.test.js",
+          "name": "route.8.test.js",
+          "language": "js",
+          "loc": 225,
+          "sloc": 98,
+          "scc_id": "test/route.8.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/route.8.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/router-compile.test.js",
+          "directory": "test",
+          "file": "test/router-compile.test.js",
+          "name": "router-compile.test.js",
+          "language": "js",
+          "loc": 241,
+          "sloc": 12,
+          "scc_id": "test/router-compile.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/router-compile.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/router-options.test.js",
+          "directory": "test",
+          "file": "test/router-options.test.js",
+          "name": "router-options.test.js",
+          "language": "js",
+          "loc": 845,
+          "sloc": 723,
+          "scc_id": "test/router-options.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/router-options.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/same-shape.test.js",
+          "directory": "test",
+          "file": "test/same-shape.test.js",
+          "name": "same-shape.test.js",
+          "language": "js",
+          "loc": 124,
+          "sloc": 87,
+          "scc_id": "test/same-shape.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/same-shape.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/schema-examples.test.js",
+          "directory": "test",
+          "file": "test/schema-examples.test.js",
+          "name": "schema-examples.test.js",
+          "language": "js",
+          "loc": 661,
+          "sloc": 584,
+          "scc_id": "test/schema-examples.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/schema-examples.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/schema-feature.test.js",
+          "directory": "test",
+          "file": "test/schema-feature.test.js",
+          "name": "schema-feature.test.js",
+          "language": "js",
+          "loc": 2327,
+          "sloc": 2051,
+          "scc_id": "test/schema-feature.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/schema-feature.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/schema-serialization.test.js",
+          "directory": "test",
+          "file": "test/schema-serialization.test.js",
+          "name": "schema-serialization.test.js",
+          "language": "js",
+          "loc": 1312,
+          "sloc": 1169,
+          "scc_id": "test/schema-serialization.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/schema-serialization.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/schema-special-usage.test.js",
+          "directory": "test",
+          "file": "test/schema-special-usage.test.js",
+          "name": "schema-special-usage.test.js",
+          "language": "js",
+          "loc": 1429,
+          "sloc": 1294,
+          "scc_id": "test/schema-special-usage.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/schema-special-usage.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/schema-validation.test.js",
+          "directory": "test",
+          "file": "test/schema-validation.test.js",
+          "name": "schema-validation.test.js",
+          "language": "js",
+          "loc": 2245,
+          "sloc": 1994,
+          "scc_id": "test/schema-validation.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/schema-validation.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/serialize-response.test.js",
+          "directory": "test",
+          "file": "test/serialize-response.test.js",
+          "name": "serialize-response.test.js",
+          "language": "js",
+          "loc": 186,
+          "sloc": 158,
+          "scc_id": "test/serialize-response.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/serialize-response.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/server.test.js",
+          "directory": "test",
+          "file": "test/server.test.js",
+          "name": "server.test.js",
+          "language": "js",
+          "loc": 347,
+          "sloc": 290,
+          "scc_id": "test/server.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/server.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/set-error-handler.test.js",
+          "directory": "test",
+          "file": "test/set-error-handler.test.js",
+          "name": "set-error-handler.test.js",
+          "language": "js",
+          "loc": 67,
+          "sloc": 49,
+          "scc_id": "test/set-error-handler.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/set-error-handler.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/skip-reply-send.test.js",
+          "directory": "test",
+          "file": "test/skip-reply-send.test.js",
+          "name": "skip-reply-send.test.js",
+          "language": "js",
+          "loc": 317,
+          "sloc": 267,
+          "scc_id": "test/skip-reply-send.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/skip-reply-send.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/stream-serializers.test.js",
+          "directory": "test",
+          "file": "test/stream-serializers.test.js",
+          "name": "stream-serializers.test.js",
+          "language": "js",
+          "loc": 40,
+          "sloc": 34,
+          "scc_id": "test/stream-serializers.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/stream-serializers.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/stream.1.test.js",
+          "directory": "test",
+          "file": "test/stream.1.test.js",
+          "name": "stream.1.test.js",
+          "language": "js",
+          "loc": 94,
+          "sloc": 75,
+          "scc_id": "test/stream.1.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/stream.1.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/stream.2.test.js",
+          "directory": "test",
+          "file": "test/stream.2.test.js",
+          "name": "stream.2.test.js",
+          "language": "js",
+          "loc": 129,
+          "sloc": 113,
+          "scc_id": "test/stream.2.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/stream.2.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/stream.3.test.js",
+          "directory": "test",
+          "file": "test/stream.3.test.js",
+          "name": "stream.3.test.js",
+          "language": "js",
+          "loc": 198,
+          "sloc": 165,
+          "scc_id": "test/stream.3.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/stream.3.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/stream.4.test.js",
+          "directory": "test",
+          "file": "test/stream.4.test.js",
+          "name": "stream.4.test.js",
+          "language": "js",
+          "loc": 176,
+          "sloc": 146,
+          "scc_id": "test/stream.4.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/stream.4.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/stream.5.test.js",
+          "directory": "test",
+          "file": "test/stream.5.test.js",
+          "name": "stream.5.test.js",
+          "language": "js",
+          "loc": 188,
+          "sloc": 159,
+          "scc_id": "test/stream.5.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/stream.5.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/sync-routes.test.js",
+          "directory": "test",
+          "file": "test/sync-routes.test.js",
+          "name": "sync-routes.test.js",
+          "language": "js",
+          "loc": 32,
+          "sloc": 28,
+          "scc_id": "test/sync-routes.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/sync-routes.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/throw.test.js",
+          "directory": "test",
+          "file": "test/throw.test.js",
+          "name": "throw.test.js",
+          "language": "js",
+          "loc": 373,
+          "sloc": 311,
+          "scc_id": "test/throw.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/throw.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/trust-proxy.test.js",
+          "directory": "test",
+          "file": "test/trust-proxy.test.js",
+          "name": "trust-proxy.test.js",
+          "language": "js",
+          "loc": 320,
+          "sloc": 262,
+          "scc_id": "test/trust-proxy.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/trust-proxy.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/type-provider.test.js",
+          "directory": "test",
+          "file": "test/type-provider.test.js",
+          "name": "type-provider.test.js",
+          "language": "js",
+          "loc": 22,
+          "sloc": 19,
+          "scc_id": "test/type-provider.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/type-provider.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/types/content-type-parser.tst.ts",
+          "directory": "test/types",
+          "file": "test/types/content-type-parser.tst.ts",
+          "name": "content-type-parser.tst.ts",
+          "language": "ts",
+          "loc": 70,
+          "sloc": 53,
+          "scc_id": "test/types/content-type-parser.tst.ts",
+          "scc_size": 1,
+          "scc_id_runtime": "test/types/content-type-parser.tst.ts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/types/decorate-request-reply.tst.ts",
+          "directory": "test/types",
+          "file": "test/types/decorate-request-reply.tst.ts",
+          "name": "decorate-request-reply.tst.ts",
+          "language": "ts",
+          "loc": 18,
+          "sloc": 15,
+          "scc_id": "test/types/decorate-request-reply.tst.ts",
+          "scc_size": 1,
+          "scc_id_runtime": "test/types/decorate-request-reply.tst.ts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/types/dummy-plugin.mts",
+          "directory": "test/types",
+          "file": "test/types/dummy-plugin.mts",
+          "name": "dummy-plugin.mts",
+          "language": "ts",
+          "loc": 9,
+          "sloc": 6,
+          "scc_id": "test/types/dummy-plugin.mts",
+          "scc_size": 1,
+          "scc_id_runtime": "test/types/dummy-plugin.mts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/types/errors.tst.ts",
+          "directory": "test/types",
+          "file": "test/types/errors.tst.ts",
+          "name": "errors.tst.ts",
+          "language": "ts",
+          "loc": 93,
+          "sloc": 92,
+          "scc_id": "test/types/errors.tst.ts",
+          "scc_size": 1,
+          "scc_id_runtime": "test/types/errors.tst.ts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/types/fastify.tst.ts",
+          "directory": "test/types",
+          "file": "test/types/fastify.tst.ts",
+          "name": "fastify.tst.ts",
+          "language": "ts",
+          "loc": 369,
+          "sloc": 338,
+          "scc_id": "test/types/fastify.tst.ts",
+          "scc_size": 1,
+          "scc_id_runtime": "test/types/fastify.tst.ts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/types/hooks.tst.ts",
+          "directory": "test/types",
+          "file": "test/types/hooks.tst.ts",
+          "name": "hooks.tst.ts",
+          "language": "ts",
+          "loc": 578,
+          "sloc": 500,
+          "scc_id": "test/types/hooks.tst.ts",
+          "scc_size": 1,
+          "scc_id_runtime": "test/types/hooks.tst.ts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/types/instance.tst.ts",
+          "directory": "test/types",
+          "file": "test/types/instance.tst.ts",
+          "name": "instance.tst.ts",
+          "language": "ts",
+          "loc": 598,
+          "sloc": 506,
+          "scc_id": "test/types/instance.tst.ts",
+          "scc_size": 1,
+          "scc_id_runtime": "test/types/instance.tst.ts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/types/logger.tst.ts",
+          "directory": "test/types",
+          "file": "test/types/logger.tst.ts",
+          "name": "logger.tst.ts",
+          "language": "ts",
+          "loc": 278,
+          "sloc": 236,
+          "scc_id": "test/types/logger.tst.ts",
+          "scc_size": 1,
+          "scc_id_runtime": "test/types/logger.tst.ts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/types/plugin.tst.ts",
+          "directory": "test/types",
+          "file": "test/types/plugin.tst.ts",
+          "name": "plugin.tst.ts",
+          "language": "ts",
+          "loc": 96,
+          "sloc": 79,
+          "scc_id": "test/types/plugin.tst.ts",
+          "scc_size": 1,
+          "scc_id_runtime": "test/types/plugin.tst.ts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/types/register.tst.ts",
+          "directory": "test/types",
+          "file": "test/types/register.tst.ts",
+          "name": "register.tst.ts",
+          "language": "ts",
+          "loc": 245,
+          "sloc": 230,
+          "scc_id": "test/types/register.tst.ts",
+          "scc_size": 1,
+          "scc_id_runtime": "test/types/register.tst.ts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/types/reply.tst.ts",
+          "directory": "test/types",
+          "file": "test/types/reply.tst.ts",
+          "name": "reply.tst.ts",
+          "language": "ts",
+          "loc": 297,
+          "sloc": 248,
+          "scc_id": "test/types/reply.tst.ts",
+          "scc_size": 1,
+          "scc_id_runtime": "test/types/reply.tst.ts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/types/request.tst.ts",
+          "directory": "test/types",
+          "file": "test/types/request.tst.ts",
+          "name": "request.tst.ts",
+          "language": "ts",
+          "loc": 199,
+          "sloc": 177,
+          "scc_id": "test/types/request.tst.ts",
+          "scc_size": 1,
+          "scc_id_runtime": "test/types/request.tst.ts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/types/route.tst.ts",
+          "directory": "test/types",
+          "file": "test/types/route.tst.ts",
+          "name": "route.tst.ts",
+          "language": "ts",
+          "loc": 613,
+          "sloc": 550,
+          "scc_id": "test/types/route.tst.ts",
+          "scc_size": 1,
+          "scc_id_runtime": "test/types/route.tst.ts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/types/schema.tst.ts",
+          "directory": "test/types",
+          "file": "test/types/schema.tst.ts",
+          "name": "schema.tst.ts",
+          "language": "ts",
+          "loc": 135,
+          "sloc": 119,
+          "scc_id": "test/types/schema.tst.ts",
+          "scc_size": 1,
+          "scc_id_runtime": "test/types/schema.tst.ts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/types/serverFactory.tst.ts",
+          "directory": "test/types",
+          "file": "test/types/serverFactory.tst.ts",
+          "name": "serverFactory.tst.ts",
+          "language": "ts",
+          "loc": 37,
+          "sloc": 27,
+          "scc_id": "test/types/serverFactory.tst.ts",
+          "scc_size": 1,
+          "scc_id_runtime": "test/types/serverFactory.tst.ts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/types/type-provider.tst.ts",
+          "directory": "test/types",
+          "file": "test/types/type-provider.tst.ts",
+          "name": "type-provider.tst.ts",
+          "language": "ts",
+          "loc": 1219,
+          "sloc": 995,
+          "scc_id": "test/types/type-provider.tst.ts",
+          "scc_size": 1,
+          "scc_id_runtime": "test/types/type-provider.tst.ts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/types/using.tst.ts",
+          "directory": "test/types",
+          "file": "test/types/using.tst.ts",
+          "name": "using.tst.ts",
+          "language": "ts",
+          "loc": 34,
+          "sloc": 26,
+          "scc_id": "test/types/using.tst.ts",
+          "scc_size": 1,
+          "scc_id_runtime": "test/types/using.tst.ts",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/upgrade.test.js",
+          "directory": "test",
+          "file": "test/upgrade.test.js",
+          "name": "upgrade.test.js",
+          "language": "js",
+          "loc": 52,
+          "sloc": 44,
+          "scc_id": "test/upgrade.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/upgrade.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/url-rewriting.test.js",
+          "directory": "test",
+          "file": "test/url-rewriting.test.js",
+          "name": "url-rewriting.test.js",
+          "language": "js",
+          "loc": 122,
+          "sloc": 98,
+          "scc_id": "test/url-rewriting.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/url-rewriting.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/use-semicolon-delimiter.test.js",
+          "directory": "test",
+          "file": "test/use-semicolon-delimiter.test.js",
+          "name": "use-semicolon-delimiter.test.js",
+          "language": "js",
+          "loc": 108,
+          "sloc": 83,
+          "scc_id": "test/use-semicolon-delimiter.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/use-semicolon-delimiter.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/validation-error-handling.test.js",
+          "directory": "test",
+          "file": "test/validation-error-handling.test.js",
+          "name": "validation-error-handling.test.js",
+          "language": "js",
+          "loc": 954,
+          "sloc": 781,
+          "scc_id": "test/validation-error-handling.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/validation-error-handling.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/versioned-routes.test.js",
+          "directory": "test",
+          "file": "test/versioned-routes.test.js",
+          "name": "versioned-routes.test.js",
+          "language": "js",
+          "loc": 603,
+          "sloc": 530,
+          "scc_id": "test/versioned-routes.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/versioned-routes.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/web-api.test.js",
+          "directory": "test",
+          "file": "test/web-api.test.js",
+          "name": "web-api.test.js",
+          "language": "js",
+          "loc": 616,
+          "sloc": 500,
+          "scc_id": "test/web-api.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/web-api.test.js",
+          "scc_size_runtime": 1
+        }
+      ],
+      "2": [
+        {
+          "id": "test/esm/index.test.js",
+          "directory": "test/esm",
+          "file": "test/esm/index.test.js",
+          "name": "index.test.js",
+          "language": "js",
+          "loc": 8,
+          "sloc": 7,
+          "scc_id": "test/esm/index.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/esm/index.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/options.error-handler.test.js",
+          "directory": "test",
+          "file": "test/options.error-handler.test.js",
+          "name": "options.error-handler.test.js",
+          "language": "js",
+          "loc": 5,
+          "sloc": 4,
+          "scc_id": "test/options.error-handler.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/options.error-handler.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/options.test.js",
+          "directory": "test",
+          "file": "test/options.test.js",
+          "name": "options.test.js",
+          "language": "js",
+          "loc": 5,
+          "sloc": 4,
+          "scc_id": "test/options.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/options.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/patch.error-handler.test.js",
+          "directory": "test",
+          "file": "test/patch.error-handler.test.js",
+          "name": "patch.error-handler.test.js",
+          "language": "js",
+          "loc": 5,
+          "sloc": 4,
+          "scc_id": "test/patch.error-handler.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/patch.error-handler.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/patch.test.js",
+          "directory": "test",
+          "file": "test/patch.test.js",
+          "name": "patch.test.js",
+          "language": "js",
+          "loc": 5,
+          "sloc": 4,
+          "scc_id": "test/patch.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/patch.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/put.error-handler.test.js",
+          "directory": "test",
+          "file": "test/put.error-handler.test.js",
+          "name": "put.error-handler.test.js",
+          "language": "js",
+          "loc": 5,
+          "sloc": 4,
+          "scc_id": "test/put.error-handler.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/put.error-handler.test.js",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "test/put.test.js",
+          "directory": "test",
+          "file": "test/put.test.js",
+          "name": "put.test.js",
+          "language": "js",
+          "loc": 5,
+          "sloc": 4,
+          "scc_id": "test/put.test.js",
+          "scc_size": 1,
+          "scc_id_runtime": "test/put.test.js",
+          "scc_size_runtime": 1
+        }
+      ]
+    },
+    "edges": [
+      {
+        "src": "examples/asyncawait.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/benchmark/hooks-benchmark-async-await.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/benchmark/hooks-benchmark.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/benchmark/parser.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/benchmark/simple.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/benchmark/webstream.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/hooks.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/http2.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/https.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/parser.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/route-prefix.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/shared-schema.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/simple-stream.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/simple.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/simple.mjs",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/typescript-server.ts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/use-plugin.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "integration/server.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/404s.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/500s.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/allow-unsafe-regex.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/als.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/async-await.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/async-dispose.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/async_hooks.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/body-limit.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/buffer.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/build/version.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/bundler/esbuild/src/fail-plugin-version.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/bundler/esbuild/src/index.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/bundler/webpack/src/fail-plugin-version.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/bundler/webpack/src/index.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/case-insensitive.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/chainable.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/child-logger-factory.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/client-timeout.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/close-disposable.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/close-pipelining.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/close.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/conditional-pino.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/connection-timeout.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/constrained-routes.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/content-length.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/content-parser.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/content-type-parser-async-context.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/content-type.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/context-config.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/custom-http-server.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/custom-parser-async.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/custom-parser.0.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/custom-parser.1.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/custom-parser.2.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/custom-parser.3.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/custom-parser.4.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/custom-parser.5.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/custom-querystring-parser.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/decorator-instance-properties.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/decorator.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/delete.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/diagnostics-channel/404.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/diagnostics-channel/async-delay-request.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/diagnostics-channel/async-error-handler.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/diagnostics-channel/async-request.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/diagnostics-channel/error-request.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/diagnostics-channel/error-status.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/diagnostics-channel/sync-delay-request.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/diagnostics-channel/sync-request-reply.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/diagnostics-channel/sync-request.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/encapsulated-child-logger-factory.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/encapsulated-error-handler.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/esm/errorCodes.test.mjs",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/esm/esm.test.mjs",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/esm/named-exports.mjs",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/fastify-instance.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/find-route.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/fix-6411.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/fix-root-primitive-coercion.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/fluent-schema.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/genReqId.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/handler-context.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/handler-timeout.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/has-route.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/header-overflow.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/helper.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/hooks-async.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/hooks.on-listen.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/hooks.on-ready.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/hooks.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http-methods/copy.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http-methods/custom-http-methods.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http-methods/get.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http-methods/head.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http-methods/lock.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http-methods/mkcalendar.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http-methods/mkcol.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http-methods/move.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http-methods/propfind.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http-methods/proppatch.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http-methods/report.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http-methods/search.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http-methods/trace.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http-methods/unlock.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http2/closing.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http2/constraint.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http2/head.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http2/plain.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http2/secure-with-fallback.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http2/secure.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/http2/unknown-http-method.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/https/custom-https-server.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/https/https.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/imports.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/inject.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/input-validation.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/internals/all.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/internals/context.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/internals/handle-request.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/internals/hooks.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/internals/initial-config.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/internals/logger.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/internals/reply-serialize.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/internals/reply.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/internals/request-validate.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/internals/schema-controller-perf.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/internals/server.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/issue-4959.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/keep-alive-timeout.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/listen.1.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/listen.2.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/listen.3.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/listen.4.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/listen.5.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/logger/instantiation.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/logger/logging.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/logger/options.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/logger/request.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/logger/response.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/max-requests-per-socket.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/middleware.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/nullable-validation.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/output-validation.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/plugin.1.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/plugin.2.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/plugin.3.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/plugin.4.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/post-empty-body.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/pretty-print.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/promises.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/proto-poisoning.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/register.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/reply-code.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/reply-early-hints.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/reply-error.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/reply-media-type.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/reply-trailers.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/reply-web-stream-locked.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/request-error.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/request-header-host.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/request-id.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/request-media-type.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/request-timeout.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/rfc-10008.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/route-hooks.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/route-prefix.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/route-shorthand.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/route.1.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/route.2.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/route.3.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/route.4.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/route.5.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/route.6.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/route.7.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/route.8.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/router-compile.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/router-options.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/same-shape.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/schema-examples.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/schema-feature.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/schema-serialization.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/schema-special-usage.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/schema-validation.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/serialize-response.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/server.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/set-error-handler.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/skip-reply-send.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/stream-serializers.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/stream.1.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/stream.2.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/stream.3.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/stream.4.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/stream.5.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/sync-routes.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/throw.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/trust-proxy.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/type-provider.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/types/content-type-parser.tst.ts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/types/decorate-request-reply.tst.ts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/types/dummy-plugin.mts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/types/errors.tst.ts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/types/fastify.tst.ts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/types/hooks.tst.ts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/types/instance.tst.ts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/types/logger.tst.ts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/types/plugin.tst.ts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/types/register.tst.ts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/types/reply.tst.ts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/types/request.tst.ts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/types/route.tst.ts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/types/schema.tst.ts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/types/serverFactory.tst.ts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/types/type-provider.tst.ts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/types/using.tst.ts",
+        "dst": "fastify.js",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/upgrade.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/url-rewriting.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/use-semicolon-delimiter.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/validation-error-handling.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/versioned-routes.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/web-api.test.js",
+        "dst": "fastify.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "test/esm/index.test.js",
+        "dst": "test/esm/named-exports.mjs",
+        "reason": "dynamic_import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/404s.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/async-await.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/close.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/custom-parser.0.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/custom-parser.5.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/hooks-async.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/hooks.on-listen.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/hooks.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/http2/closing.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/internals/initial-config.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/listen.1.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/listen.2.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/listen.3.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/listen.4.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/logger/instantiation.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/logger/logging.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/logger/request.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/logger/response.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/options.error-handler.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/options.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/patch.error-handler.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/patch.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/put.error-handler.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/put.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/reply-trailers.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/request-error.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/route-prefix.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/route.1.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/route.6.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/schema-feature.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/schema-serialization.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/schema-special-usage.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/schema-validation.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/stream.2.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/trust-proxy.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/versioned-routes.test.js",
+        "dst": "test/helper.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/options.error-handler.test.js",
+        "dst": "test/input-validation.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/options.test.js",
+        "dst": "test/input-validation.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/patch.error-handler.test.js",
+        "dst": "test/input-validation.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/patch.test.js",
+        "dst": "test/input-validation.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/put.error-handler.test.js",
+        "dst": "test/input-validation.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/put.test.js",
+        "dst": "test/input-validation.js",
+        "reason": "require",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "test/types/plugin.tst.ts",
+        "dst": "test/types/dummy-plugin.mts",
+        "reason": "dynamic_import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      }
+    ],
+    "aggregates": {
+      "directories": {
+        "test": 133,
+        "test/types": 17,
+        "test/http-methods": 14,
+        "examples": 12,
+        "test/internals": 11,
+        "test/diagnostics-channel": 9,
+        "test/http2": 7,
+        "examples/benchmark": 5,
+        "test/logger": 5,
+        "test/esm": 4,
+        "test/bundler/esbuild/src": 2,
+        "test/bundler/webpack/src": 2,
+        "test/https": 2,
+        "": 1,
+        "integration": 1,
+        "test/build": 1
+      },
+      "directories_total": 16,
+      "directories_truncated": false,
+      "languages": {
+        "js": 204,
+        "ts": 18,
+        "mjs": 4
+      },
+      "languages_total": 3,
+      "languages_truncated": false,
+      "reasons": {
+        "require": 238,
+        "import": 22,
+        "dynamic_import": 2
+      },
+      "reasons_total": 3,
+      "reasons_truncated": false,
+      "nontrivial_sccs_touched": {},
+      "nontrivial_runtime_sccs_touched": {}
+    }
+  }
+}

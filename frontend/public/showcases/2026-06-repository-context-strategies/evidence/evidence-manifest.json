@@ -1,0 +1,939 @@
+{
+  "schema": "pviz-evaluation-evidence-manifest@1.1",
+  "showcase": {
+    "slug": "2026-06-repository-context-strategies",
+    "title": "Repository Context Strategies for Codebase Analysis Agents",
+    "archiveRoot": "/showcases/2026-06-repository-context-strategies",
+    "evidenceRoot": "/showcases/2026-06-repository-context-strategies/evidence",
+    "publicRoute": "/showcase/2026-06-repository-context-strategies/evidence",
+    "archiveContents": [
+      "evidence",
+      "inputs",
+      "methodology",
+      "summaries"
+    ]
+  },
+  "scope": {
+    "sessions": 84,
+    "tasks": 28,
+    "repositories": 7,
+    "conditions": 3,
+    "conditionOrder": [
+      "raw",
+      "pviz",
+      "solo"
+    ],
+    "conditionDefinitions": {
+      "raw": "Raw source exploration.",
+      "pviz": "PViz-guided investigation with targeted source verification.",
+      "solo": "PViz bundle-only analysis without source reads."
+    }
+  },
+  "pathConvention": {
+    "pathsAre": "root-relative-public-urls",
+    "archiveRoot": "/showcases/2026-06-repository-context-strategies",
+    "taskPacket": {
+      "required": [
+        "prompt",
+        "groundTruth",
+        "assessment",
+        "scores"
+      ],
+      "optional": [
+        "anomalies",
+        "taskMethodology"
+      ],
+      "conditions": [
+        "raw",
+        "pviz",
+        "solo"
+      ],
+      "conditionArtifacts": [
+        "transcript",
+        "metadata"
+      ]
+    }
+  },
+  "repositories": [
+    {
+      "id": "go-caddy",
+      "language": "Go",
+      "repository": {
+        "owner": "caddyserver",
+        "name": "caddy"
+      },
+      "bundle": "/showcases/2026-06-repository-context-strategies/inputs/go-caddy/caddy_bundle_standard.json",
+      "languageSummary": "/showcases/2026-06-repository-context-strategies/summaries/go-caddy.pdf",
+      "languageMethodology": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/go-caddy/CLAUDE.md"
+    },
+    {
+      "id": "java-micrometer",
+      "language": "Java",
+      "repository": {
+        "owner": "micrometer-metrics",
+        "name": "micrometer"
+      },
+      "bundle": "/showcases/2026-06-repository-context-strategies/inputs/java-micrometer/micrometer_bundle_standard.json",
+      "languageSummary": "/showcases/2026-06-repository-context-strategies/summaries/java-micrometer.pdf",
+      "languageMethodology": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/java-micrometer/CLAUDE.md"
+    },
+    {
+      "id": "kotlin-kotlinx",
+      "language": "Kotlin",
+      "repository": {
+        "owner": "Kotlin",
+        "name": "kotlinx.coroutines"
+      },
+      "bundle": "/showcases/2026-06-repository-context-strategies/inputs/kotlin-kotlinx/kotlinx_bundle_standard.json",
+      "languageSummary": "/showcases/2026-06-repository-context-strategies/summaries/kotlin-kotlinx.pdf",
+      "languageMethodology": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/kotlin-kotlinx/CLAUDE.md"
+    },
+    {
+      "id": "python-textual",
+      "language": "Python",
+      "repository": {
+        "owner": "Textualize",
+        "name": "textual"
+      },
+      "bundle": "/showcases/2026-06-repository-context-strategies/inputs/python-textual/textual_bundle_standard.json",
+      "languageSummary": "/showcases/2026-06-repository-context-strategies/summaries/python-textual.pdf",
+      "languageMethodology": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/python-textual/CLAUDE.md"
+    },
+    {
+      "id": "ruby-huginn",
+      "language": "Ruby",
+      "repository": {
+        "owner": "huginn",
+        "name": "huginn"
+      },
+      "bundle": "/showcases/2026-06-repository-context-strategies/inputs/ruby-huginn/huginn_bundle_standard.json",
+      "languageSummary": "/showcases/2026-06-repository-context-strategies/summaries/ruby-huginn.pdf",
+      "languageMethodology": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/ruby-huginn/CLAUDE.md"
+    },
+    {
+      "id": "rust-ripgrep",
+      "language": "Rust",
+      "repository": {
+        "owner": "BurntSushi",
+        "name": "ripgrep"
+      },
+      "bundle": "/showcases/2026-06-repository-context-strategies/inputs/rust-ripgrep/ripgrep_bundle_standard.json",
+      "languageSummary": "/showcases/2026-06-repository-context-strategies/summaries/rust-ripgrep.pdf",
+      "languageMethodology": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/rust-ripgrep/CLAUDE.md"
+    },
+    {
+      "id": "typescript-vite",
+      "language": "TypeScript",
+      "repository": {
+        "owner": "vitejs",
+        "name": "vite"
+      },
+      "bundle": "/showcases/2026-06-repository-context-strategies/inputs/typescript-vite/vite_bundle_standard.json",
+      "languageSummary": "/showcases/2026-06-repository-context-strategies/summaries/typescript-vite.pdf",
+      "languageMethodology": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/typescript-vite/CLAUDE.md"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "go-caddy-task-a",
+      "repository": "go-caddy",
+      "language": "Go",
+      "task": "A",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/go-caddy/task-a/CLAUDE.md"
+    },
+    {
+      "id": "go-caddy-task-b",
+      "repository": "go-caddy",
+      "language": "Go",
+      "task": "B",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/go-caddy/task-b/CLAUDE.md"
+    },
+    {
+      "id": "go-caddy-task-c",
+      "repository": "go-caddy",
+      "language": "Go",
+      "task": "C",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/go-caddy/task-c/CLAUDE.md"
+    },
+    {
+      "id": "go-caddy-task-d",
+      "repository": "go-caddy",
+      "language": "Go",
+      "task": "D",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/go-caddy/task-d/CLAUDE.md"
+    },
+    {
+      "id": "java-micrometer-task-a",
+      "repository": "java-micrometer",
+      "language": "Java",
+      "task": "A",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/scores.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/java-micrometer/task-a/CLAUDE.md"
+    },
+    {
+      "id": "java-micrometer-task-b",
+      "repository": "java-micrometer",
+      "language": "Java",
+      "task": "B",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/java-micrometer/task-b/CLAUDE.md"
+    },
+    {
+      "id": "java-micrometer-task-c",
+      "repository": "java-micrometer",
+      "language": "Java",
+      "task": "C",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/scores.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/java-micrometer/task-c/CLAUDE.md"
+    },
+    {
+      "id": "java-micrometer-task-d",
+      "repository": "java-micrometer",
+      "language": "Java",
+      "task": "D",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/java-micrometer/task-d/CLAUDE.md"
+    },
+    {
+      "id": "kotlin-kotlinx-task-a",
+      "repository": "kotlin-kotlinx",
+      "language": "Kotlin",
+      "task": "A",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/scores.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/kotlin-kotlinx/task-a/CLAUDE.md"
+    },
+    {
+      "id": "kotlin-kotlinx-task-b",
+      "repository": "kotlin-kotlinx",
+      "language": "Kotlin",
+      "task": "B",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/kotlin-kotlinx/task-b/CLAUDE.md"
+    },
+    {
+      "id": "kotlin-kotlinx-task-c",
+      "repository": "kotlin-kotlinx",
+      "language": "Kotlin",
+      "task": "C",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/kotlin-kotlinx/task-c/CLAUDE.md"
+    },
+    {
+      "id": "kotlin-kotlinx-task-d",
+      "repository": "kotlin-kotlinx",
+      "language": "Kotlin",
+      "task": "D",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/scores.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/kotlin-kotlinx/task-d/CLAUDE.md"
+    },
+    {
+      "id": "python-textual-task-a",
+      "repository": "python-textual",
+      "language": "Python",
+      "task": "A",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/python-textual/task-a/CLAUDE.md"
+    },
+    {
+      "id": "python-textual-task-b",
+      "repository": "python-textual",
+      "language": "Python",
+      "task": "B",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/scores.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/python-textual/task-b/CLAUDE.md"
+    },
+    {
+      "id": "python-textual-task-c",
+      "repository": "python-textual",
+      "language": "Python",
+      "task": "C",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/python-textual/task-c/CLAUDE.md"
+    },
+    {
+      "id": "python-textual-task-d",
+      "repository": "python-textual",
+      "language": "Python",
+      "task": "D",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/python-textual/task-d/CLAUDE.md"
+    },
+    {
+      "id": "ruby-huginn-task-a",
+      "repository": "ruby-huginn",
+      "language": "Ruby",
+      "task": "A",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/ruby-huginn/task-a/CLAUDE.md"
+    },
+    {
+      "id": "ruby-huginn-task-b",
+      "repository": "ruby-huginn",
+      "language": "Ruby",
+      "task": "B",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/ruby-huginn/task-b/CLAUDE.md"
+    },
+    {
+      "id": "ruby-huginn-task-c",
+      "repository": "ruby-huginn",
+      "language": "Ruby",
+      "task": "C",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/ruby-huginn/task-c/CLAUDE.md"
+    },
+    {
+      "id": "ruby-huginn-task-d",
+      "repository": "ruby-huginn",
+      "language": "Ruby",
+      "task": "D",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/ruby-huginn/task-d/CLAUDE.md"
+    },
+    {
+      "id": "rust-ripgrep-task-a",
+      "repository": "rust-ripgrep",
+      "language": "Rust",
+      "task": "A",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/scores.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/rust-ripgrep/task-a/CLAUDE.md"
+    },
+    {
+      "id": "rust-ripgrep-task-b",
+      "repository": "rust-ripgrep",
+      "language": "Rust",
+      "task": "B",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/scores.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/rust-ripgrep/task-b/CLAUDE.md"
+    },
+    {
+      "id": "rust-ripgrep-task-c",
+      "repository": "rust-ripgrep",
+      "language": "Rust",
+      "task": "C",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/scores.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/rust-ripgrep/task-c/CLAUDE.md"
+    },
+    {
+      "id": "rust-ripgrep-task-d",
+      "repository": "rust-ripgrep",
+      "language": "Rust",
+      "task": "D",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/rust-ripgrep/task-d/CLAUDE.md"
+    },
+    {
+      "id": "typescript-vite-task-a",
+      "repository": "typescript-vite",
+      "language": "TypeScript",
+      "task": "A",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/scores.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/typescript-vite/task-a/CLAUDE.md"
+    },
+    {
+      "id": "typescript-vite-task-b",
+      "repository": "typescript-vite",
+      "language": "TypeScript",
+      "task": "B",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/scores.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/typescript-vite/task-b/CLAUDE.md"
+    },
+    {
+      "id": "typescript-vite-task-c",
+      "repository": "typescript-vite",
+      "language": "TypeScript",
+      "task": "C",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/typescript-vite/task-c/CLAUDE.md"
+    },
+    {
+      "id": "typescript-vite-task-d",
+      "repository": "typescript-vite",
+      "language": "TypeScript",
+      "task": "D",
+      "artifacts": {
+        "prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/prompt.md",
+        "groundTruth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/ground-truth.md",
+        "assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/assessment.md",
+        "scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/scores.md",
+        "anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/anomalies.md"
+      },
+      "conditions": {
+        "raw": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/conditions/raw/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/conditions/raw/metadata.json"
+        },
+        "pviz": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/conditions/pviz/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/conditions/pviz/metadata.json"
+        },
+        "solo": {
+          "transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/conditions/solo/transcript.jsonl",
+          "metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/conditions/solo/metadata.json"
+        }
+      },
+      "taskMethodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/typescript-vite/task-d/CLAUDE.md"
+    }
+  ],
+  "archiveArtifacts": {
+    "crossLanguageSummary": "/showcases/2026-06-repository-context-strategies/summaries/cross-language-summary.pdf",
+    "showcaseMethodology": "/showcases/2026-06-repository-context-strategies/methodology/showcase-wide/CLAUDE.md",
+    "skills": {
+      "assessment": "/showcases/2026-06-repository-context-strategies/methodology/showcase-wide/skills/assess-task.md",
+      "scoring": "/showcases/2026-06-repository-context-strategies/methodology/showcase-wide/skills/score-task.md",
+      "languageSynthesis": "/showcases/2026-06-repository-context-strategies/methodology/showcase-wide/skills/synthesize-language.md"
+    },
+    "languageSummaries": {
+      "go-caddy": "/showcases/2026-06-repository-context-strategies/summaries/go-caddy.pdf",
+      "java-micrometer": "/showcases/2026-06-repository-context-strategies/summaries/java-micrometer.pdf",
+      "kotlin-kotlinx": "/showcases/2026-06-repository-context-strategies/summaries/kotlin-kotlinx.pdf",
+      "python-textual": "/showcases/2026-06-repository-context-strategies/summaries/python-textual.pdf",
+      "ruby-huginn": "/showcases/2026-06-repository-context-strategies/summaries/ruby-huginn.pdf",
+      "rust-ripgrep": "/showcases/2026-06-repository-context-strategies/summaries/rust-ripgrep.pdf",
+      "typescript-vite": "/showcases/2026-06-repository-context-strategies/summaries/typescript-vite.pdf"
+    },
+    "languageMethodology": {
+      "go-caddy": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/go-caddy/CLAUDE.md",
+      "java-micrometer": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/java-micrometer/CLAUDE.md",
+      "kotlin-kotlinx": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/kotlin-kotlinx/CLAUDE.md",
+      "python-textual": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/python-textual/CLAUDE.md",
+      "ruby-huginn": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/ruby-huginn/CLAUDE.md",
+      "rust-ripgrep": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/rust-ripgrep/CLAUDE.md",
+      "typescript-vite": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/typescript-vite/CLAUDE.md"
+    }
+  }
+}

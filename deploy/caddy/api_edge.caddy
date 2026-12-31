@@ -1,0 +1,54 @@
+# deploy/caddy/api_edge.caddy - the API site's edge rules as one snippet, imported by
+# Caddyfile.model (api.pvizgenerator.com) and by the isolated edge test (tests/edge), so the
+# rules that are tested are the rules that are deployed.
+#
+# usage (site block):   import api_edge <upstream>        e.g.  import api_edge api:8000
+#
+# Requires the global `servers` options of Caddyfile.model (trusted_proxies = Cloudflare's
+# ranges, client_ip_headers CF-Connecting-IP); without them {client_ip} is the TCP peer.
+
+(api_edge) {
+	# LIVE (SEC-1): /internal/* is closed at the edge. Since PVIZ-RELAUNCH-007 the API has no
+	# /internal routes at all (the LLM export worker was retired); the rule stays as a guard.
+	@internal path /internal /internal/*
+	respond @internal 404
+
+	# LIVE (SEC-12): health and readiness are internal (deploy.sh and the watchdog call
+	# them inside the containers).
+	@health path /health /health/*
+	respond @health 404
+
+	# The live Phase 6C rule for /billing/stripe-webhook/health is no longer needed: billing
+	# was removed in PVIZ-RELAUNCH-007 and every /billing path answers 404 from the API.
+
+	# P2a (AP-A02-11): no public API documentation or schema. The API also disables them
+	# unless PVIZ_API_DOCS_ENABLED=1 (development only); this keeps them closed if that
+	# setting is ever turned on in production.
+	@apidocs path /docs /docs/* /redoc /redoc/* /openapi.json
+	respond @apidocs 404
+
+	# P2a (AP-A02-12): bounded request bodies. The API takes no uploads: job and slice
+	# requests are a few KB, auth requests far less. Oversized bodies are refused with 413
+	# before the API. (007: the Stripe webhook's 1 MB exception was removed with billing.)
+	@auth_paths path /auth /auth/*
+	request_body @auth_paths {
+		max_size 16KB
+	}
+	@api_paths not path /auth /auth/*
+	request_body @api_paths {
+		max_size 64KB
+	}
+
+	@robots path /robots.txt
+	respond @robots "User-agent: *
+Disallow: /" 200
+
+	reverse_proxy {args[0]} {
+		# P2a (AP-A02-04): exactly one trustworthy client address. {client_ip} is the
+		# visitor from CF-Connecting-IP when the TCP peer is a trusted Cloudflare edge, and
+		# the TCP peer itself otherwise; any X-Forwarded-For the client sent is discarded.
+		# Pairs with the API's PVIZ_RATE_LIMIT_CLIENT_IP=xff-last (the code default) and
+		# PVIZ_TRUSTED_PROXY_CIDRS (the API believes X-Forwarded-For only from Caddy).
+		header_up X-Forwarded-For {client_ip}
+	}
+}

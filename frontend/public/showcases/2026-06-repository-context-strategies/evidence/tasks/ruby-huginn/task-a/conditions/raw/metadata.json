@@ -1,0 +1,15 @@
+﻿{
+    "session_id":  "699fe378-6c06-4091-b437-7664f99d4f87",
+    "lang":  "ruby",
+    "repo":  "huginn",
+    "condition":  "raw",
+    "task":  "A",
+    "run":  1,
+    "size_bytes":  263392,
+    "timestamp":  "2026-06-18T10:02:49",
+    "cost":  "$0.58",
+    "duration_api":  "3m 21s",
+    "duration_wall":  "3m 29s",
+    "has_subagents":  false,
+    "status":  "valid"
+}

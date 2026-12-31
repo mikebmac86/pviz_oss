@@ -1,0 +1,3715 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "call_diagnostics",
+  "generated_at": "2026-12-12T13:17:33.400291+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "alamofire",
+    "node_count": 109,
+    "edge_count": 406
+  },
+  "params": {
+    "command": "call-diagnostics",
+    "language": null,
+    "status": [
+      "RESOLVED_INTERNAL"
+    ],
+    "reason": null,
+    "symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+    "match": "exact",
+    "identity_only": false,
+    "max_rows": 200,
+    "diagnostics_source": "auto"
+  },
+  "result": {
+    "schema": "pviz.slice.call_diagnostics.v1",
+    "format": {
+      "encoding": "call-diagnostics",
+      "notes": [
+        "UNRESOLVED/AMBIGUOUS/EXTERNAL rows are call_graph.diagnostics samples; RESOLVED_INTERNAL rows are aggregated caller->callee call_graph.edges (summary.count_units; opt-in: --status all).",
+        "dispatch_owner names the interface/owner of a dynamic-dispatch site; possible_callee_symbols are POSSIBLE targets, never resolved edges; external_symbol/external_source give a proven external callee identity.",
+        "Symbol matching (shared with symbol-detail): identity fields match on the full id, the qualified name after '<file>#', or -- for unqualified queries only -- the trailing member leaf; callee_name matches only as 'spelling'. rows[].match_basis names each matching field and its basis.",
+        "PVIZ-236: Go package-level initializers call as '<file>#<pkgvar:NAME>'; query the exact qualified '<pkgvar:NAME>' (query_suggestions offers it for a bare name).",
+        "bundle_coverage.*.bundle_sampled / bundle_truncated: the bundle itself is bounded; summary.rows_truncated: this output is bounded by --max-rows.",
+        "PVIZ-231: with the bundle's full-population sidecar present (diagnostics_population.state 'used'), UNRESOLVED/AMBIGUOUS/EXTERNAL rows are EVERY call site (bundle_coverage.*.rows_source 'sidecar', rows_complete); otherwise they are the bundle samples (rows_source 'bundle_sample')."
+      ]
+    },
+    "filters": {
+      "language": [],
+      "status": [
+        "RESOLVED_INTERNAL"
+      ],
+      "reason": [],
+      "symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+      "match": "exact",
+      "identity_only": false,
+      "diagnostics_source": "auto"
+    },
+    "summary": {
+      "rows_source": "bundle",
+      "rows_in_bundle_scope": 4691,
+      "rows_in_source_scope": 4691,
+      "rows_matched": 450,
+      "rows_emitted": 200,
+      "rows_total": 450,
+      "rows_truncated": true,
+      "max_rows": 200,
+      "resolved_internal_rows": 450,
+      "resolved_internal_call_sites_total": 452,
+      "resolved_internal_incoming_rows": 448,
+      "resolved_internal_incoming_call_sites_total": 450,
+      "count_units": "*_rows: aggregated caller->callee rows; *_call_sites_total: concrete call sites = sum(call_site_count), not len(lines)",
+      "rows_with_external_symbol": 0,
+      "rows_with_dispatch_owner": 0,
+      "rows_with_possible_callees": 0
+    },
+    "bundle_coverage": {
+      "RESOLVED_INTERNAL": {
+        "call_sites_total": 5926,
+        "edge_rows_in_bundle": 4691,
+        "bundle_truncated": false
+      }
+    },
+    "diagnostics_population": {
+      "state": "not_published"
+    },
+    "by_status": {
+      "RESOLVED_INTERNAL": 450
+    },
+    "by_status_total": 1,
+    "by_status_truncated": false,
+    "by_language": {
+      "swift": 450
+    },
+    "by_language_total": 1,
+    "by_language_truncated": false,
+    "by_reason": {
+      "swift_class_qualified_call": 448,
+      "swift_constructed_receiver_call": 1,
+      "swift_semantic_target": 1
+    },
+    "by_reason_total": 3,
+    "by_reason_truncated": false,
+    "rows": [
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorCanAdaptURLRequest",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          156
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRethrowsRefreshErrorToAllDeferredAdaptOperations",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          185
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorQueuesAdaptOperationWhenRefreshing",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          234
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorQueuesMultipleAdaptOperationsWhenRefreshing",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          278
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsMissingCredentialErrorWhenCredentialIsNil",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          316
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRethrowsRefreshErrorFromAdapt",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          352
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorDoesNotRetryWithoutResponse",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          398
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorDoesNotRetryWhenRequestDoesNotFailDueToAuthError",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          434
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsMissingCredentialErrorWhenCredentialIsNilAndRequestShouldBeRetried",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          470
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRetriesRequestThatFailedWithOutdatedCredential",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          515
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorDoesNotDeadlockWhenAuthenticatorCallsRefreshCompletionSynchronouslyOnCallingQueue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          570
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRetriesRequestAfterRefresh",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          610
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorTriggersRetryRefreshAfterProactiveRefreshUsesStaleURL",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          650
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRethrowsRefreshErrorFromRetry",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          683
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRethrowsRefreshErrorToAllPendingRetryRequests",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          725
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorAllowsNewRequestsToTriggerRefreshAfterPreviousRefreshFailure",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          768
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorTriggersRefreshWithMultipleParallelRequestsReturning401Responses",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          821
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorIgnoresExcessiveRefreshWhenRefreshWindowIsNil",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          878
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsExcessiveRefreshErrorWhenExcessiveRefreshOccurs",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          913
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsExcessiveRefreshErrorFromAdaptPath",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          960
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsExcessiveRefreshErrorToAllDeferredAdaptOperationsOnReplay",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1002
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorHandlesMultipleSuccessiveRefreshCyclesCorrectly",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1047
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorAdaptsNewRequestWithoutDeferringWhileRetryPathRefreshIsInProgress",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1105
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorAllowsNewRefreshAfterExternalCredentialUpdateFollowingRetryPathFailure",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1155
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorAdaptsDirectlyAfterExternalCredentialUpdateFollowingProactiveRefreshFailure",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1210
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorDoesNotDeadlockWhenAuthenticatorCallsRefreshCompletionSynchronouslyOnRetryPath",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1266
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.excessiveRefreshTimestampsArePreservedAfterFailedStateIsClearedByAdapt",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1303
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsMissingCredentialErrorWhenCredentialIsSetToNilAfterBeingValid",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1368
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsExcessiveRefreshErrorImmediatelyWhenMaximumAttemptsIsZero",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1409
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsExcessiveRefreshErrorToAllParallelRequestsAfterExceedingRefreshWindow",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1451
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationInterceptorTests.swift",
+        "caller_symbol": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorAllowsProactiveRefreshFromFailedStateUnlikeRetryPath",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1502
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationTests.swift",
+        "caller_symbol": "Tests/AuthenticationTests.swift#BasicAuthenticationTestCase.httpBasicAuthenticationFailsWithInvalidCredentials",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          35
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationTests.swift",
+        "caller_symbol": "Tests/AuthenticationTests.swift#BasicAuthenticationTestCase.httpBasicAuthenticationWithValidCredentials",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          63
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationTests.swift",
+        "caller_symbol": "Tests/AuthenticationTests.swift#BasicAuthenticationTestCase.httpBasicAuthenticationWithStoredCredentials",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          95
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationTests.swift",
+        "caller_symbol": "Tests/AuthenticationTests.swift#BasicAuthenticationTestCase.hiddenHTTPBasicAuthentication",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          131
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationTests.swift",
+        "caller_symbol": "Tests/AuthenticationTests.swift#HTTPDigestAuthenticationTestCase.httpDigestAuthenticationWithInvalidCredentials",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          163
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/AuthenticationTests.swift",
+        "caller_symbol": "Tests/AuthenticationTests.swift#HTTPDigestAuthenticationTestCase.httpDigestAuthenticationWithValidCredentials",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          191
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CacheTests.swift",
+        "caller_symbol": "Tests/CacheTests.swift#CacheTestCase.init",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          95
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CachedResponseHandlerTests.swift",
+        "caller_symbol": "Tests/CachedResponseHandlerTests.swift#CachedResponseHandlerTestCase.session",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          224
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanBePublished",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          38
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataRequestCombineTests.nonAutomaticDataRequestCanBePublished",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          63
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanPublishData",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          86
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanPublishString",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          109
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanBePublishedUnserialized",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          130
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanBePublishedWithMultipleHandlers",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          153
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanPublishResult",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          180
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanPublishValue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          204
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanPublishValueWithFailure",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          228
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataRequestCombineTests.publishedDataRequestIsNotResumedUnlessSubscribed",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          259
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanSubscribedFromNonMainQueueButPublishedOnMainQueue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          289
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestPublishedOnSeparateQueueIsReceivedOnThatQueue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          320
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestPublishedOnSeparateQueueCanBeReceivedOntoMainQueue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          351
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataRequestCombineTests.publishedDataRequestCanBeCancelledAutomatically",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          383
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataRequestCombineTests.publishedDataRequestCanBeCancelledManually",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          409
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataRequestCombineTests.multipleDataRequestPublishersCanBeCombined",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          436
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataRequestCombineTests.multipleDataRequestPublishersCanBeChained",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          468
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanBePublished",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          508
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataStreamRequestCombineTests.nonAutomaticDataStreamRequestCanBePublished",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          540
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishData",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          568
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishString",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          598
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanBePublishedWithMultipleHandlers",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          629
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishResult",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          670
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishResultWithResponseFailure",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          697
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishValue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          725
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishValueWithFailure",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          752
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataStreamRequestCombineTests.publishedDataStreamRequestIsNotResumedUnlessSubscribed",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          783
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanSubscribedFromNonMainQueueButPublishedOnMainQueue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          820
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestPublishedOnSeparateQueueIsReceivedOnThatQueue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          855
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestPublishedOnSeparateQueueCanBeReceivedOntoMainQueue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          890
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataStreamRequestCombineTests.publishedDataStreamRequestCanBeCancelledAutomatically",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          926
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataStreamRequestCombineTests.publishedDataStreamRequestCanBeCancelledManually",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          952
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataStreamRequestCombineTests.multipleDataStreamPublishersCanBeCombined",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          979
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DataStreamRequestCombineTests.multipleDataStreamRequestPublishersCanBeChained",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1012
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanBePublished",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1047
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DownloadRequestCombineTests.nonAutomaticDownloadRequestCanBePublished",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1072
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishData",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1093
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishString",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1116
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishUnserialized",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1139
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishURL",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1162
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishWithMultipleHandlers",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1185
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishResult",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1212
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishValueWithFailure",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1236
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DownloadRequestCombineTests.publishedDownloadRequestIsNotResumedUnlessSubscribed",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1272
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanSubscribedFromNonMainQueueButPublishedOnMainQueue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1297
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestPublishedOnSeparateQueueIsReceivedOnThatQueue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1328
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestPublishedOnSeparateQueueCanBeReceivedOntoMainQueue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1359
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DownloadRequestCombineTests.publishedDownloadRequestCanBeCancelledAutomatically",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1391
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DownloadRequestCombineTests.publishedDownloadRequestCanBeCancelledManually",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1417
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DownloadRequestCombineTests.multipleDownloadRequestPublishersCanBeCombined",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1444
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/CombineTests.swift",
+        "caller_symbol": "Tests/CombineTests.swift#DownloadRequestCombineTests.multipleDownloadRequestPublishersCanBeChained",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1476
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskSerializesResponseUsingSerializer",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          57
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskCanBeCancelledConcurrently",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          72
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.status500ResponseCanBeRetried",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          103
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskSerializesDecodable",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          117
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskSerializesString",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          129
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskSerializesData",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          141
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskProducesResult",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          153
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskProducesValue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          166
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskProperlySupportsConcurrentRequests",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          178
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskCancellationCancelsRequest",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          197
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskIsAutomaticallyCancelledInTask",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          214
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskIsNotAutomaticallyCancelledInTaskWhenDisabled",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          235
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskIsAutomaticallyCancelledInTaskGroup",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          256
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskIsNotAutomaticallyCancelledInTaskGroupWhenDisabled",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          283
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DownloadConcurrencyTests.downloadTaskSerializesResponseFromSerializer",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          313
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DownloadConcurrencyTests.downloadTaskSerializesDecodable",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          327
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DownloadConcurrencyTests.downloadTaskSerializesString",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          339
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DownloadConcurrencyTests.downloadTaskSerializesData",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          351
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DownloadConcurrencyTests.downloadTaskSerializesURL",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          363
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DownloadConcurrencyTests.downloadTaskProducesResult",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          375
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DownloadConcurrencyTests.downloadTaskProducesValue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          388
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DownloadConcurrencyTests.downloadTaskProperlySupportsConcurrentRequests",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          400
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DownloadConcurrencyTests.downloadTaskCancelsRequest",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          419
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DownloadConcurrencyTests.downloadTaskIsAutomaticallyCancelledInTask",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          435
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DownloadConcurrencyTests.downloadTaskIsNotAutomaticallyCancelledInTaskWhenDisabled",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          456
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DownloadConcurrencyTests.downloadTaskIsAutomaticallyCancelledInTaskGroup",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          477
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DownloadConcurrencyTests.downloadTaskIsNotAutomaticallyCancelledInTaskGroupWhenDisabled",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          504
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataStreamConcurrencyTests.dataStreamTaskCanStreamData",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          534
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataStreamConcurrencyTests.dataStreamHasAsyncOnHTTPResponse",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          554
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataStreamConcurrencyTests.dataOnHTTPResponseCanAllow",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          583
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataStreamConcurrencyTests.dataOnHTTPResponseCanCancel",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          613
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataStreamConcurrencyTests.dataStreamTaskCanStreamStrings",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          650
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataStreamConcurrencyTests.dataStreamTaskCanStreamDecodable",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          669
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataStreamConcurrencyTests.dataStreamTaskCanBeDirectlyCancelled",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          690
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataStreamConcurrencyTests.dataStreamTaskIsCancelledByCancellingIteration",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          718
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataStreamConcurrencyTests.dataStreamTaskCanBeImplicitlyCancelled",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          744
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#DataStreamConcurrencyTests.dataStreamTaskCanBeCancelledAfterStreamTurnsOffAutomaticCancellation",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          773
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#UploadConcurrencyTests.delayedUploadStreamReportsProgress",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          812
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#WebSocketConcurrencyTests.messageEventsCanBeStreamed",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          923
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#WebSocketConcurrencyTests.messagesCanBeStreamed",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          940
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/ConcurrencyTests.swift",
+        "caller_symbol": "Tests/ConcurrencyTests.swift#ClosureAPIConcurrencyTests.downloadProgressStreamReturnsProgress",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          957
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamTests.dataCanBeStreamedOnMainQueue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          35
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamTests.dataCanBeStreamedOnArbitraryQueue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          82
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamTests.dataCanBeStreamedByByte",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          125
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamTests.dataCanBeStreamedAsJSONPayload",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          175
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamTests.dataCanBeStreamedFromURL",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          229
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamTests.dataCanBeStreamedManyTimes",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          277
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamTests.dataCanBeStreamedAndDecodedAtTheSameTime",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          353
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamTests.dataStreamRequestProducesWorkingInputStream",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          432
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamTests.dataStreamCanBeManuallyResumed",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          460
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamTests.dataStreamIsAutomaticallyCanceledOnStreamErrorWhenEnabled",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          492
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamTests.dataStreamIsAutomaticallyCanceledOnStreamClosureError",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          520
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamTests.dataStreamCanBeCancelledInClosure",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          553
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamTests.dataStreamCanBeCancelledByToken",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          589
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamTests.onHTTPResponseCanContinueStream",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          625
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamTests.onHTTPResponseCanCancelStream",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          673
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamSerializationTests.dataStreamsCanBeAString",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          719
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamSerializationTests.dataStreamsCanBeAStringOnAnArbitraryQueue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          758
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamSerializationTests.dataStreamsCanBeDecoded",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          793
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamSerializationTests.dataStreamsCanBeDecodedOnAnArbitraryQueue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          836
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamSerializationTests.dataStreamSerializerCanBeUsedDirectly",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          875
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamIntegrationTests.dataStreamCanFailValidation",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          924
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamIntegrationTests.dataStreamsCanBeRetried",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          971
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamIntegrationTests.dataStreamCanBeRedirected",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1011
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamIntegrationTests.dataStreamCallsCachedResponseHandler",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1060
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamIntegrationTests.dataStreamWorksCorrectlyWithMultipleSerialQueues",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1115
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamIntegrationTests.dataStreamWorksCorrectlyWithMultipleConcurrentQueues",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1200
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamIntegrationTests.dataStreamCanAuthenticate",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1276
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DataStreamTests.swift",
+        "caller_symbol": "Tests/DataStreamTests.swift#DataStreamLifetimeEvents.dataStreamRequestHasAppropriateLifetimeEvents",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1364
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadInitializationTests.downloadClassMethodWithMethodURLAndDestination",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          35
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadInitializationTests.downloadClassMethodWithMethodURLHeadersAndDestination",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          57
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTests.downloadRequest",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          93
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTests.downloadRequestResponseURLProducesURL",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          134
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTests.cancelledDownloadRequest",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          162
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTests.downloadRequestWithProgress",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          190
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTests.downloadProgressCompletesWhenURLSessionReportsNoWrittenBytes",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          238
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTests.resumedDownloadProgressCompletesWhenURLSessionReportsNoWrittenBytes",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 2,
+        "lines": [
+          264,
+          265
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTests.downloadRequestWithParameters",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          309
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTests.downloadRequestWithHeaders",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          348
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTests.downloadingFileAndMovingToDirectoryThatDoesNotExistThrowsError",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          386
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTests.downloadOptionsCanCreateIntermediateDirectoriesPriorToMovingFile",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          414
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTests.downloadingFileAndMovingToDestinationThatIsOccupiedThrowsError",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          441
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTests.downloadOptionsCanRemovePreviousFilePriorToMovingFile",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          475
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadRequestEventsTestCase.downloadRequestTriggersAllAppropriateLifetimeEvents",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          514
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadRequestEventsTestCase.cancelledDownloadRequestTriggersAllAppropriateLifetimeEvents",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          570
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResumeDataTestCase.cancelledDownloadRequestDoesNotProduceResumeData",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          625
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResumeDataTestCase.downloadRequestProducesResumeDataOnError",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          662
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResumeDataTestCase.cancelledDownloadResponseDataMatchesResumeData",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          695
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResumeDataTestCase.cancelledDownloadResumeDataIsAvailableWithDecodableResponseSerializer",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          734
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResumeDataTestCase.cancelledDownloadCanBeResumedWithResumeData",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          774
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResumeDataTestCase.cancelledDownloadProducesMatchingResumeData",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          839
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseMapTestCase.mapTransformsSuccessValue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          885
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseMapTestCase.mapPreservesFailureError",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          915
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTryMapTestCase.tryMapTransformsSuccessValue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          948
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTryMapTestCase.tryMapCatchesTransformationError",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          978
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTryMapTestCase.tryMapPreservesFailureError",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1014
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseMapErrorTestCase.mapErrorTransformsFailureValue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1045
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseMapErrorTestCase.mapErrorPreservesSuccessValue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1079
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTryMapErrorTestCase.tryMapErrorPreservesSuccessValue",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1110
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTryMapErrorTestCase.tryMapErrorCatchesTransformationError",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1137
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/DownloadTests.swift",
+        "caller_symbol": "Tests/DownloadTests.swift#DownloadResponseTryMapErrorTestCase.tryMapErrorTransformsError",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          1172
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/InternalRequestTests.swift",
+        "caller_symbol": "Tests/InternalRequestTests.swift#InternalRequestTests.multipleFinishInvocationsDoNotCallSerializersMoreThanOnce",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          35
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/OfflineRetrierTests.swift",
+        "caller_symbol": "Tests/OfflineRetrierTests.swift#OfflineRetrierTests.requestIsRetriedWhenConnectivityIsRestored",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/OfflineRetrierTests.swift",
+        "caller_symbol": "Tests/OfflineRetrierTests.swift#OfflineRetrierTests.requestIsNotRetriedWhenTheErrorIsNotOfflineError",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          39
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/OfflineRetrierTests.swift",
+        "caller_symbol": "Tests/OfflineRetrierTests.swift#OfflineRetrierTests.requestIsNotRetriedWhenPathTimesOut",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          66
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/OfflineRetrierTests.swift",
+        "caller_symbol": "Tests/OfflineRetrierTests.swift#OfflineRetrierTests.sessionWideRetrierCanRetryMultipleRequests",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          110
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/OfflineRetrierTests.swift",
+        "caller_symbol": "Tests/OfflineRetrierTests.swift#OfflineRetrierTests.sessionWideRetrierCanRetryMultipleRequestsTwice",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          143
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/OfflineRetrierTests.swift",
+        "caller_symbol": "Tests/OfflineRetrierTests.swift#OfflineRetrierTests.sessionWideRetrierCanTimeOutMultipleRequests",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          188
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/RedirectHandlerTests.swift",
+        "caller_symbol": "Tests/RedirectHandlerTests.swift#RedirectHandlerTestCase.requestRedirectHandlerCanFollowRedirects",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          42
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "swift",
+        "caller_file": "Tests/RedirectHandlerTests.swift",
+        "caller_symbol": "Tests/RedirectHandlerTests.swift#RedirectHandlerTestCase.requestRedirectHandlerCanNotFollowRedirects",
+        "callee_file": "Tests/Session+AlamofireTests.swift",
+        "callee_symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "confidence": 0.85,
+        "reason": "swift_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          69
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      }
+    ],
+    "warnings": [],
+    "match_resolution": {
+      "query_qualified": true,
+      "identities_matched": 1,
+      "leaf_only_identities_matched": 0,
+      "name_level_union": false,
+      "identities": [
+        "Tests/Session+AlamofireTests.swift#Session.independent"
+      ],
+      "identities_total": 1,
+      "identities_truncated": false,
+      "leaf_only_identities": [],
+      "leaf_only_identities_total": 0,
+      "leaf_only_identities_truncated": false,
+      "rows_matched_by_callee_spelling_only": 0
+    },
+    "query_suggestions": []
+  }
+}

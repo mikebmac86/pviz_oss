@@ -1,0 +1,12 @@
+# ruff.toml - the lint baseline for ALL Python in this repository (REMEDIATION Phase 3, item 3).
+# Run by dev/ci/python_quality.sh. The baseline is the rules that mean "this code is broken":
+# syntax errors, undefined names, misused comparisons / asserts / returns. It holds for every file,
+# including the engine (backend/pviz_engine).
+# Code written since the remediation is held to more (pycodestyle + pyflakes, and mypy): the list
+# of those files is dev/ci/new_code.txt, checked by the same script.
+target-version = "py312"
+line-length = 120
+extend-exclude = ["frontend", "e2e", "backend/pviz_engine/tools"]
+
+[lint]
+select = ["E9", "F63", "F7", "F82"]

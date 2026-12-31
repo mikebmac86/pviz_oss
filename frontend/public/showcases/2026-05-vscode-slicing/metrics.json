@@ -1,0 +1,321 @@
+{
+  "meta": {
+    "schemaVersion": "showcase-metrics@v1",
+    "generatedAt": "2026-05-07",
+    "pvizSchema": "pviz-llm-bundle@v1.1",
+    "bundle": {
+      "nodeCount": 10311,
+      "edgeCount": 92011
+    }
+  },
+  "blocks": [
+
+    {
+      "id": "intro",
+      "type": "narrative",
+      "title": "From one bundle to fifteen views",
+      "markdown": "A full PViz bundle is the canonical source of truth. It preserves the complete dependency graph, file metadata, language coverage, structural metrics, and architectural signals in one artifact. For the VSCode repository, that bundle is 71,900 KB readable and 23,249 KB compressed, covering 10,311 nodes and 92,011 edges.\n\nThat completeness matters. But complete context is not the same as relevant context. Most architectural questions are narrower than the full repository — and handing a 72 MB artifact to an LLM or reviewer for a targeted question is impractical.\n\nThis is especially important for LLM-assisted code review. A full repository graph may exceed a practical context window or dilute the model's attention with unrelated evidence. Slicing lets the same completed analysis bundle be viewed from specific architectural angles: dependencies, hubs, SCCs, blast radius, tests, directories, or file inventory. The LLM does not need the entire 72 MB bundle to answer every question; it needs the right slice for the question being asked.\n\nSlicing is the answer. A slice is a derived artifact generated from a completed bundle. It does not rescan the repository, rerun parsing, or reinterpret the project. It takes the full graph as the source of truth and extracts a focused view designed for a specific architectural question. For this showcase, PViz generated the VSCode bundle once, then produced fifteen distinct slice artifacts. The results range from 2 KB to 3,013 KB readable — every one of them under 5% of the source bundle.\n\nThe value of slicing is not simply that the JSON gets smaller. The value is that each artifact preserves the evidence needed for one architectural question while discarding unrelated context. That makes whole-codebase analysis more usable for humans and more practical for LLM workflows."
+    },
+
+    {
+      "id": "who-this-is-for",
+      "type": "callout",
+      "tone": "info",
+      "title": "Who this is for",
+      "text": "This workflow is for developers, reviewers, and LLM-assisted analysis workflows that need whole-codebase architectural context without loading the whole-codebase artifact. The full bundle remains the source of truth, but each slice gives a bounded view of that source: enough structure to reason about one architectural question, small enough to fit into a practical review or LLM context window."
+    },
+
+    {
+      "id": "slice-table",
+      "type": "table",
+      "title": "All fifteen slices at a glance",
+      "caption": "Readable and compressed sizes as a share of the 71,900 KB source bundle. All measurements use default slice settings.",
+      "columns": ["Slice", "Readable", "Compressed", "Source share", "Purpose"],
+      "rows": [
+        ["edge-summary",        "2 KB",      "2 KB",      "<0.01%", "Dependency composition overview"],
+        ["node-summary",        "6 KB",      "4 KB",      "0.01%",  "File/codebase composition"],
+        ["scc-summary",         "13 KB",     "10 KB",     "0.02%",  "Cycle landscape summary"],
+        ["hub-summary",         "50 KB",     "29 KB",     "0.07%",  "Dependency centers"],
+        ["test-coverage",       "95 KB",     "73 KB",     "0.13%",  "Test touchpoint coverage"],
+        ["test-summary",        "100 KB",    "78 KB",     "0.14%",  "Test architecture summary"],
+        ["entry-candidates",    "124 KB",    "91 KB",     "0.17%",  "Graph entry / navigation points"],
+        ["scc-list",            "138 KB",    "108 KB",    "0.19%",  "Cyclic file membership list"],
+        ["blast-radius",        "411 KB",    "316 KB",    "0.57%",  "Targeted impact analysis"],
+        ["scc-graph",           "718 KB",    "530 KB",    "1.00%",  "SCC component topology and edge traffic"],
+        ["directory-metrics",   "767 KB",    "353 KB",    "1.07%",  "Directory-level code mass"],
+        ["directory-structure", "1,264 KB",  "446 KB",    "1.76%",  "Navigable repo hierarchy"],
+        ["test-list",           "2,683 KB",  "1,554 KB",  "3.73%",  "Exhaustive test dependency rows"],
+        ["edge-list",           "2,824 KB",  "1,348 KB",  "3.93%",  "Exhaustive dependency edge list"],
+        ["node-list",           "3,013 KB",  "1,844 KB",  "4.19%",  "Exhaustive file inventory"]
+      ]
+    },
+
+    {
+      "id": "slice-families",
+      "type": "narrative",
+      "title": "Four families, four purposes",
+      "markdown": "The fifteen slices fall into four families based on what they are optimized for.\n\nOrientation and summary slices — edge-summary, node-summary, hub-summary, scc-summary, test-summary, test-coverage, entry-candidates, directory-metrics, and directory-structure — provide fast orientation and high signal-per-byte. Most are well under 1% of the source bundle. These are the right first-pass artifacts to give an LLM or reviewer before deciding what deeper analysis is needed.\n\nList slices — node-list, edge-list, scc-list, and test-list — preserve exhaustive evidence. They are larger because they carry every record, but even the largest is under 5% of the full bundle. Their job is verification: after a summary identifies something worth investigating, the paired list provides the exact membership or edge detail.\n\nTopology slices — scc-graph — answers the structural question of how cyclic regions connect to the rest of the codebase. It preserves component-level edge traffic, internal versus external edge counts, and top directory relationships for each major SCC. It is larger than scc-summary because it carries that traffic data.\n\nTargeted slices — blast-radius — produce bounded answers around a user-selected file or module. The same source bundle can yield very different blast-radius outputs depending on target, direction, depth, and output limits.\n\nThe pairing rule: use the summary to orient, use the list to verify. node-summary and node-list are a pair; edge-summary and edge-list are a pair; scc-summary and scc-list are a pair. The three test slices serve distinct roles: test-summary describes the test graph at a high level; test-coverage focuses on production touchpoint coverage and untouched hotspots; test-list provides exhaustive test-to-production dependency rows. For cycle analysis, all three SCC slices form a progression: scc-summary to orient, scc-list for exact file membership, and scc-graph to understand how each cyclic region connects to the rest of the codebase."
+    },
+
+    {
+      "id": "divider-composition",
+      "type": "divider",
+      "label": "Composition"
+    },
+
+    {
+      "id": "composition-narrative",
+      "type": "narrative",
+      "title": "The codebase at a glance",
+      "caption": "From node-summary and directory-metrics — before touching any dependency data.",
+      "markdown": "The VSCode bundle contains 10,311 nodes, approximately 2.99 million lines of code, and approximately 2.32 million source lines of code. The codebase is overwhelmingly TypeScript-oriented: 9,402 TypeScript nodes, plus 262 TSX, 485 JavaScript, and 74 Rust, with smaller counts for MJS, CJS, and JSX. The repo-wide comment ratio is 9.65% and code density is 77.48%.\n\nMost files are not individually large. The biggest bucket is 1 to 50 SLOC with 2,866 nodes, followed by 101 to 250 SLOC with 2,683 nodes. Only 312 nodes exceed 1,000 SLOC. VSCode's scale comes from a very large number of small-to-medium modules, not a few monolithic files.\n\nCode mass is heavily concentrated in a few subtrees. The extensions subtree contains 3,739 files and approximately 34% of repository LOC. extensions/copilot alone accounts for 2,805 files and roughly 22.5% of repository LOC. That makes Copilot one of the dominant code-mass regions in this bundle — though some of that mass is data-heavy, generated, or fixture-oriented content rather than hand-authored application logic.\n\nThe largest single file in the bundle is a test fixture — extensions/vscode-colorize-perf-tests at 119,635 SLOC. Several other large files are grammar files, completion lists, and generated language data artifacts. The biggest files are not the most architecturally central files."
+    },
+
+    {
+      "id": "large-files-hotspots",
+      "type": "hotspots",
+      "title": "Largest files in the bundle",
+      "caption": "From node-summary composition data, not dependency topology. File size does not equal architectural importance — the top files by SLOC are fixtures, grammars, and generated data.",
+      "items": [
+        {
+          "path": "extensions/vscode-colorize-perf-tests/.../test-checker.ts",
+          "loc": 119635,
+          "fanIn": null,
+          "fanOut": null,
+          "note": "Test fixture — not an architectural center"
+        },
+        {
+          "path": "extensions/copilot/.../cuda-cpp.tmLanguage.ts",
+          "loc": 19815,
+          "fanIn": null,
+          "fanOut": null,
+          "note": "Grammar / language data"
+        },
+        {
+          "path": "workbench/contrib/notebook/test/.../notebookDiffService.test.ts",
+          "loc": 14623,
+          "fanIn": null,
+          "fanOut": null,
+          "note": "Test file"
+        },
+        {
+          "path": "extensions/copilot/.../multilineModelWeights.ts",
+          "loc": 12312,
+          "fanIn": null,
+          "fanOut": null,
+          "note": "Model weight data"
+        },
+        {
+          "path": "workbench/services/search/test/.../employee.js",
+          "loc": 11190,
+          "fanIn": null,
+          "fanOut": null,
+          "note": "Search test fixture"
+        },
+        {
+          "path": "extensions/terminal-suggest/src/completions/upstream/docker.ts",
+          "loc": 6831,
+          "fanIn": null,
+          "fanOut": null,
+          "note": "CLI completion data"
+        }
+      ]
+    },
+
+    {
+      "id": "divider-deps",
+      "type": "divider",
+      "label": "Dependency analysis"
+    },
+
+    {
+      "id": "edge-summary-narrative",
+      "type": "narrative",
+      "title": "Dependency composition from 2 KB",
+      "caption": "From edge-summary — 92,011 edges distilled into a 2 KB orientation artifact.",
+      "markdown": "The VSCode dependency graph contains 92,011 edges across 8,589 source nodes, referencing 9,665 total nodes. The edge-summary slice captures the graph's dependency composition in 2 KB readable: edge kinds, source and target counts, malformed and self-edge checks, and the overall shape of how dependencies are represented. That is less than 0.01% of the readable source bundle. It does not replace the exhaustive edge-list; it gives the fastest orientation view before exact edge inspection.\n\nThe graph is overwhelmingly static-import driven. Approximately 99.5% of edges are plain import relationships. Reexports account for about 0.35%, dynamic imports for about 0.12%, and CommonJS require calls for about 0.03%. The slice also reports one self-edge and zero malformed edges — a useful quality signal.\n\nMost source nodes use more than one outgoing dependency: 7,578 multi-edge sources versus 1,011 single-edge sources. But almost every source node uses only one edge kind — 98.8% of sources are single-kind sources. Dependency complexity in VSCode comes from the breadth of imports per file, not from mixing different relationship mechanisms inside individual files.\n\nThis matters for downstream analysis. Conclusions drawn from edge topology in the VSCode graph are conclusions about static TypeScript and JavaScript module imports — not runtime dynamic loading behavior."
+    },
+
+    {
+      "id": "hubs-narrative",
+      "type": "narrative",
+      "title": "Where architectural gravity lives",
+      "caption": "From hub-summary — incoming hubs vs. outgoing hubs.",
+      "markdown": "The hub-summary slice reveals a clear split between two kinds of architectural centers in the VSCode graph.\n\nOutgoing hubs are composition roots and feature registration points. These are files that pull many modules together: sessions.common.main.ts with 252 outgoing edges, workbench.common.main.ts with 245, chat.contribution.ts with 182, and various Electron and workbench startup files. They are orchestration surfaces.\n\nIncoming hubs are foundational platform APIs. These are files that everything else depends on: lifecycle.ts with 2,653 incoming edges, uri.ts with 1,981, event.ts with 1,669, nls.ts with 1,657, and instantiation.ts with 1,569. They are platform contracts.\n\nAt the directory level, src/vs/base/common dominates incoming dependency concentration with 17,723 incoming edges and 17,937 total edges. That confirms it as the foundational shared utility layer — the surface most of the codebase depends into.\n\nNeither kind of hub is inherently problematic. Incoming hubs reveal shared contracts — they are risky to change because many files depend on them. Outgoing hubs reveal coordination points — they are worth understanding when navigating or refactoring feature areas."
+    },
+
+    {
+      "id": "hubs-table",
+      "type": "table",
+      "title": "Top dependency hubs",
+      "caption": "Outgoing hubs are composition roots. Incoming hubs are platform contracts.",
+      "columns": ["File", "Type", "Edge count", "Notes"],
+      "rows": [
+        ["sessions.common.main.ts",  "Outgoing", "252 out",  "Session assembly point"],
+        ["workbench.common.main.ts", "Outgoing", "245 out",  "Workbench composition root"],
+        ["chat.contribution.ts",     "Outgoing", "182 out",  "Chat feature registration"],
+        ["lifecycle.ts",             "Incoming", "2,653 in", "Platform lifecycle API"],
+        ["uri.ts",                   "Incoming", "1,981 in", "URI utility — used everywhere"],
+        ["event.ts",                 "Incoming", "1,669 in", "Event emitter primitive"],
+        ["nls.ts",                   "Incoming", "1,657 in", "Localization API"],
+        ["instantiation.ts",         "Incoming", "1,569 in", "DI container core"]
+      ]
+    },
+
+    {
+      "id": "divider-cycles",
+      "type": "divider",
+      "label": "Cycle structure"
+    },
+
+    {
+      "id": "scc-narrative",
+      "type": "narrative",
+      "title": "143 non-trivial SCCs, but the risk is concentrated",
+      "caption": "From scc-summary and scc-list.",
+      "markdown": "The VSCode bundle contains 143 non-trivial strongly connected components out of 8,689 total SCCs. Those non-trivial SCCs involve 1,119 files out of the full 10,311-node graph. With 39,129 edges touching non-trivial SCC regions, cyclic areas are not isolated pockets — they are heavily connected to the rest of the codebase.\n\nMost cyclic components are small. Seventy-six SCCs contain exactly 2 files, 39 contain 3 to 5 files, and 10 contain 6 to 10 files. The risk profile is not evenly distributed — it concentrates in a small number of much larger clusters: 7 SCCs of 11 to 25 files, 8 SCCs of 26 to 50 files, and 3 SCCs of 51 or more files.\n\nThe SCC slices serve different jobs. scc-summary gives the compact cycle landscape: how many SCCs exist, how large they are, and where the largest clusters live. scc-list provides exact file membership for each non-trivial SCC. scc-graph adds topology and edge traffic, showing whether each cyclic component is isolated, heavily depended on, or broadly dependent on external directories.\n\nThe largest SCC contains 204 files and is centered in the workbench chat area. It extends across chat browser UI, notebook browser and view and model code, terminal, task handling, and chat-agent tooling. This component has 686 internal edges but also 759 incoming external edges and 3,834 outgoing external edges — 5,279 total touching edges. It is a major architectural knot, not a local file cycle.\n\nA notably different profile appears in the 45-file src/vs/base/common SCC. It has only 174 internal edges, but 8,405 incoming external edges and just 75 outgoing external edges. Many parts of the codebase depend into it while it depends outward very little. This is a foundational utility knot, consistent with the hub-summary finding that base/common is the dominant architectural gravity center."
+    },
+
+    {
+      "id": "scc-distribution-table",
+      "type": "table",
+      "title": "Cycle size distribution",
+      "caption": "Most cyclic components are small. A few large subsystem clusters carry the majority of cycle complexity.",
+      "columns": ["Size bucket", "SCC count", "Notes"],
+      "rows": [
+        ["2 files",      "76", "Small, often fixable in isolation"],
+        ["3-5 files",    "39", "Small subsystem cycles"],
+        ["6-10 files",   "10", "Medium-small clusters"],
+        ["11-25 files",  "7",  "Medium clusters"],
+        ["26-50 files",  "8",  "Large subsystem cycles"],
+        ["51+ files",    "3",  "Major feature clusters — 204, 90, and 55 files"]
+      ]
+    },
+
+    {
+      "id": "scc-hotspots",
+      "type": "hotspots",
+      "title": "Largest strongly connected components",
+      "caption": "Each entry is a cluster of files in a mutual dependency cycle. Fan-in and fan-out are external edges — not internal to the SCC.",
+      "items": [
+        {
+          "path": "Chat / Notebook / Terminal (workbench contrib)",
+          "loc": 74469,
+          "fanIn": 759,
+          "fanOut": 3834,
+          "note": "204 files — largest architectural knot in the graph"
+        },
+        {
+          "path": "Copilot command / prompt / tooling",
+          "loc": 24189,
+          "fanIn": 402,
+          "fanOut": 1227,
+          "note": "90 files — feature orchestration cluster"
+        },
+        {
+          "path": "TypeScript language features",
+          "loc": 9384,
+          "fanIn": 22,
+          "fanOut": 226,
+          "note": "55 files — 31 dynamic imports internally"
+        },
+        {
+          "path": "src/vs/base/common (core utilities)",
+          "loc": 10051,
+          "fanIn": 8405,
+          "fanOut": 75,
+          "note": "45 files — foundational utility knot; everything depends into it"
+        },
+        {
+          "path": "extensions/copilot base/common (copy)",
+          "loc": 9869,
+          "fanIn": 1344,
+          "fanOut": 74,
+          "note": "45 files — Copilot-bundled base utility layer"
+        },
+        {
+          "path": "Copilot completions / prompt infrastructure",
+          "loc": 5604,
+          "fanIn": 285,
+          "fanOut": 181,
+          "note": "40 files — completions-core SCC"
+        }
+      ]
+    },
+
+    {
+      "id": "divider-targeted",
+      "type": "divider",
+      "label": "Targeted analysis"
+    },
+
+    {
+      "id": "blast-radius-narrative",
+      "type": "narrative",
+      "title": "What does touching processes.ts affect?",
+      "caption": "From blast-radius — incoming direction, depth 4, max 500 nodes / 2,000 edges.",
+      "markdown": "The blast-radius slice answers a specific change-planning question: if I modify this file, what parts of the codebase are nearby in the dependency graph? For this showcase, the target is src/vs/base/common/processes.ts.\n\nWith an incoming traversal at depth 4, the slice reached the configured cap of 500 reachable nodes, captured 1,026 reachable edges, touched 239 directories, and was marked truncated. The correct conclusion is not that this is the complete impact map; it is that the reachable incoming graph is at least this broad under the selected limits.\n\nThe immediate dependents show that processes.ts is a low-level process utility used by node process helpers, IPC, diagnostics, external terminal handling, platform process services, terminal monitoring, utility process handling, server and remote agent code, task services, terminal environment logic, and local extension host startup.\n\nBy depth 2 and 3, the dependency surface expands into Electron startup, shared process, agent host, extension host, file watchers, sandbox helpers, terminal and pty host infrastructure, remote server services, workbench task services, workbench terminal services, issue reporting, and test infrastructure. The impact area crosses base/node, platform, server, workbench, terminal, diagnostics, process explorer, and extension host — not a single subsystem.\n\nThe slice also reports zero touched SCCs. The target has a broad incoming surface but no cycle entanglement for this traversal. The risk profile is breadth of dependents, not cycle complexity."
+    },
+
+    {
+      "id": "blast-radius-callout",
+      "type": "callout",
+      "tone": "info",
+      "title": "Truncated output",
+      "text": "The blast-radius slice hit the 500-node cap before exhausting the full incoming neighborhood of processes.ts. The conclusion is that the reachable graph is at least this broad — not that this is a complete impact map. Re-run with higher limits or a shallower depth to control the trade-off between coverage and output size."
+    },
+
+    {
+      "id": "entry-candidates-narrative",
+      "type": "narrative",
+      "title": "Where to start reading a 10,311-node graph",
+      "caption": "From entry-candidates.",
+      "markdown": "The entry-candidates slice evaluates 7,618 production nodes across 73,755 edges after excluding tests and fixtures. It identifies two kinds of starting points.\n\nExact roots are files with zero incoming internal edges after filtering — deterministic graph origins. The slice found 515 of them. The top exact roots look like real architectural launch surfaces: sharedProcessMain.ts at 0 incoming and 140 outgoing, chatLibMain.ts at 0 and 119, sessions.desktop.main.ts at 0 and 111, workbench.desktop.main.ts at 0 and 100, and cliProcessMain.ts at 0 and 71. The list also includes extension entry files, build and gulp files, server and CLI files, platform host mains, and contribution-style modules.\n\nStructural candidates are files with very low incoming counts and high outgoing counts — topology-based heuristics rather than proven entrypoints. The slice found 1,088 of them. They cluster in workbench feature directories: debug, SCM, MCP, API browser, preferences, testing, remote, terminal, and chat areas.\n\nNeither list proves runtime entrypoint status. Together they give a reviewer or LLM a practical map before reading a single file."
+    },
+
+    {
+      "id": "divider-tests",
+      "type": "divider",
+      "label": "Test architecture"
+    },
+
+    {
+      "id": "test-summary-narrative",
+      "type": "narrative",
+      "title": "Where the test graph touches production code",
+      "caption": "From test-summary — structural touchpoints, not runtime coverage.",
+      "markdown": "The VSCode test graph contains 2,693 test nodes, including 415 fixture nodes, against 7,618 production nodes. The slice identifies 13,843 static dependency edges from tests to production files, while also observing 4,400 test-to-test edges that were excluded from output.\n\nAt the structural level, 2,666 production nodes are directly touched by test dependencies, while 4,952 production nodes have no direct test dependency edges. The most-touched production files are foundational shared modules: uri.ts is touched by 485 test files, lifecycle.ts by 366, event.ts by 268, and log.ts by 237. These are the same files that topped the incoming hub rankings — common platform utilities are not only widely imported by production code, they are also heavily referenced by tests.\n\nThe broadest test files are shared test service and helper modules rather than narrow single-feature tests. workbenchTestServices.ts has 175 outgoing production dependencies, and several Copilot test service files have 122, 84, and 74. This suggests VSCode's test structure includes reusable test harness layers that fan out across many production modules.\n\nThe untouched production areas include terminal completions, workbench API, debug, chat, Git, TypeScript language features, build, and Copilot prompt and tooling directories."
+    },
+
+    {
+      "id": "test-coverage-callout",
+      "type": "callout",
+      "tone": "info",
+      "title": "Structural touchpoints vs. runtime coverage",
+      "text": "This slice identifies which production files are directly depended on by test files as a static graph relationship. It does not prove behavioral coverage, infer test intent, or account for runtime instrumentation. Untouched means no direct static dependency edge was found from a test file to that production file — not that the area is unverified or unexercised at runtime."
+    },
+
+    {
+      "id": "divider-customization",
+      "type": "divider",
+      "label": "Customization"
+    },
+
+    {
+      "id": "customization-narrative",
+      "type": "narrative",
+      "title": "Every slice is tunable",
+      "caption": "VSCode measurements in this showcase used default settings except where a slice requires a target or bounds. The blast-radius run used src/vs/base/common/processes.ts, incoming direction, depth 4, max 500 nodes, and max 2,000 edges. These measurements are baselines, not fixed outputs.",
+      "markdown": "Each slice mode starts from the same completed source bundle but can be customized before export. All modes share common output controls: output format, output path, pretty-print toggle, and quiet mode.\n\nSize controls limit detail level. Directory slices accept min_nodes and max_depth to filter out sparse or deeply nested directories. The test-list slice accepts max_edges to cap output row count.\n\nFocus controls define the architectural target. The blast-radius mode is the clearest example: the same bundle produces very different outputs depending on the selected file, traversal direction, depth limit, and maximum node and edge counts. The processes.ts run in this showcase used depth 4 and a 500-node cap — running it shallower keeps output smaller, running it deeper increases coverage until the cap is hit.\n\nRanking controls affect summary density. Hub-summary, scc-graph, and entry-candidates all expose top_n options so the output stays compact while still surfacing the most structurally significant items.\n\nThe fifteen slices in this showcase are default-settings baselines. Every number reflects what PViz produces out of the box against the VSCode repository."
+    },
+
+    {
+      "id": "workflow-callout",
+      "type": "callout",
+      "tone": "success",
+      "title": "The slicing workflow",
+      "text": "Generate the bundle once. Derive the slice you need. Give the LLM only the structural view that answers the current question."
+    }
+
+  ]
+}

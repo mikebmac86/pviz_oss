@@ -1,0 +1,2554 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "affected_tests",
+  "generated_at": "2026-12-12T13:16:44.414183+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "gson",
+    "node_count": 264,
+    "edge_count": 3416
+  },
+  "params": {
+    "command": "affected-tests",
+    "symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+    "file": null,
+    "match": "exact",
+    "depth": 8,
+    "max_nodes": 5000,
+    "max_rows": 100,
+    "include_candidates": false
+  },
+  "result": {
+    "schema": "pviz.slice.affected_tests.v1",
+    "query": {
+      "symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+      "file": null,
+      "match": "exact",
+      "resolved_as": "symbol",
+      "depth": 8,
+      "include_candidates": false
+    },
+    "framework": {
+      "rows_source": "sidecar",
+      "population": {
+        "state": "used",
+        "location": "bundle",
+        "rows_total": 25
+      },
+      "rows_complete": true
+    },
+    "call_graph_complete": true,
+    "call_diagnostics": {
+      "rows_source": "bundle_sample",
+      "population": {
+        "state": "not_published"
+      }
+    },
+    "seeds": [
+      "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+    ],
+    "seeds_total": 1,
+    "seeds_truncated": false,
+    "reach_tests": [],
+    "reach_tests_total": 0,
+    "reach_tests_truncated": false,
+    "reach_test_files": [],
+    "reach_test_files_total": 0,
+    "reach_test_files_truncated": false,
+    "tests": [
+      {
+        "test": "extras/src/test/java/com/google/gson/interceptors/InterceptorTest.java#com.google.gson.interceptors.InterceptorTest.setUp",
+        "test_file": "extras/src/test/java/com/google/gson/interceptors/InterceptorTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "extras/src/test/java/com/google/gson/interceptors/InterceptorTest.java#com.google.gson.interceptors.InterceptorTest.setUp",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "extras/src/test/java/com/google/gson/interceptors/InterceptorTest.java#com.google.gson.interceptors.InterceptorTest.testCustomTypeAdapter",
+        "test_file": "extras/src/test/java/com/google/gson/interceptors/InterceptorTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "extras/src/test/java/com/google/gson/interceptors/InterceptorTest.java#com.google.gson.interceptors.InterceptorTest.testCustomTypeAdapter",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "extras/src/test/java/com/google/gson/typeadapters/PostConstructAdapterFactoryTest.java#com.google.gson.typeadapters.PostConstructAdapterFactoryTest.test",
+        "test_file": "extras/src/test/java/com/google/gson/typeadapters/PostConstructAdapterFactoryTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "extras/src/test/java/com/google/gson/typeadapters/PostConstructAdapterFactoryTest.java#com.google.gson.typeadapters.PostConstructAdapterFactoryTest.test",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "extras/src/test/java/com/google/gson/typeadapters/PostConstructAdapterFactoryTest.java#com.google.gson.typeadapters.PostConstructAdapterFactoryTest.testList",
+        "test_file": "extras/src/test/java/com/google/gson/typeadapters/PostConstructAdapterFactoryTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "extras/src/test/java/com/google/gson/typeadapters/PostConstructAdapterFactoryTest.java#com.google.gson.typeadapters.PostConstructAdapterFactoryTest.testList",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testDeserializeMissingSubtype",
+        "test_file": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testDeserializeMissingSubtype",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testDeserializeMissingTypeField",
+        "test_file": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testDeserializeMissingTypeField",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testRuntimeTypeAdapter",
+        "test_file": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testRuntimeTypeAdapter",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testRuntimeTypeAdapterRecognizeSubtypes",
+        "test_file": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testRuntimeTypeAdapterRecognizeSubtypes",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testRuntimeTypeIsBaseType",
+        "test_file": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testRuntimeTypeIsBaseType",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testSerializeCollidingTypeFieldName",
+        "test_file": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testSerializeCollidingTypeFieldName",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testSerializeMissingSubtype",
+        "test_file": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testSerializeMissingSubtype",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testSerializeWrappedNullValue",
+        "test_file": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testSerializeWrappedNullValue",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "extras/src/test/java/com/google/gson/typeadapters/UtcDateTypeAdapterTest.java#com.google.gson.typeadapters.UtcDateTypeAdapterTest",
+        "test_file": "extras/src/test/java/com/google/gson/typeadapters/UtcDateTypeAdapterTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "extras/src/test/java/com/google/gson/typeadapters/UtcDateTypeAdapterTest.java#com.google.gson.typeadapters.UtcDateTypeAdapterTest",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "extras/src/test/java/com/google/gson/typeadapters/UtcDateTypeAdapterTest.java#com.google.gson.typeadapters.UtcDateTypeAdapterTest.testUtcDatesOnJdkBefore1_7",
+        "test_file": "extras/src/test/java/com/google/gson/typeadapters/UtcDateTypeAdapterTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "extras/src/test/java/com/google/gson/typeadapters/UtcDateTypeAdapterTest.java#com.google.gson.typeadapters.UtcDateTypeAdapterTest.testUtcDatesOnJdkBefore1_7",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testCreatingMoreThanOnce",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testCreatingMoreThanOnce",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testDefaultStrictness",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testDefaultStrictness",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testDisableJdkUnsafe",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testDisableJdkUnsafe",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testExcludeFieldsWithModifiers",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testExcludeFieldsWithModifiers",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testModificationAfterCreate",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testModificationAfterCreate",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeAdapterForCoreType",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeAdapterForCoreType",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeAdapterForJsonElements",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeAdapterForJsonElements",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeAdapterForObjectAndJsonElements",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeAdapterForObjectAndJsonElements",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeAdapterNotAdapterClass",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeAdapterNotAdapterClass",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeHierarchyAdapterJsonElements",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeHierarchyAdapterJsonElements",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeHierarchyAdapterJsonElements_Allowed",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeHierarchyAdapterJsonElements_Allowed",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeHierarchyAdapterNotAdapterClass",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeHierarchyAdapterNotAdapterClass",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatEmptyPattern",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatEmptyPattern",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatInvalidStyle",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatInvalidStyle",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatNullPattern",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatNullPattern",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatValidStyle",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatValidStyle",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatWithInvalidPattern",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatWithInvalidPattern",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatWithValidPattern",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatWithValidPattern",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetLenient",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetLenient",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetStrictness",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetStrictness",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetVersionInvalid",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetVersionInvalid",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testTransientFieldExclusion",
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testTransientFieldExclusion",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.createGson",
+        "test_file": "gson/src/test/java/com/google/gson/GsonTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.createGson",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testFromJson_WrongResultType",
+        "test_file": "gson/src/test/java/com/google/gson/GsonTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testFromJson_WrongResultType",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testGetAdapter_Concurrency",
+        "test_file": "gson/src/test/java/com/google/gson/GsonTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testGetAdapter_Concurrency",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testGetAdapter_FutureAdapterConcurrency",
+        "test_file": "gson/src/test/java/com/google/gson/GsonTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testGetAdapter_FutureAdapterConcurrency",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testGetDelegateAdapter",
+        "test_file": "gson/src/test/java/com/google/gson/GsonTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testGetDelegateAdapter",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testNewBuilderModification",
+        "test_file": "gson/src/test/java/com/google/gson/GsonTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testNewBuilderModification",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testNewJsonReader_Custom",
+        "test_file": "gson/src/test/java/com/google/gson/GsonTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testNewJsonReader_Custom",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testNewJsonWriter_Custom",
+        "test_file": "gson/src/test/java/com/google/gson/GsonTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testNewJsonWriter_Custom",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonTypeAdapterTest.java#com.google.gson.GsonTypeAdapterTest.assertSerialized",
+        "test_file": "gson/src/test/java/com/google/gson/GsonTypeAdapterTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonTypeAdapterTest.java#com.google.gson.GsonTypeAdapterTest.assertSerialized",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/GsonTypeAdapterTest.java#com.google.gson.GsonTypeAdapterTest.setUp",
+        "test_file": "gson/src/test/java/com/google/gson/GsonTypeAdapterTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/GsonTypeAdapterTest.java#com.google.gson.GsonTypeAdapterTest.setUp",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java#com.google.gson.LongSerializationPolicyTest.testDefaultLongSerializationIntegration",
+        "test_file": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java#com.google.gson.LongSerializationPolicyTest.testDefaultLongSerializationIntegration",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java#com.google.gson.LongSerializationPolicyTest.testDefaultLongSerializationNull",
+        "test_file": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java#com.google.gson.LongSerializationPolicyTest.testDefaultLongSerializationNull",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java#com.google.gson.LongSerializationPolicyTest.testStringLongSerializationIntegration",
+        "test_file": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java#com.google.gson.LongSerializationPolicyTest.testStringLongSerializationIntegration",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java#com.google.gson.LongSerializationPolicyTest.testStringLongSerializationNull",
+        "test_file": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java#com.google.gson.LongSerializationPolicyTest.testStringLongSerializationNull",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/MixedStreamTest.java#com.google.gson.MixedStreamTest.testWriteHtmlSafeWithoutEscaping",
+        "test_file": "gson/src/test/java/com/google/gson/MixedStreamTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/MixedStreamTest.java#com.google.gson.MixedStreamTest.testWriteHtmlSafeWithoutEscaping",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/MixedStreamTest.java#com.google.gson.MixedStreamTest.testWriteLenient",
+        "test_file": "gson/src/test/java/com/google/gson/MixedStreamTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/MixedStreamTest.java#com.google.gson.MixedStreamTest.testWriteLenient",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/ObjectTypeAdapterTest.java#com.google.gson.ObjectTypeAdapterTest",
+        "test_file": "gson/src/test/java/com/google/gson/ObjectTypeAdapterTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/ObjectTypeAdapterTest.java#com.google.gson.ObjectTypeAdapterTest",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java#com.google.gson.OverrideCoreTypeAdaptersTest.testOverridePrimitiveBooleanAdapter",
+        "test_file": "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java#com.google.gson.OverrideCoreTypeAdaptersTest.testOverridePrimitiveBooleanAdapter",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java#com.google.gson.OverrideCoreTypeAdaptersTest.testOverrideStringAdapter",
+        "test_file": "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java#com.google.gson.OverrideCoreTypeAdaptersTest.testOverrideStringAdapter",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java#com.google.gson.OverrideCoreTypeAdaptersTest.testOverrideWrapperBooleanAdapter",
+        "test_file": "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java#com.google.gson.OverrideCoreTypeAdaptersTest.testOverrideWrapperBooleanAdapter",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/ArrayTest.java#com.google.gson.functional.ArrayTest.testNullsInArrayWithSerializeNullPropertySetSerialization",
+        "test_file": "gson/src/test/java/com/google/gson/functional/ArrayTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/ArrayTest.java#com.google.gson.functional.ArrayTest.testNullsInArrayWithSerializeNullPropertySetSerialization",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CircularReferenceTest.java#com.google.gson.functional.CircularReferenceTest.testSelfReferenceCustomHandlerSerialization",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CircularReferenceTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CircularReferenceTest.java#com.google.gson.functional.CircularReferenceTest.testSelfReferenceCustomHandlerSerialization",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CollectionTest.java#com.google.gson.functional.CollectionTest.testCollectionWithoutNoArgsConstructor",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CollectionTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CollectionTest.java#com.google.gson.functional.CollectionTest.testCollectionWithoutNoArgsConstructor",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CollectionTest.java#com.google.gson.functional.CollectionTest.testUserCollectionTypeAdapter",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CollectionTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CollectionTest.java#com.google.gson.functional.CollectionTest.testUserCollectionTypeAdapter",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.setUp",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.setUp",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.testCustomDeserializerReturnsNull",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.testCustomDeserializerReturnsNull",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.testCustomDeserializerReturnsNullForArrayElements",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.testCustomDeserializerReturnsNullForArrayElements",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.testCustomDeserializerReturnsNullForArrayElementsForArrayField",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.testCustomDeserializerReturnsNullForArrayElementsForArrayField",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.testCustomDeserializerReturnsNullForTopLevelObject",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.testCustomDeserializerReturnsNullForTopLevelObject",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.testJsonTypeFieldBasedDeserialization",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.testJsonTypeFieldBasedDeserialization",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java#com.google.gson.functional.CustomSerializerTest.testBaseClassSerializerInvokedForBaseClassFields",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java#com.google.gson.functional.CustomSerializerTest.testBaseClassSerializerInvokedForBaseClassFields",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java#com.google.gson.functional.CustomSerializerTest.testBaseClassSerializerInvokedForBaseClassFieldsHoldingSubClassInstances",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java#com.google.gson.functional.CustomSerializerTest.testBaseClassSerializerInvokedForBaseClassFieldsHoldingSubClassInstances",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java#com.google.gson.functional.CustomSerializerTest.testSerializerReturnsNull",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java#com.google.gson.functional.CustomSerializerTest.testSerializerReturnsNull",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java#com.google.gson.functional.CustomSerializerTest.testSubClassSerializerInvokedForBaseClassFieldsHoldingArrayOfSubClassInstances",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java#com.google.gson.functional.CustomSerializerTest.testSubClassSerializerInvokedForBaseClassFieldsHoldingArrayOfSubClassInstances",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java#com.google.gson.functional.CustomSerializerTest.testSubClassSerializerInvokedForBaseClassFieldsHoldingSubClassInstances",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java#com.google.gson.functional.CustomSerializerTest.testSubClassSerializerInvokedForBaseClassFieldsHoldingSubClassInstances",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.createGsonObjectWithFooTypeAdapter",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.createGsonObjectWithFooTypeAdapter",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.setUp",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.setUp",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForCollectionElementDeserialization",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForCollectionElementDeserialization",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForCollectionElementSerialization",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForCollectionElementSerialization",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForCollectionElementSerializationWithType",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForCollectionElementSerializationWithType",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForMapElementDeserialization",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForMapElementDeserialization",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForMapElementSerialization",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForMapElementSerialization",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForMapElementSerializationWithType",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForMapElementSerializationWithType",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomByteArrayDeserializerAndInstanceCreator",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomByteArrayDeserializerAndInstanceCreator",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomByteArraySerializer",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomByteArraySerializer",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomDeserializerInvokedForPrimitives",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomDeserializerInvokedForPrimitives",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomDeserializers",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomDeserializers",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomNestedDeserializers",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomNestedDeserializers",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomNestedSerializers",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomNestedSerializers",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomSerializerInvokedForPrimitives",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomSerializerInvokedForPrimitives",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomTypeAdapterAppliesToSubClassesSerializedAsBaseClass",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomTypeAdapterAppliesToSubClassesSerializedAsBaseClass",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomTypeAdapterDoesNotAppliesToSubClasses",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomTypeAdapterDoesNotAppliesToSubClasses",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testEnsureCustomDeserializerNotInvokedForNullValues",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testEnsureCustomDeserializerNotInvokedForNullValues",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testEnsureCustomSerializerNotInvokedForNullValues",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testEnsureCustomSerializerNotInvokedForNullValues",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testRegisterHierarchyAdapterForDate",
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testRegisterHierarchyAdapterForDate",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testClassDeserialization",
+        "test_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testClassDeserialization",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testClassSerialization",
+        "test_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testClassSerialization",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateDeserializationWithPattern",
+        "test_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateDeserializationWithPattern",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateSerializationInCollection",
+        "test_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateSerializationInCollection",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateSerializationWithDateStyle",
+        "test_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateSerializationWithDateStyle",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateSerializationWithPattern",
+        "test_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateSerializationWithPattern",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateSerializationWithPatternNotOverriddenByTypeAdapter",
+        "test_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateSerializationWithPatternNotOverriddenByTypeAdapter",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateSerializationWithStyle",
+        "test_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateSerializationWithStyle",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateStyleOverwritesPattern",
+        "test_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "chain": [
+          {
+            "node": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateStyleOverwritesPattern",
+            "hop": "call",
+            "reason": "java_constructor_call"
+          },
+          {
+            "node": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      }
+    ],
+    "tests_total": 301,
+    "tests_truncated": true,
+    "test_import_bindings": [],
+    "test_import_bindings_total": 0,
+    "test_import_bindings_truncated": false,
+    "test_files": [
+      "extras/src/test/java/com/google/gson/interceptors/InterceptorTest.java",
+      "extras/src/test/java/com/google/gson/typeadapters/PostConstructAdapterFactoryTest.java",
+      "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+      "extras/src/test/java/com/google/gson/typeadapters/UtcDateTypeAdapterTest.java",
+      "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+      "gson/src/test/java/com/google/gson/GsonTest.java",
+      "gson/src/test/java/com/google/gson/GsonTypeAdapterTest.java",
+      "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java",
+      "gson/src/test/java/com/google/gson/MixedStreamTest.java",
+      "gson/src/test/java/com/google/gson/ObjectTypeAdapterTest.java",
+      "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java",
+      "gson/src/test/java/com/google/gson/functional/ArrayTest.java",
+      "gson/src/test/java/com/google/gson/functional/CircularReferenceTest.java",
+      "gson/src/test/java/com/google/gson/functional/CollectionTest.java",
+      "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java",
+      "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java",
+      "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+      "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+      "gson/src/test/java/com/google/gson/functional/DelegateTypeAdapterTest.java",
+      "gson/src/test/java/com/google/gson/functional/EnumTest.java",
+      "gson/src/test/java/com/google/gson/functional/EscapingTest.java",
+      "gson/src/test/java/com/google/gson/functional/ExclusionStrategyFunctionalTest.java",
+      "gson/src/test/java/com/google/gson/functional/ExposeFieldsTest.java",
+      "gson/src/test/java/com/google/gson/functional/FieldExclusionTest.java",
+      "gson/src/test/java/com/google/gson/functional/FieldNamingTest.java",
+      "gson/src/test/java/com/google/gson/functional/FormattingStyleTest.java",
+      "gson/src/test/java/com/google/gson/functional/GsonVersionDiagnosticsTest.java",
+      "gson/src/test/java/com/google/gson/functional/InstanceCreatorTest.java",
+      "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java",
+      "gson/src/test/java/com/google/gson/functional/JavaUtilConcurrentAtomicTest.java",
+      "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java",
+      "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnFieldsTest.java",
+      "gson/src/test/java/com/google/gson/functional/JsonAdapterSerializerDeserializerTest.java",
+      "gson/src/test/java/com/google/gson/functional/LeniencyTest.java",
+      "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java",
+      "gson/src/test/java/com/google/gson/functional/MapTest.java",
+      "gson/src/test/java/com/google/gson/functional/NamingPolicyTest.java",
+      "gson/src/test/java/com/google/gson/functional/NullObjectAndFieldTest.java",
+      "gson/src/test/java/com/google/gson/functional/ObjectTest.java",
+      "gson/src/test/java/com/google/gson/functional/ParameterizedTypesTest.java",
+      "gson/src/test/java/com/google/gson/functional/PrettyPrintingTest.java",
+      "gson/src/test/java/com/google/gson/functional/PrimitiveTest.java",
+      "gson/src/test/java/com/google/gson/functional/PrintFormattingTest.java",
+      "gson/src/test/java/com/google/gson/functional/ReadersWritersTest.java",
+      "gson/src/test/java/com/google/gson/functional/ReflectionAccessFilterTest.java",
+      "gson/src/test/java/com/google/gson/functional/ReflectionAccessTest.java",
+      "gson/src/test/java/com/google/gson/functional/ReusedTypeVariablesFullyResolveTest.java",
+      "gson/src/test/java/com/google/gson/functional/SecurityTest.java",
+      "gson/src/test/java/com/google/gson/functional/StreamingTypeAdaptersTest.java",
+      "gson/src/test/java/com/google/gson/functional/ToNumberPolicyFunctionalTest.java",
+      "gson/src/test/java/com/google/gson/functional/TreeTypeAdaptersTest.java",
+      "gson/src/test/java/com/google/gson/functional/TypeAdapterPrecedenceTest.java",
+      "gson/src/test/java/com/google/gson/functional/TypeAdapterRuntimeTypeWrapperTest.java",
+      "gson/src/test/java/com/google/gson/functional/TypeHierarchyAdapterTest.java",
+      "gson/src/test/java/com/google/gson/functional/UncategorizedTest.java",
+      "gson/src/test/java/com/google/gson/functional/VersioningTest.java",
+      "gson/src/test/java/com/google/gson/internal/bind/DefaultDateTypeAdapterTest.java",
+      "gson/src/test/java/com/google/gson/internal/bind/Java17ReflectiveTypeAdapterFactoryTest.java",
+      "gson/src/test/java/com/google/gson/internal/sql/SqlTypesGsonTest.java",
+      "proto/src/test/java/com/google/gson/protobuf/functional/LegacyProtoTypeAdapterFactoryTest.java",
+      "proto/src/test/java/com/google/gson/protobuf/functional/ProtosWithAnnotationsAndJsonNamesTest.java",
+      "proto/src/test/java/com/google/gson/protobuf/functional/ProtosWithAnnotationsTest.java",
+      "proto/src/test/java/com/google/gson/protobuf/functional/ProtosWithComplexAndRepeatedFieldsTest.java",
+      "proto/src/test/java/com/google/gson/protobuf/functional/ProtosWithPrimitiveTypesTest.java",
+      "test-graal-native-image/src/test/java/com/google/gson/native_test/Java17RecordReflectionTest.java",
+      "test-graal-native-image/src/test/java/com/google/gson/native_test/ReflectionTest.java"
+    ],
+    "test_files_total": 66,
+    "test_files_truncated": false,
+    "file_level_test_importers": [
+      {
+        "test_file": "extras/src/test/java/com/google/gson/interceptors/InterceptorTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "extras/src/test/java/com/google/gson/typeadapters/PostConstructAdapterFactoryTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "extras/src/test/java/com/google/gson/typeadapters/UtcDateTypeAdapterTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/GsonTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/GsonTypeAdapterTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/MixedStreamTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/ObjectTypeAdapterTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/ArrayTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/CircularReferenceTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/CollectionTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/DelegateTypeAdapterTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/EnumTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/EscapingTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/ExclusionStrategyFunctionalTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/ExposeFieldsTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/FieldExclusionTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/FieldNamingTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/FormattingStyleTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/GsonVersionDiagnosticsTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/InstanceCreatorTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/JavaUtilConcurrentAtomicTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnFieldsTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/JsonAdapterSerializerDeserializerTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/LeniencyTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/MapTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/NamingPolicyTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/NullObjectAndFieldTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/ObjectTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/ParameterizedTypesTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/PrettyPrintingTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/PrimitiveTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/PrintFormattingTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/ReadersWritersTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/ReflectionAccessFilterTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/ReflectionAccessTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/ReusedTypeVariablesFullyResolveTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/SecurityTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/StreamingTypeAdaptersTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/ToNumberPolicyFunctionalTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/TreeTypeAdaptersTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/TypeAdapterPrecedenceTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/TypeAdapterRuntimeTypeWrapperTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/TypeHierarchyAdapterTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/UncategorizedTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/functional/VersioningTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/internal/bind/DefaultDateTypeAdapterTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/internal/bind/Java17ReflectiveTypeAdapterFactoryTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "gson/src/test/java/com/google/gson/internal/sql/SqlTypesGsonTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "proto/src/test/java/com/google/gson/protobuf/functional/LegacyProtoTypeAdapterFactoryTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "proto/src/test/java/com/google/gson/protobuf/functional/ProtosWithAnnotationsAndJsonNamesTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "proto/src/test/java/com/google/gson/protobuf/functional/ProtosWithAnnotationsTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "proto/src/test/java/com/google/gson/protobuf/functional/ProtosWithComplexAndRepeatedFieldsTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "proto/src/test/java/com/google/gson/protobuf/functional/ProtosWithPrimitiveTypesTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "test-graal-native-image/src/test/java/com/google/gson/native_test/Java17RecordReflectionTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      },
+      {
+        "test_file": "test-graal-native-image/src/test/java/com/google/gson/native_test/ReflectionTest.java",
+        "imports_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "basis": "file_import",
+        "seed": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      }
+    ],
+    "file_level_test_importers_total": 66,
+    "file_level_test_importers_truncated": false,
+    "tests_with_unproven_call_sites": {
+      "gson/src/test/java/com/google/gson/functional/MapTest.java": 83,
+      "proto/src/test/java/com/google/gson/protobuf/functional/LegacyProtoTypeAdapterFactoryTest.java": 62,
+      "gson/src/test/java/com/google/gson/functional/CollectionTest.java": 51,
+      "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java": 37,
+      "gson/src/test/java/com/google/gson/functional/ParameterizedTypesTest.java": 35,
+      "proto/src/test/java/com/google/gson/protobuf/functional/ProtosWithAnnotationsAndJsonNamesTest.java": 34,
+      "gson/src/test/java/com/google/gson/reflect/TypeTokenTest.java": 33,
+      "gson/src/test/java/com/google/gson/stream/JsonWriterTest.java": 32,
+      "gson/src/test/java/com/google/gson/functional/ObjectTest.java": 31,
+      "gson/src/test/java/com/google/gson/functional/NumberLimitsTest.java": 30,
+      "proto/src/test/java/com/google/gson/protobuf/functional/StructTypeAdapterTest.java": 28,
+      "gson/src/test/java/com/google/gson/MixedStreamTest.java": 27,
+      "gson/src/test/java/com/google/gson/functional/ArrayTest.java": 23,
+      "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java": 23,
+      "gson/src/test/java/com/google/gson/JsonPrimitiveTest.java": 22,
+      "gson/src/test/java/com/google/gson/internal/bind/DefaultDateTypeAdapterTest.java": 22,
+      "gson/src/test/java/com/google/gson/functional/EnumTest.java": 20,
+      "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java": 20,
+      "gson/src/test/java/com/google/gson/functional/RuntimeTypeAdapterFactoryFunctionalTest.java": 20,
+      "gson/src/test/java/com/google/gson/common/TestTypes.java": 19,
+      "gson/src/test/java/com/google/gson/functional/StreamingTypeAdaptersTest.java": 18,
+      "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java": 17,
+      "gson/src/test/java/com/google/gson/functional/PrimitiveTest.java": 17,
+      "proto/src/test/java/com/google/gson/protobuf/functional/ProtosWithAnnotationsTest.java": 17,
+      "gson/src/test/java/com/google/gson/functional/FormattingStyleTest.java": 16,
+      "gson/src/test/java/com/google/gson/GsonTest.java": 15,
+      "gson/src/test/java/com/google/gson/internal/bind/JsonTreeWriterTest.java": 14,
+      "gson/src/test/java/com/google/gson/metrics/PerformanceTest.java": 13,
+      "gson/src/test/java/com/google/gson/JsonArrayAsListTest.java": 12,
+      "gson/src/test/java/com/google/gson/TypeAdapterTest.java": 12,
+      "gson/src/test/java/com/google/gson/functional/ReflectionAccessTest.java": 12,
+      "test-jpms/src/test/java/com/google/gson/jpms_test/ModuleTest.java": 12,
+      "gson/src/test/java/com/google/gson/JsonArrayTest.java": 11,
+      "gson/src/test/java/com/google/gson/JsonParserTest.java": 10,
+      "gson/src/test/java/com/google/gson/ObjectTypeAdapterTest.java": 10,
+      "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnFieldsTest.java": 10,
+      "gson/src/test/java/com/google/gson/internal/LinkedTreeMapTest.java": 10,
+      "gson/src/test/java/com/google/gson/functional/ExclusionStrategyFunctionalTest.java": 9,
+      "gson/src/test/java/com/google/gson/functional/NullObjectAndFieldTest.java": 9,
+      "gson/src/test/java/com/google/gson/functional/TreeTypeAdaptersTest.java": 9,
+      "gson/src/test/java/com/google/gson/internal/bind/JsonTreeReaderTest.java": 9,
+      "proto/src/test/java/com/google/gson/protobuf/functional/TestMessages.java": 9,
+      "extras/src/test/java/com/google/gson/interceptors/InterceptorTest.java": 8,
+      "gson/src/test/java/com/google/gson/functional/MoreSpecificTypeSerializationTest.java": 8,
+      "gson/src/test/java/com/google/gson/functional/ReadersWritersTest.java": 8,
+      "gson/src/test/java/com/google/gson/functional/TypeVariableTest.java": 8,
+      "gson/src/test/java/com/google/gson/ParameterizedTypeFixtures.java": 7,
+      "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java": 7,
+      "gson/src/test/java/com/google/gson/stream/JsonReaderTest.java": 7,
+      "gson/src/test/java/com/google/gson/JavaSerializationTest.java": 6,
+      "gson/src/test/java/com/google/gson/PrimitiveTypeAdapter.java": 6,
+      "gson/src/test/java/com/google/gson/functional/RawSerializationTest.java": 6,
+      "gson/src/test/java/com/google/gson/functional/ReflectionAccessFilterTest.java": 6,
+      "gson/src/test/java/com/google/gson/functional/ToNumberPolicyFunctionalTest.java": 6,
+      "gson/src/test/java/com/google/gson/internal/LinkedTreeMapSuiteTest.java": 6,
+      "test-graal-native-image/src/test/java/com/google/gson/native_test/ReflectionTest.java": 6,
+      "gson/src/test/java/com/google/gson/functional/CircularReferenceTest.java": 5,
+      "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java": 5,
+      "gson/src/test/java/com/google/gson/functional/FieldExclusionTest.java": 5,
+      "gson/src/test/java/com/google/gson/functional/InheritanceTest.java": 5,
+      "gson/src/test/java/com/google/gson/integration/OSGiManifestIT.java": 5,
+      "gson/src/test/java/com/google/gson/internal/bind/Java17ReflectiveTypeAdapterFactoryTest.java": 5,
+      "proto/src/test/java/com/google/gson/protobuf/functional/ProtosWithComplexAndRepeatedFieldsTest.java": 5,
+      "gson/src/test/java/com/google/gson/DefaultMapJsonSerializerTest.java": 4,
+      "gson/src/test/java/com/google/gson/GsonTypeAdapterTest.java": 4,
+      "gson/src/test/java/com/google/gson/ToNumberPolicyTest.java": 4,
+      "gson/src/test/java/com/google/gson/functional/DelegateTypeAdapterTest.java": 4,
+      "gson/src/test/java/com/google/gson/stream/JsonReaderPathTest.java": 4,
+      "proto/src/test/java/com/google/gson/protobuf/functional/ProtosWithPrimitiveTypesTest.java": 4,
+      "gson/src/test/java/com/google/gson/GenericArrayTypeTest.java": 3,
+      "gson/src/test/java/com/google/gson/InnerClassExclusionStrategyTest.java": 3,
+      "gson/src/test/java/com/google/gson/JsonObjectTest.java": 3,
+      "gson/src/test/java/com/google/gson/VersionExclusionStrategyTest.java": 3,
+      "gson/src/test/java/com/google/gson/common/MoreAsserts.java": 3,
+      "gson/src/test/java/com/google/gson/functional/ExposeFieldsTest.java": 3,
+      "gson/src/test/java/com/google/gson/functional/GsonVersionDiagnosticsTest.java": 3,
+      "gson/src/test/java/com/google/gson/functional/PrintFormattingTest.java": 3,
+      "gson/src/test/java/com/google/gson/functional/StringTest.java": 3,
+      "gson/src/test/java/com/google/gson/functional/UncategorizedTest.java": 3,
+      "gson/src/test/java/com/google/gson/internal/ConstructorConstructorTest.java": 3,
+      "gson/src/test/java/com/google/gson/internal/GsonTypesTest.java": 3,
+      "gson/src/test/java/com/google/gson/internal/StreamsTest.java": 3,
+      "gson/src/test/java/com/google/gson/internal/UnsafeAllocatorInstantiationTest.java": 3,
+      "test-graal-native-image/src/test/java/com/google/gson/native_test/Java17RecordReflectionTest.java": 3,
+      "test-jpms/src/test/java/com/google/gson/jpms_test/ExportedPackagesTest.java": 3,
+      "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java": 2,
+      "gson/src/test/java/com/google/gson/CommentsTest.java": 2,
+      "gson/src/test/java/com/google/gson/FieldNamingPolicyTest.java": 2,
+      "gson/src/test/java/com/google/gson/JsonNullTest.java": 2,
+      "gson/src/test/java/com/google/gson/JsonObjectAsMapSuiteTest.java": 2,
+      "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java": 2,
+      "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java": 2,
+      "gson/src/test/java/com/google/gson/ParameterizedTypeTest.java": 2,
+      "gson/src/test/java/com/google/gson/functional/ConcurrencyTest.java": 2,
+      "gson/src/test/java/com/google/gson/functional/EscapingTest.java": 2,
+      "gson/src/test/java/com/google/gson/functional/InstanceCreatorTest.java": 2,
+      "gson/src/test/java/com/google/gson/functional/JavaUtilTest.java": 2,
+      "gson/src/test/java/com/google/gson/functional/JsonAdapterSerializerDeserializerTest.java": 2,
+      "gson/src/test/java/com/google/gson/functional/JsonParserTest.java": 2,
+      "gson/src/test/java/com/google/gson/functional/LeniencyTest.java": 2
+    },
+    "tests_with_unproven_call_sites_total": 117,
+    "tests_with_unproven_call_sites_truncated": true,
+    "reverse_reach_truncated": false,
+    "test_visibility": {
+      "java": {
+        "files": 264,
+        "test_files": 142
+      }
+    },
+    "warnings": [],
+    "notes": [
+      "A test is a symbol whose file is a test path (directory markers, Go *_test.go, pytest test_*.py / *_test.py, __tests__/). basis call_graph: every hop is a resolved call; framework_relation: the chain crosses REGISTERS / CROSS_RUNTIME_CALL / EVENT_PUBLISHES / GENERATED_BINDING / ORM_ACCESS / MIDDLEWARE hops.",
+      "tests_with_unproven_call_sites counts UNRESOLVED/AMBIGUOUS call sites inside test files: those tests may also be affected but the bundle cannot prove it.",
+      "With include_candidates, chains may also cross candidate edges (call_graph.candidate_edges: the one method of the repository with the called name, receiver type unknown); such tests have basis candidate."
+    ]
+  }
+}

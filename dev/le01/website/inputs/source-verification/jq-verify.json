@@ -1,0 +1,390 @@
+{
+ "mode": "c",
+ "files": 51,
+ "include_path": [
+  "src",
+  "vendor"
+ ],
+ "files_on_disk": 81,
+ "files_on_disk_only": 30,
+ "files_on_disk_only_examples": [
+  "vendor/decNumber/decBasic.c",
+  "vendor/decNumber/decCommon.c",
+  "vendor/decNumber/decContext.c",
+  "vendor/decNumber/decContext.h",
+  "vendor/decNumber/decDPD.h",
+  "vendor/decNumber/decDouble.c",
+  "vendor/decNumber/decDouble.h",
+  "vendor/decNumber/decNumber.c",
+  "vendor/decNumber/decNumber.h",
+  "vendor/decNumber/decNumberLocal.h",
+  "vendor/decNumber/decPacked.c",
+  "vendor/decNumber/decPacked.h",
+  "vendor/decNumber/decQuad.c",
+  "vendor/decNumber/decQuad.h",
+  "vendor/decNumber/decSingle.c",
+  "vendor/decNumber/decSingle.h",
+  "vendor/decNumber/decimal128.c",
+  "vendor/decNumber/decimal128.h",
+  "vendor/decNumber/decimal32.c",
+  "vendor/decNumber/decimal32.h",
+  "vendor/decNumber/decimal64.c",
+  "vendor/decNumber/decimal64.h",
+  "vendor/decNumber/example1.c",
+  "vendor/decNumber/example2.c",
+  "vendor/decNumber/example3.c",
+  "vendor/decNumber/example4.c",
+  "vendor/decNumber/example5.c",
+  "vendor/decNumber/example6.c",
+  "vendor/decNumber/example7.c",
+  "vendor/decNumber/example8.c"
+ ],
+ "includes": {
+  "files_identical": 49,
+  "files_different": 2,
+  "source_total": 116,
+  "analyzer_total": 111,
+  "only_in_source": 5,
+  "only_in_analyzer": 0,
+  "differences": [
+   [
+    "src/bytecode.c",
+    [
+     "src/opcode_list.h"
+    ],
+    []
+   ],
+   [
+    "src/util.c",
+    [
+     "src/jq.h",
+     "src/jv_alloc.h",
+     "src/jv_unicode.h",
+     "src/util.h"
+    ],
+    []
+   ]
+  ],
+  "differences_truncated": false
+ },
+ "types": {
+  "files_identical": 47,
+  "files_different": 4,
+  "source_total": 66,
+  "analyzer_total": 62,
+  "only_in_source": 4,
+  "only_in_analyzer": 0,
+  "differences": [
+   [
+    "src/builtin.c",
+    [
+     "bytecoded_builtin"
+    ],
+    []
+   ],
+   [
+    "src/bytecode.h",
+    [
+     "opcode"
+    ],
+    []
+   ],
+   [
+    "src/jq_test.c",
+    [
+     "test_pthread_data"
+    ],
+    []
+   ],
+   [
+    "src/util.c",
+    [
+     "jq_util_input_state"
+    ],
+    []
+   ]
+  ],
+  "differences_truncated": false
+ },
+ "function_macros": [
+  "ARRAY_SIZE_ROUND_UP",
+  "BINOP",
+  "BLOCK",
+  "BLOCK_1",
+  "BLOCK_2",
+  "BLOCK_3",
+  "BLOCK_4",
+  "BLOCK_5",
+  "BLOCK_6",
+  "BLOCK_7",
+  "BLOCK_8",
+  "BLOCK_IDX",
+  "Bcopy",
+  "Bug",
+  "CFUNC",
+  "COL",
+  "DEC_CONTEXT",
+  "FAIL",
+  "GET_REAL",
+  "HAVE_HOUR",
+  "HAVE_MDAY",
+  "HAVE_MON",
+  "HAVE_WDAY",
+  "HAVE_YDAY",
+  "HAVE_YEAR",
+  "JVP_FLAGS",
+  "JVP_HAS_FLAGS",
+  "JVP_HAS_KIND",
+  "JVP_IS_ALLOCATED",
+  "JVP_KIND",
+  "JVP_MAKE_FLAGS",
+  "JVP_MAKE_PFLAGS",
+  "JV_ARRAY",
+  "JV_ARRAY_1",
+  "JV_ARRAY_2",
+  "JV_ARRAY_3",
+  "JV_ARRAY_4",
+  "JV_ARRAY_5",
+  "JV_ARRAY_6",
+  "JV_ARRAY_7",
+  "JV_ARRAY_8",
+  "JV_ARRAY_9",
+  "JV_ARRAY_IDX",
+  "JV_OBJECT",
+  "JV_OBJECT_1",
+  "JV_OBJECT_10",
+  "JV_OBJECT_11",
+  "JV_OBJECT_12",
+  "JV_OBJECT_13",
+  "JV_OBJECT_14",
+  "JV_OBJECT_15",
+  "JV_OBJECT_16",
+  "JV_OBJECT_17",
+  "JV_OBJECT_18",
+  "JV_OBJECT_2",
+  "JV_OBJECT_3",
+  "JV_OBJECT_4",
+  "JV_OBJECT_5",
+  "JV_OBJECT_6",
+  "JV_OBJECT_7",
+  "JV_OBJECT_8",
+  "JV_OBJECT_9",
+  "JV_OBJECT_IDX",
+  "JV_PRINTF_LIKE",
+  "JV_PRINT_INDENT_FLAGS",
+  "JV_VPRINTF_LIKE",
+  "LEGAL_ALT",
+  "LIBM_DA",
+  "LIBM_DA_NO",
+  "LIBM_DD",
+  "LIBM_DDD",
+  "LIBM_DDDD",
+  "LIBM_DDDD_NO",
+  "LIBM_DDD_NO",
+  "LIBM_DD_NO",
+  "MAX",
+  "MIN",
+  "ON_BACKTRACK",
+  "OP",
+  "Storeinc",
+  "TRY",
+  "YYBACKUP",
+  "YYCASE_",
+  "YYCOPY",
+  "YYDPRINTF",
+  "YYLLOC_DEFAULT",
+  "YYLOCATION_PRINT",
+  "YYPOPSTACK",
+  "YYRECOVERING",
+  "YYRHSLOC",
+  "YYSIZEOF",
+  "YYSTACK_BYTES",
+  "YYSTACK_FREE",
+  "YYSTACK_RELOCATE",
+  "YYTRANSLATE",
+  "YY_",
+  "YY_ACCESSING_SYMBOL",
+  "YY_ASSERT",
+  "YY_AT_BOL",
+  "YY_CAST",
+  "YY_FATAL_ERROR",
+  "YY_INITIAL_VALUE",
+  "YY_INPUT",
+  "YY_LESS_LINENO",
+  "YY_LINENO_REWIND_TO",
+  "YY_LOCATION_PRINT",
+  "YY_REDUCE_PRINT",
+  "YY_REINTERPRET_CAST",
+  "YY_SC_TO_UI",
+  "YY_STACK_PRINT",
+  "YY_STATE_EOF",
+  "YY_SYMBOL_PRINT",
+  "YY_USE",
+  "check_done",
+  "check_truncation",
+  "dbg",
+  "dbg_write",
+  "delim",
+  "dtoi",
+  "dval",
+  "is_top_num",
+  "isleap",
+  "isleap_sum",
+  "jq_exit",
+  "jq_exit_with_status",
+  "jq_yywrap",
+  "jv_array_foreach",
+  "jv_object_foreach",
+  "jv_object_keys_foreach",
+  "rounded_product",
+  "rounded_quotient",
+  "token",
+  "unput",
+  "word0",
+  "word1",
+  "yy_set_bol",
+  "yy_set_interactive",
+  "yyless",
+  "yymore",
+  "yypact_value_is_default",
+  "yystrlen",
+  "yytable_value_is_error",
+  "yyterminate"
+ ],
+ "functions": {
+  "files_identical": 42,
+  "files_different": 9,
+  "source_total": 660,
+  "analyzer_total": 662,
+  "only_in_source": 32,
+  "only_in_analyzer": 34,
+  "differences": [
+   [
+    "src/builtin.c",
+    [
+     "bind_bytecoded_builtins",
+     "gen_last_1"
+    ],
+    []
+   ],
+   [
+    "src/jq_test.c",
+    [
+     "jv_test",
+     "run_jq_pthread_tests",
+     "test_pthread_jq_parse",
+     "test_pthread_run"
+    ],
+    []
+   ],
+   [
+    "src/jv_dtoa.c",
+    [
+     "gethex"
+    ],
+    [
+     "Balloc",
+     "Bfree",
+     "b2d",
+     "cmp",
+     "d2b",
+     "diff",
+     "hexnan",
+     "hi0bits",
+     "i2b",
+     "jvp_dtoa_fmt",
+     "lo0bits",
+     "lshift",
+     "match",
+     "mult",
+     "multadd",
+     "pow5mult",
+     "ratio",
+     "s2b",
+     "sulp"
+    ]
+   ],
+   [
+    "src/lexer.c",
+    [],
+    [
+     "yy_create_buffer",
+     "yy_delete_buffer",
+     "yy_flush_buffer",
+     "yy_get_previous_state",
+     "yy_init_buffer",
+     "yy_pop_state",
+     "yy_push_state",
+     "yy_switch_to_buffer",
+     "yy_top_state",
+     "yy_try_NUL_trans",
+     "yyinput",
+     "yyrestart"
+    ]
+   ],
+   [
+    "src/main.c",
+    [
+     "main"
+    ],
+    []
+   ],
+   [
+    "src/parser.c",
+    [
+     "yyerror"
+    ],
+    []
+   ],
+   [
+    "src/util.c",
+    [
+     "_jq_memmem",
+     "conv_num",
+     "expand_path",
+     "find_string",
+     "first_wday_of",
+     "fopen",
+     "fprinter",
+     "fromzone",
+     "get_home",
+     "jq_realpath",
+     "jq_util_input_add_input",
+     "jq_util_input_errors",
+     "jq_util_input_free",
+     "jq_util_input_get_current_filename",
+     "jq_util_input_get_current_line",
+     "jq_util_input_get_position",
+     "jq_util_input_init",
+     "jq_util_input_next_input",
+     "jq_util_input_next_input_cb",
+     "jq_util_input_read_more",
+     "jq_util_input_set_parser",
+     "next_file",
+     "strptime"
+    ],
+    []
+   ],
+   [
+    "tests/jq_fuzz_execute.cpp",
+    [],
+    [
+     "LLVMFuzzerInitialize",
+     "LLVMFuzzerTestOneInput"
+    ]
+   ],
+   [
+    "tests/jq_fuzz_fixed.cpp",
+    [],
+    [
+     "LLVMFuzzerTestOneInput"
+    ]
+   ]
+  ],
+  "differences_truncated": false
+ },
+ "parse_status": {
+  "recovered": 20,
+  "ok": 31
+ }
+}

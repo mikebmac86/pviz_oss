@@ -1,0 +1,177 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "scc_summary",
+  "generated_at": "2026-12-12T13:16:48.211046+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "tokio",
+    "node_count": 814,
+    "edge_count": 4134
+  },
+  "params": {
+    "command": "scc-summary"
+  },
+  "result": {
+    "summary": {
+      "total_nodes": 814,
+      "total_edges": 4134,
+      "total_sccs": 7,
+      "nontrivial_sccs": 7,
+      "cycle_nodes": 331,
+      "largest_scc_size": 307
+    },
+    "size_distribution": {
+      "2": 3,
+      "3-5": 2,
+      "6-10": 1,
+      "11-25": 0,
+      "26-50": 0,
+      "51+": 1
+    },
+    "largest_sccs": [
+      {
+        "scc_id": "benches/copy.rs",
+        "size": 307,
+        "common_prefix": "",
+        "top_directories": {
+          "tokio/src/io/util": 37,
+          "tokio/src/fs": 26,
+          "tokio-stream/src/stream_ext": 23,
+          "tokio-stream/src/wrappers": 13,
+          "tokio/src/io": 13,
+          "tokio/src/sync": 12,
+          "tokio/src/runtime": 11,
+          "tokio/src/runtime/task": 11,
+          "tokio-stream/src": 9,
+          "tokio/src/runtime/scheduler/multi_thread": 9
+        },
+        "top_directories_total": 52,
+        "top_directories_truncated": true,
+        "sample_nodes": [
+          "benches/copy.rs",
+          "examples/dump.rs",
+          "tokio-stream/src/empty.rs",
+          "tokio-stream/src/iter.rs",
+          "tokio-stream/src/lib.rs",
+          "tokio-stream/src/once.rs",
+          "tokio-stream/src/pending.rs",
+          "tokio-stream/src/stream_close.rs"
+        ],
+        "sample_nodes_total": 307,
+        "sample_nodes_truncated": true
+      },
+      {
+        "scc_id": "tokio-util/src/codec/any_delimiter_codec.rs",
+        "size": 10,
+        "common_prefix": "tokio-util/src/codec",
+        "top_directories": {
+          "": 10
+        },
+        "top_directories_total": 1,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "tokio-util/src/codec/any_delimiter_codec.rs",
+          "tokio-util/src/codec/bytes_codec.rs",
+          "tokio-util/src/codec/decoder.rs",
+          "tokio-util/src/codec/framed.rs",
+          "tokio-util/src/codec/framed_impl.rs",
+          "tokio-util/src/codec/framed_read.rs",
+          "tokio-util/src/codec/framed_write.rs",
+          "tokio-util/src/codec/length_delimited.rs"
+        ],
+        "sample_nodes_total": 10,
+        "sample_nodes_truncated": true
+      },
+      {
+        "scc_id": "tokio/src/process/mod.rs",
+        "size": 5,
+        "common_prefix": "tokio/src/process",
+        "top_directories": {
+          "unix": 3,
+          "": 2
+        },
+        "top_directories_total": 2,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "tokio/src/process/mod.rs",
+          "tokio/src/process/unix/mod.rs",
+          "tokio/src/process/unix/pidfd_reaper.rs",
+          "tokio/src/process/unix/reap.rs",
+          "tokio/src/process/windows.rs"
+        ],
+        "sample_nodes_total": 5,
+        "sample_nodes_truncated": false
+      },
+      {
+        "scc_id": "tokio/src/util/rand.rs",
+        "size": 3,
+        "common_prefix": "tokio/src/util",
+        "top_directories": {
+          "rand": 2,
+          "": 1
+        },
+        "top_directories_total": 2,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "tokio/src/util/rand.rs",
+          "tokio/src/util/rand/rt.rs",
+          "tokio/src/util/rand/rt_unstable.rs"
+        ],
+        "sample_nodes_total": 3,
+        "sample_nodes_truncated": false
+      },
+      {
+        "scc_id": "tokio-util/src/task/join_queue.rs",
+        "size": 2,
+        "common_prefix": "tokio-util/src/task",
+        "top_directories": {
+          "": 2
+        },
+        "top_directories_total": 1,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "tokio-util/src/task/join_queue.rs",
+          "tokio-util/src/task/mod.rs"
+        ],
+        "sample_nodes_total": 2,
+        "sample_nodes_truncated": false
+      },
+      {
+        "scc_id": "tokio-util/src/time/wheel/level.rs",
+        "size": 2,
+        "common_prefix": "tokio-util/src/time/wheel",
+        "top_directories": {
+          "": 2
+        },
+        "top_directories_total": 1,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "tokio-util/src/time/wheel/level.rs",
+          "tokio-util/src/time/wheel/mod.rs"
+        ],
+        "sample_nodes_total": 2,
+        "sample_nodes_truncated": false
+      },
+      {
+        "scc_id": "tokio/src/io/interest.rs",
+        "size": 2,
+        "common_prefix": "tokio/src/io",
+        "top_directories": {
+          "": 2
+        },
+        "top_directories_total": 1,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "tokio/src/io/interest.rs",
+          "tokio/src/io/ready.rs"
+        ],
+        "sample_nodes_total": 2,
+        "sample_nodes_truncated": false
+      }
+    ],
+    "largest_sccs_total": 7,
+    "largest_sccs_truncated": false,
+    "warnings": []
+  }
+}

@@ -1,0 +1,3719 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "call_diagnostics",
+  "generated_at": "2026-12-12T13:17:21.687041+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "bookstack",
+    "node_count": 2237,
+    "edge_count": 8479
+  },
+  "params": {
+    "command": "call-diagnostics",
+    "language": null,
+    "status": [
+      "RESOLVED_INTERNAL"
+    ],
+    "reason": null,
+    "symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+    "match": "exact",
+    "identity_only": false,
+    "max_rows": 200,
+    "diagnostics_source": "auto"
+  },
+  "result": {
+    "schema": "pviz.slice.call_diagnostics.v1",
+    "format": {
+      "encoding": "call-diagnostics",
+      "notes": [
+        "UNRESOLVED/AMBIGUOUS/EXTERNAL rows are call_graph.diagnostics samples; RESOLVED_INTERNAL rows are aggregated caller->callee call_graph.edges (summary.count_units; opt-in: --status all).",
+        "dispatch_owner names the interface/owner of a dynamic-dispatch site; possible_callee_symbols are POSSIBLE targets, never resolved edges; external_symbol/external_source give a proven external callee identity.",
+        "Symbol matching (shared with symbol-detail): identity fields match on the full id, the qualified name after '<file>#', or -- for unqualified queries only -- the trailing member leaf; callee_name matches only as 'spelling'. rows[].match_basis names each matching field and its basis.",
+        "PVIZ-236: Go package-level initializers call as '<file>#<pkgvar:NAME>'; query the exact qualified '<pkgvar:NAME>' (query_suggestions offers it for a bare name).",
+        "bundle_coverage.*.bundle_sampled / bundle_truncated: the bundle itself is bounded; summary.rows_truncated: this output is bounded by --max-rows.",
+        "PVIZ-231: with the bundle's full-population sidecar present (diagnostics_population.state 'used'), UNRESOLVED/AMBIGUOUS/EXTERNAL rows are EVERY call site (bundle_coverage.*.rows_source 'sidecar', rows_complete); otherwise they are the bundle samples (rows_source 'bundle_sample')."
+      ]
+    },
+    "filters": {
+      "language": [],
+      "status": [
+        "RESOLVED_INTERNAL"
+      ],
+      "reason": [],
+      "symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+      "match": "exact",
+      "identity_only": false,
+      "diagnostics_source": "auto"
+    },
+    "summary": {
+      "rows_source": "bundle",
+      "rows_in_bundle_scope": 14647,
+      "rows_in_source_scope": 14647,
+      "rows_matched": 228,
+      "rows_emitted": 200,
+      "rows_total": 228,
+      "rows_truncated": true,
+      "max_rows": 200,
+      "resolved_internal_rows": 228,
+      "resolved_internal_call_sites_total": 234,
+      "resolved_internal_incoming_rows": 227,
+      "resolved_internal_incoming_call_sites_total": 233,
+      "count_units": "*_rows: aggregated caller->callee rows; *_call_sites_total: concrete call sites = sum(call_site_count), not len(lines)",
+      "rows_with_external_symbol": 0,
+      "rows_with_dispatch_owner": 0,
+      "rows_with_possible_callees": 0
+    },
+    "bundle_coverage": {
+      "RESOLVED_INTERNAL": {
+        "call_sites_total": 21091,
+        "edge_rows_in_bundle": 14647,
+        "bundle_truncated": false
+      }
+    },
+    "diagnostics_population": {
+      "state": "not_published"
+    },
+    "by_status": {
+      "RESOLVED_INTERNAL": 228
+    },
+    "by_status_total": 1,
+    "by_status_truncated": false,
+    "by_language": {
+      "php": 228
+    },
+    "by_language_total": 1,
+    "by_language_truncated": false,
+    "by_reason": {
+      "php_typed_chain_call": 226,
+      "php_class_qualified_call": 1,
+      "php_typed_receiver_call": 1
+    },
+    "by_reason_total": 3,
+    "by_reason_truncated": false,
+    "rows": [
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/AuditLogApiTest.php",
+        "caller_symbol": "tests/Activity/AuditLogApiTest.php#Tests\\Activity\\AuditLogApiTest::test_user_and_settings_manage_permissions_needed",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          16
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/AuditLogTest.php",
+        "caller_symbol": "tests/Activity/AuditLogTest.php#Tests\\Activity\\AuditLogTest::test_user_filter",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          140
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/AuditLogTest.php",
+        "caller_symbol": "tests/Activity/AuditLogTest.php#Tests\\Activity\\AuditLogTest::test_ip_address_logged_and_visible",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          161
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/AuditLogTest.php",
+        "caller_symbol": "tests/Activity/AuditLogTest.php#Tests\\Activity\\AuditLogTest::test_ip_address_is_searchable",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          185
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/AuditLogTest.php",
+        "caller_symbol": "tests/Activity/AuditLogTest.php#Tests\\Activity\\AuditLogTest::test_ip_address_not_logged_in_demo_mode",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          211
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/AuditLogTest.php",
+        "caller_symbol": "tests/Activity/AuditLogTest.php#Tests\\Activity\\AuditLogTest::test_ip_address_respects_precision_setting",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          234
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/CommentDisplayTest.php",
+        "caller_symbol": "tests/Activity/CommentDisplayTest.php#Tests\\Activity\\CommentDisplayTest::test_comment_editor_js_loaded_with_create_or_edit_permissions",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          57
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/CommentMentionTest.php",
+        "caller_symbol": "tests/Activity/CommentMentionTest.php#Tests\\Activity\\CommentMentionTest::test_mentions_are_notified",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          16
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/CommentMentionTest.php",
+        "caller_symbol": "tests/Activity/CommentMentionTest.php#Tests\\Activity\\CommentMentionTest::test_mentions_are_not_notified_if_mentioned_by_same_user",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          39
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/CommentMentionTest.php",
+        "caller_symbol": "tests/Activity/CommentMentionTest.php#Tests\\Activity\\CommentMentionTest::test_mentions_are_logged_to_the_database_even_if_not_notified",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          53
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/CommentMentionTest.php",
+        "caller_symbol": "tests/Activity/CommentMentionTest.php#Tests\\Activity\\CommentMentionTest::test_comment_updates_will_send_notifications_only_if_mention_is_new",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          84
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/CommentStoreTest.php",
+        "caller_symbol": "tests/Activity/CommentStoreTest.php#Tests\\Activity\\CommentStoreTest::test_comment_delete_requires_view_permission_to_page",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          110
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/CommentsApiTest.php",
+        "caller_symbol": "tests/Activity/CommentsApiTest.php#Tests\\Activity\\CommentsApiTest::test_endpoint_permission_controls",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          16
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/CommentsApiTest.php",
+        "caller_symbol": "tests/Activity/CommentsApiTest.php#Tests\\Activity\\CommentsApiTest::test_update",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          169
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/CommentsApiTest.php",
+        "caller_symbol": "tests/Activity/CommentsApiTest.php#Tests\\Activity\\CommentsApiTest::test_update_cannot_archive_replies",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          214
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/CommentsApiTest.php",
+        "caller_symbol": "tests/Activity/CommentsApiTest.php#Tests\\Activity\\CommentsApiTest::test_destroy",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          238
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_action_exists_on_entity_unless_active",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          25
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_update",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          65
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_detail_display_reflects_state",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          115
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_detail_ignore_indicator_cascades",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          136
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_option_menu_shows_current_active_state",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          147
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_option_menu_limits_options_for_pages",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          165
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_own_page_changes",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          179
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_own_page_comments",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          193
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_comment_replies",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          208
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_watch_parent_book_ignore",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          235
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_watch_parent_book_comments",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          254
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_watch_parent_book_updates",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          280
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_watch_parent_book_new",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          309
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_watch_page_ignore_when_no_page_owner",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          332
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notifications_sent_in_right_language",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          350
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_failed_notifications_dont_block_and_log_errors",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          391
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notifications_not_sent_if_lacking_view_permission_for_related_item",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          414
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watches_deleted_on_user_delete",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          430
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watches_deleted_on_item_delete",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          444
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WatchTest.php",
+        "caller_symbol": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_page_path_in_notifications_limited_by_permissions",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          461
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WebhookCallTest.php",
+        "caller_symbol": "tests/Activity/WebhookCallTest.php#Tests\\Activity\\WebhookCallTest::test_webhook_runs_for_delete_actions",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          62
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WebhookCallTest.php",
+        "caller_symbol": "tests/Activity/WebhookCallTest.php#Tests\\Activity\\WebhookCallTest::test_webhook_call_data_format",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          122
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WebhookCallTest.php",
+        "caller_symbol": "tests/Activity/WebhookCallTest.php#Tests\\Activity\\WebhookCallTest::runEvent",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          142
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WebhookFormatTesting.php",
+        "caller_symbol": "tests/Activity/WebhookFormatTesting.php#Tests\\Activity\\WebhookFormatTesting::getWebhookData",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          44
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Activity/WebhookManagementTest.php",
+        "caller_symbol": "tests/Activity/WebhookManagementTest.php#Tests\\Activity\\WebhookManagementTest::test_settings_manage_permission_required_for_webhook_routes",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          138
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/ApiAuthTest.php",
+        "caller_symbol": "tests/Api/ApiAuthTest.php#Tests\\Api\\ApiAuthTest::test_api_access_permission_required_to_access_api",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          67
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/ApiAuthTest.php",
+        "caller_symbol": "tests/Api/ApiAuthTest.php#Tests\\Api\\ApiAuthTest::test_api_access_permission_required_to_access_api_with_session_auth",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 2,
+        "lines": [
+          77,
+          86
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/ApiAuthTest.php",
+        "caller_symbol": "tests/Api/ApiAuthTest.php#Tests\\Api\\ApiAuthTest::test_token_expiry_checked",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          141
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/ApiAuthTest.php",
+        "caller_symbol": "tests/Api/ApiAuthTest.php#Tests\\Api\\ApiAuthTest::test_email_confirmation_checked_using_api_auth",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          157
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/AttachmentsApiTest.php",
+        "caller_symbol": "tests/Api/AttachmentsApiTest.php#Tests\\Api\\AttachmentsApiTest::test_attachment_not_visible_on_other_users_draft",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          266
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/AttachmentsApiTest.php",
+        "caller_symbol": "tests/Api/AttachmentsApiTest.php#Tests\\Api\\AttachmentsApiTest::test_update_uploaded_to_change_requires_edit_permission_to_old_page",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          367
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/ChaptersApiTest.php",
+        "caller_symbol": "tests/Api/ChaptersApiTest.php#Tests\\Api\\ChaptersApiTest::test_update_with_new_book_id_requires_delete_permission",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          253
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/ContentPermissionsApiTest.php",
+        "caller_symbol": "tests/Api/ContentPermissionsApiTest.php#Tests\\Api\\ContentPermissionsApiTest::test_user_roles_manage_permission_needed_for_all_endpoints",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          20
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/ExportsApiTest.php",
+        "caller_symbol": "tests/Api/ExportsApiTest.php#Tests\\Api\\ExportsApiTest::test_cant_export_when_not_have_permission",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          189
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/ImageGalleryApiTest.php",
+        "caller_symbol": "tests/Api/ImageGalleryApiTest.php#Tests\\Api\\ImageGalleryApiTest::test_create_endpoint_requires_image_create_permissions",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          117
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/ImageGalleryApiTest.php",
+        "caller_symbol": "tests/Api/ImageGalleryApiTest.php#Tests\\Api\\ImageGalleryApiTest::test_create_requires_update_permission_for_the_target_page",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          159
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/ImageGalleryApiTest.php",
+        "caller_symbol": "tests/Api/ImageGalleryApiTest.php#Tests\\Api\\ImageGalleryApiTest::test_update_endpoint_requires_image_update_permission",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          426
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/ImageGalleryApiTest.php",
+        "caller_symbol": "tests/Api/ImageGalleryApiTest.php#Tests\\Api\\ImageGalleryApiTest::test_delete_endpoint_requires_image_delete_permission",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          484
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/ImportsApiTest.php",
+        "caller_symbol": "tests/Api/ImportsApiTest.php#Tests\\Api\\ImportsApiTest::test_list_visibility_limited",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          92
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/PagesApiTest.php",
+        "caller_symbol": "tests/Api/PagesApiTest.php#Tests\\Api\\PagesApiTest::test_providing_move_via_update_requires_page_create_permission_on_new_parent",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          313
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/RecycleBinApiTest.php",
+        "caller_symbol": "tests/Api/RecycleBinApiTest.php#Tests\\Api\\RecycleBinApiTest::test_settings_manage_permission_needed_for_all_endpoints",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          24
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/RecycleBinApiTest.php",
+        "caller_symbol": "tests/Api/RecycleBinApiTest.php#Tests\\Api\\RecycleBinApiTest::test_restrictions_manage_all_permission_needed_for_all_endpoints",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          37
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/RolesApiTest.php",
+        "caller_symbol": "tests/Api/RolesApiTest.php#Tests\\Api\\RolesApiTest::test_read_endpoint",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          127
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/RolesApiTest.php",
+        "caller_symbol": "tests/Api/RolesApiTest.php#Tests\\Api\\RolesApiTest::test_update_endpoint",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          150
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/RolesApiTest.php",
+        "caller_symbol": "tests/Api/RolesApiTest.php#Tests\\Api\\RolesApiTest::test_update_endpoint_does_not_remove_info_if_not_provided",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          187
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/RolesApiTest.php",
+        "caller_symbol": "tests/Api/RolesApiTest.php#Tests\\Api\\RolesApiTest::test_delete_endpoint",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          206
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/RolesApiTest.php",
+        "caller_symbol": "tests/Api/RolesApiTest.php#Tests\\Api\\RolesApiTest::test_delete_endpoint_fails_deleting_default_registration_role",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          228
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/SearchApiTest.php",
+        "caller_symbol": "tests/Api/SearchApiTest.php#Tests\\Api\\SearchApiTest::test_all_endpoint_includes_parent_details_where_visible",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          182
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Api/UsersApiTest.php",
+        "caller_symbol": "tests/Api/UsersApiTest.php#Tests\\Api\\UsersApiTest::test_index_endpoint_has_correct_created_and_last_activity_dates",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          74
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/AuthTest.php",
+        "caller_symbol": "tests/Auth/AuthTest.php#Tests\\Auth\\AuthTest::test_mfa_session_cleared_on_logout",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          50
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/AuthTest.php",
+        "caller_symbol": "tests/Auth/AuthTest.php#Tests\\Auth\\AuthTest::test_login_authenticates_nonadmins_on_default_guard_only",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          108
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/AuthTest.php",
+        "caller_symbol": "tests/Auth/AuthTest.php#Tests\\Auth\\AuthTest::test_logged_in_user_with_unconfirmed_email_is_logged_out",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          134
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/AuthTest.php",
+        "caller_symbol": "tests/Auth/AuthTest.php#Tests\\Auth\\AuthTest::test_failed_login_attempt_has_noise_added_and_have_similar_times_between_known_and_unknown_users",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          180
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/LoginAutoInitiateTest.php",
+        "caller_symbol": "tests/Auth/LoginAutoInitiateTest.php#Tests\\Auth\\LoginAutoInitiateTest::test_logout_with_auto_init_leads_to_login_page_with_prevention_query",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          73
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/MfaConfigurationTest.php",
+        "caller_symbol": "tests/Auth/MfaConfigurationTest.php#Tests\\Auth\\MfaConfigurationTest::test_totp_setup",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          17
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/MfaConfigurationTest.php",
+        "caller_symbol": "tests/Auth/MfaConfigurationTest.php#Tests\\Auth\\MfaConfigurationTest::test_backup_codes_setup",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          70
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/MfaConfigurationTest.php",
+        "caller_symbol": "tests/Auth/MfaConfigurationTest.php#Tests\\Auth\\MfaConfigurationTest::test_mfa_method_count_is_visible_on_user_edit_page",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          116
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/MfaConfigurationTest.php",
+        "caller_symbol": "tests/Auth/MfaConfigurationTest.php#Tests\\Auth\\MfaConfigurationTest::test_mfa_setup_link_only_shown_when_viewing_own_user_edit_page",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          135
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/MfaVerificationTest.php",
+        "caller_symbol": "tests/Auth/MfaVerificationTest.php#Tests\\Auth\\MfaVerificationTest::test_both_mfa_options_available_if_set_on_profile",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          203
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/MfaVerificationTest.php",
+        "caller_symbol": "tests/Auth/MfaVerificationTest.php#Tests\\Auth\\MfaVerificationTest::test_mfa_required_with_no_methods_leads_to_setup",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          228
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/MfaVerificationTest.php",
+        "caller_symbol": "tests/Auth/MfaVerificationTest.php#Tests\\Auth\\MfaVerificationTest::test_mfa_setup_route_access",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          285
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/MfaVerificationTest.php",
+        "caller_symbol": "tests/Auth/MfaVerificationTest.php#Tests\\Auth\\MfaVerificationTest::startTotpLogin",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          320
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/MfaVerificationTest.php",
+        "caller_symbol": "tests/Auth/MfaVerificationTest.php#Tests\\Auth\\MfaVerificationTest::startBackupCodeLogin",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          337
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/OidcTest.php",
+        "caller_symbol": "tests/Auth/OidcTest.php#Tests\\Auth\\OidcTest::test_logout_route_functions",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          102
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/OidcTest.php",
+        "caller_symbol": "tests/Auth/OidcTest.php#Tests\\Auth\\OidcTest::test_auth_login_as_existing_user",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          267
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/OidcTest.php",
+        "caller_symbol": "tests/Auth/OidcTest.php#Tests\\Auth\\OidcTest::test_auth_login_as_existing_user_email_with_different_auth_id_fails",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          284
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/OidcTest.php",
+        "caller_symbol": "tests/Auth/OidcTest.php#Tests\\Auth\\OidcTest::test_user_avatar_fetched_for_existing_user_when_no_avatar_already_assigned",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          532
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/OidcTest.php",
+        "caller_symbol": "tests/Auth/OidcTest.php#Tests\\Auth\\OidcTest::test_user_avatar_not_fetched_when_avatar_already_assigned",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          569
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/ResetPasswordTest.php",
+        "caller_symbol": "tests/Auth/ResetPasswordTest.php#Tests\\Auth\\ResetPasswordTest::test_reset_request_is_throttled",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          107
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/Saml2Test.php",
+        "caller_symbol": "tests/Auth/Saml2Test.php#Tests\\Auth\\Saml2Test::test_logout_link_directs_to_saml_path",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          173
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/SocialAuthTest.php",
+        "caller_symbol": "tests/Auth/SocialAuthTest.php#Tests\\Auth\\SocialAuthTest::test_social_account_attach",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          94
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/SocialAuthTest.php",
+        "caller_symbol": "tests/Auth/SocialAuthTest.php#Tests\\Auth\\SocialAuthTest::test_social_account_detach",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          121
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Auth/SocialAuthTest.php",
+        "caller_symbol": "tests/Auth/SocialAuthTest.php#Tests\\Auth\\SocialAuthTest::test_registration_allows_creation_with_id_which_already_used_by_another_user_and_service",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          246
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Commands/ClearActivityCommandTest.php",
+        "caller_symbol": "tests/Commands/ClearActivityCommandTest.php#Tests\\Commands\\ClearActivityCommandTest::test_clear_activity_command",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          22
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Commands/ClearViewsCommandTest.php",
+        "caller_symbol": "tests/Commands/ClearViewsCommandTest.php#Tests\\Commands\\ClearViewsCommandTest::test_clear_views_command",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 2,
+        "lines": [
+          19,
+          30
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Commands/CopyShelfPermissionsCommandTest.php",
+        "caller_symbol": "tests/Commands/CopyShelfPermissionsCommandTest.php#Tests\\Commands\\CopyShelfPermissionsCommandTest::test_copy_shelf_permissions_command_using_slug",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          22
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Commands/CopyShelfPermissionsCommandTest.php",
+        "caller_symbol": "tests/Commands/CopyShelfPermissionsCommandTest.php#Tests\\Commands\\CopyShelfPermissionsCommandTest::test_copy_shelf_permissions_command_using_all",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          47
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Commands/CopyShelfPermissionsCommandTest.php",
+        "caller_symbol": "tests/Commands/CopyShelfPermissionsCommandTest.php#Tests\\Commands\\CopyShelfPermissionsCommandTest::test_copy_shelf_permissions_command_using_slug_without_interaction",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          69
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Commands/CreateAdminCommandTest.php",
+        "caller_symbol": "tests/Commands/CreateAdminCommandTest.php#Tests\\Commands\\CreateAdminCommandTest::test_initial_option_creation_errors_if_email_already_exists",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          166
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Commands/CreateAdminCommandTest.php",
+        "caller_symbol": "tests/Commands/CreateAdminCommandTest.php#Tests\\Commands\\CreateAdminCommandTest::test_initial_option_updating_errors_if_email_already_exists",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          180
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Commands/RegeneratePermissionsCommandTest.php",
+        "caller_symbol": "tests/Commands/RegeneratePermissionsCommandTest.php#Tests\\Commands\\RegeneratePermissionsCommandTest::test_regen_permissions_command",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          17
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/BookShelfTest.php",
+        "caller_symbol": "tests/Entity/BookShelfTest.php#Tests\\Entity\\BookShelfTest::test_shelves_create",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          93
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/BookShelfTest.php",
+        "caller_symbol": "tests/Entity/BookShelfTest.php#Tests\\Entity\\BookShelfTest::test_shelf_view_sort_takes_action",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 3,
+        "lines": [
+          187,
+          192,
+          193
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/BookShelfTest.php",
+        "caller_symbol": "tests/Entity/BookShelfTest.php#Tests\\Entity\\BookShelfTest::test_shelf_view_sorts_by_name_case_insensitively",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 2,
+        "lines": [
+          216,
+          217
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/BookShelfTest.php",
+        "caller_symbol": "tests/Entity/BookShelfTest.php#Tests\\Entity\\BookShelfTest::test_shelf_edit",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          250
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/BookShelfTest.php",
+        "caller_symbol": "tests/Entity/BookShelfTest.php#Tests\\Entity\\BookShelfTest::test_shelf_copy_permissions",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          349
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/BookTest.php",
+        "caller_symbol": "tests/Entity/BookTest.php#Tests\\Entity\\BookTest::test_books_view_shows_view_toggle_option",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          235
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/ConvertTest.php",
+        "caller_symbol": "tests/Entity/ConvertTest.php#Tests\\Entity\\ConvertTest::test_convert_chapter_to_book_rebuilds_page_permissions",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          72
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/EntityAccessTest.php",
+        "caller_symbol": "tests/Entity/EntityAccessTest.php#Tests\\Entity\\EntityAccessTest::test_entities_viewable_after_creator_deletion",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/EntityAccessTest.php",
+        "caller_symbol": "tests/Entity/EntityAccessTest.php#Tests\\Entity\\EntityAccessTest::test_entities_viewable_after_updater_deletion",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          27
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageContentTest.php",
+        "caller_symbol": "tests/Entity/PageContentTest.php#Tests\\Entity\\PageContentTest::test_base64_images_within_html_blanked_if_no_image_create_permission",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          395
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageContentTest.php",
+        "caller_symbol": "tests/Entity/PageContentTest.php#Tests\\Entity\\PageContentTest::test_base64_images_within_markdown_blanked_if_no_image_create_permission",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          491
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageDraftTest.php",
+        "caller_symbol": "tests/Entity/PageDraftTest.php#Tests\\Entity\\PageDraftTest::test_draft_not_visible_by_others",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          43
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageDraftTest.php",
+        "caller_symbol": "tests/Entity/PageDraftTest.php#Tests\\Entity\\PageDraftTest::test_alert_message_shows_if_someone_else_editing",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          66
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageDraftTest.php",
+        "caller_symbol": "tests/Entity/PageDraftTest.php#Tests\\Entity\\PageDraftTest::test_draft_save_shows_alert_if_draft_older_than_last_page_update",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          80
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageDraftTest.php",
+        "caller_symbol": "tests/Entity/PageDraftTest.php#Tests\\Entity\\PageDraftTest::test_draft_save_shows_alert_if_draft_edit_started_by_someone_else",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          114
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageDraftTest.php",
+        "caller_symbol": "tests/Entity/PageDraftTest.php#Tests\\Entity\\PageDraftTest::test_draft_pages_not_visible_by_others",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          147
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageDraftTest.php",
+        "caller_symbol": "tests/Entity/PageDraftTest.php#Tests\\Entity\\PageDraftTest::test_user_draft_removed_on_user_drafts_delete_call",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          174
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageEditorTest.php",
+        "caller_symbol": "tests/Entity/PageEditorTest.php#Tests\\Entity\\PageEditorTest::test_editor_html_content_is_filtered_if_loaded_by_a_different_user",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          271
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageEditorTest.php",
+        "caller_symbol": "tests/Entity/PageEditorTest.php#Tests\\Entity\\PageEditorTest::test_editor_html_filtered_does_not_cause_error_if_empty",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          289
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageRevisionTest.php",
+        "caller_symbol": "tests/Entity/PageRevisionTest.php#Tests\\Entity\\PageRevisionTest::test_access_to_revision_operation_requires_revision_view_all_permission",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          264
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageTemplateTest.php",
+        "caller_symbol": "tests/Entity/PageTemplateTest.php#Tests\\Entity\\PageTemplateTest::test_manage_templates_permission_required_to_change_page_template_status",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          28
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageTemplateTest.php",
+        "caller_symbol": "tests/Entity/PageTemplateTest.php#Tests\\Entity\\PageTemplateTest::test_templates_content_should_be_fetchable_only_if_page_marked_as_template",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          56
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageTemplateTest.php",
+        "caller_symbol": "tests/Entity/PageTemplateTest.php#Tests\\Entity\\PageTemplateTest::test_template_endpoint_returns_paginated_list_of_templates",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          76
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageTest.php",
+        "caller_symbol": "tests/Entity/PageTest.php#Tests\\Entity\\PageTest::test_page_view_when_creator_is_deleted_but_owner_exists",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          43
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageTest.php",
+        "caller_symbol": "tests/Entity/PageTest.php#Tests\\Entity\\PageTest::test_recently_updated_pages_view",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          192
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageTest.php",
+        "caller_symbol": "tests/Entity/PageTest.php#Tests\\Entity\\PageTest::test_recently_updated_pages_view_shows_updated_by_details",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          201
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageTest.php",
+        "caller_symbol": "tests/Entity/PageTest.php#Tests\\Entity\\PageTest::test_recently_updated_pages_view_shows_parent_chain",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          215
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/PageTest.php",
+        "caller_symbol": "tests/Entity/PageTest.php#Tests\\Entity\\PageTest::test_recently_updated_pages_view_does_not_show_parent_if_not_visible",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          230
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/SlugTest.php",
+        "caller_symbol": "tests/Entity/SlugTest.php#Tests\\Entity\\SlugTest::test_slug_lookup_controlled_by_permissions",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          117
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Entity/TagTest.php",
+        "caller_symbol": "tests/Entity/TagTest.php#Tests\\Entity\\TagTest::test_parent_tag_classes_not_visible_if_cannot_see_parent",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          254
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/ErrorTest.php",
+        "caller_symbol": "tests/ErrorTest.php#Tests\\ErrorTest::test_404_page_does_not_show_login",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/ErrorTest.php",
+        "caller_symbol": "tests/ErrorTest.php#Tests\\ErrorTest::test_404_page_does_not_non_visible_content",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          27
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/ErrorTest.php",
+        "caller_symbol": "tests/ErrorTest.php#Tests\\ErrorTest::test_404_page_shows_visible_content_within_non_visible_parent",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          39
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Exports/HtmlExportTest.php",
+        "caller_symbol": "tests/Exports/HtmlExportTest.php#Tests\\Exports\\HtmlExportTest::test_page_export_only_includes_revision_count_if_user_has_revision_view_permissions",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          234
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Exports/ZipExportTest.php",
+        "caller_symbol": "tests/Exports/ZipExportTest.php#Tests\\Exports\\ZipExportTest::test_draft_pages_are_not_included",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          275
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Exports/ZipImportTest.php",
+        "caller_symbol": "tests/Exports/ZipImportTest.php#Tests\\Exports\\ZipImportTest::test_import_run_access_limited",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          297
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/FavouriteTest.php",
+        "caller_symbol": "tests/FavouriteTest.php#Tests\\FavouriteTest::test_page_add_favourite_flow",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          13
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/FavouriteTest.php",
+        "caller_symbol": "tests/FavouriteTest.php#Tests\\FavouriteTest::test_page_remove_favourite_flow",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          36
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/FavouriteTest.php",
+        "caller_symbol": "tests/FavouriteTest.php#Tests\\FavouriteTest::test_each_entity_type_shows_favourite_button",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          101
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/FavouriteTest.php",
+        "caller_symbol": "tests/FavouriteTest.php#Tests\\FavouriteTest::test_favourites_shown_on_homepage",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          120
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/FavouriteTest.php",
+        "caller_symbol": "tests/FavouriteTest.php#Tests\\FavouriteTest::test_favourites_list_page_shows_favourites_and_has_working_pagination",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          136
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Helpers/UserRoleProvider.php",
+        "caller_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "callee_file": "app/Users/Models/Role.php",
+        "callee_symbol": "app/Users/Models/Role.php#BookStack\\Users\\Models\\Role::getRole",
+        "confidence": 0.85,
+        "reason": "php_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          33
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/HomepageTest.php",
+        "caller_symbol": "tests/HomepageTest.php#Tests\\HomepageTest::test_set_book_homepage",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          117
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/HomepageTest.php",
+        "caller_symbol": "tests/HomepageTest.php#Tests\\HomepageTest::test_set_bookshelves_homepage",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          133
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/HomepageTest.php",
+        "caller_symbol": "tests/HomepageTest.php#Tests\\HomepageTest::test_shelves_list_homepage_adheres_to_book_visibility_permissions",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          162
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/LanguageTest.php",
+        "caller_symbol": "tests/LanguageTest.php#Tests\\LanguageTest::test_views_use_rtl_if_rtl_language_is_set",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          86
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Meta/PwaManifestTest.php",
+        "caller_symbol": "tests/Meta/PwaManifestTest.php#Tests\\Meta\\PwaManifestTest::test_manifest_changes_to_user_preferences",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          65
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Permissions/EntityPermissionsTest.php",
+        "caller_symbol": "tests/Permissions/EntityPermissionsTest.php#Tests\\Permissions\\EntityPermissionsTest::setUp",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          25
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Permissions/EntityPermissionsTest.php",
+        "caller_symbol": "tests/Permissions/EntityPermissionsTest.php#Tests\\Permissions\\EntityPermissionsTest::test_chapter_permissions_change_updates_permissions_for_pages_in_recycle_bin",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          720
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Permissions/Scenarios/RoleContentPermissionsTest.php",
+        "caller_symbol": "tests/Permissions/Scenarios/RoleContentPermissionsTest.php#Tests\\Permissions\\Scenarios\\RoleContentPermissionsTest::test_11_deny_on_other_with_own",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          36
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Search/EntitySearchTest.php",
+        "caller_symbol": "tests/Search/EntitySearchTest.php#Tests\\Search\\EntitySearchTest::test_negated_searches",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          142
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Search/EntitySearchTest.php",
+        "caller_symbol": "tests/Search/EntitySearchTest.php#Tests\\Search\\EntitySearchTest::test_search_filters",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          179
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Search/EntitySearchTest.php",
+        "caller_symbol": "tests/Search/EntitySearchTest.php#Tests\\Search\\EntitySearchTest::test_draft_pages_not_visible_to_others_in_results",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          505
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Settings/RecycleBinTest.php",
+        "caller_symbol": "tests/Settings/RecycleBinTest.php#Tests\\Settings\\RecycleBinTest::test_recycle_bin_routes_permissions",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          18
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Settings/RecycleBinTest.php",
+        "caller_symbol": "tests/Settings/RecycleBinTest.php#Tests\\Settings\\RecycleBinTest::test_recycle_bin_view",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          60
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Settings/RecycleBinTest.php",
+        "caller_symbol": "tests/Settings/RecycleBinTest.php#Tests\\Settings\\RecycleBinTest::test_recycle_bin_empty",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          77
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Settings/RegenerateReferencesTest.php",
+        "caller_symbol": "tests/Settings/RegenerateReferencesTest.php#Tests\\Settings\\RegenerateReferencesTest::test_settings_manage_permission_required",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          35
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Sorting/BookSortTest.php",
+        "caller_symbol": "tests/Sorting/BookSortTest.php#Tests\\Sorting\\BookSortTest::test_book_sort_makes_no_changes_if_no_view_permissions_on_new_book",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          127
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Sorting/BookSortTest.php",
+        "caller_symbol": "tests/Sorting/BookSortTest.php#Tests\\Sorting\\BookSortTest::test_book_sort_makes_no_changes_if_no_update_or_create_permissions_on_new_chapter",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          149
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Sorting/BookSortTest.php",
+        "caller_symbol": "tests/Sorting/BookSortTest.php#Tests\\Sorting\\BookSortTest::test_book_sort_makes_no_changes_if_no_update_permissions_on_moved_item",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          171
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Sorting/BookSortTest.php",
+        "caller_symbol": "tests/Sorting/BookSortTest.php#Tests\\Sorting\\BookSortTest::test_book_sort_makes_no_changes_if_no_delete_permissions_on_moved_item",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          193
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Sorting/MoveTest.php",
+        "caller_symbol": "tests/Sorting/MoveTest.php#Tests\\Sorting\\MoveTest::test_page_move_into_chapter",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          41
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Sorting/MoveTest.php",
+        "caller_symbol": "tests/Sorting/MoveTest.php#Tests\\Sorting\\MoveTest::test_page_move_from_chapter_to_book",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          59
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Sorting/MoveTest.php",
+        "caller_symbol": "tests/Sorting/MoveTest.php#Tests\\Sorting\\MoveTest::test_page_move_requires_create_permissions_on_parent",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          77
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Sorting/MoveTest.php",
+        "caller_symbol": "tests/Sorting/MoveTest.php#Tests\\Sorting\\MoveTest::test_page_move_requires_delete_permissions",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          102
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Sorting/MoveTest.php",
+        "caller_symbol": "tests/Sorting/MoveTest.php#Tests\\Sorting\\MoveTest::test_chapter_move_requires_delete_permissions",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          157
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Sorting/MoveTest.php",
+        "caller_symbol": "tests/Sorting/MoveTest.php#Tests\\Sorting\\MoveTest::test_chapter_move_requires_create_permissions_in_new_book",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          184
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/TestCase.php",
+        "caller_symbol": "tests/TestCase.php#Tests\\TestCase::asEditor",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_receiver_call",
+        "call_site_count": 1,
+        "lines": [
+          89
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Theme/LogicalThemeEventsTest.php",
+        "caller_symbol": "tests/Theme/LogicalThemeEventsTest.php#Tests\\Theme\\LogicalThemeEventsTest::test_commonmark_environment_configure",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          34
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Uploads/AttachmentTest.php",
+        "caller_symbol": "tests/Uploads/AttachmentTest.php#Tests\\Uploads\\AttachmentTest::test_attachment_deletion_requires_page_access",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          246
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Uploads/AttachmentTest.php",
+        "caller_symbol": "tests/Uploads/AttachmentTest.php#Tests\\Uploads\\AttachmentTest::test_attachment_edit_form_access_requires_view_permission",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          282
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Uploads/DrawioTest.php",
+        "caller_symbol": "tests/Uploads/DrawioTest.php#Tests\\Uploads\\DrawioTest::test_drawing_base64_upload",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          51
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Uploads/DrawioTest.php",
+        "caller_symbol": "tests/Uploads/DrawioTest.php#Tests\\Uploads\\DrawioTest::test_base64_upload_requires_edit_permission_to_page",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          78
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Uploads/DrawioTest.php",
+        "caller_symbol": "tests/Uploads/DrawioTest.php#Tests\\Uploads\\DrawioTest::test_drawing_base64_upload_validates_data_as_image",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          102
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Uploads/DrawioTest.php",
+        "caller_symbol": "tests/Uploads/DrawioTest.php#Tests\\Uploads\\DrawioTest::test_drawio_url_can_be_configured",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          120
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Uploads/DrawioTest.php",
+        "caller_symbol": "tests/Uploads/DrawioTest.php#Tests\\Uploads\\DrawioTest::test_drawio_url_can_be_disabled",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          130
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Uploads/ImageTest.php",
+        "caller_symbol": "tests/Uploads/ImageTest.php#Tests\\Uploads\\ImageTest::test_image_upload_with_page_reference_requires_visibility_and_update_permissions_of_target_page",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          42
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Uploads/ImageTest.php",
+        "caller_symbol": "tests/Uploads/ImageTest.php#Tests\\Uploads\\ImageTest::test_image_upload_with_page_reference_requires_page_to_exist",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          68
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Uploads/ImageTest.php",
+        "caller_symbol": "tests/Uploads/ImageTest.php#Tests\\Uploads\\ImageTest::test_image_edit",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          134
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Uploads/ImageTest.php",
+        "caller_symbol": "tests/Uploads/ImageTest.php#Tests\\Uploads\\ImageTest::test_image_gallery_lists_for_draft_page",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          256
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Uploads/ImageTest.php",
+        "caller_symbol": "tests/Uploads/ImageTest.php#Tests\\Uploads\\ImageTest::test_image_usage",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          268
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Uploads/ImageTest.php",
+        "caller_symbol": "tests/Uploads/ImageTest.php#Tests\\Uploads\\ImageTest::test_image_manager_upload_options_only_shown_with_permission",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          695
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Uploads/ImageTest.php",
+        "caller_symbol": "tests/Uploads/ImageTest.php#Tests\\Uploads\\ImageTest::test_user_image_upload",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          789
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/Uploads/ImageTest.php",
+        "caller_symbol": "tests/Uploads/ImageTest.php#Tests\\Uploads\\ImageTest::test_user_images_deleted_on_user_deletion",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          805
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserApiTokenTest.php",
+        "caller_symbol": "tests/User/UserApiTokenTest.php#Tests\\User\\UserApiTokenTest::test_those_with_manage_users_can_view_other_user_tokens_but_not_create",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          35
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserApiTokenTest.php",
+        "caller_symbol": "tests/User/UserApiTokenTest.php#Tests\\User\\UserApiTokenTest::test_create_api_token",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          45
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserApiTokenTest.php",
+        "caller_symbol": "tests/User/UserApiTokenTest.php#Tests\\User\\UserApiTokenTest::test_create_with_no_expiry_sets_expiry_hundred_years_away",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          78
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserApiTokenTest.php",
+        "caller_symbol": "tests/User/UserApiTokenTest.php#Tests\\User\\UserApiTokenTest::test_created_token_displays_on_profile_page",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          95
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserApiTokenTest.php",
+        "caller_symbol": "tests/User/UserApiTokenTest.php#Tests\\User\\UserApiTokenTest::test_secret_shown_once_after_creation",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          110
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserApiTokenTest.php",
+        "caller_symbol": "tests/User/UserApiTokenTest.php#Tests\\User\\UserApiTokenTest::test_token_update",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          124
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserApiTokenTest.php",
+        "caller_symbol": "tests/User/UserApiTokenTest.php#Tests\\User\\UserApiTokenTest::test_token_update_with_blank_expiry_sets_to_hundred_years_away",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          142
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserApiTokenTest.php",
+        "caller_symbol": "tests/User/UserApiTokenTest.php#Tests\\User\\UserApiTokenTest::test_token_delete",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          162
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserApiTokenTest.php",
+        "caller_symbol": "tests/User/UserApiTokenTest.php#Tests\\User\\UserApiTokenTest::test_user_manage_can_delete_token_without_api_permission_themselves",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          182
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserManagementMfaTest.php",
+        "caller_symbol": "tests/User/UserManagementMfaTest.php#Tests\\User\\UserManagementMfaTest::test_configured_mfa_options_visible_on_user_edit",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserManagementMfaTest.php",
+        "caller_symbol": "tests/User/UserManagementMfaTest.php#Tests\\User\\UserManagementMfaTest::test_reset_mfa_flow",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          28
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserManagementMfaTest.php",
+        "caller_symbol": "tests/User/UserManagementMfaTest.php#Tests\\User\\UserManagementMfaTest::test_users_manage_permission_required_for_mfa_reset",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          49
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserManagementTest.php",
+        "caller_symbol": "tests/User/UserManagementTest.php#Tests\\User\\UserManagementTest::test_delete",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          139
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserManagementTest.php",
+        "caller_symbol": "tests/User/UserManagementTest.php#Tests\\User\\UserManagementTest::test_delete_offers_migrate_option",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          152
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserManagementTest.php",
+        "caller_symbol": "tests/User/UserManagementTest.php#Tests\\User\\UserManagementTest::test_migrate_option_hidden_if_user_cannot_manage_users",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          160
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserManagementTest.php",
+        "caller_symbol": "tests/User/UserManagementTest.php#Tests\\User\\UserManagementTest::test_delete_with_empty_owner_migration_id_works",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          189
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserManagementTest.php",
+        "caller_symbol": "tests/User/UserManagementTest.php#Tests\\User\\UserManagementTest::test_delete_with_empty_owner_migration_id_clears_relevant_id_uses",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          199
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserManagementTest.php",
+        "caller_symbol": "tests/User/UserManagementTest.php#Tests\\User\\UserManagementTest::test_delete_removes_user_preferences",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          284
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "php",
+        "caller_file": "tests/User/UserManagementTest.php",
+        "caller_symbol": "tests/User/UserManagementTest.php#Tests\\User\\UserManagementTest::test_user_create_update_fails_if_locale_is_invalid",
+        "callee_file": "tests/Helpers/UserRoleProvider.php",
+        "callee_symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "confidence": 0.7,
+        "reason": "php_typed_chain_call",
+        "call_site_count": 1,
+        "lines": [
+          399
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      }
+    ],
+    "warnings": [],
+    "match_resolution": {
+      "query_qualified": true,
+      "identities_matched": 1,
+      "leaf_only_identities_matched": 0,
+      "name_level_union": false,
+      "identities": [
+        "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor"
+      ],
+      "identities_total": 1,
+      "identities_truncated": false,
+      "leaf_only_identities": [],
+      "leaf_only_identities_total": 0,
+      "leaf_only_identities_truncated": false,
+      "rows_matched_by_callee_spelling_only": 0
+    },
+    "query_suggestions": []
+  }
+}

@@ -1,0 +1,3443 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "call_diagnostics",
+  "generated_at": "2026-12-12T13:17:00.260613+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "arrow",
+    "node_count": 813,
+    "edge_count": 4842
+  },
+  "params": {
+    "command": "call-diagnostics",
+    "language": null,
+    "status": [
+      "RESOLVED_INTERNAL"
+    ],
+    "reason": null,
+    "symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+    "match": "exact",
+    "identity_only": false,
+    "max_rows": 200,
+    "diagnostics_source": "auto"
+  },
+  "result": {
+    "schema": "pviz.slice.call_diagnostics.v1",
+    "format": {
+      "encoding": "call-diagnostics",
+      "notes": [
+        "UNRESOLVED/AMBIGUOUS/EXTERNAL rows are call_graph.diagnostics samples; RESOLVED_INTERNAL rows are aggregated caller->callee call_graph.edges (summary.count_units; opt-in: --status all).",
+        "dispatch_owner names the interface/owner of a dynamic-dispatch site; possible_callee_symbols are POSSIBLE targets, never resolved edges; external_symbol/external_source give a proven external callee identity.",
+        "Symbol matching (shared with symbol-detail): identity fields match on the full id, the qualified name after '<file>#', or -- for unqualified queries only -- the trailing member leaf; callee_name matches only as 'spelling'. rows[].match_basis names each matching field and its basis.",
+        "PVIZ-236: Go package-level initializers call as '<file>#<pkgvar:NAME>'; query the exact qualified '<pkgvar:NAME>' (query_suggestions offers it for a bare name).",
+        "bundle_coverage.*.bundle_sampled / bundle_truncated: the bundle itself is bounded; summary.rows_truncated: this output is bounded by --max-rows.",
+        "PVIZ-231: with the bundle's full-population sidecar present (diagnostics_population.state 'used'), UNRESOLVED/AMBIGUOUS/EXTERNAL rows are EVERY call site (bundle_coverage.*.rows_source 'sidecar', rows_complete); otherwise they are the bundle samples (rows_source 'bundle_sample')."
+      ]
+    },
+    "filters": {
+      "language": [],
+      "status": [
+        "RESOLVED_INTERNAL"
+      ],
+      "reason": [],
+      "symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+      "match": "exact",
+      "identity_only": false,
+      "diagnostics_source": "auto"
+    },
+    "summary": {
+      "rows_source": "bundle",
+      "rows_in_bundle_scope": 6236,
+      "rows_in_source_scope": 6236,
+      "rows_matched": 176,
+      "rows_emitted": 176,
+      "rows_total": 176,
+      "rows_truncated": false,
+      "max_rows": 200,
+      "resolved_internal_rows": 176,
+      "resolved_internal_call_sites_total": 311,
+      "resolved_internal_incoming_rows": 174,
+      "resolved_internal_incoming_call_sites_total": 309,
+      "count_units": "*_rows: aggregated caller->callee rows; *_call_sites_total: concrete call sites = sum(call_site_count), not len(lines)",
+      "rows_with_external_symbol": 0,
+      "rows_with_dispatch_owner": 0,
+      "rows_with_possible_callees": 0
+    },
+    "bundle_coverage": {
+      "RESOLVED_INTERNAL": {
+        "call_sites_total": 8032,
+        "edge_rows_in_bundle": 6236,
+        "bundle_truncated": false
+      }
+    },
+    "diagnostics_population": {
+      "state": "not_published"
+    },
+    "by_status": {
+      "RESOLVED_INTERNAL": 176
+    },
+    "by_status_total": 1,
+    "by_status_truncated": false,
+    "by_language": {
+      "kotlin": 176
+    },
+    "by_language_total": 1,
+    "by_language_truncated": false,
+    "by_reason": {
+      "kotlin_imported_top_level_function_call": 98,
+      "kotlin_same_package_function_call": 50,
+      "kotlin_semantic_call": 26,
+      "kotlin_constructor_call": 1,
+      "kotlin_typed_receiver_member_call": 1
+    },
+    "by_reason_total": 5,
+    "by_reason_truncated": false,
+    "rows": [
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/internal/Impl.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/internal/Impl.kt#arrow.fx.stm.internal.STMTransaction.<init>",
+        "confidence": 0.85,
+        "reason": "kotlin_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          1704
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/internal/Impl.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/internal/Impl.kt#arrow.fx.stm.internal.STMTransaction.commit",
+        "confidence": 0.8,
+        "reason": "kotlin_typed_receiver_member_call",
+        "call_site_count": 1,
+        "lines": [
+          1704
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.noEffects",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          33
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.readingFromVars",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 1,
+        "lines": [
+          39
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.readingAndWriting",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 1,
+        "lines": [
+          49
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.readAfterAWriteShouldHaveTheUpdatedValue",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 1,
+        "lines": [
+          57
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.readingMultipleVariables",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 1,
+        "lines": [
+          67
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.readingAndWritingMultipleVariables",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 1,
+        "lines": [
+          80
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.retryWithoutPriorReadsThrowsAnException",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 1,
+        "lines": [
+          92
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.retryShouldSuspendForeverIfNoReadVariableChanges",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          98
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.aSuspendedTransactionWillResumeIfAVariableChanges",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 2,
+        "lines": [
+          109,
+          111
+        ],
+        "container_key": null,
+        "reasons": [
+          "kotlin_same_package_function_call",
+          "kotlin_semantic_call"
+        ],
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.aSuspendedTransactionWillResumeIfAnyVariableChanges",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 4,
+        "lines": [
+          126,
+          128,
+          130,
+          132
+        ],
+        "container_key": null,
+        "reasons": [
+          "kotlin_same_package_function_call",
+          "kotlin_semantic_call"
+        ],
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.retryOrElseRetryOrElseT1T1",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          141
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.retryOrElseT1OrElseRetryT1",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          147
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.retryOrElseAssociativity",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 4,
+        "lines": [
+          156,
+          160,
+          165,
+          167
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.suspendedTransactionsAreResumedForVariablesAccessedInOrElse",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 2,
+        "lines": [
+          178,
+          180
+        ],
+        "container_key": null,
+        "reasons": [
+          "kotlin_same_package_function_call",
+          "kotlin_semantic_call"
+        ],
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.onASingleVariableConcurrentTransactionsShouldBeLinear",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 2,
+        "lines": [
+          197,
+          204
+        ],
+        "container_key": null,
+        "reasons": [
+          "kotlin_same_package_function_call",
+          "kotlin_semantic_call"
+        ],
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.atomicallyRethrowsExceptions",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 1,
+        "lines": [
+          208
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.throwingAnExceptionsShouldVoidAllStateChanges",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 1,
+        "lines": [
+          214
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.catchShouldWorkAsExcepted",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          222
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.concurrentExample1",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 3,
+        "lines": [
+          241,
+          249,
+          251
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/STMTest.kt#arrow.fx.stm.STMTest.concurrentExample2ConfigEnabledFalse",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 3,
+        "lines": [
+          277,
+          285,
+          294
+        ],
+        "container_key": null,
+        "reasons": [
+          "kotlin_same_package_function_call",
+          "kotlin_semantic_call"
+        ],
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TArrayTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TArrayTest.kt#arrow.fx.stm.TArrayTest.creatingAnArray",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          13,
+          14,
+          16,
+          18,
+          19
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TArrayTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TArrayTest.kt#arrow.fx.stm.TArrayTest.getShouldGetTheCorrectValue",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          23,
+          24
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TArrayTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TArrayTest.kt#arrow.fx.stm.TArrayTest.writeShouldWriteToTheCorrectValue",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          28,
+          29,
+          30,
+          31
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TArrayTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TArrayTest.kt#arrow.fx.stm.TArrayTest.transformShouldPerformAnOperationOnEachElement",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          35,
+          36,
+          37
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.emptyCreatesAnEmptyTMVar",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          16,
+          17,
+          18
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.newCreatesAFilledTMVar",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          23,
+          24,
+          25
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.takeLeavesTheTMVarEmpty",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          30,
+          31
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.isEmptyIsTryReadEqualsNull",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 3,
+        "lines": [
+          40,
+          41,
+          42
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.isEmptyIsTryReadUnequalsNull",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 3,
+        "lines": [
+          53,
+          54,
+          55
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.takeRetriesOnEmpty",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          62,
+          65
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.tryTakeBehavesLikeTakeIfThereIsAValue",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          70,
+          73
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.tryTakeReturnsNullOnEmpty",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          78
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.readRetriesOnEmpty",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          83,
+          86
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.readReturnsTheValueIfNotEmptyAndDoesNotRemoveIt",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          91,
+          94
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.tryReadBehavesLikeReadIfThereIsAValue",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          99,
+          100,
+          101
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.tryReadReturnsNullIfThereIsNoValue",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          106,
+          107
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.putRetriesIfThereIsAlreadyAValue",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          112,
+          115
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.putReplacesTheValueIfItWasEmpty",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          120
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.tryPutBehavesLikePutIfThereIsNoValue",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          128,
+          131,
+          135,
+          136
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.tryPutReturnsFalseIfThereIsAlreadyAValue",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          141,
+          142
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.swapReplacesTheCurrentValueOnlyIfItIsNotNull",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          147,
+          148
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMVarTest.kt#arrow.fx.stm.TMVarTest.swapShouldRetryIfThereIsNoValue",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          153,
+          156
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMapTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMapTest.kt#arrow.fx.stm.TMapTest.insertValues",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 2,
+        "lines": [
+          16,
+          17
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMapTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMapTest.kt#arrow.fx.stm.TMapTest.insertMultipleValues",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 2,
+        "lines": [
+          24,
+          27
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMapTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMapTest.kt#arrow.fx.stm.TMapTest.insertMultipleCollidingValues",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 2,
+        "lines": [
+          36,
+          39
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMapTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMapTest.kt#arrow.fx.stm.TMapTest.insertAndRemove",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 4,
+        "lines": [
+          48,
+          49,
+          50,
+          51
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMapTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TMapTest.kt#arrow.fx.stm.TMapTest.update",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 4,
+        "lines": [
+          58,
+          59,
+          60,
+          61
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt#arrow.fx.stm.TQueueTest.writingToAQueueAddsAnElement",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          16,
+          17
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt#arrow.fx.stm.TQueueTest.readingFromAQueueShouldRetryIfTheQueueIsEmpty",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          22
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt#arrow.fx.stm.TQueueTest.readingFromAQueueShouldRemoveThatValue",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          29,
+          30,
+          31
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt#arrow.fx.stm.TQueueTest.tryReadBehavesLikeReadIfThereAreValuesToRead",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          36,
+          37,
+          38
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt#arrow.fx.stm.TQueueTest.tryReadReturnsNullIfTheQueueIsEmpty",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          43
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt#arrow.fx.stm.TQueueTest.flushEmptiesTheEntireQueueAndReturnsIt",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          48,
+          49,
+          50
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt#arrow.fx.stm.TQueueTest.readingFlushingShouldWorkAfterMixedReadsWrites",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 6,
+        "lines": [
+          55,
+          56,
+          57,
+          59,
+          60,
+          61
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt#arrow.fx.stm.TQueueTest.peekShouldLeaveTheQueueUnchanged",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          66,
+          67,
+          68
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt#arrow.fx.stm.TQueueTest.peekShouldRetryIfTheQueueIsEmpty",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          73
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt#arrow.fx.stm.TQueueTest.tryPeekShouldBehaveLikePeekIfThereAreElements",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          80,
+          81,
+          82,
+          83
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt#arrow.fx.stm.TQueueTest.tryPeekShouldReturnNullIfTheQueueIsEmpty",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          88
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt#arrow.fx.stm.TQueueTest.isEmptyAndIsNotEmptyShouldWorkCorrectly",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 8,
+        "lines": [
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt#arrow.fx.stm.TQueueTest.sizeShouldReturnTheCorrectAmount",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 2,
+        "lines": [
+          106,
+          113
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt#arrow.fx.stm.TQueueTest.writeFrontShouldWorkCorrectly",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          119,
+          120,
+          121,
+          122,
+          123
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TQueueTest.kt#arrow.fx.stm.TQueueTest.removeAllShouldWork",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          128,
+          129,
+          131
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt#arrow.fx.stm.TSemaphoreTest.creatingASemaphoreWithANegativeNumberOfPermitsFails",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt#arrow.fx.stm.TSemaphoreTest.availableReadsTheCorrectAmount",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          17
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt#arrow.fx.stm.TSemaphoreTest.acquireRemovesOnePermit",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          22
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt#arrow.fx.stm.TSemaphoreTest.acquireRetriesIfNoPermitsAreAvailable",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          27
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt#arrow.fx.stm.TSemaphoreTest.acquireNShouldTakeNPermits",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          34
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt#arrow.fx.stm.TSemaphoreTest.acquireNShouldRetryIfNotEnoughPermitsAreAvailable",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          41
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt#arrow.fx.stm.TSemaphoreTest.tryAcquireShouldBehaveLikeAcquireIfEnoughPermitsAreAvailable",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          49,
+          50,
+          51,
+          52
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt#arrow.fx.stm.TSemaphoreTest.tryAcquireShouldNotRetryIfNotEnoughPermitsAreAvailable",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          57
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt#arrow.fx.stm.TSemaphoreTest.tryAcquireNShouldBehaveLikeAcquireNIfEnoughPermitsAreAvailable",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          65,
+          66,
+          67,
+          68
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt#arrow.fx.stm.TSemaphoreTest.tryAcquireNShouldNotRetryIfNotEnoughPermitsAreAvailable",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          73
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt#arrow.fx.stm.TSemaphoreTest.releaseShouldAddOnePermit",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          80
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt#arrow.fx.stm.TSemaphoreTest.releaseNShouldThrowIfGivenANegativeNumber",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 1,
+        "lines": [
+          85
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonTest/kotlin/arrow/fx/stm/TSemaphoreTest.kt#arrow.fx.stm.TSemaphoreTest.releaseNShouldAddNPermits",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.85,
+        "reason": "kotlin_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          90
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-01.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-01.kt#arrow.fx.stm.examples.exampleStm01.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          31
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-02.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-02.kt#arrow.fx.stm.examples.exampleStm02.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.9,
+        "reason": "kotlin_semantic_call",
+        "call_site_count": 2,
+        "lines": [
+          38,
+          41
+        ],
+        "container_key": null,
+        "reasons": [
+          "kotlin_imported_top_level_function_call",
+          "kotlin_semantic_call"
+        ],
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-03.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-03.kt#arrow.fx.stm.examples.exampleStm03.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 3,
+        "lines": [
+          20,
+          24,
+          25
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-04.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-04.kt#arrow.fx.stm.examples.exampleStm04.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          9
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-05.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-05.kt#arrow.fx.stm.examples.exampleStm05.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          9
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-06.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-06.kt#arrow.fx.stm.examples.exampleStm06.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          8
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-07.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-07.kt#arrow.fx.stm.examples.exampleStm07.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-08.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-08.kt#arrow.fx.stm.examples.exampleStm08.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-09.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-09.kt#arrow.fx.stm.examples.exampleStm09.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-10.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-10.kt#arrow.fx.stm.examples.exampleStm10.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-11.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-11.kt#arrow.fx.stm.examples.exampleStm11.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-12.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-12.kt#arrow.fx.stm.examples.exampleStm12.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-13.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-13.kt#arrow.fx.stm.examples.exampleStm13.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-14.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-14.kt#arrow.fx.stm.examples.exampleStm14.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-15.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-15.kt#arrow.fx.stm.examples.exampleStm15.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-16.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-16.kt#arrow.fx.stm.examples.exampleStm16.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-17.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-17.kt#arrow.fx.stm.examples.exampleStm17.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-18.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-18.kt#arrow.fx.stm.examples.exampleStm18.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-19.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-19.kt#arrow.fx.stm.examples.exampleStm19.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-20.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-20.kt#arrow.fx.stm.examples.exampleStm20.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-21.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-21.kt#arrow.fx.stm.examples.exampleStm21.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-22.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-22.kt#arrow.fx.stm.examples.exampleStm22.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-23.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-23.kt#arrow.fx.stm.examples.exampleStm23.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-24.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-24.kt#arrow.fx.stm.examples.exampleStm24.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-25.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-25.kt#arrow.fx.stm.examples.exampleStm25.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-26.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-26.kt#arrow.fx.stm.examples.exampleStm26.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-27.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-27.kt#arrow.fx.stm.examples.exampleStm27.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-28.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-28.kt#arrow.fx.stm.examples.exampleStm28.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-29.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-29.kt#arrow.fx.stm.examples.exampleStm29.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-30.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-30.kt#arrow.fx.stm.examples.exampleStm30.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-31.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-31.kt#arrow.fx.stm.examples.exampleStm31.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-32.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-32.kt#arrow.fx.stm.examples.exampleStm32.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-33.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-33.kt#arrow.fx.stm.examples.exampleStm33.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          16
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-34.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-34.kt#arrow.fx.stm.examples.exampleStm34.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-35.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-35.kt#arrow.fx.stm.examples.exampleStm35.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          18
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-36.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-36.kt#arrow.fx.stm.examples.exampleStm36.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          17
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-37.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-37.kt#arrow.fx.stm.examples.exampleStm37.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-38.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-38.kt#arrow.fx.stm.examples.exampleStm38.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-39.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-39.kt#arrow.fx.stm.examples.exampleStm39.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-40.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-40.kt#arrow.fx.stm.examples.exampleStm40.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-41.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-41.kt#arrow.fx.stm.examples.exampleStm41.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-42.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-42.kt#arrow.fx.stm.examples.exampleStm42.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-43.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-43.kt#arrow.fx.stm.examples.exampleStm43.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-44.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-44.kt#arrow.fx.stm.examples.exampleStm44.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-45.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-45.kt#arrow.fx.stm.examples.exampleStm45.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-46.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-46.kt#arrow.fx.stm.examples.exampleStm46.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-47.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-47.kt#arrow.fx.stm.examples.exampleStm47.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-48.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-48.kt#arrow.fx.stm.examples.exampleStm48.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-49.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-49.kt#arrow.fx.stm.examples.exampleStm49.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-50.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-50.kt#arrow.fx.stm.examples.exampleStm50.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-51.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-51.kt#arrow.fx.stm.examples.exampleStm51.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-52.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-52.kt#arrow.fx.stm.examples.exampleStm52.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-53.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-53.kt#arrow.fx.stm.examples.exampleStm53.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-54.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-54.kt#arrow.fx.stm.examples.exampleStm54.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-55.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-55.kt#arrow.fx.stm.examples.exampleStm55.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-56.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-56.kt#arrow.fx.stm.examples.exampleStm56.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-57.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-57.kt#arrow.fx.stm.examples.exampleStm57.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-58.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-58.kt#arrow.fx.stm.examples.exampleStm58.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-59.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-59.kt#arrow.fx.stm.examples.exampleStm59.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-60.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-stm-60.kt#arrow.fx.stm.examples.exampleStm60.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tarray-02.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tarray-02.kt#arrow.fx.stm.examples.exampleTarray02.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tarray-03.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tarray-03.kt#arrow.fx.stm.examples.exampleTarray03.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tarray-04.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tarray-04.kt#arrow.fx.stm.examples.exampleTarray04.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tarray-05.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tarray-05.kt#arrow.fx.stm.examples.exampleTarray05.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmap-01.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmap-01.kt#arrow.fx.stm.examples.exampleTmap01.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmap-02.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmap-02.kt#arrow.fx.stm.examples.exampleTmap02.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmap-03.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmap-03.kt#arrow.fx.stm.examples.exampleTmap03.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmap-04.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmap-04.kt#arrow.fx.stm.examples.exampleTmap04.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmap-05.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmap-05.kt#arrow.fx.stm.examples.exampleTmap05.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmap-06.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmap-06.kt#arrow.fx.stm.examples.exampleTmap06.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmvar-01.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmvar-01.kt#arrow.fx.stm.examples.exampleTmvar01.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmvar-02.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmvar-02.kt#arrow.fx.stm.examples.exampleTmvar02.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmvar-03.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmvar-03.kt#arrow.fx.stm.examples.exampleTmvar03.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmvar-04.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmvar-04.kt#arrow.fx.stm.examples.exampleTmvar04.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmvar-05.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmvar-05.kt#arrow.fx.stm.examples.exampleTmvar05.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmvar-06.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmvar-06.kt#arrow.fx.stm.examples.exampleTmvar06.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmvar-07.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmvar-07.kt#arrow.fx.stm.examples.exampleTmvar07.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmvar-08.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tmvar-08.kt#arrow.fx.stm.examples.exampleTmvar08.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-01.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-01.kt#arrow.fx.stm.examples.exampleTqueue01.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          16
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-02.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-02.kt#arrow.fx.stm.examples.exampleTqueue02.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-03.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-03.kt#arrow.fx.stm.examples.exampleTqueue03.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          16
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-04.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-04.kt#arrow.fx.stm.examples.exampleTqueue04.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-05.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-05.kt#arrow.fx.stm.examples.exampleTqueue05.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          17
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-06.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-06.kt#arrow.fx.stm.examples.exampleTqueue06.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-07.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-07.kt#arrow.fx.stm.examples.exampleTqueue07.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          18
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-08.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-08.kt#arrow.fx.stm.examples.exampleTqueue08.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-09.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-09.kt#arrow.fx.stm.examples.exampleTqueue09.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-10.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tqueue-10.kt#arrow.fx.stm.examples.exampleTqueue10.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tsemaphore-01.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tsemaphore-01.kt#arrow.fx.stm.examples.exampleTsemaphore01.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          17
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tsemaphore-02.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tsemaphore-02.kt#arrow.fx.stm.examples.exampleTsemaphore02.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tsemaphore-03.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tsemaphore-03.kt#arrow.fx.stm.examples.exampleTsemaphore03.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tsemaphore-04.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tsemaphore-04.kt#arrow.fx.stm.examples.exampleTsemaphore04.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tset-01.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tset-01.kt#arrow.fx.stm.examples.exampleTset01.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tset-02.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tset-02.kt#arrow.fx.stm.examples.exampleTset02.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tset-03.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tset-03.kt#arrow.fx.stm.examples.exampleTset03.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tvar-02.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tvar-02.kt#arrow.fx.stm.examples.exampleTvar02.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tvar-03.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tvar-03.kt#arrow.fx.stm.examples.exampleTvar03.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tvar-04.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tvar-04.kt#arrow.fx.stm.examples.exampleTvar04.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "kotlin",
+        "caller_file": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tvar-05.kt",
+        "caller_symbol": "arrow-libs/fx/arrow-fx-stm/src/jvmTest/kotlin/examples/example-tvar-05.kt#arrow.fx.stm.examples.exampleTvar05.main",
+        "callee_file": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt",
+        "callee_symbol": "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically",
+        "confidence": 0.8,
+        "reason": "kotlin_imported_top_level_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      }
+    ],
+    "warnings": [],
+    "match_resolution": {
+      "query_qualified": true,
+      "identities_matched": 1,
+      "leaf_only_identities_matched": 0,
+      "name_level_union": false,
+      "identities": [
+        "arrow-libs/fx/arrow-fx-stm/src/commonMain/kotlin/arrow/fx/stm/STM.kt#arrow.fx.stm.atomically"
+      ],
+      "identities_total": 1,
+      "identities_truncated": false,
+      "leaf_only_identities": [],
+      "leaf_only_identities_total": 0,
+      "leaf_only_identities_truncated": false,
+      "rows_matched_by_callee_spelling_only": 0
+    },
+    "query_suggestions": []
+  }
+}

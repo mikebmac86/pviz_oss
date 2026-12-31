@@ -1,0 +1,1594 @@
+{
+  "framework-mini": {
+    "analysis_health": "complete",
+    "bundled_by_lang": {
+      "java": 2,
+      "javascript": 2,
+      "python": 6
+    },
+    "counts": {
+      "edges": 10,
+      "nodes": 10
+    },
+    "edge_kinds": {
+      "import": 3,
+      "java:annotation": 5,
+      "java:type_ref": 1,
+      "require": 1
+    },
+    "format_version": "pviz-llm-bundle@v1.2",
+    "language_rows": {
+      "java": [
+        "javaparser",
+        "available",
+        "full",
+        false
+      ],
+      "javascript": [
+        "tree_sitter_language_pack",
+        "available",
+        "full",
+        false
+      ],
+      "python": [
+        "python_ast",
+        "available",
+        "full",
+        false
+      ]
+    },
+    "languages": [
+      "java",
+      "javascript",
+      "python"
+    ],
+    "prescan": {
+      "eligible_files": 10,
+      "eligible_sloc": 77
+    },
+    "side_files": [],
+    "slices": {
+      "affected-tests": {
+        "result_keys": [
+          "call_diagnostics",
+          "call_graph_complete",
+          "file_level_test_importers",
+          "file_level_test_importers_total",
+          "file_level_test_importers_truncated",
+          "framework",
+          "notes",
+          "query",
+          "reach_test_files",
+          "reach_test_files_total",
+          "reach_test_files_truncated",
+          "reach_tests",
+          "reach_tests_total",
+          "reach_tests_truncated",
+          "reverse_reach_truncated",
+          "schema",
+          "seeds",
+          "seeds_total",
+          "seeds_truncated",
+          "test_files",
+          "test_files_total",
+          "test_files_truncated",
+          "test_import_bindings",
+          "test_import_bindings_total",
+          "test_import_bindings_truncated",
+          "test_visibility",
+          "tests",
+          "tests_total",
+          "tests_truncated",
+          "tests_with_unproven_call_sites",
+          "tests_with_unproven_call_sites_total",
+          "tests_with_unproven_call_sites_truncated",
+          "warnings"
+        ],
+        "tool": "affected_tests"
+      },
+      "blast-radius": {
+        "result_keys": [
+          "aggregates",
+          "edges",
+          "layers",
+          "params",
+          "schema",
+          "summary",
+          "target"
+        ],
+        "tool": "blast_radius"
+      },
+      "call-diagnostics": {
+        "result_keys": [
+          "bundle_coverage",
+          "by_language",
+          "by_language_total",
+          "by_language_truncated",
+          "by_reason",
+          "by_reason_total",
+          "by_reason_truncated",
+          "by_status",
+          "by_status_total",
+          "by_status_truncated",
+          "diagnostics_population",
+          "filters",
+          "format",
+          "rows",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "call_diagnostics"
+      },
+      "dead-code": {
+        "result_keys": [
+          "caveat",
+          "coverage",
+          "filters",
+          "rows",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "dead_code"
+      },
+      "directory-metrics": {
+        "result_keys": [
+          "directories",
+          "format",
+          "summary"
+        ],
+        "tool": "directory_metrics"
+      },
+      "directory-tree": {
+        "result_keys": [
+          "summary",
+          "tree"
+        ],
+        "tool": "directory_structure"
+      },
+      "duplicates": {
+        "result_keys": [
+          "caveat",
+          "coverage",
+          "filters",
+          "groups",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "duplicates"
+      },
+      "edge-list": {
+        "result_keys": [
+          "format",
+          "grouped_edges",
+          "node_ids",
+          "summary",
+          "warnings"
+        ],
+        "tool": "edge_list"
+      },
+      "edge-summary": {
+        "result_keys": [
+          "edge_kind_pct",
+          "edge_kinds",
+          "source_edge_distribution",
+          "source_structure",
+          "summary",
+          "warnings"
+        ],
+        "tool": "edge_summary"
+      },
+      "entrypoint-candidates": {
+        "result_keys": [
+          "aggregates",
+          "exact_roots",
+          "exact_roots_total",
+          "exact_roots_truncated",
+          "format",
+          "notes",
+          "params",
+          "schema",
+          "structural_candidates",
+          "structural_candidates_total",
+          "structural_candidates_truncated",
+          "summary"
+        ],
+        "tool": "entry_candidates"
+      },
+      "external-deps": {
+        "result_keys": [
+          "filters",
+          "notes",
+          "packages",
+          "schema",
+          "summary"
+        ],
+        "tool": "external_deps"
+      },
+      "framework-detail": {
+        "result_keys": [
+          "call_diagnostics",
+          "call_graph_complete",
+          "found",
+          "framework",
+          "notes",
+          "query",
+          "registrations",
+          "registrations_total",
+          "registrations_truncated",
+          "schema",
+          "symbols",
+          "symbols_total",
+          "symbols_truncated"
+        ],
+        "tool": "framework_detail"
+      },
+      "framework-diagnostics": {
+        "result_keys": [
+          "by_reason",
+          "by_reason_total",
+          "by_reason_truncated",
+          "by_status",
+          "by_status_total",
+          "by_status_truncated",
+          "filters",
+          "notes",
+          "population",
+          "rows",
+          "rows_complete",
+          "rows_source",
+          "rows_total",
+          "rows_truncated",
+          "schema"
+        ],
+        "tool": "framework_diagnostics"
+      },
+      "framework-inventory": {
+        "result_keys": [
+          "by_framework",
+          "by_framework_total",
+          "by_framework_truncated",
+          "by_status",
+          "by_status_total",
+          "by_status_truncated",
+          "filters",
+          "notes",
+          "population",
+          "rows",
+          "rows_complete",
+          "rows_source",
+          "rows_total",
+          "rows_truncated",
+          "schema"
+        ],
+        "tool": "framework_inventory"
+      },
+      "framework-path": {
+        "result_keys": [
+          "call_diagnostics",
+          "call_graph_complete",
+          "found",
+          "framework",
+          "notes",
+          "paths",
+          "paths_total",
+          "paths_truncated",
+          "query",
+          "schema",
+          "symbol_paths",
+          "symbol_paths_total",
+          "symbol_paths_truncated",
+          "test_visibility",
+          "warnings"
+        ],
+        "tool": "framework_path"
+      },
+      "framework-summary": {
+        "result_keys": [
+          "available",
+          "detections",
+          "detections_total",
+          "detections_truncated",
+          "filters",
+          "frameworks",
+          "population",
+          "registrations_by_kind",
+          "registrations_by_kind_total",
+          "registrations_by_kind_truncated",
+          "registrations_by_status",
+          "registrations_by_status_total",
+          "registrations_by_status_truncated",
+          "rows_complete",
+          "rows_source",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "framework_summary"
+      },
+      "hub-summary": {
+        "result_keys": [
+          "directory_hubs",
+          "directory_hubs_bounds",
+          "language_hubs",
+          "language_hubs_bounds",
+          "node_hubs",
+          "node_hubs_bounds",
+          "reason_hubs",
+          "reason_hubs_bounds",
+          "schema",
+          "totals"
+        ],
+        "tool": "hub_summary"
+      },
+      "language-facts": {
+        "result_keys": [
+          "format",
+          "nodes",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "language_facts"
+      },
+      "language-facts-summary": {
+        "result_keys": [
+          "by_fact_key",
+          "by_framework_role",
+          "by_language",
+          "format",
+          "schema",
+          "summary",
+          "top_fact_keys",
+          "top_fact_keys_total",
+          "top_fact_keys_truncated",
+          "top_nodes_by_declarations",
+          "top_nodes_by_declarations_total",
+          "top_nodes_by_declarations_truncated",
+          "top_nodes_by_methods",
+          "top_nodes_by_methods_total",
+          "top_nodes_by_methods_truncated",
+          "top_nodes_by_requires",
+          "top_nodes_by_requires_total",
+          "top_nodes_by_requires_truncated",
+          "warnings"
+        ],
+        "tool": "language_facts_summary"
+      },
+      "node-list": {
+        "result_keys": [
+          "format",
+          "nodes",
+          "schema",
+          "summary"
+        ],
+        "tool": "node_list"
+      },
+      "node-summary": {
+        "result_keys": [
+          "by_extension",
+          "by_language",
+          "by_language_fact_key",
+          "by_rails_dsl_key",
+          "by_rails_role",
+          "largest_declaration_nodes",
+          "largest_declaration_nodes_total",
+          "largest_declaration_nodes_truncated",
+          "largest_method_nodes",
+          "largest_method_nodes_total",
+          "largest_method_nodes_truncated",
+          "largest_nodes",
+          "largest_nodes_total",
+          "largest_nodes_truncated",
+          "largest_require_nodes",
+          "largest_require_nodes_total",
+          "largest_require_nodes_truncated",
+          "schema",
+          "size_distribution",
+          "summary",
+          "warnings"
+        ],
+        "tool": "node_summary"
+      },
+      "scc-graph": {
+        "result_keys": [
+          "component_edges",
+          "components",
+          "previews",
+          "previews_bounds",
+          "schema",
+          "size_distribution",
+          "summary"
+        ],
+        "tool": "scc_graph"
+      },
+      "scc-list": {
+        "result_keys": [
+          "format",
+          "node_ids",
+          "sccs",
+          "summary",
+          "warnings"
+        ],
+        "tool": "scc_list"
+      },
+      "scc-summary": {
+        "result_keys": [
+          "largest_sccs",
+          "largest_sccs_total",
+          "largest_sccs_truncated",
+          "size_distribution",
+          "summary",
+          "warnings"
+        ],
+        "tool": "scc_summary"
+      },
+      "shortest-path": {
+        "result_keys": [
+          "endpoints",
+          "no_path",
+          "notes",
+          "paths",
+          "schema",
+          "summary"
+        ],
+        "tool": "shortest_path"
+      },
+      "symbol-detail": {
+        "result_keys": [
+          "by_framework_role",
+          "by_kind",
+          "by_language",
+          "call_graph_edges",
+          "fixture_matches",
+          "format",
+          "framework_roles",
+          "framework_roles_source",
+          "incoming_edges",
+          "interface_satisfaction_matches",
+          "match_resolution",
+          "matches",
+          "nodes",
+          "outgoing_edges",
+          "producer_matches",
+          "query_suggestions",
+          "schema",
+          "summary",
+          "target",
+          "warnings"
+        ],
+        "tool": "symbol_detail"
+      },
+      "symbol-list": {
+        "result_keys": [
+          "by_framework_role",
+          "by_kind",
+          "by_language",
+          "by_source",
+          "filters",
+          "format",
+          "rows",
+          "rows_total",
+          "rows_truncated",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "symbol_list"
+      },
+      "test-list": {
+        "result_keys": [
+          "dependencies",
+          "files",
+          "format",
+          "notes",
+          "params",
+          "reasons",
+          "rows",
+          "schema",
+          "summary",
+          "tests"
+        ],
+        "tool": "test_list"
+      },
+      "test-summary": {
+        "result_keys": [
+          "aggregates",
+          "broadest_test_files",
+          "broadest_test_files_total",
+          "broadest_test_files_truncated",
+          "directory_touch_summary",
+          "directory_touch_summary_total",
+          "directory_touch_summary_truncated",
+          "format",
+          "most_touched_production_nodes",
+          "most_touched_production_nodes_total",
+          "most_touched_production_nodes_truncated",
+          "notes",
+          "params",
+          "schema",
+          "summary",
+          "untouched_directory_hotspots",
+          "untouched_directory_hotspots_total",
+          "untouched_directory_hotspots_truncated"
+        ],
+        "tool": "test_summary"
+      }
+    },
+    "start_here_lines": 18
+  },
+  "polyglot-mini": {
+    "analysis_health": "complete",
+    "bundled_by_lang": {
+      "go": 3,
+      "java": 2,
+      "kotlin": 2,
+      "python": 5,
+      "ruby": 2,
+      "rust": 2,
+      "typescript": 3
+    },
+    "counts": {
+      "edges": 19,
+      "nodes": 19
+    },
+    "edge_kinds": {
+      "call": 1,
+      "construct": 3,
+      "go:calls": 2,
+      "go:import:internal": 2,
+      "import": 6,
+      "java:constructs": 1,
+      "java:type_ref": 1,
+      "kotlin:constructs": 1,
+      "rust:dep:internal": 1,
+      "ts:constructs": 1
+    },
+    "format_version": "pviz-llm-bundle@v1.2",
+    "language_rows": {
+      "go": [
+        "goextract",
+        "available",
+        "full",
+        false
+      ],
+      "java": [
+        "javaparser",
+        "available",
+        "full",
+        false
+      ],
+      "kotlin": [
+        "kotlinparser_cli",
+        "available",
+        "full",
+        false
+      ],
+      "python": [
+        "python_ast",
+        "available",
+        "full",
+        false
+      ],
+      "ruby": [
+        "pviz-ruby-extract",
+        "available",
+        "full",
+        false
+      ],
+      "rust": [
+        "rustparser_cli",
+        "available",
+        "full",
+        false
+      ],
+      "typescript": [
+        "tree_sitter_language_pack",
+        "available",
+        "full",
+        false
+      ]
+    },
+    "languages": [
+      "go",
+      "java",
+      "kotlin",
+      "python",
+      "ruby",
+      "rust",
+      "typescript"
+    ],
+    "prescan": {
+      "eligible_files": 19,
+      "eligible_sloc": 83
+    },
+    "side_files": [],
+    "slices": {
+      "affected-tests": {
+        "result_keys": [
+          "call_diagnostics",
+          "call_graph_complete",
+          "file_level_test_importers",
+          "file_level_test_importers_total",
+          "file_level_test_importers_truncated",
+          "framework",
+          "notes",
+          "query",
+          "reach_test_files",
+          "reach_test_files_total",
+          "reach_test_files_truncated",
+          "reach_tests",
+          "reach_tests_total",
+          "reach_tests_truncated",
+          "reverse_reach_truncated",
+          "schema",
+          "seeds",
+          "seeds_total",
+          "seeds_truncated",
+          "test_files",
+          "test_files_total",
+          "test_files_truncated",
+          "test_import_bindings",
+          "test_import_bindings_total",
+          "test_import_bindings_truncated",
+          "test_visibility",
+          "tests",
+          "tests_total",
+          "tests_truncated",
+          "tests_with_unproven_call_sites",
+          "tests_with_unproven_call_sites_total",
+          "tests_with_unproven_call_sites_truncated",
+          "warnings"
+        ],
+        "tool": "affected_tests"
+      },
+      "blast-radius": {
+        "result_keys": [
+          "aggregates",
+          "edges",
+          "layers",
+          "params",
+          "schema",
+          "summary",
+          "target"
+        ],
+        "tool": "blast_radius"
+      },
+      "call-diagnostics": {
+        "result_keys": [
+          "bundle_coverage",
+          "by_language",
+          "by_language_total",
+          "by_language_truncated",
+          "by_reason",
+          "by_reason_total",
+          "by_reason_truncated",
+          "by_status",
+          "by_status_total",
+          "by_status_truncated",
+          "diagnostics_population",
+          "filters",
+          "format",
+          "rows",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "call_diagnostics"
+      },
+      "dead-code": {
+        "result_keys": [
+          "caveat",
+          "coverage",
+          "filters",
+          "rows",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "dead_code"
+      },
+      "directory-metrics": {
+        "result_keys": [
+          "directories",
+          "format",
+          "summary"
+        ],
+        "tool": "directory_metrics"
+      },
+      "directory-tree": {
+        "result_keys": [
+          "summary",
+          "tree"
+        ],
+        "tool": "directory_structure"
+      },
+      "duplicates": {
+        "result_keys": [
+          "caveat",
+          "coverage",
+          "filters",
+          "groups",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "duplicates"
+      },
+      "edge-list": {
+        "result_keys": [
+          "format",
+          "grouped_edges",
+          "node_ids",
+          "summary",
+          "warnings"
+        ],
+        "tool": "edge_list"
+      },
+      "edge-summary": {
+        "result_keys": [
+          "edge_kind_pct",
+          "edge_kinds",
+          "source_edge_distribution",
+          "source_structure",
+          "summary",
+          "warnings"
+        ],
+        "tool": "edge_summary"
+      },
+      "entrypoint-candidates": {
+        "result_keys": [
+          "aggregates",
+          "exact_roots",
+          "exact_roots_total",
+          "exact_roots_truncated",
+          "format",
+          "notes",
+          "params",
+          "schema",
+          "structural_candidates",
+          "structural_candidates_total",
+          "structural_candidates_truncated",
+          "summary"
+        ],
+        "tool": "entry_candidates"
+      },
+      "external-deps": {
+        "result_keys": [
+          "filters",
+          "notes",
+          "packages",
+          "schema",
+          "summary"
+        ],
+        "tool": "external_deps"
+      },
+      "framework-detail": {
+        "result_keys": [
+          "call_diagnostics",
+          "call_graph_complete",
+          "found",
+          "framework",
+          "notes",
+          "query",
+          "registrations",
+          "registrations_total",
+          "registrations_truncated",
+          "schema",
+          "symbols",
+          "symbols_total",
+          "symbols_truncated"
+        ],
+        "tool": "framework_detail"
+      },
+      "framework-diagnostics": {
+        "result_keys": [
+          "by_reason",
+          "by_reason_total",
+          "by_reason_truncated",
+          "by_status",
+          "by_status_total",
+          "by_status_truncated",
+          "filters",
+          "notes",
+          "population",
+          "rows",
+          "rows_complete",
+          "rows_source",
+          "rows_total",
+          "rows_truncated",
+          "schema"
+        ],
+        "tool": "framework_diagnostics"
+      },
+      "framework-inventory": {
+        "result_keys": [
+          "by_framework",
+          "by_framework_total",
+          "by_framework_truncated",
+          "by_status",
+          "by_status_total",
+          "by_status_truncated",
+          "filters",
+          "notes",
+          "population",
+          "rows",
+          "rows_complete",
+          "rows_source",
+          "rows_total",
+          "rows_truncated",
+          "schema"
+        ],
+        "tool": "framework_inventory"
+      },
+      "framework-path": {
+        "result_keys": [
+          "call_diagnostics",
+          "call_graph_complete",
+          "found",
+          "framework",
+          "notes",
+          "paths",
+          "paths_total",
+          "paths_truncated",
+          "query",
+          "schema",
+          "symbol_paths",
+          "symbol_paths_total",
+          "symbol_paths_truncated",
+          "test_visibility",
+          "warnings"
+        ],
+        "tool": "framework_path"
+      },
+      "framework-summary": {
+        "result_keys": [
+          "available",
+          "detections",
+          "detections_total",
+          "detections_truncated",
+          "filters",
+          "frameworks",
+          "population",
+          "registrations_by_kind",
+          "registrations_by_kind_total",
+          "registrations_by_kind_truncated",
+          "registrations_by_status",
+          "registrations_by_status_total",
+          "registrations_by_status_truncated",
+          "rows_complete",
+          "rows_source",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "framework_summary"
+      },
+      "hub-summary": {
+        "result_keys": [
+          "directory_hubs",
+          "directory_hubs_bounds",
+          "language_hubs",
+          "language_hubs_bounds",
+          "node_hubs",
+          "node_hubs_bounds",
+          "reason_hubs",
+          "reason_hubs_bounds",
+          "schema",
+          "totals"
+        ],
+        "tool": "hub_summary"
+      },
+      "language-facts": {
+        "result_keys": [
+          "format",
+          "nodes",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "language_facts"
+      },
+      "language-facts-summary": {
+        "result_keys": [
+          "by_fact_key",
+          "by_framework_role",
+          "by_language",
+          "format",
+          "schema",
+          "summary",
+          "top_fact_keys",
+          "top_fact_keys_total",
+          "top_fact_keys_truncated",
+          "top_nodes_by_declarations",
+          "top_nodes_by_declarations_total",
+          "top_nodes_by_declarations_truncated",
+          "top_nodes_by_methods",
+          "top_nodes_by_methods_total",
+          "top_nodes_by_methods_truncated",
+          "top_nodes_by_requires",
+          "top_nodes_by_requires_total",
+          "top_nodes_by_requires_truncated",
+          "warnings"
+        ],
+        "tool": "language_facts_summary"
+      },
+      "node-list": {
+        "result_keys": [
+          "format",
+          "nodes",
+          "schema",
+          "summary"
+        ],
+        "tool": "node_list"
+      },
+      "node-summary": {
+        "result_keys": [
+          "by_extension",
+          "by_language",
+          "by_language_fact_key",
+          "by_rails_dsl_key",
+          "by_rails_role",
+          "largest_declaration_nodes",
+          "largest_declaration_nodes_total",
+          "largest_declaration_nodes_truncated",
+          "largest_method_nodes",
+          "largest_method_nodes_total",
+          "largest_method_nodes_truncated",
+          "largest_nodes",
+          "largest_nodes_total",
+          "largest_nodes_truncated",
+          "largest_require_nodes",
+          "largest_require_nodes_total",
+          "largest_require_nodes_truncated",
+          "schema",
+          "size_distribution",
+          "summary",
+          "warnings"
+        ],
+        "tool": "node_summary"
+      },
+      "scc-graph": {
+        "result_keys": [
+          "component_edges",
+          "components",
+          "previews",
+          "previews_bounds",
+          "schema",
+          "size_distribution",
+          "summary"
+        ],
+        "tool": "scc_graph"
+      },
+      "scc-list": {
+        "result_keys": [
+          "format",
+          "node_ids",
+          "sccs",
+          "summary",
+          "warnings"
+        ],
+        "tool": "scc_list"
+      },
+      "scc-summary": {
+        "result_keys": [
+          "largest_sccs",
+          "largest_sccs_total",
+          "largest_sccs_truncated",
+          "size_distribution",
+          "summary",
+          "warnings"
+        ],
+        "tool": "scc_summary"
+      },
+      "shortest-path": {
+        "result_keys": [
+          "endpoints",
+          "no_path",
+          "notes",
+          "paths",
+          "schema",
+          "summary"
+        ],
+        "tool": "shortest_path"
+      },
+      "symbol-detail": {
+        "result_keys": [
+          "by_framework_role",
+          "by_kind",
+          "by_language",
+          "call_graph_edges",
+          "fixture_matches",
+          "format",
+          "framework_roles",
+          "framework_roles_source",
+          "incoming_edges",
+          "interface_satisfaction_matches",
+          "match_resolution",
+          "matches",
+          "nodes",
+          "outgoing_edges",
+          "producer_matches",
+          "query_suggestions",
+          "schema",
+          "summary",
+          "target",
+          "warnings"
+        ],
+        "tool": "symbol_detail"
+      },
+      "symbol-list": {
+        "result_keys": [
+          "by_framework_role",
+          "by_kind",
+          "by_language",
+          "by_source",
+          "filters",
+          "format",
+          "rows",
+          "rows_total",
+          "rows_truncated",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "symbol_list"
+      },
+      "test-list": {
+        "result_keys": [
+          "dependencies",
+          "files",
+          "format",
+          "notes",
+          "params",
+          "reasons",
+          "rows",
+          "schema",
+          "summary",
+          "tests"
+        ],
+        "tool": "test_list"
+      },
+      "test-summary": {
+        "result_keys": [
+          "aggregates",
+          "broadest_test_files",
+          "broadest_test_files_total",
+          "broadest_test_files_truncated",
+          "directory_touch_summary",
+          "directory_touch_summary_total",
+          "directory_touch_summary_truncated",
+          "format",
+          "most_touched_production_nodes",
+          "most_touched_production_nodes_total",
+          "most_touched_production_nodes_truncated",
+          "notes",
+          "params",
+          "schema",
+          "summary",
+          "untouched_directory_hotspots",
+          "untouched_directory_hotspots_total",
+          "untouched_directory_hotspots_truncated"
+        ],
+        "tool": "test_summary"
+      }
+    },
+    "start_here_lines": 18
+  },
+  "structural-mini": {
+    "analysis_health": "complete",
+    "bundled_by_lang": {
+      "csharp": 5,
+      "php": 7
+    },
+    "counts": {
+      "edges": 31,
+      "nodes": 12
+    },
+    "edge_kinds": {
+      "csharp:call": 5,
+      "csharp:type_ref": 6,
+      "php:call": 7,
+      "php:implements": 1,
+      "php:import:internal": 4,
+      "php:type_ref": 8
+    },
+    "format_version": "pviz-llm-bundle@v1.2",
+    "language_rows": {
+      "csharp": [
+        "roslyn",
+        "available",
+        "full",
+        false
+      ],
+      "php": [
+        "php-parser",
+        "available",
+        "full",
+        false
+      ]
+    },
+    "languages": [
+      "csharp",
+      "php"
+    ],
+    "prescan": {
+      "eligible_files": 12,
+      "eligible_sloc": 175
+    },
+    "side_files": [],
+    "slices": {
+      "affected-tests": {
+        "result_keys": [
+          "call_diagnostics",
+          "call_graph_complete",
+          "file_level_test_importers",
+          "file_level_test_importers_total",
+          "file_level_test_importers_truncated",
+          "framework",
+          "notes",
+          "query",
+          "reach_test_files",
+          "reach_test_files_total",
+          "reach_test_files_truncated",
+          "reach_tests",
+          "reach_tests_total",
+          "reach_tests_truncated",
+          "reverse_reach_truncated",
+          "schema",
+          "seeds",
+          "seeds_total",
+          "seeds_truncated",
+          "test_files",
+          "test_files_total",
+          "test_files_truncated",
+          "test_import_bindings",
+          "test_import_bindings_total",
+          "test_import_bindings_truncated",
+          "test_visibility",
+          "tests",
+          "tests_total",
+          "tests_truncated",
+          "tests_with_unproven_call_sites",
+          "tests_with_unproven_call_sites_total",
+          "tests_with_unproven_call_sites_truncated",
+          "warnings"
+        ],
+        "tool": "affected_tests"
+      },
+      "blast-radius": {
+        "result_keys": [
+          "aggregates",
+          "edges",
+          "layers",
+          "params",
+          "schema",
+          "summary",
+          "target"
+        ],
+        "tool": "blast_radius"
+      },
+      "call-diagnostics": {
+        "result_keys": [
+          "bundle_coverage",
+          "by_language",
+          "by_language_total",
+          "by_language_truncated",
+          "by_reason",
+          "by_reason_total",
+          "by_reason_truncated",
+          "by_status",
+          "by_status_total",
+          "by_status_truncated",
+          "diagnostics_population",
+          "filters",
+          "format",
+          "rows",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "call_diagnostics"
+      },
+      "dead-code": {
+        "result_keys": [
+          "caveat",
+          "coverage",
+          "filters",
+          "rows",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "dead_code"
+      },
+      "directory-metrics": {
+        "result_keys": [
+          "directories",
+          "format",
+          "summary"
+        ],
+        "tool": "directory_metrics"
+      },
+      "directory-tree": {
+        "result_keys": [
+          "summary",
+          "tree"
+        ],
+        "tool": "directory_structure"
+      },
+      "duplicates": {
+        "result_keys": [
+          "caveat",
+          "coverage",
+          "filters",
+          "groups",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "duplicates"
+      },
+      "edge-list": {
+        "result_keys": [
+          "format",
+          "grouped_edges",
+          "node_ids",
+          "summary",
+          "warnings"
+        ],
+        "tool": "edge_list"
+      },
+      "edge-summary": {
+        "result_keys": [
+          "edge_kind_pct",
+          "edge_kinds",
+          "source_edge_distribution",
+          "source_structure",
+          "summary",
+          "warnings"
+        ],
+        "tool": "edge_summary"
+      },
+      "entrypoint-candidates": {
+        "result_keys": [
+          "aggregates",
+          "exact_roots",
+          "exact_roots_total",
+          "exact_roots_truncated",
+          "format",
+          "notes",
+          "params",
+          "schema",
+          "structural_candidates",
+          "structural_candidates_total",
+          "structural_candidates_truncated",
+          "summary"
+        ],
+        "tool": "entry_candidates"
+      },
+      "external-deps": {
+        "result_keys": [
+          "filters",
+          "notes",
+          "packages",
+          "schema",
+          "summary"
+        ],
+        "tool": "external_deps"
+      },
+      "framework-detail": {
+        "result_keys": [
+          "call_diagnostics",
+          "call_graph_complete",
+          "found",
+          "framework",
+          "notes",
+          "query",
+          "registrations",
+          "registrations_total",
+          "registrations_truncated",
+          "schema",
+          "symbols",
+          "symbols_total",
+          "symbols_truncated"
+        ],
+        "tool": "framework_detail"
+      },
+      "framework-diagnostics": {
+        "result_keys": [
+          "by_reason",
+          "by_reason_total",
+          "by_reason_truncated",
+          "by_status",
+          "by_status_total",
+          "by_status_truncated",
+          "filters",
+          "notes",
+          "population",
+          "rows",
+          "rows_complete",
+          "rows_source",
+          "rows_total",
+          "rows_truncated",
+          "schema"
+        ],
+        "tool": "framework_diagnostics"
+      },
+      "framework-inventory": {
+        "result_keys": [
+          "by_framework",
+          "by_framework_total",
+          "by_framework_truncated",
+          "by_status",
+          "by_status_total",
+          "by_status_truncated",
+          "filters",
+          "notes",
+          "population",
+          "rows",
+          "rows_complete",
+          "rows_source",
+          "rows_total",
+          "rows_truncated",
+          "schema"
+        ],
+        "tool": "framework_inventory"
+      },
+      "framework-path": {
+        "result_keys": [
+          "call_diagnostics",
+          "call_graph_complete",
+          "found",
+          "framework",
+          "notes",
+          "paths",
+          "paths_total",
+          "paths_truncated",
+          "query",
+          "schema",
+          "symbol_paths",
+          "symbol_paths_total",
+          "symbol_paths_truncated",
+          "test_visibility",
+          "warnings"
+        ],
+        "tool": "framework_path"
+      },
+      "framework-summary": {
+        "result_keys": [
+          "available",
+          "detections",
+          "detections_total",
+          "detections_truncated",
+          "filters",
+          "frameworks",
+          "population",
+          "registrations_by_kind",
+          "registrations_by_kind_total",
+          "registrations_by_kind_truncated",
+          "registrations_by_status",
+          "registrations_by_status_total",
+          "registrations_by_status_truncated",
+          "rows_complete",
+          "rows_source",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "framework_summary"
+      },
+      "hub-summary": {
+        "result_keys": [
+          "directory_hubs",
+          "directory_hubs_bounds",
+          "language_hubs",
+          "language_hubs_bounds",
+          "node_hubs",
+          "node_hubs_bounds",
+          "reason_hubs",
+          "reason_hubs_bounds",
+          "schema",
+          "totals"
+        ],
+        "tool": "hub_summary"
+      },
+      "language-facts": {
+        "result_keys": [
+          "format",
+          "nodes",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "language_facts"
+      },
+      "language-facts-summary": {
+        "result_keys": [
+          "by_fact_key",
+          "by_framework_role",
+          "by_language",
+          "format",
+          "schema",
+          "summary",
+          "top_fact_keys",
+          "top_fact_keys_total",
+          "top_fact_keys_truncated",
+          "top_nodes_by_declarations",
+          "top_nodes_by_declarations_total",
+          "top_nodes_by_declarations_truncated",
+          "top_nodes_by_methods",
+          "top_nodes_by_methods_total",
+          "top_nodes_by_methods_truncated",
+          "top_nodes_by_requires",
+          "top_nodes_by_requires_total",
+          "top_nodes_by_requires_truncated",
+          "warnings"
+        ],
+        "tool": "language_facts_summary"
+      },
+      "node-list": {
+        "result_keys": [
+          "format",
+          "nodes",
+          "schema",
+          "summary"
+        ],
+        "tool": "node_list"
+      },
+      "node-summary": {
+        "result_keys": [
+          "by_extension",
+          "by_language",
+          "by_language_fact_key",
+          "by_rails_dsl_key",
+          "by_rails_role",
+          "largest_declaration_nodes",
+          "largest_declaration_nodes_total",
+          "largest_declaration_nodes_truncated",
+          "largest_method_nodes",
+          "largest_method_nodes_total",
+          "largest_method_nodes_truncated",
+          "largest_nodes",
+          "largest_nodes_total",
+          "largest_nodes_truncated",
+          "largest_require_nodes",
+          "largest_require_nodes_total",
+          "largest_require_nodes_truncated",
+          "schema",
+          "size_distribution",
+          "summary",
+          "warnings"
+        ],
+        "tool": "node_summary"
+      },
+      "scc-graph": {
+        "result_keys": [
+          "component_edges",
+          "components",
+          "previews",
+          "previews_bounds",
+          "schema",
+          "size_distribution",
+          "summary"
+        ],
+        "tool": "scc_graph"
+      },
+      "scc-list": {
+        "result_keys": [
+          "format",
+          "node_ids",
+          "sccs",
+          "summary",
+          "warnings"
+        ],
+        "tool": "scc_list"
+      },
+      "scc-summary": {
+        "result_keys": [
+          "largest_sccs",
+          "largest_sccs_total",
+          "largest_sccs_truncated",
+          "size_distribution",
+          "summary",
+          "warnings"
+        ],
+        "tool": "scc_summary"
+      },
+      "shortest-path": {
+        "result_keys": [
+          "endpoints",
+          "no_path",
+          "notes",
+          "paths",
+          "schema",
+          "summary"
+        ],
+        "tool": "shortest_path"
+      },
+      "symbol-detail": {
+        "result_keys": [
+          "by_framework_role",
+          "by_kind",
+          "by_language",
+          "call_graph_edges",
+          "fixture_matches",
+          "format",
+          "framework_roles",
+          "framework_roles_source",
+          "incoming_edges",
+          "interface_satisfaction_matches",
+          "match_resolution",
+          "matches",
+          "nodes",
+          "outgoing_edges",
+          "producer_matches",
+          "query_suggestions",
+          "schema",
+          "summary",
+          "target",
+          "warnings"
+        ],
+        "tool": "symbol_detail"
+      },
+      "symbol-list": {
+        "result_keys": [
+          "by_framework_role",
+          "by_kind",
+          "by_language",
+          "by_source",
+          "filters",
+          "format",
+          "rows",
+          "rows_total",
+          "rows_truncated",
+          "schema",
+          "summary",
+          "warnings"
+        ],
+        "tool": "symbol_list"
+      },
+      "test-list": {
+        "result_keys": [
+          "dependencies",
+          "files",
+          "format",
+          "notes",
+          "params",
+          "reasons",
+          "rows",
+          "schema",
+          "summary",
+          "tests"
+        ],
+        "tool": "test_list"
+      },
+      "test-summary": {
+        "result_keys": [
+          "aggregates",
+          "broadest_test_files",
+          "broadest_test_files_total",
+          "broadest_test_files_truncated",
+          "directory_touch_summary",
+          "directory_touch_summary_total",
+          "directory_touch_summary_truncated",
+          "format",
+          "most_touched_production_nodes",
+          "most_touched_production_nodes_total",
+          "most_touched_production_nodes_truncated",
+          "notes",
+          "params",
+          "schema",
+          "summary",
+          "untouched_directory_hotspots",
+          "untouched_directory_hotspots_total",
+          "untouched_directory_hotspots_truncated"
+        ],
+        "tool": "test_summary"
+      }
+    },
+    "start_here_lines": 18
+  }
+}

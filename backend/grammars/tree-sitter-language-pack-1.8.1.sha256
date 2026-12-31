@@ -1,0 +1,23 @@
+# tree-sitter-language-pack 1.8.1 (linux-x86_64): files baked into the backend image.
+# Paths are relative to $XDG_CACHE_HOME/tree-sitter-language-pack. Verified 2026-10-25
+# (bundle sha256 equals the hash embedded in its release file name).
+# 2026-12-02: c, cpp, swift, scala added from the same verified bundle (go's checksum re-checked equal).
+0a508fb87beda450d8f57df93339e3cab670a977f26c6032ca5f24dc59be4391  v1.8.1/libs/libtree_sitter_astro.so
+ceecc478f6f6b33a03c183b0161eb330543169267c496eec8bdf29a3190921d9  v1.8.1/libs/libtree_sitter_c.so
+dc3ccbfa1e23c29b7dfe585815745fb40fabfe80350f40c214755533f32339f8  v1.8.1/libs/libtree_sitter_cpp.so
+597d6c0839e3894536e2736be93a0c8e95ab155a831ad0bce7dc8685e3a27ed4  v1.8.1/libs/libtree_sitter_go.so
+d5ce656ec84db4896047972e64f3321e4f9ed9f5ed1eed4680a0abda459684b0  v1.8.1/libs/libtree_sitter_html.so
+38d7debeacab7eb5be73fff12cff9c14ce4162baaa80e165ac9d18076874e380  v1.8.1/libs/libtree_sitter_java.so
+66b5e3b955e2441bf5761bfba88a06e929440248738e3bc38a713e64df3743e8  v1.8.1/libs/libtree_sitter_javascript.so
+4ba2c2f1b00fb74350a335aadc287e4bcd82f8cbec2848f644cc95279ad44a1c  v1.8.1/libs/libtree_sitter_kotlin.so
+85cca0ebd58a060dde878c768f298e6020ff780298236ecb9a62781396e97624  v1.8.1/libs/libtree_sitter_prisma.so
+2f2495cfc46a2e661d291f505b7a8c0c993192d15a56225f372197b1054dcd5c  v1.8.1/libs/libtree_sitter_proto.so
+c1c22f6a62595422e154fabedae9218ee92bf1a307c42965b7272b2531503bf8  v1.8.1/libs/libtree_sitter_ruby.so
+5541d5007209312899af87b439ed8e6431e67d4b5ef0ec0b6a3405df49a97f06  v1.8.1/libs/libtree_sitter_rust.so
+c76f8b77f840e4ef82c5b3d8fe754595f43d50bb972a3061e3e919129f2d1189  v1.8.1/libs/libtree_sitter_scala.so
+61860750f49b987cf457c0539d8253e990bf1286fd64c1c7dda4edcbc23f5341  v1.8.1/libs/libtree_sitter_svelte.so
+fb41f916d36b1855799e2ad9b7c98d4929f9cf0b7f96ebe98e4b855b8dcd277d  v1.8.1/libs/libtree_sitter_swift.so
+bc1a3cb9402c3c2ce1c3d42240bc728fb9e3a5a30ad70df5b5058745d17fa977  v1.8.1/libs/libtree_sitter_tsx.so
+41ec0b9435857a746d45454a5fe5683714c1e51f09907d918e5b85f5e0a45f03  v1.8.1/libs/libtree_sitter_typescript.so
+ff89da11819ef497634e1b25b5bb1cf091e9948729f58d1956d660f035d0d4da  v1.8.1/libs/libtree_sitter_vue.so
+18b1c29dc1ce4847d1ac0f6762046c0dcdd05cddb728d6efe602ba9e88bdecb6  v1.8.1/manifest.json

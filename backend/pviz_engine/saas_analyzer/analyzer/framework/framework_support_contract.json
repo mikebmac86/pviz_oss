@@ -1,0 +1,4465 @@
+{
+ "campaign": "PVIZ-FRAMEWORK-20261020",
+ "frameworks": [
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "actix_web",
+   "name": "Actix Web",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f02_routes.py::test_rust_route_inventory_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.rust_adapter",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.ordering",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F08",
+   "claimed_level": "REGISTRATION_AWARE",
+   "f08_contract": {
+    "modelled": "router verbs + group prefixes; [Controller, 'method'] / '#subpath.method' handlers through exact package.json imports entries",
+    "not_modelled": "resource routes, named routes, middleware stacks, ace commands, v5 IoC strings"
+   },
+   "framework": "adonisjs",
+   "name": "AdonisJS",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f08_unique.py::test_adonis_routes_groups_and_subpath_imports"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.ts_unique",
+     "test:test_framework_f08_unique.py::test_adonis_routes_groups_and_subpath_imports"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f08_unique.py::test_adonis_routes_groups_and_subpath_imports"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.ts_unique",
+     "test:test_framework_f08_unique.py::test_adonis_routes_groups_and_subpath_imports"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f08_unique.py::test_adonis_routes_groups_and_subpath_imports"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "android",
+   "name": "Android",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f05_runtime.py::test_jvm_lifecycle_manifests_junit_compose"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_jvm_lifecycle_manifests_junit_compose"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_jvm_lifecycle_manifests_junit_compose"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_jvm_lifecycle_manifests_junit_compose"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.events",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F03",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "angular",
+   "name": "Angular",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f03_declarative.py::test_nest_angular_routes_di_typed_receivers_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f03_declarative.py::test_nest_angular_routes_di_typed_receivers_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.ts_declarative",
+     "test:test_framework_f03_declarative.py::test_nest_angular_routes_di_typed_receivers_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f03_declarative.py::test_di_resolution_statuses"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F04",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "astro",
+   "name": "Astro",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f04_conventions.py::test_file_route_liveness_entry_files"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.components",
+     "test:test_framework_f04_conventions.py::test_sfc_ingestion_routes_templates_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f04_conventions.py::test_sfc_ingestion_routes_templates_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.file_routes",
+     "test:test_framework_f04_conventions.py::test_sfc_ingestion_routes_templates_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f04_conventions.py::test_segment_grammars_all_frameworks"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "axum",
+   "name": "Axum",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f02_routes.py::test_rust_route_inventory_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.rust_adapter",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.ordering",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F08",
+   "claimed_level": "REGISTRATION_AWARE",
+   "f08_contract": {
+    "modelled": "web.Router (F02); Include / NSInclude @router comment routes; NewNamespace / NSNamespace prefixes; NSRouter mapping strings; Prepare / Finish lifecycle",
+    "not_modelled": "AutoRouter, filters, multi-mapping web.Router strings, generated commentsRouter files"
+   },
+   "framework": "beego",
+   "name": "Beego",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f08_unique.py::test_beego_comment_routes_namespaces_lifecycle"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.go_beego",
+     "test:test_framework_f08_unique.py::test_beego_comment_routes_namespaces_lifecycle"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f08_unique.py::test_beego_comment_routes_namespaces_lifecycle"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.go_beego",
+     "test:test_framework_f08_unique.py::test_beego_comment_routes_namespaces_lifecycle"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f08_unique.py::test_beego_comment_routes_namespaces_lifecycle"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F08",
+   "claimed_level": "RUNTIME_AWARE",
+   "f08_contract": {
+    "modelled": "ECS_SYSTEM per add_systems leaf (schedule label, sets, chain/before/after, run_if conditions) on proven App values; ECS_ACCESS read/write/filter/exclude sets from system parameter types; Plugin lifecycle; App::run entry; ECS_COMPONENT derives",
+    "not_modelled": "observers/triggers, configure_sets ordering, closure system params, exclusive World systems, state transitions at run time"
+   },
+   "framework": "bevy",
+   "name": "Bevy",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f08_unique.py::test_bevy_systems_access_ordering_and_controls"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.rust_ecs",
+     "test:test_framework_f08_unique.py::test_bevy_systems_access_ordering_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f08_unique.py::test_bevy_systems_access_ordering_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f08_unique.py::test_bevy_systems_access_ordering_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.rust_ecs",
+     "test:test_framework_f08_unique.py::test_bevy_systems_access_ordering_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.rust_ecs",
+     "test:test_framework_f08_unique.py::test_bevy_systems_access_ordering_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f08_unique.py::test_bevy_systems_access_ordering_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": false,
+   "claimed_in": "F01",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "celery",
+   "name": "Celery",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:legacy_leaf",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.python_adapters",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f01_model.py::test_status_encoding_and_canonical_bytes"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "chi",
+   "name": "Chi",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_detail_overlay_and_method_symbol_roles",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f02_routes.py::test_go_route_inventory_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_go_detail_overlay_and_method_symbol_roles"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.go_adapter",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.ordering",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "clap",
+   "name": "clap",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.rust_commands",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.events",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "cobra",
+   "name": "Cobra",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_detail_overlay_and_method_symbol_roles",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_go_detail_overlay_and_method_symbol_roles"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.go_commands",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.events",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "compose",
+   "name": "Jetpack Compose",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "adapter:analyzer.framework.compose",
+     "test:test_framework_f04_conventions.py::test_compose_role_marking_and_control"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_jvm_lifecycle_manifests_junit_compose"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_jvm_lifecycle_manifests_junit_compose"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F03",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "dagger",
+   "name": "Dagger",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_declarative",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f03_declarative.py::test_di_resolution_statuses"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F08",
+   "claimed_level": "RUNTIME_AWARE",
+   "f08_contract": {
+    "modelled": "table!/joinable!/derive entities (F06); embed_migrations! ordered migration entries + runners",
+    "not_modelled": "SQL bodies, query-DSL table usage, schema inference from migrations"
+   },
+   "framework": "diesel",
+   "name": "Diesel",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f08_unique.py::test_rocket_mounts_launch_and_diesel_migrations"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.orm",
+     "test:test_framework_f06_persistence.py::test_tonic_diesel_seaorm_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f08_unique.py::test_rocket_mounts_launch_and_diesel_migrations"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f08_unique.py::test_rocket_mounts_launch_and_diesel_migrations"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.rust_persistence",
+     "test:test_framework_f08_unique.py::test_rocket_mounts_launch_and_diesel_migrations"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.rust_persistence",
+     "test:test_framework_f08_unique.py::test_rocket_mounts_launch_and_diesel_migrations"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f08_unique.py::test_rocket_mounts_launch_and_diesel_migrations"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F07",
+   "claimed_level": "REGISTRATION_AWARE",
+   "f08_contract": {
+    "modelled": "#[component] COMPONENT declarations; rsx! component uses by bounded token scan (PARTIAL by design); #[server] RPC_IMPLEMENTATION (F07)",
+    "not_modelled": "macro expansion, Routable enum routing, hooks"
+   },
+   "framework": "dioxus",
+   "name": "Dioxus",
+   "surfaces": {
+    "cross_runtime_joins": [
+     "module:analyzer.framework.crossruntime",
+     "test:test_framework_f07_crossruntime.py::test_wasm_exports_and_server_functions"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f07_crossruntime.py::test_wasm_exports_and_server_functions"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f07_crossruntime.py::test_wasm_exports_and_server_functions"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f07_crossruntime.py::test_wasm_exports_and_server_functions"
+    ],
+    "macro_components": [
+     "module:analyzer.framework.rust_ui_macros",
+     "test:test_framework_f08_unique.py::test_leptos_dioxus_yew_components_partial_scan"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.rust_crossruntime",
+     "test:test_framework_f07_crossruntime.py::test_wasm_exports_and_server_functions"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f07_crossruntime.py::test_join_statuses_scoping_and_determinism"
+    ]
+   }
+  },
+  {
+   "charter": false,
+   "claimed_in": "F01",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "django",
+   "name": "Django",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:legacy_leaf",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.python_adapters",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f01_model.py::test_status_encoding_and_canonical_bytes"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F06",
+   "claimed_level": "STRUCTURAL",
+   "framework": "drizzle",
+   "name": "Drizzle",
+   "surfaces": {
+    "declarations_or_roles": [
+     "module:analyzer.framework.orm",
+     "test:test_framework_f06_persistence.py::test_prisma_typeorm_drizzle_trpc_tanstack_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "dropwizard",
+   "name": "Dropwizard",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f05_runtime.py::test_jvm_lifecycle_manifests_junit_compose"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_jvm_lifecycle_manifests_junit_compose"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_jvm_lifecycle_manifests_junit_compose"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "echo",
+   "name": "Echo",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_detail_overlay_and_method_symbol_roles",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f02_routes.py::test_go_route_inventory_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_go_detail_overlay_and_method_symbol_roles"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.go_adapter",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.ordering",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "electron",
+   "name": "Electron",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "cross_runtime_joins": [
+     "module:analyzer.framework.crossruntime",
+     "test:test_framework_f07_crossruntime.py::test_electron_ipc_modes_and_app_scoping"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "entry_points": [
+     "module:analyzer.framework.runtime_entries",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.ts_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.events",
+     "test:test_framework_f07_crossruntime.py::test_electron_ipc_modes_and_app_scoping"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F02",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "elysia",
+   "name": "Elysia",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f02_routes.py::test_ts_route_inventory_and_controls"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f02_routes.py::test_ts_route_inventory_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f02_engine.py::test_unknown_receiver_is_partial_and_unproven_rows"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.ts_adapter",
+     "test:test_framework_f02_routes.py::test_ts_route_inventory_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f01_model.py::test_status_encoding_and_canonical_bytes"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "express",
+   "name": "Express",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_express_prisma_trpc_fastify_paths_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f02_routes.py::test_ts_route_inventory_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_express_prisma_trpc_fastify_paths_and_controls"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_express_prisma_trpc_fastify_paths_and_controls"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.ts_adapter",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.ordering",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_express_prisma_trpc_fastify_paths_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": false,
+   "claimed_in": "F01",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "fastapi",
+   "name": "FastAPI",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:legacy_leaf",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.python_adapters",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f01_model.py::test_status_encoding_and_canonical_bytes"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "fastify",
+   "name": "Fastify",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_express_prisma_trpc_fastify_paths_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f02_routes.py::test_ts_route_inventory_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_express_prisma_trpc_fastify_paths_and_controls"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_express_prisma_trpc_fastify_paths_and_controls"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.ts_adapter",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.ordering",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_express_prisma_trpc_fastify_paths_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "fiber",
+   "name": "Fiber",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f02_routes.py::test_go_route_inventory_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.go_adapter",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.ordering",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ]
+   }
+  },
+  {
+   "charter": false,
+   "claimed_in": "F01",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "flask",
+   "name": "Flask",
+   "surfaces": {
+    "cross_runtime_joins": [
+     "module:analyzer.framework.crossruntime",
+     "test:test_framework_f07_crossruntime.py::test_web_http_server_actions_and_controls"
+    ],
+    "dead_code_projection": [
+     "liveness:legacy_leaf",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.python_adapters",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f01_model.py::test_status_encoding_and_canonical_bytes"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F03",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "fx",
+   "name": "Fx",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f03_declarative.py::test_fx_wire_providers_invoke_hooks_generated_binding"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f03_declarative.py::test_fx_wire_providers_invoke_hooks_generated_binding"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f03_declarative.py::test_fx_wire_providers_invoke_hooks_generated_binding"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.go_di",
+     "test:test_framework_f03_declarative.py::test_fx_wire_providers_invoke_hooks_generated_binding"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.declarative",
+     "test:test_framework_f03_declarative.py::test_fx_wire_providers_invoke_hooks_generated_binding"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f03_declarative.py::test_di_resolution_statuses"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "gin",
+   "name": "Gin",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_detail_overlay_and_method_symbol_roles",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f02_routes.py::test_go_route_inventory_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_go_detail_overlay_and_method_symbol_roles"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.go_adapter",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.ordering",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F06",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "go_kit",
+   "name": "go-kit",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f06_persistence.py::test_bundle_inventories_entries_and_liveness"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f06_persistence.py::test_grpc_kratos_gozero_gokit_gorm_generated_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f06_persistence.py::test_grpc_kratos_gozero_gokit_gorm_generated_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.go_persistence",
+     "test:test_framework_f06_persistence.py::test_grpc_kratos_gozero_gokit_gorm_generated_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f06_persistence.py::test_tables_relations_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F06",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "go_zero",
+   "name": "go-zero",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f06_persistence.py::test_bundle_inventories_entries_and_liveness"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f06_persistence.py::test_grpc_kratos_gozero_gokit_gorm_generated_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f06_persistence.py::test_grpc_kratos_gozero_gokit_gorm_generated_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.go_persistence",
+     "test:test_framework_f06_persistence.py::test_grpc_kratos_gozero_gokit_gorm_generated_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f06_persistence.py::test_tables_relations_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "gorilla_mux",
+   "name": "Gorilla/mux",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f02_routes.py::test_go_route_inventory_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.go_adapter",
+     "test:test_framework_f05_runtime.py::test_go_middleware_chains_cobra_tree_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.ordering",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F06",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "gorm",
+   "name": "GORM",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f06_persistence.py::test_bundle_inventories_entries_and_liveness"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.orm",
+     "test:test_framework_f06_persistence.py::test_grpc_kratos_gozero_gokit_gorm_generated_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f06_persistence.py::test_grpc_kratos_gozero_gokit_gorm_generated_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.go_persistence",
+     "test:test_framework_f06_persistence.py::test_grpc_kratos_gozero_gokit_gorm_generated_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f06_persistence.py::test_tables_relations_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "grpc_go",
+   "name": "gRPC-Go",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_detail_overlay_and_method_symbol_roles",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "cross_runtime_joins": [
+     "module:analyzer.framework.crossruntime",
+     "test:test_framework_f07_crossruntime.py::test_grpc_go_client_rust_server_and_back"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f06_persistence.py::test_bundle_inventories_entries_and_liveness"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f06_persistence.py::test_grpc_kratos_gozero_gokit_gorm_generated_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f06_persistence.py::test_grpc_kratos_gozero_gokit_gorm_generated_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f06_persistence.py::test_grpc_kratos_gozero_gokit_gorm_generated_and_controls"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_go_detail_overlay_and_method_symbol_roles"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.go_persistence",
+     "test:test_framework_f06_persistence.py::test_grpc_kratos_gozero_gokit_gorm_generated_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.idl",
+     "test:test_framework_f06_persistence.py::test_proto_prisma_api_and_generated_headers"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f06_persistence.py::test_tables_relations_and_controls"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F06",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "hibernate",
+   "name": "Hibernate",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f06_persistence.py::test_bundle_inventories_entries_and_liveness"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.orm",
+     "test:test_framework_f06_persistence.py::test_jpa_spring_data_mybatis_dagger_fxml_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f06_persistence.py::test_jpa_spring_data_mybatis_dagger_fxml_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_persistence",
+     "test:test_framework_f06_persistence.py::test_jpa_spring_data_mybatis_dagger_fxml_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f06_persistence.py::test_tables_relations_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F06",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "hilt",
+   "name": "Hilt",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f06_persistence.py::test_bundle_inventories_entries_and_liveness"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.orm",
+     "test:test_framework_f06_persistence.py::test_kotlin_entities_repository_and_hilt"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f06_persistence.py::test_kotlin_entities_repository_and_hilt"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_persistence",
+     "test:test_framework_f06_persistence.py::test_kotlin_entities_repository_and_hilt"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f06_persistence.py::test_tables_relations_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "hono",
+   "name": "Hono",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f02_routes.py::test_ts_route_inventory_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.ts_adapter",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.ordering",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F03",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "jakarta_cdi",
+   "name": "Jakarta CDI",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_declarative",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.declarative",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f03_declarative.py::test_di_resolution_statuses"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "jakarta_persistence",
+   "name": "Jakarta Persistence",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_jvm_test_conventions_kotlin_mapped_java_reported",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f06_persistence.py::test_bundle_inventories_entries_and_liveness"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.orm",
+     "test:test_framework_f06_persistence.py::test_jpa_spring_data_mybatis_dagger_fxml_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f06_persistence.py::test_jpa_spring_data_mybatis_dagger_fxml_and_controls"
+    ],
+    "entry_points": [
+     "not_applicable:entities and entity callbacks are invoked by the persistence provider during ORM operations, never as runtime entries",
+     "test:test_framework_f09_surfaces.py::test_spring_data_and_jpa_create_no_runtime_entries"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_persistence",
+     "test:test_framework_f06_persistence.py::test_jpa_spring_data_mybatis_dagger_fxml_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.orm",
+     "test:test_framework_f06_persistence.py::test_jpa_spring_data_mybatis_dagger_fxml_and_controls"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f06_persistence.py::test_tables_relations_and_controls"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "javafx",
+   "name": "JavaFX",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f05_runtime.py::test_jvm_lifecycle_manifests_junit_compose"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_jvm_lifecycle_manifests_junit_compose"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_jvm_lifecycle_manifests_junit_compose"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "jax_rs",
+   "name": "JAX-RS",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_jvm_test_conventions_kotlin_mapped_java_reported",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_declarative",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.declarative",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows",
+     "test:test_framework_f09_surfaces.py::test_jvm_test_conventions_kotlin_mapped_java_reported"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f03_declarative.py::test_di_resolution_statuses"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "junit5",
+   "name": "JUnit 5",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f05_runtime.py::test_jvm_lifecycle_manifests_junit_compose"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_jvm_lifecycle_manifests_junit_compose"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_jvm_lifecycle_manifests_junit_compose"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": false,
+   "claimed_in": "F01",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "jvm_runtime",
+   "language_runtime": true,
+   "name": "JVM main (Java/Kotlin)",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f01_runtime_entries.py::test_kotlin_main_entries_and_controls"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f01_runtime_entries.py::test_kotlin_main_entries_and_controls"
+    ],
+    "detection_record": [
+     "module:analyzer.framework.manifests",
+     "test:test_framework_f01_runtime_entries.py::test_rust_and_node_entries_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f01_runtime_entries.py::test_rust_and_node_entries_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.runtime_entries",
+     "test:test_framework_f01_runtime_entries.py::test_kotlin_main_entries_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f01_model.py::test_status_encoding_and_canonical_bytes"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "koa",
+   "name": "Koa",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f02_routes.py::test_ts_route_inventory_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.ts_adapter",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.ordering",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F06",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "kratos",
+   "name": "Kratos",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f06_persistence.py::test_bundle_inventories_entries_and_liveness"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f06_persistence.py::test_grpc_kratos_gozero_gokit_gorm_generated_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f06_persistence.py::test_grpc_kratos_gozero_gokit_gorm_generated_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f06_persistence.py::test_grpc_kratos_gozero_gokit_gorm_generated_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.go_persistence",
+     "test:test_framework_f06_persistence.py::test_grpc_kratos_gozero_gokit_gorm_generated_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.idl",
+     "test:test_framework_f06_persistence.py::test_proto_prisma_api_and_generated_headers"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f06_persistence.py::test_tables_relations_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "ktor",
+   "name": "Ktor",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_jvm_test_conventions_kotlin_mapped_java_reported",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f02_routes.py::test_jvm_route_inventory_annotation_facts_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_jvm_filters_interceptors_security_webxml_ktor"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_jvm_filters_interceptors_security_webxml_ktor"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_adapter",
+     "test:test_framework_f05_runtime.py::test_jvm_filters_interceptors_security_webxml_ktor"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.ordering",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F07",
+   "claimed_level": "REGISTRATION_AWARE",
+   "f08_contract": {
+    "modelled": "#[component] COMPONENT declarations; view! tag uses by bounded token scan (PARTIAL by design); #[server] RPC_IMPLEMENTATION (F07)",
+    "not_modelled": "macro expansion, routing (<Route>), props flow, signals"
+   },
+   "framework": "leptos",
+   "name": "Leptos",
+   "surfaces": {
+    "cross_runtime_joins": [
+     "module:analyzer.framework.crossruntime",
+     "test:test_framework_f07_crossruntime.py::test_wasm_exports_and_server_functions"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f07_crossruntime.py::test_wasm_exports_and_server_functions"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f07_crossruntime.py::test_wasm_exports_and_server_functions"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f07_crossruntime.py::test_wasm_exports_and_server_functions"
+    ],
+    "macro_components": [
+     "module:analyzer.framework.rust_ui_macros",
+     "test:test_framework_f08_unique.py::test_leptos_dioxus_yew_components_partial_scan"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.rust_crossruntime",
+     "test:test_framework_f07_crossruntime.py::test_wasm_exports_and_server_functions"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f07_crossruntime.py::test_join_statuses_scoping_and_determinism"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "lit",
+   "name": "Lit",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "adapter:analyzer.framework.components",
+     "test:test_framework_f04_conventions.py::test_lit_angular_preact_components_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.ts_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F03",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "micronaut",
+   "name": "Micronaut",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_declarative",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.declarative",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f03_declarative.py::test_di_resolution_statuses"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F06",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "mybatis",
+   "name": "MyBatis",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f06_persistence.py::test_bundle_inventories_entries_and_liveness"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.orm",
+     "test:test_framework_f06_persistence.py::test_jpa_spring_data_mybatis_dagger_fxml_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f06_persistence.py::test_jpa_spring_data_mybatis_dagger_fxml_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_persistence",
+     "test:test_framework_f06_persistence.py::test_jpa_spring_data_mybatis_dagger_fxml_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f06_persistence.py::test_tables_relations_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "nestjs",
+   "name": "NestJS",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f03_declarative.py::test_nest_angular_routes_di_typed_receivers_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f03_declarative.py::test_nest_angular_routes_di_typed_receivers_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f03_declarative.py::test_nest_angular_routes_di_typed_receivers_and_controls"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.ts_declarative",
+     "test:test_framework_f03_declarative.py::test_nest_angular_routes_di_typed_receivers_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.declarative",
+     "test:test_framework_f03_declarative.py::test_nest_angular_routes_di_typed_receivers_and_controls"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f03_declarative.py::test_di_resolution_statuses"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "net_http",
+   "name": "net/http",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_detail_overlay_and_method_symbol_roles",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "cross_runtime_joins": [
+     "module:analyzer.framework.crossruntime",
+     "test:test_framework_f07_crossruntime.py::test_web_http_server_actions_and_controls"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f02_routes.py::test_ts_route_inventory_and_controls"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f02_routes.py::test_go_route_inventory_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f02_engine.py::test_unknown_receiver_is_partial_and_unproven_rows"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_go_detail_overlay_and_method_symbol_roles"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.go_adapter",
+     "test:test_framework_f02_routes.py::test_go_route_inventory_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.imperative",
+     "test:test_framework_f02_routes.py::test_go_route_inventory_and_controls"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_go_paths_tests_persistence_rpc_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f01_model.py::test_status_encoding_and_canonical_bytes"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "nextjs",
+   "name": "Next.js",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "cross_runtime_joins": [
+     "module:analyzer.framework.crossruntime",
+     "test:test_framework_f07_crossruntime.py::test_web_http_server_actions_and_controls"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f04_conventions.py::test_file_route_liveness_entry_files"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.components",
+     "test:test_framework_f04_conventions.py::test_next_routes_jsx_components_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f04_conventions.py::test_next_routes_jsx_components_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f04_conventions.py::test_next_routes_jsx_components_and_controls"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.file_routes",
+     "test:test_framework_f04_conventions.py::test_next_routes_jsx_components_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.file_routes",
+     "test:test_framework_f04_conventions.py::test_segment_grammars_all_frameworks"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f04_conventions.py::test_segment_grammars_all_frameworks"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "nitro_h3",
+   "name": "Nitro / h3",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f02_routes.py::test_ts_route_inventory_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.ts_adapter",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.ordering",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ]
+   }
+  },
+  {
+   "charter": false,
+   "claimed_in": "F01",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "node_runtime",
+   "language_runtime": true,
+   "name": "package.json main/bin",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f01_runtime_entries.py::test_kotlin_main_entries_and_controls"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f01_runtime_entries.py::test_kotlin_main_entries_and_controls"
+    ],
+    "detection_record": [
+     "module:analyzer.framework.manifests",
+     "test:test_framework_f01_runtime_entries.py::test_rust_and_node_entries_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f01_runtime_entries.py::test_rust_and_node_entries_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.runtime_entries",
+     "test:test_framework_f01_runtime_entries.py::test_kotlin_main_entries_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f01_model.py::test_status_encoding_and_canonical_bytes"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F04",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "nuxt",
+   "name": "Nuxt",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f04_conventions.py::test_file_route_liveness_entry_files"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.components",
+     "test:test_framework_f04_conventions.py::test_sfc_ingestion_routes_templates_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f04_conventions.py::test_sfc_ingestion_routes_templates_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f04_conventions.py::test_sfc_ingestion_routes_templates_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.file_routes",
+     "test:test_framework_f04_conventions.py::test_sfc_ingestion_routes_templates_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.file_routes",
+     "test:test_framework_f04_conventions.py::test_segment_grammars_all_frameworks"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f04_conventions.py::test_segment_grammars_all_frameworks"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F03",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "poem",
+   "name": "Poem",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f03_declarative.py::test_free_fn_attribute_routes_scopes_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f03_declarative.py::test_free_fn_attribute_routes_scopes_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f03_declarative.py::test_free_fn_attribute_routes_scopes_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.rust_declarative",
+     "test:test_framework_f03_declarative.py::test_free_fn_attribute_routes_scopes_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.declarative",
+     "test:test_framework_f03_declarative.py::test_free_fn_attribute_routes_scopes_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f03_declarative.py::test_di_resolution_statuses"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "preact",
+   "name": "Preact",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "adapter:analyzer.framework.components",
+     "test:test_framework_f04_conventions.py::test_lit_angular_preact_components_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.ts_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F06",
+   "claimed_level": "STRUCTURAL",
+   "f09_contract": {
+    "modelled": "schema.prisma models / relations / generated client (F06); client delegate calls on a proven PrismaClient binding -> ORM_ACCESS (F09)",
+    "not_modelled": "registration records and liveness (schema models are not code), $queryRaw SQL, extensions / middleware, clients passed through parameters"
+   },
+   "framework": "prisma",
+   "name": "Prisma",
+   "surfaces": {
+    "declarations_or_roles": [
+     "module:analyzer.framework.orm",
+     "test:test_framework_f06_persistence.py::test_prisma_typeorm_drizzle_trpc_tanstack_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "persistence_reach": [
+     "module:analyzer.framework.ts_persistence",
+     "test:test_framework_f09_surfaces.py::test_express_prisma_trpc_fastify_paths_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": false,
+   "claimed_in": "F01",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "pytest",
+   "name": "pytest",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:legacy_leaf",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.python_adapters",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f01_model.py::test_status_encoding_and_canonical_bytes"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "quarkus",
+   "name": "Quarkus",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f05_runtime.py::test_jvm_events_schedules_runners_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_jvm_events_schedules_runners_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_jvm_events_schedules_runners_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": false,
+   "claimed_in": "F01",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "rails",
+   "name": "Rails",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:legacy_leaf",
+     "test:test_framework_f01_reference_adapters.py::test_rails_leaf_projection_parity_and_route_records"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f01_reference_adapters.py::test_rails_leaf_projection_parity_and_route_records"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f01_reference_adapters.py::test_rails_leaf_projection_parity_and_route_records"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.rails_adapter",
+     "test:test_framework_f01_reference_adapters.py::test_rails_leaf_projection_parity_and_route_records"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f01_model.py::test_status_encoding_and_canonical_bytes"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "f09_contract": {
+    "modelled": "JSX components / uses (F04), hook callbacks (F05), createRoot(..).render / hydrateRoot / ReactDOM.render root entries (F09)",
+    "not_modelled": "context providers, router libraries, props / state flow"
+   },
+   "framework": "react",
+   "name": "React",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "adapter:analyzer.framework.components",
+     "test:test_framework_f04_conventions.py::test_next_routes_jsx_components_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "entry_points": [
+     "module:analyzer.framework.components",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.ts_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.ts_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F04",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "react_router",
+   "name": "React Router / Remix",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f04_conventions.py::test_file_route_liveness_entry_files"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.components",
+     "test:test_framework_f04_conventions.py::test_flat_config_tanstack_solid_nitro_strapi_routes"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f04_conventions.py::test_flat_config_tanstack_solid_nitro_strapi_routes"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f04_conventions.py::test_flat_config_tanstack_solid_nitro_strapi_routes"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.file_routes",
+     "test:test_framework_f04_conventions.py::test_flat_config_tanstack_solid_nitro_strapi_routes"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.file_routes",
+     "test:test_framework_f04_conventions.py::test_segment_grammars_all_frameworks"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f04_conventions.py::test_segment_grammars_all_frameworks"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F08",
+   "claimed_level": "REGISTRATION_AWARE",
+   "f08_contract": {
+    "modelled": "createSlice reducers / createAsyncThunk / extraReducers addCase keyed by action type; dispatch(generated action creator) publishers",
+    "not_modelled": "listener middleware, RTK Query, addMatcher, dispatch identity, dynamically built reducers"
+   },
+   "framework": "redux_toolkit",
+   "name": "Redux Toolkit",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f08_unique.py::test_redux_toolkit_tanstack_query_vite_and_controls"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.ts_unique",
+     "test:test_framework_f08_unique.py::test_redux_toolkit_tanstack_query_vite_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f08_unique.py::test_redux_toolkit_tanstack_query_vite_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.ts_unique",
+     "test:test_framework_f08_unique.py::test_redux_toolkit_tanstack_query_vite_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f08_unique.py::test_redux_toolkit_tanstack_query_vite_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F08",
+   "claimed_level": "RUNTIME_AWARE",
+   "f08_contract": {
+    "modelled": "attribute routes (F03) composed under .mount(prefix, routes![..]) by bounded token scan; #[launch] entry",
+    "not_modelled": "fairings, catchers, request guards, rank/format routing"
+   },
+   "framework": "rocket",
+   "name": "Rocket",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f03_declarative.py::test_free_fn_attribute_routes_scopes_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f03_declarative.py::test_free_fn_attribute_routes_scopes_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f08_unique.py::test_rocket_mounts_launch_and_diesel_migrations"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.rust_declarative",
+     "test:test_framework_f03_declarative.py::test_free_fn_attribute_routes_scopes_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.rust_declarative",
+     "test:test_framework_f08_unique.py::test_rocket_mounts_launch_and_diesel_migrations"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f03_declarative.py::test_di_resolution_statuses"
+    ]
+   }
+  },
+  {
+   "charter": false,
+   "claimed_in": "F01",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "rust_runtime",
+   "language_runtime": true,
+   "name": "Rust bin main",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f01_runtime_entries.py::test_kotlin_main_entries_and_controls"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f01_runtime_entries.py::test_kotlin_main_entries_and_controls"
+    ],
+    "detection_record": [
+     "module:analyzer.framework.manifests",
+     "test:test_framework_f01_runtime_entries.py::test_rust_and_node_entries_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f01_runtime_entries.py::test_rust_and_node_entries_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.runtime_entries",
+     "test:test_framework_f01_runtime_entries.py::test_kotlin_main_entries_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f01_model.py::test_status_encoding_and_canonical_bytes"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F06",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "sea_orm",
+   "name": "SeaORM",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f06_persistence.py::test_bundle_inventories_entries_and_liveness"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.orm",
+     "test:test_framework_f06_persistence.py::test_tonic_diesel_seaorm_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f06_persistence.py::test_tonic_diesel_seaorm_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.rust_persistence",
+     "test:test_framework_f06_persistence.py::test_tonic_diesel_seaorm_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f06_persistence.py::test_tables_relations_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "servlet",
+   "name": "Servlet",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_jvm_filters_interceptors_security_webxml_ktor"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_jvm_filters_interceptors_security_webxml_ktor"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_jvm_filters_interceptors_security_webxml_ktor"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.ordering",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F04",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "solid",
+   "name": "Solid / SolidStart",
+   "surfaces": {
+    "cross_runtime_joins": [
+     "module:analyzer.framework.crossruntime",
+     "test:test_framework_f07_crossruntime.py::test_web_http_server_actions_and_controls"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f04_conventions.py::test_file_route_liveness_entry_files"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.components",
+     "test:test_framework_f04_conventions.py::test_flat_config_tanstack_solid_nitro_strapi_routes"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f04_conventions.py::test_flat_config_tanstack_solid_nitro_strapi_routes"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.file_routes",
+     "test:test_framework_f04_conventions.py::test_flat_config_tanstack_solid_nitro_strapi_routes"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f04_conventions.py::test_segment_grammars_all_frameworks"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "spring_core",
+   "name": "Spring Boot / Core / DI",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_jvm_test_conventions_kotlin_mapped_java_reported",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_jvm_events_schedules_runners_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_jvm_events_schedules_runners_and_controls"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_jvm_events_schedules_runners_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.events",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "spring_data",
+   "name": "Spring Data / JPA",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_jvm_test_conventions_kotlin_mapped_java_reported",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f06_persistence.py::test_bundle_inventories_entries_and_liveness"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.orm",
+     "test:test_framework_f06_persistence.py::test_jpa_spring_data_mybatis_dagger_fxml_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f06_persistence.py::test_jpa_spring_data_mybatis_dagger_fxml_and_controls"
+    ],
+    "entry_points": [
+     "not_applicable:repositories are runtime proxies injected into application code, never runtime entries",
+     "test:test_framework_f09_surfaces.py::test_spring_data_and_jpa_create_no_runtime_entries"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_persistence",
+     "test:test_framework_f06_persistence.py::test_jpa_spring_data_mybatis_dagger_fxml_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.orm",
+     "test:test_framework_f06_persistence.py::test_jpa_spring_data_mybatis_dagger_fxml_and_controls"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f06_persistence.py::test_tables_relations_and_controls"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "spring_events",
+   "name": "Spring Events / Scheduling",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_jvm_test_conventions_kotlin_mapped_java_reported",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f05_runtime.py::test_jvm_events_schedules_runners_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_jvm_events_schedules_runners_and_controls"
+    ],
+    "entry_points": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_jvm_events_schedules_runners_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.events",
+     "test:test_framework_f05_runtime.py::test_jvm_events_schedules_runners_and_controls"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "spring_security",
+   "name": "Spring Security",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f05_runtime.py::test_jvm_filters_interceptors_security_webxml_ktor"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_jvm_filters_interceptors_security_webxml_ktor"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_jvm_filters_interceptors_security_webxml_ktor"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "spring_web",
+   "name": "Spring MVC / WebFlux",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_jvm_test_conventions_kotlin_mapped_java_reported",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_jvm_filters_interceptors_security_webxml_ktor"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_jvm_filters_interceptors_security_webxml_ktor"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_jvm_filters_interceptors_security_webxml_ktor"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.ordering",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_spring_path_di_events_persistence_and_entries",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_order_status_bodies_precedence_matchers_and_stacks"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": false,
+   "claimed_in": "F01",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "starlette",
+   "name": "Starlette",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:legacy_leaf",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.python_adapters",
+     "test:test_framework_f01_reference_adapters.py::test_python_reference_adapter_records_and_unproven_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f01_model.py::test_status_encoding_and_canonical_bytes"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F04",
+   "claimed_level": "REGISTRATION_AWARE",
+   "f08_contract": {
+    "modelled": "src/api conventions (F04) + content-type schema.json entities / relations",
+    "not_modelled": "runtime-generated CRUD internals, components/dynamic zones, lifecycles"
+   },
+   "framework": "strapi",
+   "name": "Strapi",
+   "surfaces": {
+    "content_type_entities": [
+     "module:analyzer.framework.ts_unique",
+     "test:test_framework_f08_unique.py::test_strapi_content_type_entities_and_relations"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f04_conventions.py::test_file_route_liveness_entry_files"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.components",
+     "test:test_framework_f04_conventions.py::test_flat_config_tanstack_solid_nitro_strapi_routes"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f04_conventions.py::test_flat_config_tanstack_solid_nitro_strapi_routes"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.file_routes",
+     "test:test_framework_f04_conventions.py::test_flat_config_tanstack_solid_nitro_strapi_routes"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f04_conventions.py::test_segment_grammars_all_frameworks"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F04",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "svelte",
+   "name": "Svelte / SvelteKit",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f04_conventions.py::test_file_route_liveness_entry_files"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.components",
+     "test:test_framework_f04_conventions.py::test_sfc_ingestion_routes_templates_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f04_conventions.py::test_sfc_ingestion_routes_templates_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f04_conventions.py::test_sfc_ingestion_routes_templates_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.file_routes",
+     "test:test_framework_f04_conventions.py::test_sfc_ingestion_routes_templates_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.file_routes",
+     "test:test_framework_f04_conventions.py::test_segment_grammars_all_frameworks"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f04_conventions.py::test_segment_grammars_all_frameworks"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F08",
+   "claimed_level": "STRUCTURAL",
+   "f08_contract": {
+    "modelled": "queryKey-keyed queryFn / mutationFn registrations; QueryClient invalidation publishers (exact keys)",
+    "not_modelled": "prefix key matching, query option factories across modules, cache semantics"
+   },
+   "framework": "tanstack_query",
+   "name": "TanStack Query",
+   "surfaces": {
+    "declarations_or_roles": [
+     "module:analyzer.framework.ts_unique",
+     "test:test_framework_f08_unique.py::test_redux_toolkit_tanstack_query_vite_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F04",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "tanstack_router",
+   "name": "TanStack Router",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f04_conventions.py::test_file_route_liveness_entry_files"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.components",
+     "test:test_framework_f04_conventions.py::test_flat_config_tanstack_solid_nitro_strapi_routes"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f04_conventions.py::test_flat_config_tanstack_solid_nitro_strapi_routes"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f04_conventions.py::test_flat_config_tanstack_solid_nitro_strapi_routes"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.file_routes",
+     "test:test_framework_f04_conventions.py::test_flat_config_tanstack_solid_nitro_strapi_routes"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.file_routes",
+     "test:test_framework_f04_conventions.py::test_segment_grammars_all_frameworks"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f04_conventions.py::test_segment_grammars_all_frameworks"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "tauri",
+   "name": "Tauri",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "cross_runtime_joins": [
+     "module:analyzer.framework.crossruntime",
+     "test:test_framework_f07_crossruntime.py::test_tauri_invoke_commands_and_controls"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.rust_commands",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.events",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "tokio",
+   "name": "Tokio",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.rust_commands",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.events",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "tonic",
+   "name": "tonic",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "cross_runtime_joins": [
+     "module:analyzer.framework.crossruntime",
+     "test:test_framework_f07_crossruntime.py::test_grpc_go_client_rust_server_and_back"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f06_persistence.py::test_bundle_inventories_entries_and_liveness"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.orm",
+     "test:test_framework_f06_persistence.py::test_tonic_diesel_seaorm_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f06_persistence.py::test_tonic_diesel_seaorm_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f06_persistence.py::test_tonic_diesel_seaorm_and_controls"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.rust_persistence",
+     "test:test_framework_f06_persistence.py::test_tonic_diesel_seaorm_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.idl",
+     "test:test_framework_f06_persistence.py::test_proto_prisma_api_and_generated_headers"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_rust_paths_and_tests",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f06_persistence.py::test_tables_relations_and_controls"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "tower",
+   "name": "Tower",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.rust_adapter",
+     "test:test_framework_f05_runtime.py::test_rust_layers_commands_tasks_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F09",
+   "claimed_level": "INTEGRATED",
+   "framework": "trpc",
+   "name": "tRPC",
+   "surfaces": {
+    "affected_test_mapping": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_express_prisma_trpc_fastify_paths_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_affected_tests_hops_and_controls"
+    ],
+    "blast_radius_overlay": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_prior_pass_apps_paths_and_overlay",
+     "slicer_test:test_framework_f09_app.py::test_overlay_keeps_base_identical"
+    ],
+    "cross_runtime_joins": [
+     "module:analyzer.framework.crossruntime",
+     "test:test_framework_f07_crossruntime.py::test_trpc_clients_and_controls"
+    ],
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f06_persistence.py::test_bundle_inventories_entries_and_liveness"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.orm",
+     "test:test_framework_f06_persistence.py::test_prisma_typeorm_drizzle_trpc_tanstack_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "determinism": [
+     "test:test_framework_f09_surfaces.py::test_determinism_two_seeds"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f06_persistence.py::test_prisma_typeorm_drizzle_trpc_tanstack_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f06_persistence.py::test_bundle_inventories_entries_and_liveness"
+    ],
+    "fixtures_miniapp_negative_controls": [
+     "test:test_framework_f09_surfaces.py::test_express_prisma_trpc_fastify_paths_and_controls"
+    ],
+    "framework_relations": [
+     "model:relations",
+     "test:test_framework_f09_surfaces.py::test_express_prisma_trpc_fastify_paths_and_controls"
+    ],
+    "guide_entry": [
+     "module:i_o.export_llm_json.export",
+     "test:test_framework_f09_surfaces.py::test_guide_framework_notes_and_edge_evidence_keys"
+    ],
+    "method_symbols_rows": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f09_surfaces.py::test_nest_next_react_electron_paths"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.ts_persistence",
+     "test:test_framework_f06_persistence.py::test_prisma_typeorm_drizzle_trpc_tanstack_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.ts_persistence",
+     "test:test_framework_f06_persistence.py::test_bundle_inventories_entries_and_liveness"
+    ],
+    "slicer_inventory_detail_path": [
+     "slicer:pviz_slicer.tools.framework_app",
+     "test:test_framework_f09_surfaces.py::test_express_prisma_trpc_fastify_paths_and_controls",
+     "slicer_test:test_framework_f09_app.py::test_detail_and_path_statuses"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f06_persistence.py::test_tables_relations_and_controls"
+    ],
+    "support_contract_check": [
+     "test:test_framework_f01_contract.py::test_contract_claims_have_evidence",
+     "test:test_framework_f09_surfaces.py::test_support_contract_f09_claims"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F06",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "typeorm",
+   "name": "TypeORM",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f06_persistence.py::test_bundle_inventories_entries_and_liveness"
+    ],
+    "declarations_or_roles": [
+     "module:analyzer.framework.orm",
+     "test:test_framework_f06_persistence.py::test_prisma_typeorm_drizzle_trpc_tanstack_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f06_persistence.py::test_prisma_typeorm_drizzle_trpc_tanstack_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.ts_persistence",
+     "test:test_framework_f06_persistence.py::test_prisma_typeorm_drizzle_trpc_tanstack_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f06_persistence.py::test_tables_relations_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "RUNTIME_AWARE",
+   "framework": "vertx",
+   "name": "Vert.x",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f02_routes.py::test_jvm_route_inventory_annotation_facts_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_jvm_events_schedules_runners_and_controls"
+    ],
+    "entry_points": [
+     "module:i_o.export_llm_json.builders_framework",
+     "test:test_framework_f05_runtime.py::test_jvm_events_schedules_runners_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.jvm_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_jvm_events_schedules_runners_and_controls"
+    ],
+    "runtime_semantics": [
+     "module:analyzer.framework.events",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F08",
+   "claimed_level": "STRUCTURAL",
+   "f08_contract": {
+    "modelled": "index.html / rollupOptions.input html module-script entries",
+    "not_modelled": "plugins/hooks, import.meta.glob, aliases, non-default root"
+   },
+   "framework": "vite",
+   "name": "Vite",
+   "surfaces": {
+    "declarations_or_roles": [
+     "module:analyzer.framework.ts_unique",
+     "test:test_framework_f08_unique.py::test_redux_toolkit_tanstack_query_vite_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F05",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "vue",
+   "name": "Vue",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f05_runtime.py::test_bundle_and_dead_code_surfaces"
+    ],
+    "declarations_or_roles": [
+     "adapter:analyzer.framework.components",
+     "test:test_framework_f04_conventions.py::test_sfc_ingestion_routes_templates_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.ts_runtime_hooks",
+     "test:test_framework_f05_runtime.py::test_ts_middleware_chains_lifecycle_events_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f05_runtime.py::test_key_join_and_controls"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F02",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "warp",
+   "name": "Warp",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f02_routes.py::test_ts_route_inventory_and_controls"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f02_routes.py::test_rust_route_inventory_and_controls"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f02_engine.py::test_unknown_receiver_is_partial_and_unproven_rows"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.rust_adapter",
+     "test:test_framework_f02_routes.py::test_rust_route_inventory_and_controls"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f01_model.py::test_status_encoding_and_canonical_bytes"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F03",
+   "claimed_level": "REGISTRATION_AWARE",
+   "framework": "wire",
+   "name": "Wire",
+   "surfaces": {
+    "dead_code_projection": [
+     "liveness:framework_registration",
+     "test:test_framework_f03_declarative.py::test_jvm_routes_di_receivers_controls_and_constructor_rows"
+    ],
+    "declarations_or_roles": [
+     "module:i_o.export_llm_json.builders_method_symbols",
+     "test:test_framework_f03_declarative.py::test_fx_wire_providers_invoke_hooks_generated_binding"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ],
+    "diagnostics_rows": [
+     "model:diagnostics",
+     "test:test_framework_f03_declarative.py::test_fx_wire_providers_invoke_hooks_generated_binding"
+    ],
+    "registration_records": [
+     "adapter:analyzer.framework.go_di",
+     "test:test_framework_f03_declarative.py::test_fx_wire_providers_invoke_hooks_generated_binding"
+    ],
+    "status_encoding": [
+     "model:status_encoding",
+     "test:test_framework_f03_declarative.py::test_di_resolution_statuses"
+    ]
+   }
+  },
+  {
+   "charter": true,
+   "claimed_in": "F08",
+   "claimed_level": "STRUCTURAL",
+   "f08_contract": {
+    "modelled": "#[function_component] / impl Component COMPONENT declarations; html! tag uses by bounded token scan (PARTIAL); Component lifecycle hooks",
+    "not_modelled": "macro expansion, yew_router, agents, props flow"
+   },
+   "framework": "yew",
+   "name": "Yew",
+   "surfaces": {
+    "declarations_or_roles": [
+     "module:analyzer.framework.rust_ui_macros",
+     "test:test_framework_f08_unique.py::test_leptos_dioxus_yew_components_partial_scan"
+    ],
+    "detection_record": [
+     "catalog",
+     "module:analyzer.framework.detection",
+     "test:test_framework_f01_detection.py::test_detection_exact_ambiguous_and_controls"
+    ]
+   }
+  }
+ ],
+ "note": "Claimed levels are machine-checked by analyzer/framework/support_contract.check_contract (test_framework_f01_contract.py); a claim never exceeds its evidence.",
+ "schema": "pviz.framework_support_contract.v1"
+}

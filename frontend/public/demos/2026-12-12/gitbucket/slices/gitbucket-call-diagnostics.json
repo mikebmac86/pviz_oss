@@ -1,0 +1,755 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "call_diagnostics",
+  "generated_at": "2026-12-12T13:17:37.541609+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "gitbucket",
+    "node_count": 276,
+    "edge_count": 1584
+  },
+  "params": {
+    "command": "call-diagnostics",
+    "language": null,
+    "status": [
+      "RESOLVED_INTERNAL"
+    ],
+    "reason": null,
+    "symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+    "match": "exact",
+    "identity_only": false,
+    "max_rows": 200,
+    "diagnostics_source": "auto"
+  },
+  "result": {
+    "schema": "pviz.slice.call_diagnostics.v1",
+    "format": {
+      "encoding": "call-diagnostics",
+      "notes": [
+        "UNRESOLVED/AMBIGUOUS/EXTERNAL rows are call_graph.diagnostics samples; RESOLVED_INTERNAL rows are aggregated caller->callee call_graph.edges (summary.count_units; opt-in: --status all).",
+        "dispatch_owner names the interface/owner of a dynamic-dispatch site; possible_callee_symbols are POSSIBLE targets, never resolved edges; external_symbol/external_source give a proven external callee identity.",
+        "Symbol matching (shared with symbol-detail): identity fields match on the full id, the qualified name after '<file>#', or -- for unqualified queries only -- the trailing member leaf; callee_name matches only as 'spelling'. rows[].match_basis names each matching field and its basis.",
+        "PVIZ-236: Go package-level initializers call as '<file>#<pkgvar:NAME>'; query the exact qualified '<pkgvar:NAME>' (query_suggestions offers it for a bare name).",
+        "bundle_coverage.*.bundle_sampled / bundle_truncated: the bundle itself is bounded; summary.rows_truncated: this output is bounded by --max-rows.",
+        "PVIZ-231: with the bundle's full-population sidecar present (diagnostics_population.state 'used'), UNRESOLVED/AMBIGUOUS/EXTERNAL rows are EVERY call site (bundle_coverage.*.rows_source 'sidecar', rows_complete); otherwise they are the bundle samples (rows_source 'bundle_sample')."
+      ]
+    },
+    "filters": {
+      "language": [],
+      "status": [
+        "RESOLVED_INTERNAL"
+      ],
+      "reason": [],
+      "symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+      "match": "exact",
+      "identity_only": false,
+      "diagnostics_source": "auto"
+    },
+    "summary": {
+      "rows_source": "bundle",
+      "rows_in_bundle_scope": 1394,
+      "rows_in_source_scope": 1394,
+      "rows_matched": 35,
+      "rows_emitted": 35,
+      "rows_total": 35,
+      "rows_truncated": false,
+      "max_rows": 200,
+      "resolved_internal_rows": 35,
+      "resolved_internal_call_sites_total": 48,
+      "resolved_internal_incoming_rows": 35,
+      "resolved_internal_incoming_call_sites_total": 48,
+      "count_units": "*_rows: aggregated caller->callee rows; *_call_sites_total: concrete call sites = sum(call_site_count), not len(lines)",
+      "rows_with_external_symbol": 0,
+      "rows_with_dispatch_owner": 0,
+      "rows_with_possible_callees": 0
+    },
+    "bundle_coverage": {
+      "RESOLVED_INTERNAL": {
+        "call_sites_total": 1801,
+        "edge_rows_in_bundle": 1394,
+        "bundle_truncated": false
+      }
+    },
+    "diagnostics_population": {
+      "state": "not_published"
+    },
+    "by_status": {
+      "RESOLVED_INTERNAL": 35
+    },
+    "by_status_total": 1,
+    "by_status_truncated": false,
+    "by_language": {
+      "scala": 35
+    },
+    "by_language_total": 1,
+    "by_language_truncated": false,
+    "by_reason": {
+      "scala_class_qualified_call": 35
+    },
+    "by_reason_total": 1,
+    "by_reason_truncated": false,
+    "rows": [
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/controller/api/ApiGitReferenceControllerBase.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/controller/api/ApiGitReferenceControllerBase.scala#gitbucket.core.controller.api.ApiGitReferenceControllerBase.checkPush",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          148
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/plugin/Images.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/plugin/Images.scala#gitbucket.core.plugin.Images.dataURI",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          8
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.getRepositoryRouting",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          99
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/AccountService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/AccountService.scala#gitbucket.core.service.AccountService.suspendAccount",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          211
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/AccountService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/AccountService.scala#gitbucket.core.service.AccountService.removeUser",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          320
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/CommitsService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/CommitsService.scala#gitbucket.core.service.CommitsService.createCommitComment",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          86
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/HandleCommentService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/HandleCommentService.scala#gitbucket.core.service.HandleCommentService.handleComment",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 6,
+        "lines": [
+          112,
+          114,
+          119,
+          121,
+          124,
+          126
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/HandleCommentService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/HandleCommentService.scala#gitbucket.core.service.HandleCommentService.deleteCommentByApi",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          140
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/HandleCommentService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/HandleCommentService.scala#gitbucket.core.service.HandleCommentService.updateCommentByApi",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 2,
+        "lines": [
+          178,
+          181
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/IssueCreationService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/IssueCreationService.scala#gitbucket.core.service.IssueCreationService.createIssue",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          68
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/IssuesService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/IssuesService.scala#gitbucket.core.service.IssuesService.registerIssueAssignee",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          652
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/MergeService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/MergeService.scala#gitbucket.core.service.MergeService.pullRemote",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          297
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/MergeService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/MergeService.scala#gitbucket.core.service.MergeService.getReceiveHooks",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          330
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/MergeService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/MergeService.scala#gitbucket.core.service.MergeService.mergePullRequest",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 4,
+        "lines": [
+          425,
+          447,
+          463,
+          481
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/PullRequestService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/PullRequestService.scala#gitbucket.core.service.PullRequestService.createPullRequest",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          179
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/RepositoryCommitFileService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/RepositoryCommitFileService.scala#gitbucket.core.service.RepositoryCommitFileService._createFiles",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 3,
+        "lines": [
+          175,
+          229,
+          236
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/RepositoryCreationService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/RepositoryCreationService.scala#gitbucket.core.service.RepositoryCreationService.createRepository",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          188
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/RepositoryCreationService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/RepositoryCreationService.scala#gitbucket.core.service.RepositoryCreationService.forkRepository",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          257
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/RepositoryService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/RepositoryService.scala#gitbucket.core.service.RepositoryService.renameRepository",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 2,
+        "lines": [
+          116,
+          118
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/RepositoryService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/RepositoryService.scala#gitbucket.core.service.RepositoryService.deleteRepository",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          136
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/service/RepositoryService.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/service/RepositoryService.scala#gitbucket.core.service.RepositoryService.readmeFiles",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          731
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/servlet/GitAuthenticationFilter.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/servlet/GitAuthenticationFilter.scala#gitbucket.core.servlet.GitAuthenticationFilter.doFilter",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          44
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/servlet/GitRepositoryServlet.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/servlet/GitRepositoryServlet.scala#gitbucket.core.servlet.GitBucketRepositoryResolver.open",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          183
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/servlet/GitRepositoryServlet.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/servlet/GitRepositoryServlet.scala#gitbucket.core.servlet.GitBucketReceivePackFactory.create",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          203
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/servlet/GitRepositoryServlet.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/servlet/GitRepositoryServlet.scala#gitbucket.core.servlet.CommitLogHook.onPreReceive",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          266
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/servlet/GitRepositoryServlet.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/servlet/GitRepositoryServlet.scala#gitbucket.core.servlet.CommitLogHook.onPostReceive",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 2,
+        "lines": [
+          367,
+          466
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/servlet/PluginAssetsServlet.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/servlet/PluginAssetsServlet.scala#gitbucket.core.servlet.PluginAssetsServlet.doGet",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/servlet/PluginControllerFilter.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/servlet/PluginControllerFilter.scala#gitbucket.core.servlet.PluginControllerFilter.destroy",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          17
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/servlet/PluginControllerFilter.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/servlet/PluginControllerFilter.scala#gitbucket.core.servlet.PluginControllerFilter.process",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          23
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/ssh/GitCommand.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/ssh/GitCommand.scala#gitbucket.core.ssh.GitCommandFactory.createCommand",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          243
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/ssh/GitCommand.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/ssh/GitCommand.scala#gitbucket.core.ssh.GitCommandFactory.pluginRepository",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          269
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/ssh/GitCommand.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/ssh/GitCommand.scala#gitbucket.core.ssh.GitCommandFactory.routing",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          271
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/view/helpers.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/view/helpers.scala#gitbucket.core.view.helpers.renderMarkup",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          152
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/view/helpers.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/view/helpers.scala#gitbucket.core.view.helpers.isRenderable",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          174
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "scala",
+        "caller_file": "src/main/scala/gitbucket/core/view/helpers.scala",
+        "caller_symbol": "src/main/scala/gitbucket/core/view/helpers.scala#gitbucket.core.view.helpers.decorateHtml",
+        "callee_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "callee_symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+        "confidence": 0.85,
+        "reason": "scala_class_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          474
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      }
+    ],
+    "warnings": [],
+    "match_resolution": {
+      "query_qualified": true,
+      "identities_matched": 1,
+      "leaf_only_identities_matched": 0,
+      "name_level_union": false,
+      "identities": [
+        "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply"
+      ],
+      "identities_total": 1,
+      "identities_truncated": false,
+      "leaf_only_identities": [],
+      "leaf_only_identities_total": 0,
+      "leaf_only_identities_truncated": false,
+      "rows_matched_by_callee_spelling_only": 0
+    },
+    "query_suggestions": []
+  }
+}

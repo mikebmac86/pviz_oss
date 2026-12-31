@@ -1,0 +1,2213 @@
+=========================== test session starts ===========================
+platform win32 -- Python 3.12.10, pytest-9.0.2, pluggy-1.6.0
+rootdir: <workspace>/scrapy-master-post
+configfile: pyproject.toml
+plugins: anyio-4.12.1, asyncio-1.3.0, timeout-2.4.0, twisted-1.14.3
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collected 3667 items / 1 skipped
+
+tests\test_addons.py .........                                       [  0%]
+tests\test_closespider.py .......                                    [  0%]
+tests\test_cmdline\__init__.py .....                                 [  0%]
+tests\test_cmdline_crawl_with_pipeline\__init__.py ..                [  0%]
+tests\test_command_check.py ............                             [  0%]
+tests\test_command_crawl.py .....                                    [  1%]
+tests\test_command_fetch.py ....                                     [  1%]
+tests\test_command_genspider.py ..............................       [  2%]
+tests\test_command_parse.py FFFFFFFFFFFF.FFF.F.F.                    [  2%]
+tests\test_command_shell.py FFFFFFFFFFFFFFFFFF                       [  3%]
+tests\test_command_startproject.py ........                          [  3%]
+tests\test_command_version.py ..                                     [  3%]
+tests\test_commands.py ..........F...........                        [  3%]
+tests\test_contracts.py ..............                               [  4%]
+tests\test_core_downloader.py ..........                             [  4%]
+tests\test_core_scraper.py F                                         [  4%]
+tests\test_crawl.py .....................................s....x.x... [  5%]
+..............                                                       [  6%]
+tests\test_dependencies.py s                                         [  6%]
+tests\test_downloader_handler_httpx.py ............................. [  7%]
+.......................ss........................................... [  8%]
+............................................ss...................... [ 10%]
+..........s....s............sssssssss                                [ 11%]
+tests\test_downloader_handler_twisted_ftp.py ......s......           [ 12%]
+tests\test_downloader_handler_twisted_http10.py .................... [ 12%]
+...............................ss...........s....................... [ 14%]
+.............................ss...........s...ss                     [ 15%]
+tests\test_downloader_handler_twisted_http11.py .................... [ 16%]
+................................ss.................................. [ 18%]
+...................................................ss............... [ 20%]
+.................s........s.................                         [ 21%]
+tests\test_downloader_handler_twisted_http2.py sssssssssssssssssssss [ 21%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 23%]
+sssssssssssssssss                                                    [ 24%]
+tests\test_downloader_handlers.py .......sssssss........             [ 24%]
+tests\test_downloadermiddleware.py ...........F.                     [ 25%]
+tests\test_downloadermiddleware_ajaxcrawlable.py .....               [ 25%]
+tests\test_downloadermiddleware_cookies.py ............xx.x......... [ 26%]
+...............                                                      [ 26%]
+tests\test_downloadermiddleware_defaultheaders.py ..                 [ 26%]
+tests\test_downloadermiddleware_downloadtimeout.py ....              [ 26%]
+tests\test_downloadermiddleware_httpauth.py .......                  [ 26%]
+tests\test_downloadermiddleware_httpcache.py ....................... [ 27%]
+..................................                                   [ 28%]
+tests\test_downloadermiddleware_httpcompression.py .....s.s......... [ 28%]
+..........s..ss..ss..ss..ss..ss..ss..s                               [ 29%]
+tests\test_downloadermiddleware_httpproxy.py ....................... [ 30%]
+....                                                                 [ 30%]
+tests\test_downloadermiddleware_offsite.py ......................... [ 31%]
+.....................                                                [ 31%]
+tests\test_downloadermiddleware_redirect.py ........................ [ 32%]
+.................................................................... [ 34%]
+......................................................               [ 35%]
+tests\test_downloadermiddleware_retry.py ........................... [ 36%]
+.....                                                                [ 36%]
+tests\test_downloadermiddleware_robotstxt.py .............ssssssssss [ 37%]
+sss                                                                  [ 37%]
+tests\test_downloadermiddleware_stats.py ...                         [ 37%]
+tests\test_downloadermiddleware_useragent.py ...                     [ 37%]
+tests\test_downloaderslotssettings.py .FF..                          [ 37%]
+tests\test_dupefilters.py ..........                                 [ 37%]
+tests\test_engine_loop.py ......                                     [ 38%]
+tests\test_exporters.py ............................................ [ 39%]
+.................................................................... [ 41%]
+........................................                             [ 42%]
+tests\test_extension_periodic_log.py ...                             [ 42%]
+tests\test_extension_statsmailer.py ....                             [ 42%]
+tests\test_extension_telnet.py ...                                   [ 42%]
+tests\test_extension_throttle.py ................................... [ 43%]
+........                                                             [ 43%]
+tests\test_feedexport.py ................sssssssssssssssssss........ [ 44%]
+......................................................s............. [ 46%]
+...                                                                  [ 46%]
+tests\test_http2_client_protocol.py ssssssssssssssssssssssssss       [ 47%]
+tests\test_http_cookies.py ............                              [ 47%]
+tests\test_http_headers.py ..................                        [ 48%]
+tests\test_http_request.py ......................................... [ 49%]
+.................................................................... [ 51%]
+.................................................................... [ 53%]
+........                                                             [ 53%]
+tests\test_http_response.py ........................................ [ 54%]
+....................................FF.............................. [ 56%]
+....................FF.............................................. [ 58%]
+...FF.....................................................FF..       [ 59%]
+tests\test_item.py ...................                               [ 60%]
+tests\test_link.py ...                                               [ 60%]
+tests\test_linkextractors.py ....................................    [ 61%]
+tests\test_loader.py ............................................... [ 62%]
+........................                                             [ 63%]
+tests\test_logformatter.py ........................                  [ 64%]
+tests\test_logstats.py ...                                           [ 64%]
+tests\test_mail.py .......                                           [ 64%]
+tests\test_middleware.py F..FF                                       [ 64%]
+tests\test_pipeline_crawl.py .....sssss                              [ 64%]
+tests\test_pipeline_files.py .............................ssss.....  [ 65%]
+tests\test_pipeline_media.py ...........................             [ 66%]
+tests\test_pipelines.py ...s............F...                         [ 67%]
+tests\test_poet.py .                                                 [ 67%]
+tests\test_pqueues.py .s...s.......                                  [ 67%]
+tests\test_proxy_connect.py sss                                      [ 67%]
+tests\test_request_attribute_binding.py .......                      [ 67%]
+tests\test_request_cb_kwargs.py .                                    [ 67%]
+tests\test_request_dict.py ...............                           [ 68%]
+tests\test_request_left.py ....                                      [ 68%]
+tests\test_responsetypes.py .......                                  [ 68%]
+tests\test_robotstxt_interface.py .........sssssssss......s          [ 69%]
+tests\test_scheduler.py .................                            [ 69%]
+tests\test_scheduler_base.py ........FF                              [ 69%]
+tests\test_scrapy__getattr__.py .                                    [ 69%]
+tests\test_selector.py ..........s                                   [ 70%]
+tests\test_settings\__init__.py ..................xx................ [ 71%]
+.................................................................... [ 73%]
+..                                                                   [ 73%]
+tests\test_signals.py ..                                             [ 73%]
+tests\test_spider.py ............................................... [ 74%]
+...............F..............................F                      [ 75%]
+tests\test_spider_start.py F......F...                               [ 76%]
+tests\test_spiderloader\__init__.py .................                [ 76%]
+tests\test_spidermiddleware.py ..................................... [ 77%]
+................F                                                    [ 77%]
+tests\test_spidermiddleware_base.py ....                             [ 78%]
+tests\test_spidermiddleware_depth.py .                               [ 78%]
+tests\test_spidermiddleware_httperror.py ............                [ 78%]
+tests\test_spidermiddleware_output_chain.py ...........              [ 78%]
+tests\test_spidermiddleware_process_start.py ....................... [ 79%]
+                                                                     [ 79%]
+tests\test_spidermiddleware_referer.py ............................. [ 80%]
+..........                                                           [ 80%]
+tests\test_spidermiddleware_start.py ..                              [ 80%]
+tests\test_spidermiddleware_urllength.py ..                          [ 80%]
+tests\test_spiderstate.py ...                                        [ 80%]
+tests\test_squeues.py ......xx...............xx...............xx.... [ 81%]
+...........xx...............xx...............xx...................xx [ 83%]
+...................xx...................xx...................xx..... [ 85%]
+..............xx..............xx...........                          [ 86%]
+tests\test_squeues_request.py .s.s.s.s.s.s.s.s.s.s.s.s               [ 87%]
+tests\test_stats.py .......                                          [ 87%]
+tests\test_toplevel.py ......                                        [ 87%]
+tests\test_utils_asyncgen.py ..                                      [ 87%]
+tests\test_utils_asyncio.py ........                                 [ 87%]
+tests\test_utils_conf.py .............                               [ 88%]
+tests\test_utils_console.py .ss                                      [ 88%]
+tests\test_utils_curl.py ..............                              [ 88%]
+tests\test_utils_datatypes.py ..............F...............F....... [ 89%]
+....                                                                 [ 89%]
+tests\test_utils_defer.py ........x................s                 [ 90%]
+tests\test_utils_deprecate.py .................                      [ 90%]
+tests\test_utils_display.py ........                                 [ 91%]
+tests\test_utils_gz.py ......                                        [ 91%]
+tests\test_utils_httpobj.py .                                        [ 91%]
+tests\test_utils_iterators.py ....................................   [ 92%]
+tests\test_utils_log.py ........................                     [ 92%]
+tests\test_utils_misc\__init__.py .........                          [ 93%]
+tests\test_utils_misc\test_return_with_argument_inside_generator.py . [ 93%]
+.....                                                                [ 93%]
+tests\test_utils_project.py .....                                    [ 93%]
+tests\test_utils_python.py ......................                    [ 94%]
+tests\test_utils_reactor.py ...                                      [ 94%]
+tests\test_utils_request.py .........................                [ 94%]
+tests\test_utils_response.py ..............                          [ 95%]
+tests\test_utils_serialize.py ......                                 [ 95%]
+tests\test_utils_signal.py ..........                                [ 95%]
+tests\test_utils_sitemap.py ..........                               [ 95%]
+tests\test_utils_spider.py ..                                        [ 95%]
+tests\test_utils_template.py .                                       [ 95%]
+tests\test_utils_trackref.py .....                                   [ 96%]
+tests\test_utils_url.py ............................................ [ 97%]
+............s....................................................... [ 99%]
+............                                                         [ 99%]
+tests\test_webclient.py ...............                              [ 99%]
+tests\test_zz_resources.py ....                                      [100%]
+
+================================ FAILURES =================================
+_________________ TestParseCommand.test_spider_arguments __________________
+
+self = <tests.test_command_parse.TestParseCommand object at 0x0000013DE614A870>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_spider_arguments(self, proj_path: Path, mockserver: MockServer) -> None:
+        _, _, stderr = proc(
+            "parse",
+            "--spider",
+            self.spider_name,
+            "-a",
+            "test_arg=1",
+            "-c",
+            "parse",
+            "--verbose",
+            mockserver.url("/html"),
+            cwd=proj_path,
+        )
+>       assert "DEBUG: It Works!" in stderr
+E       AssertionError: assert 'DEBUG: It Works!' in '2026-04-03 00:30:52 [scrapy.utils.log] INFO: Scrapy 2.14.1 started (bot: testproject)\n2026-04-03 00:30:52 [scrapy.ut...inished)\n2026-04-03 00:30:52 [scrapy.commands.parse] ERROR: No response downloaded for: http://127.0.0.1:<port>/html\n'
+
+tests\test_command_parse.py:200: AssertionError
+_________________ TestParseCommand.test_request_with_meta _________________
+
+self = <tests.test_command_parse.TestParseCommand object at 0x0000013DE646FCE0>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_request_with_meta(self, proj_path: Path, mockserver: MockServer) -> None:
+        raw_json_string = '{"foo" : "baz"}'
+        _, _, stderr = proc(
+            "parse",
+            "--spider",
+            self.spider_name,
+            "--meta",
+            raw_json_string,
+            "-c",
+            "parse_request_with_meta",
+            "--verbose",
+            mockserver.url("/html"),
+            cwd=proj_path,
+        )
+>       assert "DEBUG: It Works!" in stderr
+E       AssertionError: assert 'DEBUG: It Works!' in '2026-04-03 00:30:54 [scrapy.utils.log] INFO: Scrapy 2.14.1 started (bot: testproject)\n2026-04-03 00:30:54 [scrapy.ut...inished)\n2026-04-03 00:30:55 [scrapy.commands.parse] ERROR: No response downloaded for: http://127.0.0.1:<port>/html\n'
+
+tests\test_command_parse.py:216: AssertionError
+______________ TestParseCommand.test_request_with_cb_kwargs _______________
+
+self = <tests.test_command_parse.TestParseCommand object at 0x0000013DE64AC140>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_request_with_cb_kwargs(
+        self, proj_path: Path, mockserver: MockServer
+    ) -> None:
+        raw_json_string = '{"foo" : "bar", "key": "value"}'
+        _, _, stderr = proc(
+            "parse",
+            "--spider",
+            self.spider_name,
+            "--cbkwargs",
+            raw_json_string,
+            "-c",
+            "parse_request_with_cb_kwargs",
+            "--verbose",
+            mockserver.url("/html"),
+            cwd=proj_path,
+        )
+>       assert "DEBUG: It Works!" in stderr
+E       AssertionError: assert 'DEBUG: It Works!' in '2026-04-03 00:30:56 [scrapy.utils.log] INFO: Scrapy 2.14.1 started (bot: testproject)\n2026-04-03 00:30:56 [scrapy.ut...inished)\n2026-04-03 00:30:56 [scrapy.commands.parse] ERROR: No response downloaded for: http://127.0.0.1:<port>/html\n'
+
+tests\test_command_parse.py:248: AssertionError
+_______________ TestParseCommand.test_request_without_meta ________________
+
+self = <tests.test_command_parse.TestParseCommand object at 0x0000013DE64AC560>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_request_without_meta(
+        self, proj_path: Path, mockserver: MockServer
+    ) -> None:
+        _, _, stderr = proc(
+            "parse",
+            "--spider",
+            self.spider_name,
+            "-c",
+            "parse_request_without_meta",
+            "--nolinks",
+            mockserver.url("/html"),
+            cwd=proj_path,
+        )
+>       assert "DEBUG: It Works!" in stderr
+E       AssertionError: assert 'DEBUG: It Works!' in '2026-04-03 00:30:58 [scrapy.utils.log] INFO: Scrapy 2.14.1 started (bot: testproject)\n2026-04-03 00:30:58 [scrapy.ut...inished)\n2026-04-03 00:30:58 [scrapy.commands.parse] ERROR: No response downloaded for: http://127.0.0.1:<port>/html\n'
+
+tests\test_command_parse.py:267: AssertionError
+_____________________ TestParseCommand.test_pipelines _____________________
+
+self = <tests.test_command_parse.TestParseCommand object at 0x0000013DE64AC980>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_pipelines(self, proj_path: Path, mockserver: MockServer) -> None:
+        _, _, stderr = proc(
+            "parse",
+            "--spider",
+            self.spider_name,
+            "--pipelines",
+            "-c",
+            "parse",
+            "--verbose",
+            mockserver.url("/html"),
+            cwd=proj_path,
+        )
+>       assert "INFO: It Works!" in stderr
+E       AssertionError: assert 'INFO: It Works!' in '2026-04-03 00:31:00 [scrapy.utils.log] INFO: Scrapy 2.14.1 started (bot: testproject)\n2026-04-03 00:31:00 [scrapy.ut...inished)\n2026-04-03 00:31:00 [scrapy.commands.parse] ERROR: No response downloaded for: http://127.0.0.1:<port>/html\n'
+
+tests\test_command_parse.py:281: AssertionError
+________ TestParseCommand.test_async_def_asyncio_parse_items_list _________
+
+self = <tests.test_command_parse.TestParseCommand object at 0x0000013DE64ACDA0>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_async_def_asyncio_parse_items_list(
+        self, proj_path: Path, mockserver: MockServer
+    ) -> None:
+        _, out, stderr = proc(
+            "parse",
+            "--spider",
+            "asyncdef_asyncio_return",
+            "-c",
+            "parse",
+            mockserver.url("/html"),
+            cwd=proj_path,
+        )
+>       assert "INFO: Got response 200" in stderr
+E       AssertionError: assert 'INFO: Got response 200' in '2026-04-03 00:31:02 [scrapy.utils.log] INFO: Scrapy 2.14.1 started (bot: testproject)\n2026-04-03 00:31:02 [scrapy.ut...inished)\n2026-04-03 00:31:02 [scrapy.commands.parse] ERROR: No response downloaded for: http://127.0.0.1:<port>/html\n'
+
+tests\test_command_parse.py:295: AssertionError
+___ TestParseCommand.test_async_def_asyncio_parse_items_single_element ____
+
+self = <tests.test_command_parse.TestParseCommand object at 0x0000013DE64AD1C0>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_async_def_asyncio_parse_items_single_element(
+        self, proj_path: Path, mockserver: MockServer
+    ) -> None:
+        _, out, stderr = proc(
+            "parse",
+            "--spider",
+            "asyncdef_asyncio_return_single_element",
+            "-c",
+            "parse",
+            mockserver.url("/html"),
+            cwd=proj_path,
+        )
+>       assert "INFO: Got response 200" in stderr
+E       AssertionError: assert 'INFO: Got response 200' in '2026-04-03 00:31:04 [scrapy.utils.log] INFO: Scrapy 2.14.1 started (bot: testproject)\n2026-04-03 00:31:04 [scrapy.ut...inished)\n2026-04-03 00:31:04 [scrapy.commands.parse] ERROR: No response downloaded for: http://127.0.0.1:<port>/html\n'
+
+tests\test_command_parse.py:311: AssertionError
+___________ TestParseCommand.test_async_def_asyncgen_parse_loop ___________
+
+self = <tests.test_command_parse.TestParseCommand object at 0x0000013DE64AD5E0>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_async_def_asyncgen_parse_loop(
+        self, proj_path: Path, mockserver: MockServer
+    ) -> None:
+        _, out, stderr = proc(
+            "parse",
+            "--spider",
+            "asyncdef_asyncio_gen_loop",
+            "-c",
+            "parse",
+            mockserver.url("/html"),
+            cwd=proj_path,
+        )
+>       assert "INFO: Got response 200" in stderr
+E       AssertionError: assert 'INFO: Got response 200' in '2026-04-03 00:31:05 [scrapy.utils.log] INFO: Scrapy 2.14.1 started (bot: testproject)\n2026-04-03 00:31:06 [scrapy.ut...inished)\n2026-04-03 00:31:06 [scrapy.commands.parse] ERROR: No response downloaded for: http://127.0.0.1:<port>/html\n'
+
+tests\test_command_parse.py:326: AssertionError
+___________ TestParseCommand.test_async_def_asyncgen_parse_exc ____________
+
+self = <tests.test_command_parse.TestParseCommand object at 0x0000013DE64ADA00>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_async_def_asyncgen_parse_exc(
+        self, proj_path: Path, mockserver: MockServer
+    ) -> None:
+        _, out, stderr = proc(
+            "parse",
+            "--spider",
+            "asyncdef_asyncio_gen_exc",
+            "-c",
+            "parse",
+            mockserver.url("/html"),
+            cwd=proj_path,
+        )
+>       assert "ValueError" in stderr
+E       AssertionError: assert 'ValueError' in '2026-04-03 00:31:07 [scrapy.utils.log] INFO: Scrapy 2.14.1 started (bot: testproject)\n2026-04-03 00:31:08 [scrapy.ut...inished)\n2026-04-03 00:31:08 [scrapy.commands.parse] ERROR: No response downloaded for: http://127.0.0.1:<port>/html\n'
+
+tests\test_command_parse.py:342: AssertionError
+______________ TestParseCommand.test_async_def_asyncio_parse ______________
+
+self = <tests.test_command_parse.TestParseCommand object at 0x0000013DE64ADE20>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_async_def_asyncio_parse(
+        self, proj_path: Path, mockserver: MockServer
+    ) -> None:
+        _, _, stderr = proc(
+            "parse",
+            "--spider",
+            "asyncdef_asyncio",
+            "-c",
+            "parse",
+            mockserver.url("/html"),
+            cwd=proj_path,
+        )
+>       assert "DEBUG: Got response 200" in stderr
+E       AssertionError: assert 'DEBUG: Got response 200' in '2026-04-03 00:31:09 [scrapy.utils.log] INFO: Scrapy 2.14.1 started (bot: testproject)\n2026-04-03 00:31:10 [scrapy.ut...inished)\n2026-04-03 00:31:10 [scrapy.commands.parse] ERROR: No response downloaded for: http://127.0.0.1:<port>/html\n'
+
+tests\test_command_parse.py:358: AssertionError
+____________________ TestParseCommand.test_parse_items ____________________
+
+self = <tests.test_command_parse.TestParseCommand object at 0x0000013DE64AE240>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_parse_items(self, proj_path: Path, mockserver: MockServer) -> None:
+        _, out, _ = proc(
+            "parse",
+            "--spider",
+            self.spider_name,
+            "-c",
+            "parse",
+            mockserver.url("/html"),
+            cwd=proj_path,
+        )
+>       assert "[{}, {'foo': 'bar'}]" in out
+E       assert "[{}, {'foo': 'bar'}]" in '\n>>> STATUS DEPTH LEVEL 0 <<<\n# Scraped Items  ------------------------------------------------------------\n[]\n# Requests  -----------------------------------------------------------------\n[]\n'
+
+tests\test_command_parse.py:370: AssertionError
+__________ TestParseCommand.test_parse_items_no_callback_passed ___________
+
+self = <tests.test_command_parse.TestParseCommand object at 0x0000013DE64AE660>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_parse_items_no_callback_passed(
+        self, proj_path: Path, mockserver: MockServer
+    ) -> None:
+        _, out, _ = proc(
+            "parse",
+            "--spider",
+            self.spider_name,
+            mockserver.url("/html"),
+            cwd=proj_path,
+        )
+>       assert "[{}, {'foo': 'bar'}]" in out
+E       assert "[{}, {'foo': 'bar'}]" in '\n>>> STATUS DEPTH LEVEL 0 <<<\n# Scraped Items  ------------------------------------------------------------\n[]\n# Requests  -----------------------------------------------------------------\n[]\n'
+
+tests\test_command_parse.py:382: AssertionError
+______ TestParseCommand.test_crawlspider_matching_rule_callback_set _______
+
+self = <tests.test_command_parse.TestParseCommand object at 0x0000013DE64AE3C0>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_crawlspider_matching_rule_callback_set(
+        self, proj_path: Path, mockserver: MockServer
+    ) -> None:
+        """If a rule matches the URL, use it's defined callback."""
+        _, out, _ = proc(
+            "parse",
+            "--spider",
+            "goodcrawl" + self.spider_name,
+            "-r",
+            mockserver.url("/html"),
+            cwd=proj_path,
+        )
+>       assert "[{}, {'foo': 'bar'}]" in out
+E       assert "[{}, {'foo': 'bar'}]" in '\n>>> STATUS DEPTH LEVEL 0 <<<\n# Scraped Items  ------------------------------------------------------------\n[]\n# Requests  -----------------------------------------------------------------\n[]\n'
+
+tests\test_command_parse.py:411: AssertionError
+____ TestParseCommand.test_crawlspider_matching_rule_default_callback _____
+
+self = <tests.test_command_parse.TestParseCommand object at 0x0000013DE64ADBE0>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_crawlspider_matching_rule_default_callback(
+        self, proj_path: Path, mockserver: MockServer
+    ) -> None:
+        """If a rule match but it has no callback set, use the 'parse' callback."""
+        _, out, _ = proc(
+            "parse",
+            "--spider",
+            "goodcrawl" + self.spider_name,
+            "-r",
+            mockserver.url("/text"),
+            cwd=proj_path,
+        )
+>       assert "[{}, {'nomatch': 'default'}]" in out
+E       assert "[{}, {'nomatch': 'default'}]" in '\n>>> STATUS DEPTH LEVEL 0 <<<\n# Scraped Items  ------------------------------------------------------------\n[]\n# Requests  -----------------------------------------------------------------\n[]\n'
+
+tests\test_command_parse.py:425: AssertionError
+__________ TestParseCommand.test_spider_with_no_rules_attribute ___________
+
+self = <tests.test_command_parse.TestParseCommand object at 0x0000013DE64AD310>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_spider_with_no_rules_attribute(
+        self, proj_path: Path, mockserver: MockServer
+    ) -> None:
+        """Using -r with a spider with no rule should not produce items."""
+        _, out, stderr = proc(
+            "parse",
+            "--spider",
+            self.spider_name,
+            "-r",
+            mockserver.url("/html"),
+            cwd=proj_path,
+        )
+        assert re.search(r"# Scraped Items  -+\r?\n\[\]", out)
+>       assert "No CrawlSpider rules found" in stderr
+E       AssertionError: assert 'No CrawlSpider rules found' in '2026-04-03 00:31:20 [scrapy.utils.log] INFO: Scrapy 2.14.1 started (bot: testproject)\n2026-04-03 00:31:21 [scrapy.ut...inished)\n2026-04-03 00:31:21 [scrapy.commands.parse] ERROR: No response downloaded for: http://127.0.0.1:<port>/html\n'
+
+tests\test_command_parse.py:440: AssertionError
+___________ TestParseCommand.test_crawlspider_no_matching_rule ____________
+
+self = <tests.test_command_parse.TestParseCommand object at 0x0000013DE64AC230>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_crawlspider_no_matching_rule(
+        self, proj_path: Path, mockserver: MockServer
+    ) -> None:
+        """The requested URL has no matching rule, so no items should be scraped"""
+        _, out, stderr = proc(
+            "parse",
+            "--spider",
+            "badcrawl" + self.spider_name,
+            "-r",
+            mockserver.url("/enc-gb18030"),
+            cwd=proj_path,
+        )
+        assert re.search(r"# Scraped Items  -+\r?\n\[\]", out)
+>       assert "Cannot find a rule that matches" in stderr
+E       AssertionError: assert 'Cannot find a rule that matches' in '2026-04-03 00:31:24 [scrapy.utils.log] INFO: Scrapy 2.14.1 started (bot: testproject)\n2026-04-03 00:31:24 [scrapy.ut...)\n2026-04-03 00:31:25 [scrapy.commands.parse] ERROR: No response downloaded for: http://127.0.0.1:<port>/enc-gb18030\n'
+
+tests\test_command_parse.py:468: AssertionError
+____________________ TestParseCommand.test_output_flag ____________________
+
+self = <tests.test_command_parse.TestParseCommand object at 0x0000013DE64AF0E0>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_output_flag(self, proj_path: Path, mockserver: MockServer) -> None:
+        """Checks if a file was created successfully having
+        correct format containing correct data in it.
+        """
+        file_name = "data.json"
+        file_path = proj_path / file_name
+        proc(
+            "parse",
+            "--spider",
+            self.spider_name,
+            "-c",
+            "parse",
+            "-o",
+            file_name,
+            mockserver.url("/html"),
+            cwd=proj_path,
+        )
+
+        assert file_path.exists()
+        assert file_path.is_file()
+
+        content = '[\n{},\n{"foo": "bar"}\n]'
+>       assert file_path.read_text(encoding="utf-8") == content
+E       assert '[\n\n]' == '[\n{},\n{"foo": "bar"}\n]'
+E
+E           [
+E         +
+E         - {},
+E         - {"foo": "bar"}
+E           ]
+
+tests\test_command_parse.py:497: AssertionError
+_______________________ TestShellCommand.test_empty _______________________
+
+self = <tests.test_command_shell.TestShellCommand object at 0x0000013DE64AF1D0>
+
+    def test_empty(self) -> None:
+        _, out, _ = proc("shell", "-c", "item")
+>       assert "{}" in out
+E       AssertionError: assert '{}' in ''
+
+tests\test_command_shell.py:23: AssertionError
+___________________ TestShellCommand.test_response_body ___________________
+
+self = <tests.test_command_shell.TestShellCommand object at 0x0000013DE64AC0B0>
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_response_body(self, mockserver: MockServer) -> None:
+        _, out, _ = proc("shell", mockserver.url("/text"), "-c", "response.body")
+>       assert "Works" in out
+E       AssertionError: assert 'Works' in ''
+
+tests\test_command_shell.py:27: AssertionError
+________________ TestShellCommand.test_response_type_text _________________
+
+self = <tests.test_command_shell.TestShellCommand object at 0x0000013DE64ACEF0>
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_response_type_text(self, mockserver: MockServer) -> None:
+        _, out, _ = proc("shell", mockserver.url("/text"), "-c", "type(response)")
+>       assert "TextResponse" in out
+E       AssertionError: assert 'TextResponse' in ''
+
+tests\test_command_shell.py:31: AssertionError
+________________ TestShellCommand.test_response_type_html _________________
+
+self = <tests.test_command_shell.TestShellCommand object at 0x0000013DE64ADFD0>
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_response_type_html(self, mockserver: MockServer) -> None:
+        _, out, _ = proc("shell", mockserver.url("/html"), "-c", "type(response)")
+>       assert "HtmlResponse" in out
+E       AssertionError: assert 'HtmlResponse' in ''
+
+tests\test_command_shell.py:35: AssertionError
+______________ TestShellCommand.test_response_selector_html _______________
+
+self = <tests.test_command_shell.TestShellCommand object at 0x0000013DE64C0C20>
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_response_selector_html(self, mockserver: MockServer) -> None:
+        xpath = "response.xpath(\"//p[@class='one']/text()\").get()"
+        _, out, _ = proc("shell", mockserver.url("/html"), "-c", xpath)
+>       assert out.strip() == "Works"
+E       AssertionError: assert '' == 'Works'
+E
+E         - Works
+
+tests\test_command_shell.py:40: AssertionError
+_____________ TestShellCommand.test_response_encoding_gb18030 _____________
+
+self = <tests.test_command_shell.TestShellCommand object at 0x0000013DE64C1B80>
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_response_encoding_gb18030(self, mockserver: MockServer) -> None:
+        _, out, _ = proc(
+            "shell", mockserver.url("/enc-gb18030"), "-c", "response.encoding"
+        )
+>       assert out.strip() == "gb18030"
+E       AssertionError: assert '' == 'gb18030'
+E
+E         - gb18030
+
+tests\test_command_shell.py:46: AssertionError
+_____________________ TestShellCommand.test_redirect ______________________
+
+self = <tests.test_command_shell.TestShellCommand object at 0x0000013DE64C1EB0>
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_redirect(self, mockserver: MockServer) -> None:
+        _, out, _ = proc("shell", mockserver.url("/redirect"), "-c", "response.url")
+>       assert out.strip().endswith("/redirected")
+E       AssertionError: assert False
+E        +  where False = <built-in method endswith of str object at 0x00007FF80E279CA0>('/redirected')
+E        +    where <built-in method endswith of str object at 0x00007FF80E279CA0> = ''.endswith
+E        +      where '' = <built-in method strip of str object at 0x00007FF80E279CA0>()
+E        +        where <built-in method strip of str object at 0x00007FF80E279CA0> = ''.strip
+
+tests\test_command_shell.py:50: AssertionError
+________________ TestShellCommand.test_redirect_follow_302 ________________
+
+self = <tests.test_command_shell.TestShellCommand object at 0x0000013DE64C21E0>
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_redirect_follow_302(self, mockserver: MockServer) -> None:
+        _, out, _ = proc(
+            "shell",
+            mockserver.url("/redirect-no-meta-refresh"),
+            "-c",
+            "response.status",
+        )
+>       assert out.strip().endswith("200")
+E       AssertionError: assert False
+E        +  where False = <built-in method endswith of str object at 0x00007FF80E279CA0>('200')
+E        +    where <built-in method endswith of str object at 0x00007FF80E279CA0> = ''.endswith
+E        +      where '' = <built-in method strip of str object at 0x00007FF80E279CA0>()
+E        +        where <built-in method strip of str object at 0x00007FF80E279CA0> = ''.strip
+
+tests\test_command_shell.py:59: AssertionError
+______________ TestShellCommand.test_redirect_not_follow_302 ______________
+
+self = <tests.test_command_shell.TestShellCommand object at 0x0000013DE64C2510>
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_redirect_not_follow_302(self, mockserver: MockServer) -> None:
+        _, out, _ = proc(
+            "shell",
+            "--no-redirect",
+            mockserver.url("/redirect-no-meta-refresh"),
+            "-c",
+            "response.status",
+        )
+>       assert out.strip().endswith("302")
+E       AssertionError: assert False
+E        +  where False = <built-in method endswith of str object at 0x00007FF80E279CA0>('302')
+E        +    where <built-in method endswith of str object at 0x00007FF80E279CA0> = ''.endswith
+E        +      where '' = <built-in method strip of str object at 0x00007FF80E279CA0>()
+E        +        where <built-in method strip of str object at 0x00007FF80E279CA0> = ''.strip
+
+tests\test_command_shell.py:69: AssertionError
+_____________ TestShellCommand.test_fetch_redirect_follow_302 _____________
+
+self = <tests.test_command_shell.TestShellCommand object at 0x0000013DE64C2840>
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_fetch_redirect_follow_302(self, mockserver: MockServer) -> None:
+        """Test that calling ``fetch(url)`` follows HTTP redirects by default."""
+        url = mockserver.url("/redirect-no-meta-refresh")
+        code = f"fetch('{url}')"
+        ret, out, err = proc("shell", "-c", code)
+>       assert ret == 0, out
+E       AssertionError:
+E       assert 1 == 0
+
+tests\test_command_shell.py:76: AssertionError
+___________ TestShellCommand.test_fetch_redirect_not_follow_302 ___________
+
+self = <tests.test_command_shell.TestShellCommand object at 0x0000013DE64C2BA0>
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_fetch_redirect_not_follow_302(self, mockserver: MockServer) -> None:
+        """Test that calling ``fetch(url, redirect=False)`` disables automatic redirects."""
+        url = mockserver.url("/redirect-no-meta-refresh")
+        code = f"fetch('{url}', redirect=False)"
+        ret, out, err = proc("shell", "-c", code)
+>       assert ret == 0, out
+E       AssertionError:
+E       assert 1 == 0
+
+tests\test_command_shell.py:85: AssertionError
+__________________ TestShellCommand.test_request_replace __________________
+
+self = <tests.test_command_shell.TestShellCommand object at 0x0000013DE64C2F00>
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_request_replace(self, mockserver: MockServer) -> None:
+        url = mockserver.url("/text")
+        code = f"fetch('{url}') or fetch(response.request.replace(method='POST'))"
+        ret, out, _ = proc("shell", "-c", code)
+>       assert ret == 0, out
+E       AssertionError:
+E       assert 1 == 0
+
+tests\test_command_shell.py:92: AssertionError
+___________________ TestShellCommand.test_scrapy_import ___________________
+
+self = <tests.test_command_shell.TestShellCommand object at 0x0000013DE64C3260>
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_scrapy_import(self, mockserver: MockServer) -> None:
+        url = mockserver.url("/text")
+        code = f"fetch(scrapy.Request('{url}'))"
+        ret, out, _ = proc("shell", "-c", code)
+>       assert ret == 0, out
+E       AssertionError:
+E       assert 1 == 0
+
+tests\test_command_shell.py:98: AssertionError
+____________________ TestShellCommand.test_local_file _____________________
+
+self = <tests.test_command_shell.TestShellCommand object at 0x0000013DE64C35C0>
+
+    def test_local_file(self) -> None:
+        filepath = Path(tests_datadir, "test_site", "index.html")
+        _, out, _ = proc("shell", str(filepath), "-c", "item")
+>       assert "{}" in out
+E       AssertionError: assert '{}' in ''
+
+tests\test_command_shell.py:103: AssertionError
+___________________ TestShellCommand.test_local_nofile ____________________
+
+self = <tests.test_command_shell.TestShellCommand object at 0x0000013DE64C38F0>
+
+    def test_local_nofile(self) -> None:
+        filepath = "file:///tests/sample_data/test_site/nothinghere.html"
+        ret, out, err = proc("shell", filepath, "-c", "item")
+        assert ret == 1, out or err
+>       assert "No such file or directory" in err
+E       AssertionError: assert 'No such file or directory' in '2026-04-03 00:31:46 [scrapy.utils.log] INFO: Scrapy 2.14.1 started (bot: scrapybot)\n2026-04-03 00:31:47 [scrapy.util... line 340, in _create_engine\n    assert self.spider is not None\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n'
+
+tests\test_command_shell.py:109: AssertionError
+___________________ TestShellCommand.test_dns_failures ____________________
+
+self = <tests.test_command_shell.TestShellCommand object at 0x0000013DE64AD700>
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_dns_failures(self, mockserver: MockServer) -> None:
+        if NON_EXISTING_RESOLVABLE:
+            pytest.skip("Non-existing hosts are resolvable")
+        url = "www.somedomainthatdoesntexi.st"
+        ret, out, err = proc("shell", url, "-c", "item")
+        assert ret == 1, out or err
+>       assert "CannotResolveHostError" in err
+E       AssertionError: assert 'CannotResolveHostError' in '2026-04-03 00:31:48 [scrapy.utils.log] INFO: Scrapy 2.14.1 started (bot: scrapybot)\n2026-04-03 00:31:48 [scrapy.util... line 340, in _create_engine\n    assert self.spider is not None\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n'
+
+tests\test_command_shell.py:117: AssertionError
+_________________ TestShellCommand.test_shell_fetch_async _________________
+
+self = <tests.test_command_shell.TestShellCommand object at 0x0000013DE64AEE10>
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_shell_fetch_async(self, mockserver: MockServer) -> None:
+        url = mockserver.url("/html")
+        code = f"fetch('{url}')"
+        ret, _, err = proc(
+            "shell", "-c", code, "--set", f"TWISTED_REACTOR={_asyncio_reactor_path}"
+        )
+>       assert ret == 0, err
+E       AssertionError: 2026-04-03 00:31:49 [scrapy.utils.log] INFO: Scrapy 2.14.1 started (bot: scrapybot)
+E         2026-04-03 00:31:49 [scrapy.utils.log] INFO: Versions:
+E         {'lxml': '6.0.2',
+E          'libxml2': '2.11.9',
+E          'cssselect': '1.4.0',
+E          'parsel': '1.11.0',
+E          'w3lib': '2.4.1',
+E          'Twisted': '25.5.0',
+E          'Python': '3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 '
+E                    '64 bit (AMD64)]',
+E          'pyOpenSSL': '26.0.0 (OpenSSL 3.5.4 30 Sep 2025)',
+E          'cryptography': '46.0.3',
+E          'Platform': 'Windows-11-10.0.26200-SP0'}
+E         2026-04-03 00:31:49 [scrapy.crawler] DEBUG: Using AsyncCrawlerProcess
+E         2026-04-03 00:31:49 [asyncio] DEBUG: Using selector: SelectSelector
+E         2026-04-03 00:31:49 [scrapy.addons] INFO: Enabled addons:
+E         []
+E         2026-04-03 00:31:49 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+E         2026-04-03 00:31:49 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+E         2026-04-03 00:31:49 [scrapy.extensions.telnet] INFO: Telnet Password: <redacted>
+E         2026-04-03 00:31:49 [scrapy.middleware] INFO: Enabled extensions:
+E         ['scrapy.extensions.corestats.CoreStats',
+E          'scrapy.extensions.logcount.LogCount',
+E          'scrapy.extensions.telnet.TelnetConsole']
+E         2026-04-03 00:31:49 [scrapy.crawler] INFO: Overridden settings:
+E         {'DUPEFILTER_CLASS': 'scrapy.dupefilters.BaseDupeFilter',
+E          'LOGSTATS_INTERVAL': 0}
+E         Traceback (most recent call last):
+E           File "<frozen runpy>", line 198, in _run_module_as_main
+E           File "<frozen runpy>", line 88, in _run_code
+E           File "<workspace>/scrapy-master-post\scrapy\cmdline.py", line 231, in <module>
+E             execute()
+E           File "<workspace>/scrapy-master-post\scrapy\cmdline.py", line 206, in execute
+E             _run_print_help(parser, _run_command, cmd, args, opts)
+E           File "<workspace>/scrapy-master-post\scrapy\cmdline.py", line 153, in _run_print_help
+E             func(*a, **kw)
+E           File "<workspace>/scrapy-master-post\scrapy\cmdline.py", line 214, in _run_command
+E             cmd.run(args, opts)
+E           File "<workspace>/scrapy-master-post\scrapy\commands\shell.py", line 87, in run
+E             crawler.engine = crawler._create_engine()
+E                              ^^^^^^^^^^^^^^^^^^^^^^^^
+E           File "<workspace>/scrapy-master-post\scrapy\crawler.py", line 340, in _create_engine
+E             assert self.spider is not None
+E                    ^^^^^^^^^^^^^^^^^^^^^^^
+E         AssertionError
+E
+E       assert 1 == 0
+
+tests\test_command_shell.py:125: AssertionError
+_____________________ TestInteractiveShell.test_fetch _____________________
+
+self = <tests.test_command_shell.TestInteractiveShell object at 0x0000013DE64C3920>
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+
+    def test_fetch(self, mockserver: MockServer) -> None:
+        args = (
+            sys.executable,
+            "-m",
+            "scrapy.cmdline",
+            "shell",
+        )
+        env = os.environ.copy()
+        env["SCRAPY_PYTHON_SHELL"] = "python"
+        logfile = BytesIO()
+        # https://github.com/python/typeshed/issues/14915
+        p = PopenSpawn(args, env=cast("os._Environ", env), timeout=5)
+        p.logfile_read = logfile
+>       p.expect_exact("Available Scrapy objects")
+
+tests\test_command_shell.py:143:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\pexpect\spawnbase.py:432: in expect_exact
+    return exp.expect_loop(timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\pexpect\expect.py:179: in expect_loop
+    return self.eof(e)
+           ^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <pexpect.expect.Expecter object at 0x0000013DE8FB0770>
+err = EOF('End Of File (EOF).')
+
+    def eof(self, err=None):
+        spawn = self.spawn
+
+        spawn.before = spawn._before.getvalue()
+        spawn._buffer = spawn.buffer_type()
+        spawn._before = spawn.buffer_type()
+        spawn.after = EOF
+        index = self.searcher.eof_index
+        if index >= 0:
+            spawn.match = EOF
+            spawn.match_index = index
+            return index
+        else:
+            spawn.match = None
+            spawn.match_index = None
+            msg = str(spawn)
+            msg += '\nsearcher: %s' % self.searcher
+            if err is not None:
+                msg = str(err) + '\n' + msg
+
+            exc = EOF(msg)
+            exc.__cause__ = None # in Python 3.x we can use "raise exc from None"
+>           raise exc
+E           pexpect.exceptions.EOF: End Of File (EOF).
+E           <pexpect.popen_spawn.PopenSpawn object at 0x0000013DE8FB07A0>
+E           searcher: searcher_string:
+E               0: b'Available Scrapy objects'
+
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\pexpect\expect.py:122: EOF
+__ TestCommandCrawlerProcess.test_project_asyncio_spider_settings_select __
+
+args = ('C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe', '-m', 'scrapy.cmdline', 'crawl', 'sp')
+popen_kwargs = {'cwd': WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')}
+
+    def proc(*args: str, **popen_kwargs: Any) -> tuple[int, str, str]:
+        args = (sys.executable, "-m", "scrapy.cmdline", *args)
+        try:
+>           p = subprocess.run(
+                args,
+                check=False,
+                capture_output=True,
+                encoding="utf-8",
+                timeout=15,
+                env=get_testenv(),
+                **popen_kwargs,
+            )
+
+tests\utils\cmdline.py:26:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\subprocess.py:550: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\subprocess.py:1209: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: 1 args: ('C:\\Users\\<user>\\AppData\\Local\\Programs\\Py...>
+input = None, endtime = 1022461.703, orig_timeout = 15
+
+    def _communicate(self, input, endtime, orig_timeout):
+        # Start reader threads feeding into a list hanging off of this
+        # object, unless they've already been started.
+        if self.stdout and not hasattr(self, "_stdout_buff"):
+            self._stdout_buff = []
+            self.stdout_thread = \
+                    threading.Thread(target=self._readerthread,
+                                     args=(self.stdout, self._stdout_buff))
+            self.stdout_thread.daemon = True
+            self.stdout_thread.start()
+        if self.stderr and not hasattr(self, "_stderr_buff"):
+            self._stderr_buff = []
+            self.stderr_thread = \
+                    threading.Thread(target=self._readerthread,
+                                     args=(self.stderr, self._stderr_buff))
+            self.stderr_thread.daemon = True
+            self.stderr_thread.start()
+
+        if self.stdin:
+            self._stdin_write(input)
+
+        # Wait for the reader threads, or time out.  If we time out, the
+        # threads remain reading and the fds left open in case the user
+        # calls communicate again.
+        if self.stdout is not None:
+            self.stdout_thread.join(self._remaining_time(endtime))
+            if self.stdout_thread.is_alive():
+>               raise TimeoutExpired(self.args, orig_timeout)
+E               subprocess.TimeoutExpired: Command '('C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe', '-m', 'scrapy.cmdline', 'crawl', 'sp')' timed out after 15 seconds
+
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\subprocess.py:1630: TimeoutExpired
+
+During handling of the above exception, another exception occurred:
+
+self = <tests.test_commands.TestCommandCrawlerProcess object at 0x0000013DE64AF320>
+proj_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')
+
+    def test_project_asyncio_spider_settings_select(self, proj_path: Path) -> None:
+        """The reactor is set via the project settings to the asyncio value
+        and via the spider settings to the select value. AsyncCrawlerProcess
+        is chosen based on the project settings, and the conflicting reactor
+        setting in the spider settings causes an exception.
+
+        AsyncCrawlerProcess, the asyncio reactor, both spiders produce a
+        mismatched reactor exception."""
+        self._append_settings(
+            proj_path / self.project_name,
+            f"TWISTED_REACTOR = '{_asyncio_reactor_path}'\n",
+        )
+        for spider in ["sp", "aiosp"]:
+            self._replace_custom_settings(
+                proj_path / self.project_name,
+                spider,
+                "{'TWISTED_REACTOR': 'twisted.internet.selectreactor.SelectReactor'}",
+            )
+>           _, _, err = proc(self.name, spider, cwd=proj_path)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_commands.py:287:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+args = ('C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe', '-m', 'scrapy.cmdline', 'crawl', 'sp')
+popen_kwargs = {'cwd': WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-run')}
+
+    def proc(*args: str, **popen_kwargs: Any) -> tuple[int, str, str]:
+        args = (sys.executable, "-m", "scrapy.cmdline", *args)
+        try:
+            p = subprocess.run(
+                args,
+                check=False,
+                capture_output=True,
+                encoding="utf-8",
+                timeout=15,
+                env=get_testenv(),
+                **popen_kwargs,
+            )
+        except subprocess.TimeoutExpired:
+>           pytest.fail("Command took too much time to complete")
+E           Failed: Command took too much time to complete
+
+tests\utils\cmdline.py:36: Failed
+_________________________ test_scraper_exception __________________________
+
+name = 'scrapy.core.engine.Scraper'
+
+    def resolve(name: str) -> object:
+        # Simplified from zope.dottedname.
+        parts = name.split(".")
+
+        used = parts.pop(0)
+        found: object = __import__(used)
+        for part in parts:
+            used += "." + part
+            try:
+                found = getattr(found, part)
+            except AttributeError:
+                pass
+            else:
+                continue
+            # We use explicit un-nesting of the handling block in order
+            # to avoid nested exceptions.
+            try:
+>               __import__(used)
+E               ModuleNotFoundError: No module named 'scrapy.core.engine.Scraper'; 'scrapy.core.engine' is not a package
+
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\monkeypatch.py:79: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+mockserver = <tests.mockserver.http.MockServer object at 0x0000013DE8F750A0>
+caplog = <_pytest.logging.LogCaptureFixture object at 0x0000013DE9132960>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000013DE9130B30>
+
+    @coroutine_test
+    async def test_scraper_exception(
+        mockserver: MockServer,
+        caplog: pytest.LogCaptureFixture,
+        monkeypatch: pytest.MonkeyPatch,
+    ) -> None:
+        crawler = get_crawler(SimpleSpider)
+>       monkeypatch.setattr(
+            "scrapy.core.engine.Scraper.handle_spider_output_async",
+            lambda *args, **kwargs: 1 / 0,
+        )
+
+tests\test_core_scraper.py:22:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\monkeypatch.py:104: in derive_importpath
+    target = resolve(module)
+             ^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+name = 'scrapy.core.engine.Scraper'
+
+    def resolve(name: str) -> object:
+        # Simplified from zope.dottedname.
+        parts = name.split(".")
+
+        used = parts.pop(0)
+        found: object = __import__(used)
+        for part in parts:
+            used += "." + part
+            try:
+                found = getattr(found, part)
+            except AttributeError:
+                pass
+            else:
+                continue
+            # We use explicit un-nesting of the handling block in order
+            # to avoid nested exceptions.
+            try:
+                __import__(used)
+            except ImportError as ex:
+                expected = str(ex).split()[-1]
+                if expected == used:
+                    raise
+                else:
+>                   raise ImportError(f"import error in {used}: {ex}") from ex
+E                   ImportError: import error in scrapy.core.engine.Scraper: No module named 'scrapy.core.engine.Scraper'; 'scrapy.core.engine' is not a package
+
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\_pytest\monkeypatch.py:85: ImportError
+_______________ TestDownloadDeprecated.test_mwman_download ________________
+
+self = <tests.test_downloadermiddleware.TestDownloadDeprecated object at 0x0000013DE6896930>
+
+    @coroutine_test
+    async def test_mwman_download(self):
+        req = Request("http://example.com/index.html")
+        resp = Response(req.url, status=200)
+
+        def download_func(request: Request, spider: Spider) -> Deferred[Response]:
+            return succeed(resp)
+
+        async with self.get_mwman() as mwman:
+            with pytest.warns(
+                ScrapyDeprecationWarning,
+                match=r"DownloaderMiddlewareManager.download\(\) is deprecated, use download_async\(\) instead",
+            ):
+                ret = await maybe_deferred_to_future(
+>                   mwman.download(download_func, req, mwman.crawler.spider)
+                                                       ^^^^^^^^^^^^^
+                )
+E               AttributeError: 'DownloaderMiddlewareManager' object has no attribute 'crawler'
+
+tests\test_downloadermiddleware.py:306: AttributeError
+
+During handling of the above exception, another exception occurred:
+
+self = <tests.test_downloadermiddleware.TestDownloadDeprecated object at 0x0000013DE6896930>
+
+    @coroutine_test
+    async def test_mwman_download(self):
+        req = Request("http://example.com/index.html")
+        resp = Response(req.url, status=200)
+
+        def download_func(request: Request, spider: Spider) -> Deferred[Response]:
+            return succeed(resp)
+
+        async with self.get_mwman() as mwman:
+>           with pytest.warns(
+                ScrapyDeprecationWarning,
+                match=r"DownloaderMiddlewareManager.download\(\) is deprecated, use download_async\(\) instead",
+            ):
+E           Failed: DID NOT WARN. No warnings of type (<class 'scrapy.exceptions.ScrapyDeprecationWarning'>,) were emitted.
+E            Emitted warnings: [].
+
+tests\test_downloadermiddleware.py:301: Failed
+_______________________________ test_params _______________________________
+
+    @pytest.mark.requires_reactor  # needs a reactor or an event loop for Downloader._slot_gc_loop
+    def test_params():
+        params = {
+            "concurrency": 1,
+            "delay": 2,
+            "randomize_delay": False,
+        }
+        settings = {
+            "DOWNLOAD_SLOTS": {
+                "example.com": params,
+            },
+        }
+        crawler = get_crawler(DefaultSpider, settings_dict=settings)
+        crawler.spider = crawler._create_spider()
+>       downloader = Downloader(crawler)
+                     ^^^^^^^^^^^^^^^^^^^
+E       TypeError: Downloader.__init__() missing 2 required keyword-only arguments: 'handlers' and 'middleware'
+
+tests\test_downloaderslotssettings.py:101: TypeError
+___________________ test_get_slot_deprecated_spider_arg ___________________
+
+    @pytest.mark.requires_reactor  # needs a reactor or an event loop for Downloader._slot_gc_loop
+    def test_get_slot_deprecated_spider_arg():
+        crawler = get_crawler(DefaultSpider)
+        crawler.spider = crawler._create_spider()
+>       downloader = Downloader(crawler)
+                     ^^^^^^^^^^^^^^^^^^^
+E       TypeError: Downloader.__init__() missing 2 required keyword-only arguments: 'handlers' and 'middleware'
+
+tests\test_downloaderslotssettings.py:116: TypeError
+___________________ TestTextResponse.test_json_response ___________________
+
+self = <tests.test_http_response.TestTextResponse object at 0x0000013DE85C8CE0>
+
+    def test_json_response(self):
+        json_body = b"""{"ip": "109.187.217.200"}"""
+        json_response = self.response_class("http://www.example.com", body=json_body)
+>       assert json_response.json() == {"ip": "109.187.217.200"}
+E       AssertionError: assert <object object at 0x0000013DDFE2A750> == {'ip': '109.187.217.200'}
+E        +  where <object object at 0x0000013DDFE2A750> = json()
+E        +    where json = <200 http://www.example.com>.json
+
+tests\test_http_response.py:811: AssertionError
+________________ TestTextResponse.test_cache_json_response ________________
+
+self = <tests.test_http_response.TestTextResponse object at 0x0000013DE85ABD70>
+
+    def test_cache_json_response(self):
+        json_valid_bodies = [b"""{"ip": "109.187.217.200"}""", b"""null"""]
+        for json_body in json_valid_bodies:
+            json_response = self.response_class(
+                "http://www.example.com", body=json_body
+            )
+
+            with mock.patch("json.loads") as mock_json:
+                for _ in range(2):
+                    json_response.json()
+>               mock_json.assert_called_once_with(json_body)
+
+tests\test_http_response.py:830:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <MagicMock name='loads' id='1365457949456'>
+args = (b'{"ip": "109.187.217.200"}',), kwargs = {}
+msg = "Expected 'loads' to be called once. Called 0 times."
+
+    def assert_called_once_with(self, /, *args, **kwargs):
+        """assert that the mock was called exactly once and that that call was
+        with the specified arguments."""
+        if not self.call_count == 1:
+            msg = ("Expected '%s' to be called once. Called %s times.%s"
+                   % (self._mock_name or 'mock',
+                      self.call_count,
+                      self._calls_repr()))
+>           raise AssertionError(msg)
+E           AssertionError: Expected 'loads' to be called once. Called 0 times.
+
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py:960: AssertionError
+___________________ TestHtmlResponse.test_json_response ___________________
+
+self = <tests.test_http_response.TestHtmlResponse object at 0x0000013DE85E1880>
+
+    def test_json_response(self):
+        json_body = b"""{"ip": "109.187.217.200"}"""
+        json_response = self.response_class("http://www.example.com", body=json_body)
+>       assert json_response.json() == {"ip": "109.187.217.200"}
+E       AssertionError: assert <object object at 0x0000013DDFE2A750> == {'ip': '109.187.217.200'}
+E        +  where <object object at 0x0000013DDFE2A750> = json()
+E        +    where json = <200 http://www.example.com>.json
+
+tests\test_http_response.py:811: AssertionError
+________________ TestHtmlResponse.test_cache_json_response ________________
+
+self = <tests.test_http_response.TestHtmlResponse object at 0x0000013DE85E1BB0>
+
+    def test_cache_json_response(self):
+        json_valid_bodies = [b"""{"ip": "109.187.217.200"}""", b"""null"""]
+        for json_body in json_valid_bodies:
+            json_response = self.response_class(
+                "http://www.example.com", body=json_body
+            )
+
+            with mock.patch("json.loads") as mock_json:
+                for _ in range(2):
+                    json_response.json()
+>               mock_json.assert_called_once_with(json_body)
+
+tests\test_http_response.py:830:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <MagicMock name='loads' id='1365458404416'>
+args = (b'{"ip": "109.187.217.200"}',), kwargs = {}
+msg = "Expected 'loads' to be called once. Called 0 times."
+
+    def assert_called_once_with(self, /, *args, **kwargs):
+        """assert that the mock was called exactly once and that that call was
+        with the specified arguments."""
+        if not self.call_count == 1:
+            msg = ("Expected '%s' to be called once. Called %s times.%s"
+                   % (self._mock_name or 'mock',
+                      self.call_count,
+                      self._calls_repr()))
+>           raise AssertionError(msg)
+E           AssertionError: Expected 'loads' to be called once. Called 0 times.
+
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py:960: AssertionError
+___________________ TestXmlResponse.test_json_response ____________________
+
+self = <tests.test_http_response.TestXmlResponse object at 0x0000013DE85C9EB0>
+
+    def test_json_response(self):
+        json_body = b"""{"ip": "109.187.217.200"}"""
+        json_response = self.response_class("http://www.example.com", body=json_body)
+>       assert json_response.json() == {"ip": "109.187.217.200"}
+E       AssertionError: assert <object object at 0x0000013DDFE2A750> == {'ip': '109.187.217.200'}
+E        +  where <object object at 0x0000013DDFE2A750> = json()
+E        +    where json = <200 http://www.example.com>.json
+
+tests\test_http_response.py:811: AssertionError
+________________ TestXmlResponse.test_cache_json_response _________________
+
+self = <tests.test_http_response.TestXmlResponse object at 0x0000013DE85AB650>
+
+    def test_cache_json_response(self):
+        json_valid_bodies = [b"""{"ip": "109.187.217.200"}""", b"""null"""]
+        for json_body in json_valid_bodies:
+            json_response = self.response_class(
+                "http://www.example.com", body=json_body
+            )
+
+            with mock.patch("json.loads") as mock_json:
+                for _ in range(2):
+                    json_response.json()
+>               mock_json.assert_called_once_with(json_body)
+
+tests\test_http_response.py:830:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <MagicMock name='loads' id='1365453637248'>
+args = (b'{"ip": "109.187.217.200"}',), kwargs = {}
+msg = "Expected 'loads' to be called once. Called 0 times."
+
+    def assert_called_once_with(self, /, *args, **kwargs):
+        """assert that the mock was called exactly once and that that call was
+        with the specified arguments."""
+        if not self.call_count == 1:
+            msg = ("Expected '%s' to be called once. Called %s times.%s"
+                   % (self._mock_name or 'mock',
+                      self.call_count,
+                      self._calls_repr()))
+>           raise AssertionError(msg)
+E           AssertionError: Expected 'loads' to be called once. Called 0 times.
+
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py:960: AssertionError
+__________________ TestCustomResponse.test_json_response __________________
+
+self = <tests.test_http_response.TestCustomResponse object at 0x0000013DE85634D0>
+
+    def test_json_response(self):
+        json_body = b"""{"ip": "109.187.217.200"}"""
+        json_response = self.response_class("http://www.example.com", body=json_body)
+>       assert json_response.json() == {"ip": "109.187.217.200"}
+E       AssertionError: assert <object object at 0x0000013DDFE2A750> == {'ip': '109.187.217.200'}
+E        +  where <object object at 0x0000013DDFE2A750> = json()
+E        +    where json = <200 http://www.example.com>.json
+
+tests\test_http_response.py:811: AssertionError
+_______________ TestCustomResponse.test_cache_json_response _______________
+
+self = <tests.test_http_response.TestCustomResponse object at 0x0000013DE85E06B0>
+
+    def test_cache_json_response(self):
+        json_valid_bodies = [b"""{"ip": "109.187.217.200"}""", b"""null"""]
+        for json_body in json_valid_bodies:
+            json_response = self.response_class(
+                "http://www.example.com", body=json_body
+            )
+
+            with mock.patch("json.loads") as mock_json:
+                for _ in range(2):
+                    json_response.json()
+>               mock_json.assert_called_once_with(json_body)
+
+tests\test_http_response.py:830:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <MagicMock name='loads' id='1365455158736'>
+args = (b'{"ip": "109.187.217.200"}',), kwargs = {}
+msg = "Expected 'loads' to be called once. Called 0 times."
+
+    def assert_called_once_with(self, /, *args, **kwargs):
+        """assert that the mock was called exactly once and that that call was
+        with the specified arguments."""
+        if not self.call_count == 1:
+            msg = ("Expected '%s' to be called once. Called %s times.%s"
+                   % (self._mock_name or 'mock',
+                      self.call_count,
+                      self._calls_repr()))
+>           raise AssertionError(msg)
+E           AssertionError: Expected 'loads' to be called once. Called 0 times.
+
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py:960: AssertionError
+________________________________ test_init ________________________________
+
+crawler = <scrapy.crawler.Crawler object at 0x0000013DEBA2FFE0>
+
+    def test_init(crawler: Crawler) -> None:
+        m1, m2, m3 = M1(), M2(), M3()
+        mwman = MyMiddlewareManager(m1, m2, m3, crawler=crawler)
+        assert list(mwman.methods["open_spider"]) == [m1.open_spider, m2.open_spider]
+        assert list(mwman.methods["close_spider"]) == [m2.close_spider, m1.close_spider]
+        assert list(mwman.methods["process"]) == [m1.process, m3.process]
+>       assert mwman.crawler == crawler
+               ^^^^^^^^^^^^^
+E       AttributeError: 'MyMiddlewareManager' object has no attribute 'crawler'
+
+tests\test_middleware.py:78: AttributeError
+_______________________ test_enabled_from_settings ________________________
+
+crawler = <scrapy.crawler.Crawler object at 0x0000013DEBB5BEF0>
+
+    def test_enabled_from_settings(crawler: Crawler) -> None:
+        crawler = get_crawler()
+        mwman = MyMiddlewareManager.from_crawler(crawler)
+        classes = [x.__class__ for x in mwman.middlewares]
+        assert classes == [M1, M3]
+>       assert mwman.crawler == crawler
+               ^^^^^^^^^^^^^
+E       AttributeError: 'MyMiddlewareManager' object has no attribute 'crawler'
+
+tests\test_middleware.py:99: AttributeError
+---------------------------- Captured log call ----------------------------
+WARNING  scrapy.middleware:middleware.py:128 Disabled <class 'tests.test_middleware.MOff'>: foo
+_____________________________ test_no_crawler _____________________________
+
+    def test_no_crawler() -> None:
+        m1, m2, m3 = M1(), M2(), M3()
+        with pytest.warns(
+            ScrapyDeprecationWarning, match="was called without the crawler argument"
+        ):
+            mwman = MyMiddlewareManager(m1, m2, m3)
+        assert mwman.middlewares == (m1, m2, m3)
+>       assert mwman.crawler is None
+               ^^^^^^^^^^^^^
+E       AttributeError: 'MyMiddlewareManager' object has no attribute 'crawler'
+
+tests\test_middleware.py:109: AttributeError
+_ TestMiddlewareManagerSpider.test_deprecated_spider_arg_no_crawler_spider _
+
+self = <tests.test_pipelines.TestMiddlewareManagerSpider object at 0x0000013DE87D0050>
+crawler = <scrapy.crawler.Crawler object at 0x0000013DE67985F0>
+
+    @coroutine_test
+    async def test_deprecated_spider_arg_no_crawler_spider(
+        self, crawler: Crawler
+    ) -> None:
+        """Crawler is provided, but doesn't have a spider, the methods raise an exception.
+        The instance passed to a deprecated method is ignored."""
+        mwman = ItemPipelineManager(crawler=crawler)
+        with (
+            pytest.warns(
+                ScrapyDeprecationWarning,
+                match=r"DeprecatedSpiderArgPipeline.open_spider\(\) requires a spider argument",
+            ),
+            pytest.warns(
+                ScrapyDeprecationWarning,
+                match=r"DeprecatedSpiderArgPipeline.close_spider\(\) requires a spider argument",
+            ),
+            pytest.warns(
+                ScrapyDeprecationWarning,
+                match=r"DeprecatedSpiderArgPipeline.process_item\(\) requires a spider argument",
+            ),
+        ):
+            mwman._add_middleware(DeprecatedSpiderArgPipeline())
+        with (
+            pytest.warns(
+                ScrapyDeprecationWarning,
+                match=r"ItemPipelineManager.open_spider\(\) is deprecated, use open_spider_async\(\) instead",
+            ),
+            pytest.raises(
+                ValueError,
+                match=r"ItemPipelineManager needs to access self\.crawler\.spider but it is None",
+            ),
+        ):
+>           await maybe_deferred_to_future(mwman.open_spider(DefaultSpider()))
+
+tests\test_pipelines.py:456:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\twisted\internet\defer.py:1257: in adapt
+    extracted: _SelfResultT | Failure = result.result()
+                                        ^^^^^^^^^^^^^^^
+scrapy\pipelines\__init__.py:111: in _process_parallel
+    return await self._process_parallel_asyncio(methodname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+scrapy\pipelines\__init__.py:105: in _process_parallel_asyncio
+    awaitables = [get_awaitable(m) for m in methods]
+                  ^^^^^^^^^^^^^^^^
+scrapy\pipelines\__init__.py:100: in get_awaitable
+    result = method(self._spider)
+                    ^^^^^^^^^^^^
+scrapy\middleware.py:93: in _spider
+    return self._spider_getter()
+           ^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    def _get_spider() -> _SpiderLike:
+        if crawler.spider is None:
+>           raise ValueError(
+                "MiddlewareManager needs a Spider instance but crawler.spider is None."
+            )
+E           ValueError: MiddlewareManager needs a Spider instance but crawler.spider is None.
+
+scrapy\middleware.py:83: ValueError
+
+During handling of the above exception, another exception occurred:
+
+self = <tests.test_pipelines.TestMiddlewareManagerSpider object at 0x0000013DE87D0050>
+crawler = <scrapy.crawler.Crawler object at 0x0000013DE67985F0>
+
+    @coroutine_test
+    async def test_deprecated_spider_arg_no_crawler_spider(
+        self, crawler: Crawler
+    ) -> None:
+        """Crawler is provided, but doesn't have a spider, the methods raise an exception.
+        The instance passed to a deprecated method is ignored."""
+        mwman = ItemPipelineManager(crawler=crawler)
+        with (
+            pytest.warns(
+                ScrapyDeprecationWarning,
+                match=r"DeprecatedSpiderArgPipeline.open_spider\(\) requires a spider argument",
+            ),
+            pytest.warns(
+                ScrapyDeprecationWarning,
+                match=r"DeprecatedSpiderArgPipeline.close_spider\(\) requires a spider argument",
+            ),
+            pytest.warns(
+                ScrapyDeprecationWarning,
+                match=r"DeprecatedSpiderArgPipeline.process_item\(\) requires a spider argument",
+            ),
+        ):
+            mwman._add_middleware(DeprecatedSpiderArgPipeline())
+        with (
+            pytest.warns(
+                ScrapyDeprecationWarning,
+                match=r"ItemPipelineManager.open_spider\(\) is deprecated, use open_spider_async\(\) instead",
+            ),
+>           pytest.raises(
+                ValueError,
+                match=r"ItemPipelineManager needs to access self\.crawler\.spider but it is None",
+            ),
+        ):
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'ItemPipelineManager needs to access self\\.crawler\\.spider but it is None'
+E         Actual message: 'MiddlewareManager needs a Spider instance but crawler.spider is None.'
+
+tests\test_pipelines.py:451: AssertionError
+__________________ TestMinimalSchedulerCrawl.test_crawl ___________________
+
+self = <scrapy.crawler.Crawler object at 0x0000013D8037AA50>
+args = (<tests.mockserver.http.MockServer object at 0x0000013D8076AD50>,)
+kwargs = {}
+
+    @inlineCallbacks
+    def crawl(self, *args: Any, **kwargs: Any) -> Generator[Deferred[Any], Any, None]:
+        """Start the crawler by instantiating its spider class with the given
+        *args* and *kwargs* arguments, while setting the execution engine in
+        motion. Should be called only once.
+
+        Return a deferred that is fired when the crawl is finished.
+        """
+        if self.crawling:
+            raise RuntimeError("Crawling already taking place")
+        if self._started:
+            raise RuntimeError(
+                "Cannot run Crawler.crawl() more than once on the same instance."
+            )
+        self.crawling = self._started = True
+
+        try:
+            self.spider = self._create_spider(*args, **kwargs)
+            self._apply_settings()
+            self._update_root_log_handler()
+            self.engine = self._create_engine()
+            assert self.runtime is not None
+>           yield self.runtime.run()
+
+scrapy\crawler.py:269:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\twisted\internet\defer.py:1257: in adapt
+    extracted: _SelfResultT | Failure = result.result()
+                                        ^^^^^^^^^^^^^^^
+scrapy\core\runtime.py:39: in run_async
+    await self.engine.open_spider_async()
+scrapy\core\engine.py:589: in open_spider_async
+    scheduler = self._create_scheduler()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+scrapy\core\engine.py:211: in _create_scheduler
+    return self._scheduler_factory()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+>               scheduler_factory=lambda: scheduler_cls.from_context(ctx),
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+                downloader=downloader,
+                scraper=scraper,
+                spider_provider=lambda: ctx.spider,
+                spider_name_provider=lambda: ctx.spider.name,
+                spider_closed_callback=_stop_runtime,
+            ),
+        )
+    )
+E   AttributeError: type object 'MinimalScheduler' has no attribute 'from_context'
+
+scrapy\crawler.py:380: AttributeError
+
+During handling of the above exception, another exception occurred:
+
+self = <tests.test_scheduler_base.TestMinimalSchedulerCrawl object at 0x0000013DE885FA70>
+
+    @inline_callbacks_test
+    def test_crawl(self):
+        with MockServer() as mockserver:
+            settings = {
+                "SCHEDULER": self.scheduler_cls,
+            }
+            with LogCapture() as log:
+                crawler = get_crawler(PathsSpider, settings)
+>               yield crawler.crawl(mockserver)
+
+tests\test_scheduler_base.py:158:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\twisted\internet\defer.py:1853: in _inlineCallbacks
+    result = context.run(
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\twisted\python\failure.py:467: in throwExceptionIntoGenerator
+    return g.throw(self.value.with_traceback(self.tb))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+scrapy\crawler.py:273: in crawl
+    yield deferred_from_coro(self.runtime.close_async())
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\twisted\internet\defer.py:1257: in adapt
+    extracted: _SelfResultT | Failure = result.result()
+                                        ^^^^^^^^^^^^^^^
+scrapy\core\runtime.py:47: in close_async
+    await self.engine.close_async()
+scrapy\core\engine.py:324: in close_async
+    await self.close_spider_async(reason="shutdown")
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <scrapy.core.engine.ExecutionEngine object at 0x0000013D8076A7E0>
+
+    async def close_spider_async(self, *, reason: str = "cancelled") -> None:
+        """Shut down all runtime collaborators for the current spider run.
+
+        Sequence:
+        1. Guard against double-close (return early if slot is already closing).
+        2. Close the slot (drains in-progress requests).
+        3. Close the downloader.
+        4. Close the scraper.
+        5. Close the scheduler (if it supports it).
+        6. Send the ``spider_closed`` signal.
+        7. Close the stats collector (``_close_stats_for_spider``).
+        8. Log the final "Spider closed" message.
+        9. Clear slot and spider references.
+        10. Invoke the spider-closed callback (triggers ``Crawler.stop_async``).
+
+        Each step is wrapped individually so a failure in one does not prevent
+        the remaining steps from running.
+        """
+        if self.spider is None:
+            raise RuntimeError("Spider not opened")
+
+        if self._slot is None:
+>           raise RuntimeError("Engine slot not assigned")
+E           RuntimeError: Engine slot not assigned
+
+scrapy\core\engine.py:658: RuntimeError
+___________________ TestSimpleSchedulerCrawl.test_crawl ___________________
+
+self = <scrapy.crawler.Crawler object at 0x0000013DEBADA9F0>
+args = (<tests.mockserver.http.MockServer object at 0x0000013D8076B740>,)
+kwargs = {}
+
+    @inlineCallbacks
+    def crawl(self, *args: Any, **kwargs: Any) -> Generator[Deferred[Any], Any, None]:
+        """Start the crawler by instantiating its spider class with the given
+        *args* and *kwargs* arguments, while setting the execution engine in
+        motion. Should be called only once.
+
+        Return a deferred that is fired when the crawl is finished.
+        """
+        if self.crawling:
+            raise RuntimeError("Crawling already taking place")
+        if self._started:
+            raise RuntimeError(
+                "Cannot run Crawler.crawl() more than once on the same instance."
+            )
+        self.crawling = self._started = True
+
+        try:
+            self.spider = self._create_spider(*args, **kwargs)
+            self._apply_settings()
+            self._update_root_log_handler()
+            self.engine = self._create_engine()
+            assert self.runtime is not None
+>           yield self.runtime.run()
+
+scrapy\crawler.py:269:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\twisted\internet\defer.py:1257: in adapt
+    extracted: _SelfResultT | Failure = result.result()
+                                        ^^^^^^^^^^^^^^^
+scrapy\core\runtime.py:39: in run_async
+    await self.engine.open_spider_async()
+scrapy\core\engine.py:589: in open_spider_async
+    scheduler = self._create_scheduler()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+scrapy\core\engine.py:211: in _create_scheduler
+    return self._scheduler_factory()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+>               scheduler_factory=lambda: scheduler_cls.from_context(ctx),
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+                downloader=downloader,
+                scraper=scraper,
+                spider_provider=lambda: ctx.spider,
+                spider_name_provider=lambda: ctx.spider.name,
+                spider_closed_callback=_stop_runtime,
+            ),
+        )
+    )
+E   AttributeError: type object 'SimpleScheduler' has no attribute 'from_context'
+
+scrapy\crawler.py:380: AttributeError
+
+During handling of the above exception, another exception occurred:
+
+self = <tests.test_scheduler_base.TestSimpleSchedulerCrawl object at 0x0000013DE885FE30>
+
+    @inline_callbacks_test
+    def test_crawl(self):
+        with MockServer() as mockserver:
+            settings = {
+                "SCHEDULER": self.scheduler_cls,
+            }
+            with LogCapture() as log:
+                crawler = get_crawler(PathsSpider, settings)
+>               yield crawler.crawl(mockserver)
+
+tests\test_scheduler_base.py:158:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\twisted\internet\defer.py:1853: in _inlineCallbacks
+    result = context.run(
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\twisted\python\failure.py:467: in throwExceptionIntoGenerator
+    return g.throw(self.value.with_traceback(self.tb))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+scrapy\crawler.py:273: in crawl
+    yield deferred_from_coro(self.runtime.close_async())
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\twisted\internet\defer.py:1257: in adapt
+    extracted: _SelfResultT | Failure = result.result()
+                                        ^^^^^^^^^^^^^^^
+scrapy\core\runtime.py:47: in close_async
+    await self.engine.close_async()
+scrapy\core\engine.py:324: in close_async
+    await self.close_spider_async(reason="shutdown")
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <scrapy.core.engine.ExecutionEngine object at 0x0000013DE87B2C90>
+
+    async def close_spider_async(self, *, reason: str = "cancelled") -> None:
+        """Shut down all runtime collaborators for the current spider run.
+
+        Sequence:
+        1. Guard against double-close (return early if slot is already closing).
+        2. Close the slot (drains in-progress requests).
+        3. Close the downloader.
+        4. Close the scraper.
+        5. Close the scheduler (if it supports it).
+        6. Send the ``spider_closed`` signal.
+        7. Close the stats collector (``_close_stats_for_spider``).
+        8. Log the final "Spider closed" message.
+        9. Clear slot and spider references.
+        10. Invoke the spider-closed callback (triggers ``Crawler.stop_async``).
+
+        Each step is wrapped individually so a failure in one does not prevent
+        the remaining steps from running.
+        """
+        if self.spider is None:
+            raise RuntimeError("Spider not opened")
+
+        if self._slot is None:
+>           raise RuntimeError("Engine slot not assigned")
+E           RuntimeError: Engine slot not assigned
+
+scrapy\core\engine.py:658: RuntimeError
+_____________________ TestCrawlSpider.test_start_url ______________________
+
+self = <tests.test_spider.TestCrawlSpider object at 0x0000013DE892E870>
+
+    @inline_callbacks_test
+    def test_start_url(self):
+        class TestSpider(self.spider_class):
+            name = "test"
+            start_url = "https://www.example.com"
+
+        crawler = get_crawler(TestSpider)
+        with LogCapture("scrapy.core.engine", propagate=False, level=ERROR) as log:
+            yield crawler.crawl()
+>       assert "Error while reading start items and requests" in str(log)
+E       AssertionError: assert 'Error while reading start items and requests' in 'No logging captured'
+E        +  where 'No logging captured' = str(<LogCapture (ERROR)>)
+
+tests\test_spider.py:470: AssertionError
+___________ TestNoParseMethodSpider.test_undefined_parse_method ___________
+
+self = <tests.test_spider.TestNoParseMethodSpider object at 0x0000013DE8946B10>
+
+    def test_undefined_parse_method(self):
+        spider = self.spider_class("example.com")
+        text = b"Random text"
+        resp = TextResponse(url="http://www.example.com/random_url", body=text)
+
+        exc_msg = "Spider.parse callback is not defined"
+        with pytest.raises(NotImplementedError, match=exc_msg):
+>           spider.parse(resp)
+
+tests\test_spider.py:865:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Spider 'example.com' at 0x13de8946960>
+response = <200 http://www.example.com/random_url>, kwargs = {}
+
+    def parse(self, response: Response, **kwargs: Any) -> Any:
+>       raise NotImplementedError
+E       NotImplementedError
+
+scrapy\spiders\base.py:108: NotImplementedError
+
+During handling of the above exception, another exception occurred:
+
+self = <tests.test_spider.TestNoParseMethodSpider object at 0x0000013DE8946B10>
+
+    def test_undefined_parse_method(self):
+        spider = self.spider_class("example.com")
+        text = b"Random text"
+        resp = TextResponse(url="http://www.example.com/random_url", body=text)
+
+        exc_msg = "Spider.parse callback is not defined"
+>       with pytest.raises(NotImplementedError, match=exc_msg):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'Spider.parse callback is not defined'
+E         Actual message: ''
+
+tests\test_spider.py:864: AssertionError
+________________________ TestMain.test_start_urls _________________________
+
+self = <tests.test_spider_start.TestMain object at 0x0000013DE8947AD0>
+
+    @coroutine_test
+    async def test_start_urls(self):
+        class TestSpider(Spider):
+            name = "test"
+            start_urls = ["data:,"]
+
+            async def parse(self, response):
+                yield ITEM_A
+
+        with warnings.catch_warnings():
+            warnings.simplefilter("error")
+>           await self._test_spider(TestSpider, [ITEM_A])
+
+tests\test_spider_start.py:53:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <tests.test_spider_start.TestMain object at 0x0000013DE8947AD0>
+spider = <class 'tests.test_spider_start.TestMain.test_start_urls.<locals>.TestSpider'>
+expected_items = [{'id': 'a'}]
+
+    async def _test_spider(
+        self, spider: type[Spider], expected_items: list[Any] | None = None
+    ) -> None:
+        actual_items = []
+        expected_items = [] if expected_items is None else expected_items
+
+        def track_item(item, response, spider):
+            actual_items.append(item)
+
+        crawler = get_crawler(spider)
+        crawler.signals.connect(track_item, signals.item_scraped)
+        await crawler.crawl_async()
+        assert crawler.stats
+        assert crawler.stats.get_value("finish_reason") == "finished"
+>       assert actual_items == expected_items
+E       AssertionError: assert [] == [{'id': 'a'}]
+E
+E         Right contains one more item: {'id': 'a'}
+E         Use -v to get more diff
+
+tests\test_spider_start.py:40: AssertionError
+---------------------------- Captured log call ----------------------------
+ERROR    scrapy.core.engine:engine.py:343 Error while reading start items and requests: Spider.start_requests() is deprecated, use Spider.start().
+Traceback (most recent call last):
+  File "<workspace>/scrapy-master-post\scrapy\core\engine.py", line 337, in _process_start_next
+    item_or_request = await self._start.__anext__()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<workspace>/scrapy-master-post\scrapy\spidermiddlewares\base.py", line 53, in process_start
+    async for o in start:
+  File "<workspace>/scrapy-master-post\scrapy\spidermiddlewares\base.py", line 53, in process_start
+    async for o in start:
+  File "<workspace>/scrapy-master-post\scrapy\spidermiddlewares\base.py", line 53, in process_start
+    async for o in start:
+  [Previous line repeated 1 more time]
+  File "<workspace>/scrapy-master-post\scrapy\utils\asyncgen.py", line 18, in as_async_generator
+    async for r in it:
+  File "<workspace>/scrapy-master-post\scrapy\spiders\base.py", line 88, in start
+    for item_or_request in self.start_requests():
+                           ^^^^^^^^^^^^^^^^^^^^^
+  File "<workspace>/scrapy-master-post\scrapy\spiders\base.py", line 92, in start_requests
+    warnings.warn(
+scrapy.exceptions.ScrapyDeprecationWarning: Spider.start_requests() is deprecated, use Spider.start()
+Traceback (most recent call last):
+  File "<workspace>/scrapy-master-post\scrapy\core\engine.py", line 337, in _process_start_next
+    item_or_request = await self._start.__anext__()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<workspace>/scrapy-master-post\scrapy\spidermiddlewares\base.py", line 53, in process_start
+    async for o in start:
+  File "<workspace>/scrapy-master-post\scrapy\spidermiddlewares\base.py", line 53, in process_start
+    async for o in start:
+  File "<workspace>/scrapy-master-post\scrapy\spidermiddlewares\base.py", line 53, in process_start
+    async for o in start:
+  [Previous line repeated 1 more time]
+  File "<workspace>/scrapy-master-post\scrapy\utils\asyncgen.py", line 18, in as_async_generator
+    async for r in it:
+  File "<workspace>/scrapy-master-post\scrapy\spiders\base.py", line 88, in start
+    for item_or_request in self.start_requests():
+                           ^^^^^^^^^^^^^^^^^^^^^
+  File "<workspace>/scrapy-master-post\scrapy\spiders\base.py", line 92, in start_requests
+    warnings.warn(
+scrapy.exceptions.ScrapyDeprecationWarning: Spider.start_requests() is deprecated, use Spider.start()
+__________________ TestMain.test_start_deprecated_super ___________________
+
+self = <tests.test_spider_start.TestMain object at 0x0000013DE89449B0>
+
+    @coroutine_test
+    async def test_start_deprecated_super(self):
+        class TestSpider(Spider):
+            name = "test"
+
+            async def start(self):
+                for item_or_request in super().start_requests():
+                    yield item_or_request
+
+        msg = "use Spider.start() instead"
+>       with pytest.warns(ScrapyDeprecationWarning, match=re.escape(msg)) as ws:
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT WARN. No warnings of type (<class 'scrapy.exceptions.ScrapyDeprecationWarning'>,) matching the regex were emitted.
+E        Regex: use\ Spider\.start\(\)\ instead
+E        Emitted warnings: [ ScrapyDeprecationWarning('Spider.start_requests() is deprecated, use Spider.start()')].
+
+tests\test_spider_start.py:145: Failed
+___ TestDeprecatedSpiderArg.test_deprecated_mwman_spider_arg_no_crawler ___
+
+self = <tests.test_spidermiddleware.TestDeprecatedSpiderArg object at 0x0000013DE89C3560>
+
+    @coroutine_test
+    async def test_deprecated_mwman_spider_arg_no_crawler(self):
+        with pytest.warns(
+            ScrapyDeprecationWarning,
+            match=r"MiddlewareManager.__init__\(\) was called without the crawler argument",
+        ):
+            mwman = SpiderMiddlewareManager()
+>       with pytest.warns(
+            ScrapyDeprecationWarning,
+            match=r"Passing a spider argument to SpiderMiddlewareManager.process_start\(\)"
+            r" is deprecated, SpiderMiddlewareManager should be instantiated with a Crawler",
+        ):
+E       Failed: DID NOT WARN. No warnings of type (<class 'scrapy.exceptions.ScrapyDeprecationWarning'>,) matching the regex were emitted.
+E        Regex: Passing a spider argument to SpiderMiddlewareManager.process_start\(\) is deprecated, SpiderMiddlewareManager should be instantiated with a Crawler
+E        Emitted warnings: [ ScrapyDeprecationWarning('Passing a spider argument to SpiderMiddlewareManager.process_start() is deprecated and the passed value is ignored.')].
+
+tests\test_spidermiddleware.py:654: Failed
+____________________ TestCaseInsensitiveDict.test_repr ____________________
+
+self = <tests.test_utils_datatypes.TestCaseInsensitiveDict object at 0x0000013DE8BB9070>
+
+    def test_repr(self):
+        d1 = self.dict_class({"foo": "bar"})
+>       assert repr(d1) == "<CaseInsensitiveDict: {'foo': 'bar'}>"
+E       assert "{'foo': 'bar'}" == "<CaseInsensi...foo': 'bar'}>"
+E
+E         - <CaseInsensitiveDict: {'foo': 'bar'}>
+E         + {'foo': 'bar'}
+
+tests\test_utils_datatypes.py:213: AssertionError
+________________ TestCaselessDict.test_deprecation_message ________________
+
+self = <tests.test_utils_datatypes.TestCaselessDict object at 0x0000013DE8BB8890>
+
+    def test_deprecation_message(self):
+        with warnings.catch_warnings(record=True) as caught:
+            warnings.filterwarnings("always", category=ScrapyDeprecationWarning)
+            self.dict_class({"foo": "bar"})
+
+            assert len(caught) == 1
+>           assert issubclass(caught[0].category, ScrapyDeprecationWarning)
+E           AssertionError: assert False
+E            +  where False = issubclass(<class 'DeprecationWarning'>, ScrapyDeprecationWarning)
+E            +    where <class 'DeprecationWarning'> = <warnings.WarningMessage object at 0x0000013DEB5BA6F0>.category
+
+tests\test_utils_datatypes.py:234: AssertionError
+============================ warnings summary =============================
+scrapy\core\downloader\webclient.py:12
+  <workspace>/scrapy-master-post\scrapy\core\downloader\webclient.py:12: DeprecationWarning: twisted.web.http.HTTPClient was deprecated in Twisted 24.7.0: Use twisted.web.client.Agent instead.
+    from twisted.web.http import HTTPClient
+
+tests/test_addons.py: 1 warning
+tests/test_closespider.py: 6 warnings
+tests/test_core_downloader.py: 1 warning
+tests/test_crawl.py: 25 warnings
+tests/test_feedexport.py: 158 warnings
+tests/test_logformatter.py: 2 warnings
+tests/test_pipeline_crawl.py: 5 warnings
+tests/test_request_left.py: 4 warnings
+tests/test_scheduler.py: 1 warning
+tests/test_signals.py: 1 warning
+tests/test_spider.py: 5 warnings
+tests/test_stats.py: 2 warnings
+  <workspace>/scrapy-master-post\scrapy\spiders\base.py:88: ScrapyDeprecationWarning: Spider.start_requests() is deprecated, use Spider.start()
+    for item_or_request in self.start_requests():
+
+tests/test_contracts.py::TestContractsManager::test_returns_async
+  <workspace>/scrapy-master-post\scrapy\contracts\__init__.py:187: RuntimeWarning: coroutine 'DemoSpider.returns_request_async' was never awaited
+    results.addError(case, sys.exc_info())
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_core_downloader.py: 5 warnings
+tests/test_crawl.py: 2 warnings
+tests/test_downloader_handler_twisted_http10.py: 128 warnings
+tests/test_downloader_handler_twisted_http11.py: 101 warnings
+tests/test_webclient.py: 4 warnings
+  <workspace>/scrapy-master-post\scrapy\core\downloader\contextfactory.py:97: DeprecationWarning: Passing method to twisted.internet.ssl.CertificateOptions was deprecated in Twisted 17.1.0. Please use a combination of insecurelyLowerMinimumTo, raiseMinimumTo, and lowerMaximumSecurityTo instead, as Twisted will correctly configure the method.
+    return CertificateOptions(
+
+tests/test_core_downloader.py::TestContextFactory::testPayload
+tests/test_core_downloader.py::TestContextFactoryTLSMethod::test_setting_default
+tests/test_core_downloader.py::TestContextFactoryTLSMethod::test_setting_explicit
+tests/test_core_downloader.py::TestContextFactoryTLSMethod::test_direct_from_crawler
+tests/test_core_downloader.py::TestContextFactoryTLSMethod::test_direct_init
+tests/test_webclient.py::TestWebClientSSL::testPayload
+tests/test_webclient.py::TestWebClientCustomCiphersSSL::testPayload
+tests/test_webclient.py::TestWebClientCustomCiphersSSL::testPayloadDisabledCipher
+  C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\twisted\internet\_sslverify.py:2019: DeprecationWarning: Attempting to mutate a Context after a Connection was created. In the future, this will raise an exception
+    context.set_alpn_select_callback(protoSelectCallback)
+
+tests/test_core_downloader.py::TestContextFactory::testPayload
+tests/test_core_downloader.py::TestContextFactoryTLSMethod::test_setting_default
+tests/test_core_downloader.py::TestContextFactoryTLSMethod::test_setting_explicit
+tests/test_core_downloader.py::TestContextFactoryTLSMethod::test_direct_from_crawler
+tests/test_core_downloader.py::TestContextFactoryTLSMethod::test_direct_init
+tests/test_webclient.py::TestWebClientSSL::testPayload
+tests/test_webclient.py::TestWebClientCustomCiphersSSL::testPayload
+tests/test_webclient.py::TestWebClientCustomCiphersSSL::testPayloadDisabledCipher
+  C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\twisted\internet\_sslverify.py:2020: DeprecationWarning: Attempting to mutate a Context after a Connection was created. In the future, this will raise an exception
+    context.set_alpn_protos(acceptableProtocols)
+
+tests/test_pipelines.py::TestCustomPipelineManager::test_integration_recommended
+  <workspace>/scrapy-master-post\scrapy\core\scraper.py:170: ScrapyDeprecationWarning: tests.test_pipelines.TestCustomPipelineManager.test_integration_recommended.<locals>.CustomPipelineManager overrides process_item() but doesn't override process_item_async(). This is deprecated. process_item() will be used, but in future Scrapy versions process_item_async() will be used instead.
+    self._check_deprecated_itemproc_method(method)
+
+tests/test_pipelines.py::TestCustomPipelineManager::test_integration_recommended
+  <workspace>/scrapy-master-post\scrapy\core\scraper.py:651: ScrapyDeprecationWarning: tests.test_pipelines.TestCustomPipelineManager.test_integration_recommended.<locals>.CustomPipelineManager.process_item() is deprecated, use process_item_async() instead.
+    self.itemproc.process_item(item, self.ctx.spider)
+
+tests/test_spider_start.py::TestMain::test_start_deprecated_super
+  <workspace>/scrapy-master-post\tests\test_spider_start.py:141: ScrapyDeprecationWarning: Spider.start_requests() is deprecated, use Spider.start()
+    for item_or_request in super().start_requests():
+
+tests/test_spidermiddleware.py::TestDeprecatedSpiderArg::test_deprecated_mwman_spider_arg_no_crawler
+  <workspace>/scrapy-master-post\scrapy\core\spidermw.py:455: ScrapyDeprecationWarning: Passing a spider argument to SpiderMiddlewareManager.process_start() is deprecated and the passed value is ignored.
+    return await self._start_support.process_start(spider)
+
+tests/test_utils_datatypes.py::TestCaseInsensitiveDict::test_getdefault
+tests/test_utils_datatypes.py::TestCaselessDict::test_getdefault
+  <workspace>/scrapy-master-post\tests\test_utils_datatypes.py:102: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    d = CaselessDict()
+
+tests/test_utils_datatypes.py::TestCaseInsensitiveDict::test_setdefault
+tests/test_utils_datatypes.py::TestCaselessDict::test_setdefault
+  <workspace>/scrapy-master-post\tests\test_utils_datatypes.py:109: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    d = CaselessDict({"a": 1, "b": 2})
+
+tests/test_utils_datatypes.py::TestCaselessDict::test_init_dict
+  <workspace>/scrapy-master-post\tests\test_utils_datatypes.py:28: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    d = self.dict_class(seq)
+
+tests/test_utils_datatypes.py::TestCaselessDict::test_init_pair_sequence
+  <workspace>/scrapy-master-post\tests\test_utils_datatypes.py:34: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    d = self.dict_class(seq)
+
+tests/test_utils_datatypes.py::TestCaselessDict::test_init_mapping
+  <workspace>/scrapy-master-post\tests\test_utils_datatypes.py:53: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    d = self.dict_class(seq)
+
+tests/test_utils_datatypes.py::TestCaselessDict::test_init_mutable_mapping
+  <workspace>/scrapy-master-post\tests\test_utils_datatypes.py:78: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    d = self.dict_class(seq)
+
+tests/test_utils_datatypes.py::TestCaselessDict::test_caseless
+  <workspace>/scrapy-master-post\tests\test_utils_datatypes.py:83: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    d = self.dict_class()
+
+tests/test_utils_datatypes.py::TestCaselessDict::test_delete
+  <workspace>/scrapy-master-post\tests\test_utils_datatypes.py:93: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    d = self.dict_class({"key_lower": 1})
+
+tests/test_utils_datatypes.py::TestCaselessDict::test_fromkeys
+tests/test_utils_datatypes.py::TestCaselessDict::test_fromkeys
+tests/test_utils_datatypes.py::TestCaselessDict::test_fromkeys
+tests/test_utils_datatypes.py::TestCaselessDict::test_fromkeys
+tests/test_utils_datatypes.py::TestCaselessDict::test_normvalue
+  <workspace>/scrapy-master-post\scrapy\utils\datatypes.py:79: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    return cls((k, value) for k in keys)
+
+tests/test_utils_datatypes.py::TestCaselessDict::test_fromkeys
+  <workspace>/scrapy-master-post\tests\test_utils_datatypes.py:130: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    instance = self.dict_class()
+
+tests/test_utils_datatypes.py::TestCaselessDict::test_contains
+  <workspace>/scrapy-master-post\tests\test_utils_datatypes.py:140: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    d = self.dict_class()
+
+tests/test_utils_datatypes.py::TestCaselessDict::test_pop
+  <workspace>/scrapy-master-post\tests\test_utils_datatypes.py:145: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    d = self.dict_class()
+
+tests/test_utils_datatypes.py::TestCaselessDict::test_normkey
+  <workspace>/scrapy-master-post\tests\test_utils_datatypes.py:158: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    d = MyDict()
+
+tests/test_utils_datatypes.py::TestCaselessDict::test_normvalue
+  <workspace>/scrapy-master-post\tests\test_utils_datatypes.py:171: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    d = MyDict({"key": 1})
+
+tests/test_utils_datatypes.py::TestCaselessDict::test_normvalue
+  <workspace>/scrapy-master-post\tests\test_utils_datatypes.py:175: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    d = MyDict()
+
+tests/test_utils_datatypes.py::TestCaselessDict::test_normvalue
+  <workspace>/scrapy-master-post\tests\test_utils_datatypes.py:180: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    d = MyDict()
+
+tests/test_utils_datatypes.py::TestCaselessDict::test_normvalue
+  <workspace>/scrapy-master-post\tests\test_utils_datatypes.py:185: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    d = MyDict()
+
+tests/test_utils_datatypes.py::TestCaselessDict::test_copy
+  <workspace>/scrapy-master-post\tests\test_utils_datatypes.py:195: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    h1 = self.dict_class({"header1": "value"})
+
+tests/test_utils_datatypes.py::TestCaselessDict::test_copy
+tests/test_utils_datatypes.py::TestCaselessDict::test_copy
+  <workspace>/scrapy-master-post\scrapy\utils\datatypes.py:56: DeprecationWarning: scrapy.utils.datatypes.CaselessDict is deprecated, use CaseInsensitiveDict instead.
+    return self.__class__(self)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+========================= short test summary info =========================
+FAILED tests/test_command_parse.py::TestParseCommand::test_spider_arguments - AssertionError: assert 'DEBUG: It Works!' in '2026-04-03 00:30:52 [scra...
+FAILED tests/test_command_parse.py::TestParseCommand::test_request_with_meta - AssertionError: assert 'DEBUG: It Works!' in '2026-04-03 00:30:54 [scra...
+FAILED tests/test_command_parse.py::TestParseCommand::test_request_with_cb_kwargs - AssertionError: assert 'DEBUG: It Works!' in '2026-04-03 00:30:56 [scra...
+FAILED tests/test_command_parse.py::TestParseCommand::test_request_without_meta - AssertionError: assert 'DEBUG: It Works!' in '2026-04-03 00:30:58 [scra...
+FAILED tests/test_command_parse.py::TestParseCommand::test_pipelines - AssertionError: assert 'INFO: It Works!' in '2026-04-03 00:31:00 [scrap...
+FAILED tests/test_command_parse.py::TestParseCommand::test_async_def_asyncio_parse_items_list - AssertionError: assert 'INFO: Got response 200' in '2026-04-03 00:31:02...
+FAILED tests/test_command_parse.py::TestParseCommand::test_async_def_asyncio_parse_items_single_element - AssertionError: assert 'INFO: Got response 200' in '2026-04-03 00:31:04...
+FAILED tests/test_command_parse.py::TestParseCommand::test_async_def_asyncgen_parse_loop - AssertionError: assert 'INFO: Got response 200' in '2026-04-03 00:31:05...
+FAILED tests/test_command_parse.py::TestParseCommand::test_async_def_asyncgen_parse_exc - AssertionError: assert 'ValueError' in '2026-04-03 00:31:07 [scrapy.uti...
+FAILED tests/test_command_parse.py::TestParseCommand::test_async_def_asyncio_parse - AssertionError: assert 'DEBUG: Got response 200' in '2026-04-03 00:31:0...
+FAILED tests/test_command_parse.py::TestParseCommand::test_parse_items - assert "[{}, {'foo': 'bar'}]" in '\n>>> STATUS DEPTH LEVEL 0 <<<\n# Scr...
+FAILED tests/test_command_parse.py::TestParseCommand::test_parse_items_no_callback_passed - assert "[{}, {'foo': 'bar'}]" in '\n>>> STATUS DEPTH LEVEL 0 <<<\n# Scr...
+FAILED tests/test_command_parse.py::TestParseCommand::test_crawlspider_matching_rule_callback_set - assert "[{}, {'foo': 'bar'}]" in '\n>>> STATUS DEPTH LEVEL 0 <<<\n# Scr...
+FAILED tests/test_command_parse.py::TestParseCommand::test_crawlspider_matching_rule_default_callback - assert "[{}, {'nomatch': 'default'}]" in '\n>>> STATUS DEPTH LEVEL 0 <<...
+FAILED tests/test_command_parse.py::TestParseCommand::test_spider_with_no_rules_attribute - AssertionError: assert 'No CrawlSpider rules found' in '2026-04-03 00:3...
+FAILED tests/test_command_parse.py::TestParseCommand::test_crawlspider_no_matching_rule - AssertionError: assert 'Cannot find a rule that matches' in '2026-04-03...
+FAILED tests/test_command_parse.py::TestParseCommand::test_output_flag - assert '[\n\n]' == '[\n{},\n{"foo": "bar"}\n]'
+FAILED tests/test_command_shell.py::TestShellCommand::test_empty - AssertionError: assert '{}' in ''
+FAILED tests/test_command_shell.py::TestShellCommand::test_response_body - AssertionError: assert 'Works' in ''
+FAILED tests/test_command_shell.py::TestShellCommand::test_response_type_text - AssertionError: assert 'TextResponse' in ''
+FAILED tests/test_command_shell.py::TestShellCommand::test_response_type_html - AssertionError: assert 'HtmlResponse' in ''
+FAILED tests/test_command_shell.py::TestShellCommand::test_response_selector_html - AssertionError: assert '' == 'Works'
+FAILED tests/test_command_shell.py::TestShellCommand::test_response_encoding_gb18030 - AssertionError: assert '' == 'gb18030'
+FAILED tests/test_command_shell.py::TestShellCommand::test_redirect - AssertionError: assert False
+FAILED tests/test_command_shell.py::TestShellCommand::test_redirect_follow_302 - AssertionError: assert False
+FAILED tests/test_command_shell.py::TestShellCommand::test_redirect_not_follow_302 - AssertionError: assert False
+FAILED tests/test_command_shell.py::TestShellCommand::test_fetch_redirect_follow_302 - AssertionError:
+FAILED tests/test_command_shell.py::TestShellCommand::test_fetch_redirect_not_follow_302 - AssertionError:
+FAILED tests/test_command_shell.py::TestShellCommand::test_request_replace - AssertionError:
+FAILED tests/test_command_shell.py::TestShellCommand::test_scrapy_import - AssertionError:
+FAILED tests/test_command_shell.py::TestShellCommand::test_local_file - AssertionError: assert '{}' in ''
+FAILED tests/test_command_shell.py::TestShellCommand::test_local_nofile - AssertionError: assert 'No such file or directory' in '2026-04-03 00:31...
+FAILED tests/test_command_shell.py::TestShellCommand::test_dns_failures - AssertionError: assert 'CannotResolveHostError' in '2026-04-03 00:31:48...
+FAILED tests/test_command_shell.py::TestShellCommand::test_shell_fetch_async - AssertionError: 2026-04-03 00:31:49 [scrapy.utils.log] INFO: Scrapy 2.1...
+FAILED tests/test_command_shell.py::TestInteractiveShell::test_fetch - pexpect.exceptions.EOF: End Of File (EOF).
+FAILED tests/test_commands.py::TestCommandCrawlerProcess::test_project_asyncio_spider_settings_select - Failed: Command took too much time to complete
+FAILED tests/test_core_scraper.py::test_scraper_exception - ImportError: import error in scrapy.core.engine.Scraper: No module name...
+FAILED tests/test_downloadermiddleware.py::TestDownloadDeprecated::test_mwman_download - Failed: DID NOT WARN. No warnings of type (<class 'scrapy.exceptions.Sc...
+FAILED tests/test_downloaderslotssettings.py::test_params - TypeError: Downloader.__init__() missing 2 required keyword-only argume...
+FAILED tests/test_downloaderslotssettings.py::test_get_slot_deprecated_spider_arg - TypeError: Downloader.__init__() missing 2 required keyword-only argume...
+FAILED tests/test_http_response.py::TestTextResponse::test_json_response - AssertionError: assert <object object at 0x0000013DDFE2A750> == {'ip': ...
+FAILED tests/test_http_response.py::TestTextResponse::test_cache_json_response - AssertionError: Expected 'loads' to be called once. Called 0 times.
+FAILED tests/test_http_response.py::TestHtmlResponse::test_json_response - AssertionError: assert <object object at 0x0000013DDFE2A750> == {'ip': ...
+FAILED tests/test_http_response.py::TestHtmlResponse::test_cache_json_response - AssertionError: Expected 'loads' to be called once. Called 0 times.
+FAILED tests/test_http_response.py::TestXmlResponse::test_json_response - AssertionError: assert <object object at 0x0000013DDFE2A750> == {'ip': ...
+FAILED tests/test_http_response.py::TestXmlResponse::test_cache_json_response - AssertionError: Expected 'loads' to be called once. Called 0 times.
+FAILED tests/test_http_response.py::TestCustomResponse::test_json_response - AssertionError: assert <object object at 0x0000013DDFE2A750> == {'ip': ...
+FAILED tests/test_http_response.py::TestCustomResponse::test_cache_json_response - AssertionError: Expected 'loads' to be called once. Called 0 times.
+FAILED tests/test_middleware.py::test_init - AttributeError: 'MyMiddlewareManager' object has no attribute 'crawler'
+FAILED tests/test_middleware.py::test_enabled_from_settings - AttributeError: 'MyMiddlewareManager' object has no attribute 'crawler'
+FAILED tests/test_middleware.py::test_no_crawler - AttributeError: 'MyMiddlewareManager' object has no attribute 'crawler'
+FAILED tests/test_pipelines.py::TestMiddlewareManagerSpider::test_deprecated_spider_arg_no_crawler_spider - AssertionError: Regex pattern did not match.
+FAILED tests/test_scheduler_base.py::TestMinimalSchedulerCrawl::test_crawl - RuntimeError: Engine slot not assigned
+FAILED tests/test_scheduler_base.py::TestSimpleSchedulerCrawl::test_crawl - RuntimeError: Engine slot not assigned
+FAILED tests/test_spider.py::TestCrawlSpider::test_start_url - AssertionError: assert 'Error while reading start items and requests' i...
+FAILED tests/test_spider.py::TestNoParseMethodSpider::test_undefined_parse_method - AssertionError: Regex pattern did not match.
+FAILED tests/test_spider_start.py::TestMain::test_start_urls - AssertionError: assert [] == [{'id': 'a'}]
+FAILED tests/test_spider_start.py::TestMain::test_start_deprecated_super - Failed: DID NOT WARN. No warnings of type (<class 'scrapy.exceptions.Sc...
+FAILED tests/test_spidermiddleware.py::TestDeprecatedSpiderArg::test_deprecated_mwman_spider_arg_no_crawler - Failed: DID NOT WARN. No warnings of type (<class 'scrapy.exceptions.Sc...
+FAILED tests/test_utils_datatypes.py::TestCaseInsensitiveDict::test_repr - assert "{'foo': 'bar'}" == "<CaseInsensi...foo': 'bar'}>"
+FAILED tests/test_utils_datatypes.py::TestCaselessDict::test_deprecation_message - AssertionError: assert False
+= 61 failed, 3324 passed, 263 skipped, 32 xfailed, 499 warnings in 492.20s (0:08:12) =

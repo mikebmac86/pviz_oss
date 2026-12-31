@@ -1,0 +1,1108 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "blast_radius",
+  "generated_at": "2026-12-12T13:17:32.401494+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "alamofire",
+    "node_count": 109,
+    "edge_count": 406
+  },
+  "params": {
+    "command": "blast-radius",
+    "target": "Source/Core/Session.swift",
+    "direction": "incoming",
+    "depth": 2,
+    "max_nodes": 300,
+    "max_edges": 1500
+  },
+  "result": {
+    "schema": "pviz.slice.blast_radius.v1",
+    "target": {
+      "input": "Source/Core/Session.swift",
+      "resolved": "Source/Core/Session.swift",
+      "found": true,
+      "node": {
+        "id": "Source/Core/Session.swift",
+        "directory": "Source/Core",
+        "file": "Source/Core/Session.swift",
+        "name": "Session.swift",
+        "language": "swift",
+        "loc": 1441,
+        "sloc": 762,
+        "scc_id": "Source/Core/Session.swift",
+        "scc_size": 1,
+        "scc_id_runtime": "Source/Core/Session.swift",
+        "scc_size_runtime": 1
+      }
+    },
+    "params": {
+      "direction": "incoming",
+      "depth": 2,
+      "max_nodes": 300,
+      "max_edges": 1500
+    },
+    "summary": {
+      "reachable_nodes": 31,
+      "reachable_edges": 87,
+      "max_depth_reached": 2,
+      "touched_directories": 4,
+      "touched_sccs": 31,
+      "touched_nontrivial_sccs": 0,
+      "touched_runtime_sccs": 31,
+      "touched_nontrivial_runtime_sccs": 0,
+      "truncated": false,
+      "cross_runtime_edges": 0,
+      "reachable_nodes_total": 31,
+      "reachable_nodes_truncated": false,
+      "reachable_edges_total": 87,
+      "reachable_edges_truncated": false
+    },
+    "layers": {
+      "0": [
+        {
+          "id": "Source/Core/Session.swift",
+          "directory": "Source/Core",
+          "file": "Source/Core/Session.swift",
+          "name": "Session.swift",
+          "language": "swift",
+          "loc": 1441,
+          "sloc": 762,
+          "scc_id": "Source/Core/Session.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Source/Core/Session.swift",
+          "scc_size_runtime": 1
+        }
+      ],
+      "1": [
+        {
+          "id": "Example/Source/MasterViewController.swift",
+          "directory": "Example/Source",
+          "file": "Example/Source/MasterViewController.swift",
+          "name": "MasterViewController.swift",
+          "language": "swift",
+          "loc": 101,
+          "sloc": 57,
+          "scc_id": "Example/Source/MasterViewController.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Example/Source/MasterViewController.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/AuthenticationInterceptorTests.swift",
+          "directory": "Tests",
+          "file": "Tests/AuthenticationInterceptorTests.swift",
+          "name": "AuthenticationInterceptorTests.swift",
+          "language": "swift",
+          "loc": 1548,
+          "sloc": 1018,
+          "scc_id": "Tests/AuthenticationInterceptorTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/AuthenticationInterceptorTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/AuthenticationTests.swift",
+          "directory": "Tests",
+          "file": "Tests/AuthenticationTests.swift",
+          "name": "AuthenticationTests.swift",
+          "language": "swift",
+          "loc": 215,
+          "sloc": 140,
+          "scc_id": "Tests/AuthenticationTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/AuthenticationTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/CacheTests.swift",
+          "directory": "Tests",
+          "file": "Tests/CacheTests.swift",
+          "name": "CacheTests.swift",
+          "language": "swift",
+          "loc": 317,
+          "sloc": 201,
+          "scc_id": "Tests/CacheTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/CacheTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/CachedResponseHandlerTests.swift",
+          "directory": "Tests",
+          "file": "Tests/CachedResponseHandlerTests.swift",
+          "name": "CachedResponseHandlerTests.swift",
+          "language": "swift",
+          "loc": 264,
+          "sloc": 160,
+          "scc_id": "Tests/CachedResponseHandlerTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/CachedResponseHandlerTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/CombineTests.swift",
+          "directory": "Tests",
+          "file": "Tests/CombineTests.swift",
+          "name": "CombineTests.swift",
+          "language": "swift",
+          "loc": 1522,
+          "sloc": 1119,
+          "scc_id": "Tests/CombineTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/CombineTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/ConcurrencyTests.swift",
+          "directory": "Tests",
+          "file": "Tests/ConcurrencyTests.swift",
+          "name": "ConcurrencyTests.swift",
+          "language": "swift",
+          "loc": 1011,
+          "sloc": 680,
+          "scc_id": "Tests/ConcurrencyTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/ConcurrencyTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/DataStreamTests.swift",
+          "directory": "Tests",
+          "file": "Tests/DataStreamTests.swift",
+          "name": "DataStreamTests.swift",
+          "language": "swift",
+          "loc": 1383,
+          "sloc": 1129,
+          "scc_id": "Tests/DataStreamTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/DataStreamTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/DownloadTests.swift",
+          "directory": "Tests",
+          "file": "Tests/DownloadTests.swift",
+          "name": "DownloadTests.swift",
+          "language": "swift",
+          "loc": 1208,
+          "sloc": 865,
+          "scc_id": "Tests/DownloadTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/DownloadTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/InternalRequestTests.swift",
+          "directory": "Tests",
+          "file": "Tests/InternalRequestTests.swift",
+          "name": "InternalRequestTests.swift",
+          "language": "swift",
+          "loc": 86,
+          "sloc": 40,
+          "scc_id": "Tests/InternalRequestTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/InternalRequestTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/OfflineRetrierTests.swift",
+          "directory": "Tests",
+          "file": "Tests/OfflineRetrierTests.swift",
+          "name": "OfflineRetrierTests.swift",
+          "language": "swift",
+          "loc": 226,
+          "sloc": 158,
+          "scc_id": "Tests/OfflineRetrierTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/OfflineRetrierTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/RedirectHandlerTests.swift",
+          "directory": "Tests",
+          "file": "Tests/RedirectHandlerTests.swift",
+          "name": "RedirectHandlerTests.swift",
+          "language": "swift",
+          "loc": 261,
+          "sloc": 156,
+          "scc_id": "Tests/RedirectHandlerTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/RedirectHandlerTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/RequestInterceptorTests.swift",
+          "directory": "Tests",
+          "file": "Tests/RequestInterceptorTests.swift",
+          "name": "RequestInterceptorTests.swift",
+          "language": "swift",
+          "loc": 785,
+          "sloc": 518,
+          "scc_id": "Tests/RequestInterceptorTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/RequestInterceptorTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/RequestModifierTests.swift",
+          "directory": "Tests",
+          "file": "Tests/RequestModifierTests.swift",
+          "name": "RequestModifierTests.swift",
+          "language": "swift",
+          "loc": 214,
+          "sloc": 124,
+          "scc_id": "Tests/RequestModifierTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/RequestModifierTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/RequestTests.swift",
+          "directory": "Tests",
+          "file": "Tests/RequestTests.swift",
+          "name": "RequestTests.swift",
+          "language": "swift",
+          "loc": 1955,
+          "sloc": 1374,
+          "scc_id": "Tests/RequestTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/RequestTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/ResponseSerializationTests.swift",
+          "directory": "Tests",
+          "file": "Tests/ResponseSerializationTests.swift",
+          "name": "ResponseSerializationTests.swift",
+          "language": "swift",
+          "loc": 1512,
+          "sloc": 939,
+          "scc_id": "Tests/ResponseSerializationTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/ResponseSerializationTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/ResponseTests.swift",
+          "directory": "Tests",
+          "file": "Tests/ResponseTests.swift",
+          "name": "ResponseTests.swift",
+          "language": "swift",
+          "loc": 778,
+          "sloc": 528,
+          "scc_id": "Tests/ResponseTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/ResponseTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/RetryPolicyTests.swift",
+          "directory": "Tests",
+          "file": "Tests/RetryPolicyTests.swift",
+          "name": "RetryPolicyTests.swift",
+          "language": "swift",
+          "loc": 470,
+          "sloc": 320,
+          "scc_id": "Tests/RetryPolicyTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/RetryPolicyTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/Session+AlamofireTests.swift",
+          "directory": "Tests",
+          "file": "Tests/Session+AlamofireTests.swift",
+          "name": "Session+AlamofireTests.swift",
+          "language": "swift",
+          "loc": 182,
+          "sloc": 112,
+          "scc_id": "Tests/Session+AlamofireTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/Session+AlamofireTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/SessionDelegateTests.swift",
+          "directory": "Tests",
+          "file": "Tests/SessionDelegateTests.swift",
+          "name": "SessionDelegateTests.swift",
+          "language": "swift",
+          "loc": 250,
+          "sloc": 161,
+          "scc_id": "Tests/SessionDelegateTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/SessionDelegateTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/SessionTests.swift",
+          "directory": "Tests",
+          "file": "Tests/SessionTests.swift",
+          "name": "SessionTests.swift",
+          "language": "swift",
+          "loc": 2186,
+          "sloc": 1567,
+          "scc_id": "Tests/SessionTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/SessionTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/TLSEvaluationTests.swift",
+          "directory": "Tests",
+          "file": "Tests/TLSEvaluationTests.swift",
+          "name": "TLSEvaluationTests.swift",
+          "language": "swift",
+          "loc": 647,
+          "sloc": 419,
+          "scc_id": "Tests/TLSEvaluationTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/TLSEvaluationTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/TestHelpers.swift",
+          "directory": "Tests",
+          "file": "Tests/TestHelpers.swift",
+          "name": "TestHelpers.swift",
+          "language": "swift",
+          "loc": 542,
+          "sloc": 431,
+          "scc_id": "Tests/TestHelpers.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/TestHelpers.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/URLProtocolTests.swift",
+          "directory": "Tests",
+          "file": "Tests/URLProtocolTests.swift",
+          "name": "URLProtocolTests.swift",
+          "language": "swift",
+          "loc": 190,
+          "sloc": 110,
+          "scc_id": "Tests/URLProtocolTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/URLProtocolTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/UploadTests.swift",
+          "directory": "Tests",
+          "file": "Tests/UploadTests.swift",
+          "name": "UploadTests.swift",
+          "language": "swift",
+          "loc": 988,
+          "sloc": 710,
+          "scc_id": "Tests/UploadTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/UploadTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/ValidationTests.swift",
+          "directory": "Tests",
+          "file": "Tests/ValidationTests.swift",
+          "name": "ValidationTests.swift",
+          "language": "swift",
+          "loc": 924,
+          "sloc": 638,
+          "scc_id": "Tests/ValidationTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/ValidationTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/WebSocketTests.swift",
+          "directory": "Tests",
+          "file": "Tests/WebSocketTests.swift",
+          "name": "WebSocketTests.swift",
+          "language": "swift",
+          "loc": 748,
+          "sloc": 607,
+          "scc_id": "Tests/WebSocketTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/WebSocketTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "watchOS Example/watchOS Example WatchKit Extension/Networking.swift",
+          "directory": "watchOS Example/watchOS Example WatchKit Extension",
+          "file": "watchOS Example/watchOS Example WatchKit Extension/Networking.swift",
+          "name": "Networking.swift",
+          "language": "swift",
+          "loc": 57,
+          "sloc": 28,
+          "scc_id": "watchOS Example/watchOS Example WatchKit Extension/Networking.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "watchOS Example/watchOS Example WatchKit Extension/Networking.swift",
+          "scc_size_runtime": 1
+        }
+      ],
+      "2": [
+        {
+          "id": "Tests/ParameterEncoderTests.swift",
+          "directory": "Tests",
+          "file": "Tests/ParameterEncoderTests.swift",
+          "name": "ParameterEncoderTests.swift",
+          "language": "swift",
+          "loc": 1340,
+          "sloc": 776,
+          "scc_id": "Tests/ParameterEncoderTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/ParameterEncoderTests.swift",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "Tests/ParameterEncodingTests.swift",
+          "directory": "Tests",
+          "file": "Tests/ParameterEncodingTests.swift",
+          "name": "ParameterEncodingTests.swift",
+          "language": "swift",
+          "loc": 665,
+          "sloc": 351,
+          "scc_id": "Tests/ParameterEncodingTests.swift",
+          "scc_size": 1,
+          "scc_id_runtime": "Tests/ParameterEncodingTests.swift",
+          "scc_size_runtime": 1
+        }
+      ]
+    },
+    "edges": [
+      {
+        "src": "Example/Source/MasterViewController.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/AuthenticationInterceptorTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/AuthenticationTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/CacheTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/CachedResponseHandlerTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/CombineTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/ConcurrencyTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/DataStreamTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/DownloadTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/InternalRequestTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/OfflineRetrierTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/RedirectHandlerTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/RequestInterceptorTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/RequestModifierTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/RequestTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/ResponseSerializationTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/ResponseTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/RetryPolicyTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/Session+AlamofireTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/Session+AlamofireTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/SessionDelegateTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/SessionTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/SessionTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/TLSEvaluationTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/TestHelpers.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/URLProtocolTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/UploadTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/ValidationTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/WebSocketTests.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "watchOS Example/watchOS Example WatchKit Extension/Networking.swift",
+        "dst": "Source/Core/Session.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "Tests/RequestModifierTests.swift",
+        "dst": "Tests/RequestInterceptorTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/RequestModifierTests.swift",
+        "dst": "Tests/RequestInterceptorTests.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/RequestTests.swift",
+        "dst": "Tests/RequestInterceptorTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/RequestTests.swift",
+        "dst": "Tests/RequestInterceptorTests.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/RetryPolicyTests.swift",
+        "dst": "Tests/RequestInterceptorTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/RetryPolicyTests.swift",
+        "dst": "Tests/RequestInterceptorTests.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/UploadTests.swift",
+        "dst": "Tests/RequestInterceptorTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/UploadTests.swift",
+        "dst": "Tests/RequestInterceptorTests.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/AuthenticationInterceptorTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/AuthenticationTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/CacheTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/CachedResponseHandlerTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/CombineTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/ConcurrencyTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/DataStreamTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/DownloadTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/InternalRequestTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/OfflineRetrierTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/RedirectHandlerTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/RequestInterceptorTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/RequestModifierTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/RequestTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/ResponseSerializationTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/ResponseTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/RetryPolicyTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/SessionDelegateTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/SessionTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/TLSEvaluationTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/URLProtocolTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/UploadTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/ValidationTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/WebSocketTests.swift",
+        "dst": "Tests/Session+AlamofireTests.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/AuthenticationTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/CacheTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/CombineTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/CombineTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/DataStreamTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/DownloadTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/ParameterEncoderTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/ParameterEncodingTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/RedirectHandlerTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/RequestInterceptorTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/RequestInterceptorTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/RequestModifierTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/RequestTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/RequestTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/ResponseSerializationTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/ResponseTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/SessionDelegateTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/SessionTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/SessionTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/TLSEvaluationTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/URLProtocolTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/UploadTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/UploadTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/ValidationTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_call_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "Tests/ValidationTests.swift",
+        "dst": "Tests/TestHelpers.swift",
+        "reason": "swift_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      }
+    ],
+    "aggregates": {
+      "directories": {
+        "Tests": 28,
+        "Example/Source": 1,
+        "Source/Core": 1,
+        "watchOS Example/watchOS Example WatchKit Extension": 1
+      },
+      "directories_total": 4,
+      "directories_truncated": false,
+      "languages": {
+        "swift": 31
+      },
+      "languages_total": 1,
+      "languages_truncated": false,
+      "reasons": {
+        "swift_call_resolved": 68,
+        "swift_type_ref_resolved": 19
+      },
+      "reasons_total": 2,
+      "reasons_truncated": false,
+      "nontrivial_sccs_touched": {},
+      "nontrivial_runtime_sccs_touched": {}
+    }
+  }
+}

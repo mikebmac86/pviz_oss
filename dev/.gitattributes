@@ -1,0 +1,2 @@
+# Shell scripts and container configs must stay LF even with core.autocrlf=true.
+* text=auto eol=lf

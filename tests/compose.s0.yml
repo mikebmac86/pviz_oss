@@ -1,0 +1,30 @@
+# Isolated S0 schema test stack (PVIZ-RELAUNCH-006): PostgreSQL 16 only, internal network.
+# usage: tests/run_s0_tests.sh   (see tests/s0/README.md)
+name: pviz-s0-test
+networks:
+  pviz-s0-net:
+    internal: true
+services:
+  pg:
+    image: postgres:16
+    environment: {POSTGRES_USER: pviz, POSTGRES_PASSWORD: pviz-test-db, POSTGRES_DB: pvizadmin}
+    command: ["postgres", "-c", "max_connections=200"]
+    tmpfs: [/var/lib/postgresql/data]
+    networks: [pviz-s0-net]
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U pviz -d pvizadmin"], interval: 2s, timeout: 3s, retries: 30}
+  runner:
+    image: ${PVIZ_TEST_IMAGE:-pviz-p1/backend-test:local}
+    env_file: [backend-test.envfile]      # placeholders; only for importing legacy modules in test_boundary
+    environment:
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTEST_ADDOPTS: "-p no:cacheprovider"
+      S0_ADMIN_URL: postgresql+psycopg://pviz:pviz-test-db@pg:5432/pvizadmin
+    working_dir: /app
+    networks: [pviz-s0-net]
+    volumes:
+      - ./:/tests:ro
+      - ../deploy:/deploy:ro                # deploy/ops tools under test (import_legacy_users.py)
+      - ${PVIZ_TEST_OUT:-/tmp/pviz-s0-out}:/out
+    depends_on:
+      pg: {condition: service_healthy}
+    entrypoint: ["python", "-m", "pytest"]

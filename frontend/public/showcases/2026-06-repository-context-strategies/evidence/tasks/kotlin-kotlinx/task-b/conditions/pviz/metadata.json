@@ -1,0 +1,15 @@
+﻿{
+    "session_id":  "b00c10e3-11ba-4fdb-b742-54322a0894b8",
+    "lang":  "kotlin",
+    "repo":  "kotlinx",
+    "condition":  "pviz",
+    "task":  "B",
+    "run":  1,
+    "size_bytes":  277503,
+    "timestamp":  "2026-06-16T10:36:16",
+    "cost":  "$0.64",
+    "duration_api":  "3m 10s",
+    "duration_wall":  "3m 57s",
+    "has_subagents":  false,
+    "status":  "valid"
+}

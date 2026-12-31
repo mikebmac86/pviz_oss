@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "build_command": "go build -o goextract *.go (backend/Dockerfile engine_goextract_build)",
+      "helper": "goextract",
+      "path": "tools/goextract/goextract",
+      "platform": "posix",
+      "sha256": "e4efd54fbc725233b4c2ab1d7e87edddaf142e7de73f340202c72738bf9d3f6f",
+      "source_digest": "5e39e828289f7aefc5d6b0cd494a03e39799d6962a0a88098c48df2319c8a842",
+      "toolchain": "go version go1.27.5 linux/amd64"
+    },
+    {
+      "build_command": "GOOS=windows GOARCH=amd64 go build -o goextract.exe main.go",
+      "helper": "goextract",
+      "path": "tools/goextract/goextract.exe",
+      "platform": "windows",
+      "sha256": "eeb13c640fa9a1baea24cff37d4c52cd7313c0b64c4dfae34622d30aad20e6d5",
+      "source_digest": "5de5652df50f7542ea85191dba4a59a3ce0ada6bff24beacf38b2e44a8b01332",
+      "toolchain": "go version go1.22.2 linux/amd64"
+    },
+    {
+      "build_command": "gradle --no-daemon fatJar (backend/Dockerfile engine_javaparser_build)",
+      "content_digest": "554a1c73b99a4cc9f459077342554fb59cd4e145f3b1d60e4f3a8fe7956991ac",
+      "helper": "javaparser_cli",
+      "path": "tools/javaparser_cli/build/libs/pviz-javaparser-cli-all.jar",
+      "platform": "jvm",
+      "sha256": "de57fa73e453f961ecdd024cb4c78b01006c63773ee5c372e7e7625028c2bd47",
+      "source_digest": "c6a57cb76fea87e98d9addbc782cce3177ac170e9651e619d93bac48eba0f577",
+      "toolchain": "Gradle 9.1.0; openjdk version \"17.0.16\" 2025-07-15"
+    },
+    {
+      "build_command": "gradle --no-daemon installDist (backend/Dockerfile engine_kotlinparser_build)",
+      "content_digest": "a46b4b5e41d7712d5b5be25da11d7ae83af944abafbf7924fbb038d297545f62",
+      "helper": "kotlinparser_cli",
+      "path": "tools/kotlinparser_cli/build/install/kotlinparser_cli/bin/kotlinparser_cli",
+      "platform": "posix",
+      "sha256": "2a45d80fb5abc39039970412b290c402dc6fd25ca3243ae5b09f27c54116719e",
+      "source_digest": "f39cbcf54ba470dde0ceb4d6164303ee6e9fe28b38460f10d63524d97c229e93",
+      "toolchain": "Gradle 9.1.0; openjdk version \"17.0.16\" 2025-07-15"
+    },
+    {
+      "build_command": "gradle --no-daemon installDist (backend/Dockerfile engine_kotlinparser_build)",
+      "content_digest": "7b0195cf05aea07717dd436cee254259e55b0be49f7de7b7f3fa55c7e840ff49",
+      "helper": "kotlinparser_cli",
+      "path": "tools/kotlinparser_cli/build/install/kotlinparser_cli/bin/kotlinparser_cli.bat",
+      "platform": "windows",
+      "sha256": "d6acb9fc8710125fa3d6e4f2b78580918c4e852fd47b1cc13f224cdb13940a62",
+      "source_digest": "f39cbcf54ba470dde0ceb4d6164303ee6e9fe28b38460f10d63524d97c229e93",
+      "toolchain": "Gradle 9.1.0; openjdk version \"17.0.16\" 2025-07-15"
+    },
+    {
+      "build_command": "dotnet publish -c Release (self-contained linux-x64, locked restore; backend/Dockerfile engine_csharpextract_build)",
+      "helper": "pviz-csharp-extract",
+      "path": "tools/csharpextract/bin/pviz-csharp-extract.dll",
+      "platform": "posix",
+      "sha256": "c3163443575739cb5986ca38f0e48bf57b5a5786adc53d27a094d285535e99d8",
+      "source_digest": "ceef4a20426c565410482eae656afd41baf326cd7126d8844135d2b20be4b875",
+      "toolchain": "dotnet sdk 8.0.427"
+    },
+    {
+      "build_command": "cargo build --release --locked (backend/Dockerfile engine_rustparser_build)",
+      "helper": "rustparser_cli",
+      "path": "tools/rustparser_cli/target/release/rustparser_cli",
+      "platform": "posix",
+      "sha256": "0d86256755144a77974f32c7fc3b2ce0ec9e15085f3a0614f9a6f28a1697ddf2",
+      "source_digest": "4a4bbfbe49694d1323dcb0cb31f1fc25c57a28261cefb540afcb42bb014bb1f0",
+      "toolchain": "rustc 1.83.0 (90b35a623 2024-11-26)"
+    },
+    {
+      "build_command": "cargo build --release|debug on Windows (PASS-5 era)",
+      "helper": "rustparser_cli",
+      "note": "pre-manifest PASS-5-era Windows build that predates the PASS-24+ parser features; rebuild with `cargo build --release` on Windows",
+      "path": "tools/rustparser_cli/target/debug/rustparser_cli.exe",
+      "platform": "windows",
+      "sha256": "f95efcdbcd76a1e7f7eb909c982691c1fd2c0e9d8fc0aff792dcc6efe3f6029b",
+      "source_digest": null,
+      "toolchain": "unknown (pre-manifest Windows build, 2025-08-16)"
+    },
+    {
+      "build_command": "cargo build --release|debug on Windows (PASS-5 era)",
+      "helper": "rustparser_cli",
+      "note": "pre-manifest PASS-5-era Windows build that predates the PASS-24+ parser features; rebuild with `cargo build --release` on Windows",
+      "path": "tools/rustparser_cli/target/release/rustparser_cli.exe",
+      "platform": "windows",
+      "sha256": "01be470c426162831a20495043102773b0b83795b3ed053ff1a64aa2a115de37",
+      "source_digest": null,
+      "toolchain": "unknown (pre-manifest Windows build, 2025-08-16)"
+    }
+  ],
+  "description": "Build identity of compiled native helpers (PVIZ-158). Written by `python -m analyzer.helper_build_identity build`; see tools/HELPER_PACKAGING.md.",
+  "schema": "pviz.helper_build_identity/1"
+}

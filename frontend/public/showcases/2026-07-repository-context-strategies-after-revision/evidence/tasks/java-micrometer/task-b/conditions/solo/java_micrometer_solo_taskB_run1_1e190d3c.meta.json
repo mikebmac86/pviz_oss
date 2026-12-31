@@ -1,0 +1,15 @@
+﻿{
+    "session_id":  "1e190d3c-72c5-42df-b8ec-f262c6f9f85c",
+    "lang":  "java",
+    "repo":  "micrometer",
+    "condition":  "solo",
+    "task":  "B",
+    "run":  1,
+    "size_bytes":  348689,
+    "timestamp":  "2026-07-21T23:59:07",
+    "cost":  "$0.97",
+    "duration_api":  "5m 30s",
+    "duration_wall":  "5m 49s",
+    "has_subagents":  false,
+    "status":  "valid"
+}

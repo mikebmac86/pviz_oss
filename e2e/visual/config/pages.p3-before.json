@@ -1,0 +1,690 @@
+{
+ "base_url": "http://pviz-fe:3000",
+ "mock_host": "api.mock.test",
+ "allow_hosts": [
+  "pviz-fe"
+ ],
+ "fixed_time": "2026-10-27T12:00:00Z",
+ "synthetic_cookie": "synthetic-session-not-a-real-token",
+ "mock_version": "P3-before: dual-engine API (legacy slicer: 18 available, 7 unavailable)",
+ "mock_sets": {
+  "anonymous": {
+   "/auth/me": {
+    "status": 401,
+    "json": {
+     "detail": "Not authenticated"
+    }
+   }
+  },
+  "verified": {
+   "/auth/me": {
+    "status": 200,
+    "json": {
+     "id": "00000000-0000-4000-8000-000000000001",
+     "email": "synthetic.user@example.test",
+     "plan": "free",
+     "is_verified": true,
+     "is_active": true,
+     "is_admin": false
+    }
+   },
+   "/tokens/overview": {
+    "status": 200,
+    "json": {
+     "current_balance": 3000,
+     "plan": "free",
+     "products": [
+      {
+       "id": "p1",
+       "sku": "tok-10k",
+       "name": "10k tokens",
+       "description": "Starter",
+       "tokens_granted": 10000,
+       "sloc_min": null,
+       "sloc_max": null,
+       "price_cents": 2000,
+       "currency": "usd",
+       "stripe_price_id": "price_x",
+       "active": true
+      },
+      {
+       "id": "p2",
+       "sku": "repo-small",
+       "name": "Small repo",
+       "description": "Up to 15k SLOC",
+       "tokens_granted": null,
+       "sloc_min": 0,
+       "sloc_max": 15000,
+       "price_cents": 100,
+       "currency": "usd",
+       "stripe_price_id": "price_y",
+       "active": true
+      }
+     ],
+     "trial": {
+      "active": true,
+      "ends_at": "2026-11-17T00:00:00Z",
+      "mid_repo_credits_available": 1,
+      "trial_tokens_available": 500,
+      "weekly_mid_repo_credits": 1,
+      "total_weeks": 4,
+      "weekly_trial_tokens": 500
+     }
+    }
+   },
+   "/jobs": {
+    "status": 200,
+    "json": [
+     {
+      "id": "job-completed-1",
+      "repo_url": "https://github.com/pallets/flask",
+      "branch": "main",
+      "status": "completed",
+      "created_at": "2026-10-20T10:00:00Z",
+      "completed_at": "2026-10-20T10:04:00Z",
+      "estimated_tokens": 1200,
+      "tokens_charged": 1200,
+      "error_code": null
+     },
+     {
+      "id": "job-running-1",
+      "repo_url": "https://github.com/tokio-rs/tokio",
+      "branch": "master",
+      "status": "running",
+      "created_at": "2026-10-27T11:50:00Z",
+      "completed_at": null,
+      "estimated_tokens": 1200,
+      "tokens_charged": 1200,
+      "error_code": null
+     },
+     {
+      "id": "job-queued_precheck-1",
+      "repo_url": "https://github.com/fastify/fastify",
+      "branch": "main",
+      "status": "queued_precheck",
+      "created_at": "2026-10-27T11:55:00Z",
+      "completed_at": null,
+      "estimated_tokens": 1200,
+      "tokens_charged": 1200,
+      "error_code": null
+     },
+     {
+      "id": "job-failed-1",
+      "repo_url": "https://github.com/example/huge-repo",
+      "branch": "main",
+      "status": "failed",
+      "created_at": "2026-10-20T10:00:00Z",
+      "completed_at": "2026-10-21T09:01:00Z",
+      "estimated_tokens": 1200,
+      "tokens_charged": 0,
+      "error_code": "CLONE_FAILED"
+     },
+     {
+      "id": "job-canceled-1",
+      "repo_url": "https://github.com/gin-gonic/gin",
+      "branch": "main",
+      "status": "canceled",
+      "created_at": "2026-10-20T10:00:00Z",
+      "completed_at": "2026-10-22T09:01:00Z",
+      "estimated_tokens": 1200,
+      "tokens_charged": 0,
+      "error_code": null
+     }
+    ]
+   },
+   "/jobs/*": {
+    "status": 200,
+    "json": {
+     "id": "job-completed-1",
+     "repo_url": "https://github.com/pallets/flask",
+     "branch": "main",
+     "status": "completed",
+     "created_at": "2026-10-20T10:00:00Z",
+     "completed_at": "2026-10-20T10:04:00Z",
+     "estimated_tokens": 1200,
+     "tokens_charged": 1200,
+     "error_code": null,
+     "error_message": null,
+     "pre_file_count": 83,
+     "pre_sloc": 9120,
+     "retry_count": 0,
+     "max_retries": 2,
+     "artifact_path": null,
+     "last_updated": "2026-10-20T10:00:00Z",
+     "paid_at": null,
+     "checkout_url": null,
+     "artifact_formats": {
+      "standard": {
+       "url": "http://api.mock.test/__mock_artifact.json",
+       "size": 9424954,
+       "size_display": "9.0 MB",
+       "format": "json",
+       "description": "Full PViz bundle (pviz-llm-bundle@v1.2)"
+      },
+      "compressed": {
+       "url": "http://api.mock.test/__mock_artifact.json",
+       "size": 4823571,
+       "size_display": "4.6 MB",
+       "format": "json",
+       "description": "Schema-compressed bundle",
+       "compression_ratio": "49%"
+      }
+     }
+    }
+   },
+   "/jobs/*/slices": {
+    "status": 200,
+    "json": {
+     "source_job_id": "job-completed-1",
+     "slices": [
+      {
+       "id": "slice-1",
+       "source_job_id": "job-completed-1",
+       "mode": "cycles",
+       "status": "completed",
+       "output_format": "compressed",
+       "created_at": "2026-10-20T10:10:00Z",
+       "completed_at": "2026-10-20T10:10:05Z",
+       "error_message": null,
+       "artifacts": [
+        {
+         "slice_id": "scc-summary",
+         "filename": "job-completed-1__cycles__scc-summary_compressed.json",
+         "format": "compressed",
+         "artifact_key": "k1",
+         "url": "http://api.mock.test/__mock_slice.json",
+         "size_bytes": 1169,
+         "size_display": "1.1 KB"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "/jobs/*/artifact-links": {
+    "status": 200,
+    "json": {
+     "job_id": "job-completed-1",
+     "expires_seconds": 86400,
+     "formats": {
+      "standard": {
+       "url": "http://api.mock.test/__mock_artifact.json",
+       "artifact_key": "k",
+       "size_bytes": 9424954,
+       "size_display": "9.0 MB",
+       "format": "standard"
+      }
+     }
+    }
+   },
+   "/billing/history": {
+    "status": 200,
+    "json": {
+     "items": [],
+     "total": 0
+    }
+   },
+   "/api/slices/capabilities": {
+    "status": 200,
+    "json": {
+     "availableSliceIds": [
+      "node-summary",
+      "node-list",
+      "edge-summary",
+      "edge-list",
+      "scc-summary",
+      "scc-list",
+      "scc-graph",
+      "directory-tree",
+      "directory-metrics",
+      "test-summary",
+      "test-list",
+      "blast-radius",
+      "hub-summary",
+      "entrypoint-candidates",
+      "language-facts",
+      "language-facts-summary",
+      "symbol-list",
+      "symbol-detail"
+     ],
+     "unavailableSliceIds": [
+      "affected-tests",
+      "call-diagnostics",
+      "framework-detail",
+      "framework-diagnostics",
+      "framework-inventory",
+      "framework-path",
+      "framework-summary"
+     ]
+    }
+   }
+  }
+ },
+ "pages": [
+  {
+   "slug": "slices-bundle-loaded",
+   "path": "/slices",
+   "category": "p3",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ],
+   "mocks": {
+    "/api/slices/capabilities": {
+     "status": 200,
+     "json": {
+      "availableSliceIds": [
+       "node-summary",
+       "node-list",
+       "edge-summary",
+       "edge-list",
+       "scc-summary",
+       "scc-list",
+       "scc-graph",
+       "directory-tree",
+       "directory-metrics",
+       "test-summary",
+       "test-list",
+       "blast-radius",
+       "hub-summary",
+       "entrypoint-candidates",
+       "language-facts",
+       "language-facts-summary",
+       "symbol-list",
+       "symbol-detail"
+      ],
+      "unavailableSliceIds": [
+       "affected-tests",
+       "call-diagnostics",
+       "framework-detail",
+       "framework-diagnostics",
+       "framework-inventory",
+       "framework-path",
+       "framework-summary"
+      ]
+     }
+    }
+   },
+   "actions": [
+    {
+     "upload": "input[type=file]",
+     "name": "job-completed-1.json",
+     "json": {
+      "job_id": "job-completed-1",
+      "repo": "https://github.com/pallets/flask",
+      "node_count": 83,
+      "edge_count": 210,
+      "pviz_engine": {
+       "name": "pviz_engine",
+       "version": "pviz_engine@6f03f043f425b70e"
+      }
+     }
+    },
+    {
+     "wait": 800
+    }
+   ],
+   "settle_ms": 800
+  },
+  {
+   "slug": "slices-mode-frameworks",
+   "path": "/slices",
+   "category": "p3",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ],
+   "mocks": {
+    "/api/slices/capabilities": {
+     "status": 200,
+     "json": {
+      "availableSliceIds": [
+       "node-summary",
+       "node-list",
+       "edge-summary",
+       "edge-list",
+       "scc-summary",
+       "scc-list",
+       "scc-graph",
+       "directory-tree",
+       "directory-metrics",
+       "test-summary",
+       "test-list",
+       "blast-radius",
+       "hub-summary",
+       "entrypoint-candidates",
+       "language-facts",
+       "language-facts-summary",
+       "symbol-list",
+       "symbol-detail"
+      ],
+      "unavailableSliceIds": [
+       "affected-tests",
+       "call-diagnostics",
+       "framework-detail",
+       "framework-diagnostics",
+       "framework-inventory",
+       "framework-path",
+       "framework-summary"
+      ]
+     }
+    }
+   },
+   "actions": [
+    {
+     "upload": "input[type=file]",
+     "name": "job-completed-1.json",
+     "json": {
+      "job_id": "job-completed-1",
+      "repo": "https://github.com/pallets/flask",
+      "node_count": 83,
+      "edge_count": 210,
+      "pviz_engine": {
+       "name": "pviz_engine",
+       "version": "pviz_engine@6f03f043f425b70e"
+      }
+     }
+    },
+    {
+     "wait": 800
+    },
+    {
+     "select": "select",
+     "value": "frameworks"
+    },
+    {
+     "wait": 500
+    }
+   ],
+   "settle_ms": 800
+  },
+  {
+   "slug": "slices-mode-framework-target",
+   "path": "/slices",
+   "category": "p3",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ],
+   "mocks": {
+    "/api/slices/capabilities": {
+     "status": 200,
+     "json": {
+      "availableSliceIds": [
+       "node-summary",
+       "node-list",
+       "edge-summary",
+       "edge-list",
+       "scc-summary",
+       "scc-list",
+       "scc-graph",
+       "directory-tree",
+       "directory-metrics",
+       "test-summary",
+       "test-list",
+       "blast-radius",
+       "hub-summary",
+       "entrypoint-candidates",
+       "language-facts",
+       "language-facts-summary",
+       "symbol-list",
+       "symbol-detail"
+      ],
+      "unavailableSliceIds": [
+       "affected-tests",
+       "call-diagnostics",
+       "framework-detail",
+       "framework-diagnostics",
+       "framework-inventory",
+       "framework-path",
+       "framework-summary"
+      ]
+     }
+    }
+   },
+   "actions": [
+    {
+     "upload": "input[type=file]",
+     "name": "job-completed-1.json",
+     "json": {
+      "job_id": "job-completed-1",
+      "repo": "https://github.com/pallets/flask",
+      "node_count": 83,
+      "edge_count": 210,
+      "pviz_engine": {
+       "name": "pviz_engine",
+       "version": "pviz_engine@6f03f043f425b70e"
+      }
+     }
+    },
+    {
+     "wait": 800
+    },
+    {
+     "select": "select",
+     "value": "framework-target"
+    },
+    {
+     "wait": 500
+    }
+   ],
+   "settle_ms": 800
+  },
+  {
+   "slug": "slices-mode-call-diagnostics",
+   "path": "/slices",
+   "category": "p3",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ],
+   "mocks": {
+    "/api/slices/capabilities": {
+     "status": 200,
+     "json": {
+      "availableSliceIds": [
+       "node-summary",
+       "node-list",
+       "edge-summary",
+       "edge-list",
+       "scc-summary",
+       "scc-list",
+       "scc-graph",
+       "directory-tree",
+       "directory-metrics",
+       "test-summary",
+       "test-list",
+       "blast-radius",
+       "hub-summary",
+       "entrypoint-candidates",
+       "language-facts",
+       "language-facts-summary",
+       "symbol-list",
+       "symbol-detail"
+      ],
+      "unavailableSliceIds": [
+       "affected-tests",
+       "call-diagnostics",
+       "framework-detail",
+       "framework-diagnostics",
+       "framework-inventory",
+       "framework-path",
+       "framework-summary"
+      ]
+     }
+    }
+   },
+   "actions": [
+    {
+     "upload": "input[type=file]",
+     "name": "job-completed-1.json",
+     "json": {
+      "job_id": "job-completed-1",
+      "repo": "https://github.com/pallets/flask",
+      "node_count": 83,
+      "edge_count": 210,
+      "pviz_engine": {
+       "name": "pviz_engine",
+       "version": "pviz_engine@6f03f043f425b70e"
+      }
+     }
+    },
+    {
+     "wait": 800
+    },
+    {
+     "select": "select",
+     "value": "call-diagnostics"
+    },
+    {
+     "wait": 500
+    }
+   ],
+   "settle_ms": 800
+  },
+  {
+   "slug": "slices-mode-affected-tests",
+   "path": "/slices",
+   "category": "p3",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ],
+   "mocks": {
+    "/api/slices/capabilities": {
+     "status": 200,
+     "json": {
+      "availableSliceIds": [
+       "node-summary",
+       "node-list",
+       "edge-summary",
+       "edge-list",
+       "scc-summary",
+       "scc-list",
+       "scc-graph",
+       "directory-tree",
+       "directory-metrics",
+       "test-summary",
+       "test-list",
+       "blast-radius",
+       "hub-summary",
+       "entrypoint-candidates",
+       "language-facts",
+       "language-facts-summary",
+       "symbol-list",
+       "symbol-detail"
+      ],
+      "unavailableSliceIds": [
+       "affected-tests",
+       "call-diagnostics",
+       "framework-detail",
+       "framework-diagnostics",
+       "framework-inventory",
+       "framework-path",
+       "framework-summary"
+      ]
+     }
+    }
+   },
+   "actions": [
+    {
+     "upload": "input[type=file]",
+     "name": "job-completed-1.json",
+     "json": {
+      "job_id": "job-completed-1",
+      "repo": "https://github.com/pallets/flask",
+      "node_count": 83,
+      "edge_count": 210,
+      "pviz_engine": {
+       "name": "pviz_engine",
+       "version": "pviz_engine@6f03f043f425b70e"
+      }
+     }
+    },
+    {
+     "wait": 800
+    },
+    {
+     "select": "select",
+     "value": "affected-tests"
+    },
+    {
+     "wait": 500
+    }
+   ],
+   "settle_ms": 800
+  },
+  {
+   "slug": "slices-mode-full",
+   "path": "/slices",
+   "category": "p3",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ],
+   "mocks": {
+    "/api/slices/capabilities": {
+     "status": 200,
+     "json": {
+      "availableSliceIds": [
+       "node-summary",
+       "node-list",
+       "edge-summary",
+       "edge-list",
+       "scc-summary",
+       "scc-list",
+       "scc-graph",
+       "directory-tree",
+       "directory-metrics",
+       "test-summary",
+       "test-list",
+       "blast-radius",
+       "hub-summary",
+       "entrypoint-candidates",
+       "language-facts",
+       "language-facts-summary",
+       "symbol-list",
+       "symbol-detail"
+      ],
+      "unavailableSliceIds": [
+       "affected-tests",
+       "call-diagnostics",
+       "framework-detail",
+       "framework-diagnostics",
+       "framework-inventory",
+       "framework-path",
+       "framework-summary"
+      ]
+     }
+    }
+   },
+   "actions": [
+    {
+     "upload": "input[type=file]",
+     "name": "job-completed-1.json",
+     "json": {
+      "job_id": "job-completed-1",
+      "repo": "https://github.com/pallets/flask",
+      "node_count": 83,
+      "edge_count": 210,
+      "pviz_engine": {
+       "name": "pviz_engine",
+       "version": "pviz_engine@6f03f043f425b70e"
+      }
+     }
+    },
+    {
+     "wait": 800
+    },
+    {
+     "select": "select",
+     "value": "full"
+    },
+    {
+     "wait": 500
+    }
+   ],
+   "settle_ms": 800
+  }
+ ]
+}

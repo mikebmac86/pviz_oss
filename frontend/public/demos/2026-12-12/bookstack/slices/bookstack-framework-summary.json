@@ -1,0 +1,116 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "framework_summary",
+  "generated_at": "2026-12-12T13:17:19.581868+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "bookstack",
+    "node_count": 2237,
+    "edge_count": 8479
+  },
+  "params": {
+    "command": "framework-summary",
+    "framework": null,
+    "language": null,
+    "max_rows": 200
+  },
+  "result": {
+    "schema": "pviz.slice.framework_summary.v1",
+    "available": true,
+    "filters": {
+      "framework": [],
+      "language": []
+    },
+    "rows_source": "bundle",
+    "rows_complete": true,
+    "population": {
+      "state": "used",
+      "location": "bundle",
+      "rows_total": 362
+    },
+    "detections": [
+      {
+        "framework": "laravel",
+        "family": "php.mvc",
+        "language": "php",
+        "scope": ".",
+        "status": "EXACT",
+        "evidence": [
+          {
+            "file": "composer.json",
+            "kind": "manifest",
+            "package": "laravel/framework",
+            "version_spec": "^v13.35.0"
+          }
+        ]
+      }
+    ],
+    "detections_total": 1,
+    "detections_truncated": false,
+    "frameworks": {
+      "laravel": {
+        "registrations_by_status": {
+          "EXACT": 356,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 6,
+          "EXTERNAL": 0
+        },
+        "support_level": "NONE"
+      }
+    },
+    "registrations_by_kind": {
+      "ROUTE_HANDLER": 340,
+      "COMMAND_ENTRY": 17,
+      "DI_PROVIDER": 5
+    },
+    "registrations_by_kind_total": 3,
+    "registrations_by_kind_truncated": false,
+    "registrations_by_status": {
+      "EXACT": 356,
+      "UNRESOLVED": 6
+    },
+    "registrations_by_status_total": 2,
+    "registrations_by_status_truncated": false,
+    "summary": {
+      "detections_total": 1,
+      "detections_by_status": {
+        "EXACT": 1,
+        "AMBIGUOUS": 0
+      },
+      "frameworks_detected": [
+        "laravel"
+      ],
+      "registrations_total": 362,
+      "registrations_by_status": {
+        "EXACT": 356,
+        "AMBIGUOUS": 0,
+        "UNRESOLVED": 6,
+        "EXTERNAL": 0
+      },
+      "registrations_by_kind": {
+        "COMMAND_ENTRY": 17,
+        "DI_PROVIDER": 5,
+        "ROUTE_HANDLER": 340
+      },
+      "registrations_by_framework": {
+        "laravel": {
+          "EXACT": 356,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 6,
+          "EXTERNAL": 0
+        }
+      },
+      "relations_total": 356,
+      "diagnostics_total": 6,
+      "registrar_unproven_total": 0,
+      "cross_runtime_calls_by_status": {
+        "EXACT": 0,
+        "AMBIGUOUS": 0,
+        "UNRESOLVED": 9,
+        "EXTERNAL": 0
+      }
+    },
+    "warnings": []
+  }
+}

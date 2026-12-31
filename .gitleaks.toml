@@ -1,0 +1,25 @@
+# .gitleaks.toml - the secret-content scan of this repository (REMEDIATION Phase 2, item 5).
+# Run by dev/ci/supply_chain.sh secrets over every commit. The default rules apply everywhere
+# except the paths below, each reviewed on 2026-11-12: they hold credential-SHAPED strings on
+# purpose, never a credential. Add a path here only with the same kind of note.
+title = "pviz"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "fixtures and placeholders that look like credentials by design"
+paths = [
+  # Placeholder secrets of the isolated test stack ("nothing here is a real credential", line 1).
+  '''^tests/backend-test\.envfile$''',
+  # Inputs of the log-sanitization and redaction tests: fake Stripe / AWS / API keys that the code
+  # under test must remove.
+  '''^dev/phase6c/col1/test_sanitization\.py$''',
+  '''^dev/phase6b/redaction_unit\.py$''',
+  # The export-gate test writes a deliberately fake PEM block (a truncated generic prefix, not a key) to prove
+  # that dev/oss/export_clean.sh rejects private keys. Reviewed 2026-12-30.
+  '''^dev/ci/oss_export_test\.sh$''',
+  # A published benchmark transcript that quotes a TLS test fixture from the open-source Caddy
+  # repository (one truncated base64 line followed by "...").
+  '''^frontend/public/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/conditions/raw/transcript\.jsonl$''',
+]

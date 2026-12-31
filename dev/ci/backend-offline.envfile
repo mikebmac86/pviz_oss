@@ -1,0 +1,40 @@
+# dev/ci/backend-offline.envfile - throwaway settings for in-image tests run with
+# --network none in CI. The same literal dummy values as dev/docker-compose.local.yml;
+# no host here is reachable, nothing here is a credential.
+DATABASE_URL=postgresql+psycopg://pviz:pviz-local-db-password@db:5432/pvizdb
+REDIS_URL=redis://:pviz-local-valkey-password@valkey:6379/0
+VALKEY_URL=redis://:pviz-local-valkey-password@valkey:6379/0
+PVIZ_APP_BASE_URL=http://localhost:8000
+PVIZ_APP_FRONT_URL=http://localhost:3000
+JWT_SECRET_KEY=pviz-local-dev-only-jwt-secret-not-for-production
+PVIZ_ACCESS_TOKEN_EXPIRE_MINUTES=120
+GITHUB_CLIENT_ID=local-dummy-github-client-id
+GITHUB_CLIENT_SECRET=local-dummy-github-client-secret
+GOOGLE_CLIENT_ID=local-dummy-google-client-id
+GOOGLE_CLIENT_SECRET=local-dummy-google-client-secret
+PVIZ_S3_ENDPOINT_INTERNAL=http://minio:9000
+PVIZ_S3_ENDPOINT_PUBLIC=http://localhost:9000
+PVIZ_ARTIFACTS_BUCKET=pviz-artifacts-local
+PVIZ_ARTIFACTS_PREFIX=artifacts
+AWS_ACCESS_KEY_ID=pvizlocalminio
+AWS_SECRET_ACCESS_KEY=pviz-local-minio-secret
+AWS_REGION=us-east-1
+PVIZ_WORK_DIR=/tmp/pviz_jobs
+PVIZ_MAX_JOB_RETRIES=2
+PVIZ_SLICE_JOB_TIMEOUT_SECONDS=900
+PVIZ_EMAIL_MODE=file
+PVIZ_DEPLOYMENT_ENV=test
+PVIZ_EMAIL_OUTPUT_DIR=/tmp/pviz_emails
+PVIZ_FROM_EMAIL=noreply@pviz-local.invalid
+PVIZ_SMTP_HOST=smtp.pviz-local.invalid
+PVIZ_SMTP_PORT=2525
+PVIZ_SMTP_USE_TLS=false
+PVIZ_SMTP_USERNAME=
+PVIZ_SMTP_PASSWORD=
+GIT_TERMINAL_PROMPT=0
+GIT_CONFIG_COUNT=1
+GIT_CONFIG_KEY_0=safe.directory
+GIT_CONFIG_VALUE_0=/fixtures/git/*
+HTTP_PROXY=
+HTTPS_PROXY=
+NO_PROXY=*

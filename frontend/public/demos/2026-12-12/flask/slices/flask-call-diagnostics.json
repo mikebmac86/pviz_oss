@@ -1,0 +1,1528 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "call_diagnostics",
+  "generated_at": "2026-12-12T13:16:18.009454+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "flask",
+    "node_count": 83,
+    "edge_count": 272
+  },
+  "params": {
+    "command": "call-diagnostics",
+    "language": null,
+    "status": [
+      "RESOLVED_INTERNAL"
+    ],
+    "reason": null,
+    "symbol": "src/flask/app.py#Flask",
+    "match": "exact",
+    "identity_only": false,
+    "max_rows": 200,
+    "diagnostics_source": "auto"
+  },
+  "result": {
+    "schema": "pviz.slice.call_diagnostics.v1",
+    "format": {
+      "encoding": "call-diagnostics",
+      "notes": [
+        "UNRESOLVED/AMBIGUOUS/EXTERNAL rows are call_graph.diagnostics samples; RESOLVED_INTERNAL rows are aggregated caller->callee call_graph.edges (summary.count_units; opt-in: --status all).",
+        "dispatch_owner names the interface/owner of a dynamic-dispatch site; possible_callee_symbols are POSSIBLE targets, never resolved edges; external_symbol/external_source give a proven external callee identity.",
+        "Symbol matching (shared with symbol-detail): identity fields match on the full id, the qualified name after '<file>#', or -- for unqualified queries only -- the trailing member leaf; callee_name matches only as 'spelling'. rows[].match_basis names each matching field and its basis.",
+        "PVIZ-236: Go package-level initializers call as '<file>#<pkgvar:NAME>'; query the exact qualified '<pkgvar:NAME>' (query_suggestions offers it for a bare name).",
+        "bundle_coverage.*.bundle_sampled / bundle_truncated: the bundle itself is bounded; summary.rows_truncated: this output is bounded by --max-rows.",
+        "PVIZ-231: with the bundle's full-population sidecar present (diagnostics_population.state 'used'), UNRESOLVED/AMBIGUOUS/EXTERNAL rows are EVERY call site (bundle_coverage.*.rows_source 'sidecar', rows_complete); otherwise they are the bundle samples (rows_source 'bundle_sample')."
+      ]
+    },
+    "filters": {
+      "language": [],
+      "status": [
+        "RESOLVED_INTERNAL"
+      ],
+      "reason": [],
+      "symbol": "src/flask/app.py#Flask",
+      "match": "exact",
+      "identity_only": false,
+      "diagnostics_source": "auto"
+    },
+    "summary": {
+      "rows_source": "bundle",
+      "rows_in_bundle_scope": 1162,
+      "rows_in_source_scope": 1162,
+      "rows_matched": 77,
+      "rows_emitted": 77,
+      "rows_total": 77,
+      "rows_truncated": false,
+      "max_rows": 200,
+      "resolved_internal_rows": 77,
+      "resolved_internal_call_sites_total": 100,
+      "resolved_internal_incoming_rows": 76,
+      "resolved_internal_incoming_call_sites_total": 99,
+      "count_units": "*_rows: aggregated caller->callee rows; *_call_sites_total: concrete call sites = sum(call_site_count), not len(lines)",
+      "rows_with_external_symbol": 0,
+      "rows_with_dispatch_owner": 0,
+      "rows_with_possible_callees": 0
+    },
+    "bundle_coverage": {
+      "RESOLVED_INTERNAL": {
+        "call_sites_total": 1490,
+        "edge_rows_in_bundle": 1162,
+        "bundle_truncated": false
+      }
+    },
+    "diagnostics_population": {
+      "state": "not_published"
+    },
+    "by_status": {
+      "RESOLVED_INTERNAL": 77
+    },
+    "by_status_total": 1,
+    "by_status_truncated": false,
+    "by_language": {
+      "python": 77
+    },
+    "by_language_total": 1,
+    "by_language_truncated": false,
+    "by_reason": {
+      "python_reexported_symbol_call": 76,
+      "python_module_qualified_call": 1
+    },
+    "by_reason_total": 2,
+    "by_reason_truncated": false,
+    "rows": [
+      {
+        "language": "python",
+        "caller_file": "examples/celery/src/task_app/__init__.py",
+        "caller_symbol": "examples/celery/src/task_app/__init__.py#create_app",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          8
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "examples/javascript/js_example/__init__.py",
+        "caller_symbol": "examples/javascript/js_example/__init__.py#<file>",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          3
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "examples/tutorial/flaskr/__init__.py",
+        "caller_symbol": "examples/tutorial/flaskr/__init__.py#create_app",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          8
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "src/flask/app.py",
+        "caller_symbol": "src/flask/app.py#Flask",
+        "callee_file": "src/flask/sessions.py",
+        "callee_symbol": "src/flask/sessions.py#SecureCookieSessionInterface",
+        "confidence": 0.9,
+        "reason": "python_module_qualified_call",
+        "call_site_count": 1,
+        "lines": [
+          250
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/conftest.py",
+        "caller_symbol": "tests/conftest.py#app",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          29
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_apps/blueprintapp/__init__.py",
+        "caller_symbol": "tests/test_apps/blueprintapp/__init__.py#<file>",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          3
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_apps/cliapp/app.py",
+        "caller_symbol": "tests/test_apps/cliapp/app.py#<file>",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          3
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_apps/cliapp/factory.py",
+        "caller_symbol": "tests/test_apps/cliapp/factory.py#create_app",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          5
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_apps/cliapp/factory.py",
+        "caller_symbol": "tests/test_apps/cliapp/factory.py#create_app2",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          9
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_apps/cliapp/importerrorapp.py",
+        "caller_symbol": "tests/test_apps/cliapp/importerrorapp.py#<file>",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          5
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_apps/cliapp/inner1/__init__.py",
+        "caller_symbol": "tests/test_apps/cliapp/inner1/__init__.py#<file>",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          3
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_apps/cliapp/multiapp.py",
+        "caller_symbol": "tests/test_apps/cliapp/multiapp.py#<file>",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 2,
+        "lines": [
+          3,
+          4
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_apps/helloworld/hello.py",
+        "caller_symbol": "tests/test_apps/helloworld/hello.py#<file>",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          3
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_async.py",
+        "caller_symbol": "tests/test_async.py#_async_app",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          42
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_async.py",
+        "caller_symbol": "tests/test_async.py#test_async_before_after_request",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          103
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_basic.py",
+        "caller_symbol": "tests/test_basic.py#test_response_type_errors",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          1239
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_basic.py",
+        "caller_symbol": "tests/test_basic.py#test_static_url_path",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          1436
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_basic.py",
+        "caller_symbol": "tests/test_basic.py#test_static_url_path_with_ending_slash",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          1447
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_basic.py",
+        "caller_symbol": "tests/test_basic.py#test_static_url_empty_path",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          1458
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_basic.py",
+        "caller_symbol": "tests/test_basic.py#test_static_url_empty_path_default",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          1465
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_basic.py",
+        "caller_symbol": "tests/test_basic.py#test_static_folder_with_pathlib_path",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          1474
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_basic.py",
+        "caller_symbol": "tests/test_basic.py#test_static_folder_with_ending_slash",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          1481
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_basic.py",
+        "caller_symbol": "tests/test_basic.py#test_static_route_with_host_matching",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 4,
+        "lines": [
+          1492,
+          1503,
+          1507,
+          1510
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_basic.py",
+        "caller_symbol": "tests/test_basic.py#test_server_name_matching",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          1535
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_basic.py",
+        "caller_symbol": "tests/test_basic.py#test_server_name_subdomain",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          1566
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_basic.py",
+        "caller_symbol": "tests/test_basic.py#test_subdomain_basic_support",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          1784
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_basic.py",
+        "caller_symbol": "tests/test_basic.py#test_subdomain_matching",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          1804
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_basic.py",
+        "caller_symbol": "tests/test_basic.py#test_subdomain_matching_with_ports",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          1817
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_basic.py",
+        "caller_symbol": "tests/test_basic.py#test_subdomain_matching_other_name",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          1831
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_basic.py",
+        "caller_symbol": "tests/test_basic.py#test_app_freed_on_zero_refcount",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          1967
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_blueprints.py",
+        "caller_symbol": "tests/test_blueprints.py#test_templates_and_static",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          217
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_cli.py",
+        "caller_symbol": "tests/test_cli.py#test_find_best_app.Module",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 7,
+        "lines": [
+          49,
+          54,
+          59,
+          91,
+          100,
+          114,
+          115
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "tests/test_cli.py#test_find_best_app",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_cli.py",
+        "caller_symbol": "tests/test_cli.py#test_find_best_app.Module.create_app",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 5,
+        "lines": [
+          66,
+          75,
+          95,
+          104,
+          122
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "tests/test_cli.py#test_find_best_app",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_cli.py",
+        "caller_symbol": "tests/test_cli.py#test_find_best_app.Module.make_app",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          84
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "tests/test_cli.py#test_find_best_app",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_cli.py",
+        "caller_symbol": "tests/test_cli.py#test_scriptinfo.create_app",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          265
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "tests/test_cli.py#test_scriptinfo",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_cli.py",
+        "caller_symbol": "tests/test_cli.py#test_with_appcontext",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          312
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_cli.py",
+        "caller_symbol": "tests/test_cli.py#test_appgroup_app_context",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          336
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_cli.py",
+        "caller_symbol": "tests/test_cli.py#test_flaskgroup_app_context.create_app",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          349
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "tests/test_cli.py#test_flaskgroup_app_context",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_cli.py",
+        "caller_symbol": "tests/test_cli.py#test_flaskgroup_debug.create_app",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          367
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "tests/test_cli.py#test_flaskgroup_debug",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_cli.py",
+        "caller_symbol": "tests/test_cli.py#TestRoutes.app",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          448
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_cli.py",
+        "caller_symbol": "tests/test_cli.py#TestRoutes.test_no_routes",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          496
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_cli.py",
+        "caller_symbol": "tests/test_cli.py#TestRoutes.test_subdomain",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          503
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_cli.py",
+        "caller_symbol": "tests/test_cli.py#TestRoutes.test_host",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          512
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_config.py",
+        "caller_symbol": "tests/test_config.py#test_config_from_pyfile",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          21
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_config.py",
+        "caller_symbol": "tests/test_config.py#test_config_from_object",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          27
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_config.py",
+        "caller_symbol": "tests/test_config.py#test_config_from_file_json",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          33
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_config.py",
+        "caller_symbol": "tests/test_config.py#test_config_from_file_toml",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          40
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_config.py",
+        "caller_symbol": "tests/test_config.py#test_from_prefixed_env",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          57
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_config.py",
+        "caller_symbol": "tests/test_config.py#test_from_prefixed_env_custom_prefix",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          73
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_config.py",
+        "caller_symbol": "tests/test_config.py#test_from_prefixed_env_nested",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          85
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_config.py",
+        "caller_symbol": "tests/test_config.py#test_config_from_mapping",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 5,
+        "lines": [
+          111,
+          115,
+          119,
+          123,
+          127
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_config.py",
+        "caller_symbol": "tests/test_config.py#test_config_from_class",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          139
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_config.py",
+        "caller_symbol": "tests/test_config.py#test_config_from_envvar",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          146
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_config.py",
+        "caller_symbol": "tests/test_config.py#test_config_from_envvar_missing",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          163
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_config.py",
+        "caller_symbol": "tests/test_config.py#test_config_missing",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          175
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_config.py",
+        "caller_symbol": "tests/test_config.py#test_config_missing_file",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          187
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_config.py",
+        "caller_symbol": "tests/test_config.py#test_session_lifetime",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          212
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_config.py",
+        "caller_symbol": "tests/test_config.py#test_get_namespace",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          218
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_config.py",
+        "caller_symbol": "tests/test_config.py#test_from_pyfile_weird_encoding",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          247
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_helpers.py",
+        "caller_symbol": "tests/test_helpers.py#TestNoImports.test_name_with_import_error",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          223
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_helpers.py",
+        "caller_symbol": "tests/test_helpers.py#TestHelpers.test_make_response",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          343
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_helpers.py",
+        "caller_symbol": "tests/test_helpers.py#test_open_resource",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          357
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_helpers.py",
+        "caller_symbol": "tests/test_helpers.py#test_open_resource_exceptions",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          365
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_helpers.py",
+        "caller_symbol": "tests/test_helpers.py#test_open_resource_with_encoding",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          373
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_instance_config.py",
+        "caller_symbol": "tests/test_instance_config.py#test_explicit_instance_paths",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_session_interface.py",
+        "caller_symbol": "tests/test_session_interface.py#test_open_session_with_endpoint",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          20
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_signals.py",
+        "caller_symbol": "tests/test_signals.py#test_before_render_template",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          26
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_signals.py",
+        "caller_symbol": "tests/test_signals.py#test_request_signals",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          51
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_signals.py",
+        "caller_symbol": "tests/test_signals.py#test_request_exception_signal",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          96
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_templating.py",
+        "caller_symbol": "tests/test_templating.py#test_templates_auto_reload",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 5,
+        "lines": [
+          449,
+          454,
+          459,
+          464,
+          469
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_testing.py",
+        "caller_symbol": "tests/test_testing.py#test_blueprint_with_subdomain",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          117
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_testing.py",
+        "caller_symbol": "tests/test_testing.py#test_session_transactions_no_null_sessions",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          189
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_testing.py",
+        "caller_symbol": "tests/test_testing.py#test_subdomain",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          305
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/test_user_error_handler.py",
+        "caller_symbol": "tests/test_user_error_handler.py#test_default_error_handler",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          185
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/type_check/typing_app_decorators.py",
+        "caller_symbol": "tests/type_check/typing_app_decorators.py#<file>",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          6
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/type_check/typing_error_handler.py",
+        "caller_symbol": "tests/type_check/typing_error_handler.py#<file>",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "python",
+        "caller_file": "tests/type_check/typing_route.py",
+        "caller_symbol": "tests/type_check/typing_route.py#<file>",
+        "callee_file": "src/flask/app.py",
+        "callee_symbol": "src/flask/app.py#Flask",
+        "confidence": 0.85,
+        "reason": "python_reexported_symbol_call",
+        "call_site_count": 1,
+        "lines": [
+          13
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      }
+    ],
+    "warnings": [],
+    "match_resolution": {
+      "query_qualified": true,
+      "identities_matched": 1,
+      "leaf_only_identities_matched": 0,
+      "name_level_union": false,
+      "identities": [
+        "src/flask/app.py#Flask"
+      ],
+      "identities_total": 1,
+      "identities_truncated": false,
+      "leaf_only_identities": [],
+      "leaf_only_identities_total": 0,
+      "leaf_only_identities_truncated": false,
+      "rows_matched_by_callee_spelling_only": 0
+    },
+    "query_suggestions": []
+  }
+}

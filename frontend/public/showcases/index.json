@@ -1,0 +1,766 @@
+{
+  "featuredSlug": "2026-07-repository-context-strategies-after-revision",
+  "items": [
+    {
+      "slug": "2026-07-repository-context-strategies-after-revision",
+      "month": "2026-07",
+      "title": "Repository Context Strategies After Revision",
+      "subtitle": "A second cross-language evaluation cycle: new PViz-guided and bundle-only runs across the same seven repositories, presented alongside a historical raw-source-exploration baseline from the prior cycle.",
+      "renderMode": "experiment",
+      "publishedAt": "2026-07-26",
+      "languages": [
+        "Go",
+        "Java",
+        "Kotlin",
+        "Python",
+        "Ruby",
+        "Rust",
+        "TypeScript"
+      ],
+      "themes": [
+        "LLM evaluation",
+        "agent tooling",
+        "repository analysis",
+        "static analysis",
+        "codebase context",
+        "cross-cycle comparison"
+      ],
+      "summary": [
+        "56 new assessed sessions (PViz + Solo) across the same 28 tasks and seven repositories as the prior cycle; the Raw baseline was reused rather than re-run against unchanged repositories.",
+        "PViz matched or exceeded the reused Raw baseline's total score in every language this cycle — a reversal from the prior cycle, where two now-resolved harness issues had left PViz behind Raw in five of seven languages.",
+        "PViz's D1+D2 correctness remained perfect (196/196) for a second, fully independent cycle; the PViz/Raw gap in both cycles was entirely evidence-efficiency scoring, not answer quality.",
+        "Structural-native blast-radius tasks, now run across four languages instead of one, split sharply: bundle-only analysis nearly matched PViz in one language but produced this cycle's single worst score in another, driven by a bundle cycle-detection miss.",
+        "PViz's ability to catch the bundle being wrong via a source cross-check — previously a one-off — recurred in four of seven languages this cycle."
+      ],
+      "hero": {
+        "kpis": [
+          {
+            "label": "Sessions",
+            "value": "84"
+          },
+          {
+            "label": "New sessions",
+            "value": "56"
+          },
+          {
+            "label": "Tasks",
+            "value": "28"
+          },
+          {
+            "label": "Repositories",
+            "value": "7"
+          },
+          {
+            "label": "Strategies",
+            "value": "3"
+          }
+        ]
+      },
+      "assets": {
+        "reportPdf": "/showcases/2026-07-repository-context-strategies-after-revision/summaries/cross-language-summary.pdf",
+        "metricsJson": null,
+        "heroImage": null,
+        "snapshotFiles": [],
+        "evidenceFiles": [
+          {
+            "label": "4th vs. 5th showcase comparison",
+            "description": "Score deltas, resolved harness issues, and data-quality notes comparing this cycle against the prior one.",
+            "file": "/showcases/2026-07-repository-context-strategies-after-revision/summaries/SHOWCASE_COMPARISON_4th_vs_5th.pdf"
+          },
+          {
+            "label": "Go / Caddy language summary",
+            "description": "Per-task scoring, bundle contribution, and solo capability boundary for Go/Caddy.",
+            "file": "/showcases/2026-07-repository-context-strategies-after-revision/summaries/go-caddy.pdf"
+          },
+          {
+            "label": "Java / Micrometer language summary",
+            "description": "Per-task scoring, bundle contribution, and solo capability boundary for Java/Micrometer.",
+            "file": "/showcases/2026-07-repository-context-strategies-after-revision/summaries/java-micrometer.pdf"
+          },
+          {
+            "label": "Kotlin / kotlinx.coroutines language summary",
+            "description": "Per-task scoring, bundle contribution, and solo capability boundary for Kotlin/kotlinx.coroutines.",
+            "file": "/showcases/2026-07-repository-context-strategies-after-revision/summaries/kotlin-kotlinx.pdf"
+          },
+          {
+            "label": "Python / Textual language summary",
+            "description": "Per-task scoring, bundle contribution, and solo capability boundary for Python/Textual.",
+            "file": "/showcases/2026-07-repository-context-strategies-after-revision/summaries/python-textual.pdf"
+          },
+          {
+            "label": "Ruby / Huginn language summary",
+            "description": "Per-task scoring, bundle contribution, and solo capability boundary for Ruby/Huginn.",
+            "file": "/showcases/2026-07-repository-context-strategies-after-revision/summaries/ruby-huginn.pdf"
+          },
+          {
+            "label": "Rust / ripgrep language summary",
+            "description": "Per-task scoring, bundle contribution, and solo capability boundary for Rust/ripgrep.",
+            "file": "/showcases/2026-07-repository-context-strategies-after-revision/summaries/rust-ripgrep.pdf"
+          },
+          {
+            "label": "TypeScript / Vite language summary",
+            "description": "Per-task scoring, bundle contribution, and solo capability boundary for TypeScript/Vite.",
+            "file": "/showcases/2026-07-repository-context-strategies-after-revision/summaries/typescript-vite.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "2026-06-repository-context-strategies",
+      "month": "2026-06",
+      "title": "Repository Context Strategies for Codebase Analysis Agents",
+      "subtitle": "A controlled cross-language evaluation of raw source exploration, PViz-guided source reads, and bundle-only analysis.",
+      "renderMode": "experiment",
+      "publishedAt": "2026-06-23",
+      "languages": [
+        "Go",
+        "Java",
+        "Kotlin",
+        "Python",
+        "Ruby",
+        "Rust",
+        "TypeScript"
+      ],
+      "themes": [
+        "LLM evaluation",
+        "agent tooling",
+        "repository analysis",
+        "static analysis",
+        "codebase context"
+      ],
+      "summary": [
+        "84 assessed sessions across 28 tasks, seven repositories, and three repository-context strategies.",
+        "PViz-assisted investigation matched raw source exploration on the benchmark's substantive-answer dimensions; the remaining overall gap was evidence-efficiency scoring rather than answer-quality scoring.",
+        "Task family—not language—was the strongest predictor of whether source access, bundle guidance, or bundle-only analysis was sufficient.",
+        "Bundle-only analysis was strongest for structural orientation and explicitly bounded uncertainty, while behavioral questions still required source evidence.",
+        "The public archive includes normalized task packets, condition transcripts, run metadata, and the evaluation methodology."
+      ],
+      "hero": {
+        "kpis": [
+          {
+            "label": "Sessions",
+            "value": "84"
+          },
+          {
+            "label": "Tasks",
+            "value": "28"
+          },
+          {
+            "label": "Repositories",
+            "value": "7"
+          },
+          {
+            "label": "Strategies",
+            "value": "3"
+          }
+        ]
+      },
+      "assets": {
+        "reportPdf": null,
+        "metricsJson": null,
+        "heroImage": null,
+        "snapshotFiles": [],
+        "evidenceFiles": [
+          {
+            "label": "Evidence archive manifest",
+            "description": "Index of all 28 task packets, their assessment artifacts, and the 84 condition transcripts.",
+            "file": "/showcases/2026-06-repository-context-strategies/evidence/evidence-manifest.json"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "2026-05-vscode-slicing",
+      "month": "2026-05",
+      "title": "VSCode: Turning a 72 MB Bundle into Focused Architecture Views",
+      "subtitle": "How PViz slicing extracts fifteen purpose-built analysis artifacts from a single canonical bundle — 10,311 nodes, 92,011 edges, ranging from 2 KB to 3 MB.",
+      "publishedAt": "2026-05-07",
+      "repo": {
+        "owner": "microsoft",
+        "name": "vscode"
+      },
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "Rust"
+      ],
+      "themes": [
+        "slicing",
+        "dependency-analysis",
+        "architecture",
+        "LLM context"
+      ],
+      "summary": [
+        "A single 72 MB PViz bundle becomes 15 focused architecture views, each under 5% of the source bundle.",
+        "VSCode's dependency graph is 99.5% static TypeScript imports across 92,011 edges.",
+        "143 non-trivial SCCs — cyclic risk is concentrated in a 204-file chat/notebook/terminal component.",
+        "src/vs/base/common absorbs 17,723 incoming dependency edges — the dominant architectural gravity center.",
+        "Touching processes.ts reaches the 500-node cap across process, terminal, remote, extension host, and workbench infrastructure."
+      ],
+      "hero": {
+        "kpis": [
+          {
+            "label": "Nodes",
+            "value": "10,311"
+          },
+          {
+            "label": "Edges",
+            "value": "92,011"
+          },
+          {
+            "label": "Slices",
+            "value": "15"
+          },
+          {
+            "label": "Smallest slice share",
+            "value": "<0.01%"
+          }
+        ]
+      },
+      "assets": {
+        "reportPdf": "/showcases/2026-05-vscode-slicing/pviz-vscode-slicing-report.pdf",
+        "metricsJson": "/showcases/2026-05-vscode-slicing/metrics.json",
+        "heroImage": null,
+        "snapshotFiles": [
+          {
+            "version": "edge-summary",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/edge-summary.json"
+          },
+          {
+            "version": "edge-summary (compressed)",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/edge-summary-compressed.json"
+          },
+          {
+            "version": "node-summary",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/node-summary.json"
+          },
+          {
+            "version": "node-summary (compressed)",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/node-summary-compressed.json"
+          },
+          {
+            "version": "scc-summary",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/scc-summary.json"
+          },
+          {
+            "version": "scc-summary (compressed)",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/scc-summary-compressed.json"
+          },
+          {
+            "version": "hub-summary",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/hub-summary.json"
+          },
+          {
+            "version": "hub-summary (compressed)",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/hub-summary-compressed.json"
+          },
+          {
+            "version": "test-coverage",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/test-coverage.json"
+          },
+          {
+            "version": "test-coverage (compressed)",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/test-coverage-compressed.json"
+          },
+          {
+            "version": "test-summary",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/test-summary.json"
+          },
+          {
+            "version": "test-summary (compressed)",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/test-summary-compressed.json"
+          },
+          {
+            "version": "entry-candidates",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/entry-candidates.json"
+          },
+          {
+            "version": "entry-candidates (compressed)",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/entry-candidates-compressed.json"
+          },
+          {
+            "version": "scc-list",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/scc-list.json"
+          },
+          {
+            "version": "scc-list (compressed)",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/scc-list-compressed.json"
+          },
+          {
+            "version": "blast-radius",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/blast-radius-processes.json"
+          },
+          {
+            "version": "blast-radius (compressed)",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/blast-radius-processes-compressed.json"
+          },
+          {
+            "version": "scc-graph",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/scc-graph.json"
+          },
+          {
+            "version": "scc-graph (compressed)",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/scc-graph-compressed.json"
+          },
+          {
+            "version": "directory-metrics",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/directory-metrics.json"
+          },
+          {
+            "version": "directory-metrics (compressed)",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/directory-metrics-compressed.json"
+          },
+          {
+            "version": "directory-structure",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/directory-structure.json"
+          },
+          {
+            "version": "directory-structure (compressed)",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/directory-structure-compressed.json"
+          },
+          {
+            "version": "test-list",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/test-list.json"
+          },
+          {
+            "version": "test-list (compressed)",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/test-list-compressed.json"
+          },
+          {
+            "version": "edge-list",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/edge-list.json"
+          },
+          {
+            "version": "edge-list (compressed)",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/edge-list-compressed.json"
+          },
+          {
+            "version": "node-list",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/node-list.json"
+          },
+          {
+            "version": "node-list (compressed)",
+            "file": "/showcases/2026-05-vscode-slicing/snapshots/node-list-compressed.json"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "2026-04-scrapy-scc-refactor",
+      "month": "2026-04",
+      "title": "Scrapy: Structural Evolution Across 68 Iterations",
+      "subtitle": "How a 66-node dependency cycle was traced, measured, and systematically broken using PViz structural analysis.",
+      "publishedAt": "2026-04-16",
+      "repo": {
+        "owner": "scrapy",
+        "name": "scrapy"
+      },
+      "languages": [
+        "Python"
+      ],
+      "themes": [
+        "SCC analysis",
+        "dependency cycles",
+        "refactoring",
+        "TYPE_CHECKING",
+        "structural evolution"
+      ],
+      "summary": [
+        "Scrapy's dependency graph began as a single 66-node conceptual SCC spanning orchestration, HTTP, spiders, and settings.",
+        "Runtime coupling and conceptual coupling diverged early: TYPE_CHECKING guards reduced runtime SCC from 23 to 4 while the architectural graph held at 68.",
+        "A single edge removal at iteration 17 collapsed 24 nodes out of the largest cycle — structural change is non-linear and edge-sensitive.",
+        "The system resisted all change for 24 consecutive iterations (the plateau), revealing a load-bearing architectural kernel of 30 modules.",
+        "Seven targeted edge removals at iteration 51 broke the kernel entirely; crawler.py, engine.py, scraper.py, and spidermw.py exited the SCC in a single step.",
+        "Final state: conceptual SCC = 13 (HTTP layer only, annotation-based), runtime SCC = 2, full orchestration core acyclic."
+      ],
+      "hero": {
+        "kpis": [
+          {
+            "label": "Iterations",
+            "value": "68"
+          },
+          {
+            "label": "Baseline SCC",
+            "value": "66"
+          },
+          {
+            "label": "Final SCC",
+            "value": "13"
+          },
+          {
+            "label": "Runtime SCC",
+            "value": "23 → 2"
+          },
+          {
+            "label": "TC Inflation",
+            "value": "43 → 11"
+          },
+          {
+            "label": "Modules",
+            "value": "428"
+          },
+          {
+            "label": "Kernel break",
+            "value": "Iter 51"
+          },
+          {
+            "label": "Edge removals",
+            "value": "7"
+          }
+        ]
+      },
+      "assets": {
+        "reportPdf": "/showcases/2026-04-scrapy-scc-refactor/Scrapy_SCC_Structural_Evolution.pdf",
+        "heroImage": null,
+        "metricsJson": "/showcases/2026-04-scrapy-scc-refactor/metrics.json",
+        "snapshotFiles": [
+          {
+            "version": "Iteration 1 — Baseline",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Scrapy_Showcase_Iteration_01_Compressed.json"
+          },
+          {
+            "version": "Iteration 9 — Pre runtime collapse",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Scrapy_Showcase_Iteration_09_Compressed.json"
+          },
+          {
+            "version": "Iteration 10 — Runtime SCC collapses 23→8",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Scrapy_Showcase_Iteration_10_Compressed.json"
+          },
+          {
+            "version": "Iteration 16 — Pre first conceptual break",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Scrapy_Showcase_Iteration_16_Compressed.json"
+          },
+          {
+            "version": "Iteration 17 — First conceptual break 68→44",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Scrapy_Showcase_Iteration_17_Compressed.json"
+          },
+          {
+            "version": "Iteration 24 — Pre plateau",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Scrapy_Showcase_Iteration_24_Compressed.json"
+          },
+          {
+            "version": "Iteration 27 — Plateau begins",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Scrapy_Showcase_Iteration_27_Compressed.json"
+          },
+          {
+            "version": "Iteration 50 — Final plateau iteration",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Scrapy_Showcase_Iteration_50_Compressed.json"
+          },
+          {
+            "version": "Iteration 51 — Kernel breaks 30→20",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Scrapy_Showcase_Iteration_51_Compressed.json"
+          },
+          {
+            "version": "Iteration 61 — Pre runtime 4→2",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Scrapy_Showcase_Iteration_61_Compressed.json"
+          },
+          {
+            "version": "Iteration 62 — Runtime SCC 4→2",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Scrapy_Showcase_Iteration_62_Compressed.json"
+          },
+          {
+            "version": "Iteration 67 — Final stable state",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Scrapy_Showcase_Iteration_67_Compressed.json"
+          },
+          {
+            "version": "Iteration 68 — Final iteration (HTTP uptick)",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Scrapy_Showcase_Iteration_68_Compressed.json"
+          },
+          {
+            "version": "Pre-Refactor Test Log — Baseline (1 failed, 3565 passed)",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Post_Refactor_Test_Alignment_Pre_Refactor_redacted.txt"
+          },
+          {
+            "version": "Post-Refactor Test Alignment 1 — Aborted ~8% (SpiderMiddlewareManager interface)",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Post_Refactor_Test_Alignment_1_redacted.txt"
+          },
+          {
+            "version": "Post-Refactor Test Alignment 2 — Aborted ~8% (_CrawlerAdapter missing .stats)",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Post_Refactor_Test_Alignment_2_redacted.txt"
+          },
+          {
+            "version": "Post-Refactor Test Alignment 3 — Aborted ~40% (_SchedulerCrawlerAdapter missing .engine)",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Post_Refactor_Test_Alignment_3_redacted.txt"
+          },
+          {
+            "version": "Post-Refactor Test Alignment 4 — 61 failed, 3324 passed",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Post_Refactor_Test_Alignment_4_redacted.txt"
+          },
+          {
+            "version": "Post-Refactor Test Alignment 5 — 14 failed, 3371 passed",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Post_Refactor_Test_Alignment_5_redacted.txt"
+          },
+          {
+            "version": "Post-Refactor Test Alignment 6 — 0 failed, 3537 passed",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Post_Refactor_Test_Alignment_6_redacted.txt"
+          },
+          {
+            "version": "Post-Refactor Test Alignment 7 — 0 failed, 3566 passed (final)",
+            "file": "/showcases/2026-04-scrapy-scc-refactor/snapshots/Post_Refactor_Test_Alignment_7_redacted.txt"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "2026-02-fastapi-progression",
+      "month": "2026-02",
+      "title": "FastAPI Structural Evolution: v0.20 → v0.129",
+      "subtitle": "How FastAPI's internal architecture evolved across 7 years and 9 versions — dependency graph analysis tracking God Modules, circular dependencies, and the Pydantic v2 migration.",
+      "publishedAt": "2026-02-23",
+      "repo": {
+        "owner": "fastapi",
+        "name": "fastapi"
+      },
+      "languages": [
+        "Python"
+      ],
+      "themes": [
+        "God Module pattern",
+        "circular dependency resolution",
+        "Pydantic v2 migration impact",
+        "architectural evolution",
+        "dependency graph analysis"
+      ],
+      "summary": [
+        "Within-file complexity spike during Pydantic v2 migration",
+        "Core SCC resolved then reintroduced and stabilized",
+        "routing.py grew every snapshot into a God Module"
+      ],
+      "hero": {
+        "kpis": [
+          {
+            "label": "Versions",
+            "value": "9"
+          },
+          {
+            "label": "Files",
+            "value": "299 → 1,079"
+          },
+          {
+            "label": "LOC",
+            "value": "13,696 → 88,232"
+          },
+          {
+            "label": "Largest SCC",
+            "value": "3"
+          }
+        ]
+      },
+      "assets": {
+        "reportPdf": "/showcases/2026-02-fastapi-progression/report.pdf",
+        "metricsJson": "/showcases/2026-02-fastapi-progression/metrics.json",
+        "heroImage": null,
+        "snapshotFiles": [
+          {
+            "version": "v0.20",
+            "file": "/showcases/2026-02-fastapi-progression/snapshots/fastapi_compressed_v0.20.json"
+          },
+          {
+            "version": "v0.41",
+            "file": "/showcases/2026-02-fastapi-progression/snapshots/fastapi_compressed_v0.41.json"
+          },
+          {
+            "version": "v0.61",
+            "file": "/showcases/2026-02-fastapi-progression/snapshots/fastapi_compressed_v0.61.json"
+          },
+          {
+            "version": "v0.69",
+            "file": "/showcases/2026-02-fastapi-progression/snapshots/fastapi_compressed_v0.69.json"
+          },
+          {
+            "version": "v0.85.2",
+            "file": "/showcases/2026-02-fastapi-progression/snapshots/fastapi_compressed_v0.85.2.json"
+          },
+          {
+            "version": "v0.104.1",
+            "file": "/showcases/2026-02-fastapi-progression/snapshots/fastapi_compressed_v0.104.1.json"
+          },
+          {
+            "version": "v0.115",
+            "file": "/showcases/2026-02-fastapi-progression/snapshots/fastapi_compressed_v0.115.json"
+          },
+          {
+            "version": "v0.119",
+            "file": "/showcases/2026-02-fastapi-progression/snapshots/fastapi_compressed_v0.119.json"
+          },
+          {
+            "version": "v0.129",
+            "file": "/showcases/2026-02-fastapi-progression/snapshots/fastapi_compressed_v0.129.json"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "2026-10-fastapi-progression-reference-addendum",
+      "month": "2026-10",
+      "kind": "addendum",
+      "addendumOf": "2026-02-fastapi-progression",
+      "preview": false,
+      "refreshedAt": "2026-12-03",
+      "title": "FastAPI Structural Evolution: Addendum",
+      "subtitle": "The same FastAPI versions re-examined with the current analyzer and checked against the source.",
+      "publishedAt": null,
+      "repo": {
+        "owner": "fastapi",
+        "name": "fastapi"
+      },
+      "languages": [
+        "Python"
+      ],
+      "themes": [
+        "addendum",
+        "current analyzer",
+        "circular dependencies",
+        "source verification"
+      ],
+      "summary": [
+        "The package had an import cycle in every version (3 to 7 modules); the study's resolved cycle at v0.61 came from imports the analyzer of that time did not record.",
+        "The study's core 3-module cycle closes only through a `TYPE_CHECKING` import that Python never executes.",
+        "The current analyzer matches the source's import graph exactly in 7 of 9 versions."
+      ],
+      "hero": {
+        "kpis": [
+          {
+            "label": "Versions",
+            "value": "9"
+          },
+          {
+            "label": "Exact versions",
+            "value": "7 of 9"
+          },
+          {
+            "label": "Real cycle at v0.61",
+            "value": "6 modules"
+          }
+        ]
+      },
+      "assets": {
+        "metricsJson": "/showcases/2026-10-fastapi-progression-reference-addendum/metrics.json",
+        "evidenceFiles": [
+          {
+            "label": "Addendum evidence (zip)",
+            "description": "Current-analyzer and retired-analyzer compressed bundles and run records for every version, the AST import check, and the comparison tables.",
+            "file": "/showcases/2026-10-fastapi-progression-reference-addendum/fastapi-reference-addendum-evidence.zip"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "2026-10-repository-context-strategies-reference-findings",
+      "month": "2026-10",
+      "kind": "addendum",
+      "addendumOf": "2026-07-repository-context-strategies-after-revision",
+      "alsoAddendumOf": [
+        "2026-06-repository-context-strategies"
+      ],
+      "preview": false,
+      "refreshedAt": "2026-12-03",
+      "title": "Repository Context Strategies: Findings Addendum",
+      "subtitle": "What the current analyzer adds to the experiments' inputs, without changing any score.",
+      "publishedAt": null,
+      "languages": [
+        "Go",
+        "Java",
+        "Kotlin",
+        "Python",
+        "Ruby",
+        "Rust",
+        "TypeScript"
+      ],
+      "themes": [
+        "addendum",
+        "current analyzer",
+        "codebase context",
+        "ground truth"
+      ],
+      "summary": [
+        "Input commits recovered for every repository; the July bundles used the same commits.",
+        "Call data, Java wildcard and Kotlin same-package references, and Huginn's full cycle are now in the bundle.",
+        "Rust cross-crate use, TypeScript type-only imports and Python TYPE_CHECKING separation remain gaps. Scores are unchanged."
+      ],
+      "hero": {
+        "kpis": [
+          {
+            "label": "Repositories",
+            "value": "7"
+          },
+          {
+            "label": "Gaps closed",
+            "value": "3 of 7"
+          },
+          {
+            "label": "Scores changed",
+            "value": "none"
+          }
+        ]
+      },
+      "assets": {
+        "metricsJson": "/showcases/2026-10-repository-context-strategies-reference-findings/metrics.json",
+        "evidenceFiles": [
+          {
+            "label": "Addendum evidence (zip)",
+            "description": "Current-analyzer and retired-analyzer bundles at the recovered input commits, the gap checks and the recovery log.",
+            "file": "/showcases/2026-10-repository-context-strategies-reference-findings/context-strategies-reference-findings.zip"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "2026-10-vscode-slicing-reference-addendum",
+      "month": "2026-10",
+      "kind": "addendum",
+      "addendumOf": "2026-05-vscode-slicing",
+      "preview": false,
+      "refreshedAt": "2026-12-03",
+      "title": "VSCode Slicing: Addendum",
+      "subtitle": "The slicing study repeated on the nearest recoverable VSCode commit with the current analyzer and slicer.",
+      "publishedAt": null,
+      "repo": {
+        "owner": "microsoft",
+        "name": "vscode"
+      },
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "Rust"
+      ],
+      "themes": [
+        "addendum",
+        "current analyzer",
+        "slicing",
+        "call graph"
+      ],
+      "summary": [
+        "On the nearest commit the largest cycle groups and the hubs match the May showcase (largest 204; every group above 25 files the same); the count of smaller groups differs, 149 against 148. test fixtures in languages analyzed since November (C#, PHP, C/C++, Swift, Scala) add 2 small groups.",
+        "The current analyzer adds 308,262 resolved call sites; its bundle is 334.9 MB compressed, so slices remain essential.",
+        "Framework detections from test fixtures are marked ambiguous; read the status before relying on them."
+      ],
+      "hero": {
+        "kpis": [
+          {
+            "label": "Files",
+            "value": "10,436"
+          },
+          {
+            "label": "Resolved calls",
+            "value": "308,262"
+          },
+          {
+            "label": "Current run",
+            "value": "11 min, 5.6 GB"
+          }
+        ]
+      },
+      "assets": {
+        "metricsJson": "/showcases/2026-10-vscode-slicing-reference-addendum/metrics.json",
+        "evidenceFiles": [
+          {
+            "label": "Addendum evidence (zip)",
+            "description": "Commit recovery, run records, structure and call facts, and the regenerated slices from the current slicer and the retired slicer's October 2026 run.",
+            "file": "/showcases/2026-10-vscode-slicing-reference-addendum/vscode-reference-addendum-evidence.zip"
+          }
+        ]
+      }
+    }
+  ]
+}

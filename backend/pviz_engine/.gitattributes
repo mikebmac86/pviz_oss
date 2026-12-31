@@ -1,0 +1,4 @@
+# Vendored reference engine: keep every file byte-identical to the reference
+# (the engine version digest, helper source digests, launcher shebangs),
+# whatever core.autocrlf says.
+* -text

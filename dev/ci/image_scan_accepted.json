@@ -1,0 +1,38 @@
+{
+ "debian:apt": {
+  "reason": "Debian package of the pinned base image python:3.12-slim@sha256:a0f57064.. (backend/Dockerfile). Fixed by moving the base-image digest, which also moves Python and every OS library: a reviewed image change of its own (REMEDIATION Phase 3 item 3), not a side effect of a scan. apt is not run by the service; the root filesystem is read-only with the hardening overlay.",
+  "ids": [
+   "CVE-2026-109518"
+  ]
+ },
+ "debian:libapt-pkg7.0": {
+  "reason": "Debian package of the pinned base image python:3.12-slim@sha256:a0f57064.. (backend/Dockerfile). Fixed by moving the base-image digest, which also moves Python and every OS library: a reviewed image change of its own (REMEDIATION Phase 3 item 3), not a side effect of a scan. Library of apt; same exposure.",
+  "ids": [
+   "CVE-2026-109518"
+  ]
+ },
+ "debian:login.defs": {
+  "reason": "Debian package of the pinned base image python:3.12-slim@sha256:a0f57064.. (backend/Dockerfile), advisory published 2026-12. Fixed by moving the base-image digest, which also moves Python and every OS library: a reviewed image change of its own, not a side effect of a scan. login.defs is the default configuration of the user-account tools. The service does not run it; the root filesystem is read-only with the hardening overlay.",
+  "ids": [
+   "CVE-2026-150246"
+  ]
+ },
+ "debian:passwd": {
+  "reason": "Debian package of the pinned base image python:3.12-slim@sha256:a0f57064.. (backend/Dockerfile), advisory published 2026-12. Fixed by moving the base-image digest, which also moves Python and every OS library: a reviewed image change of its own, not a side effect of a scan. passwd is the user-account tool set (useradd, passwd, ...). The service does not run it; the root filesystem is read-only with the hardening overlay.",
+  "ids": [
+   "CVE-2026-150246"
+  ]
+ },
+ "debian:zlib1g": {
+  "reason": "Debian package of the pinned base image python:3.12-slim@sha256:a0f57064.. (backend/Dockerfile). Fixed by moving the base-image digest, which also moves Python and every OS library: a reviewed image change of its own (REMEDIATION Phase 3 item 3), not a side effect of a scan. Reached only through Python's zlib on data the service itself wrote (bundle compression).",
+  "ids": [
+   "CVE-2026-85091"
+  ]
+ },
+ "jar:com.google.guava:guava": {
+  "reason": "Guava inside a JVM parser helper jar (javaparser / kotlin). The helper parses source files offline. Fixed by a dependency bump in the helper's Gradle build, validated like the Go toolchain (Phase 3 item 3). Accepted 2026-11-12.",
+  "ids": [
+   "CVE-2026-102554"
+  ]
+ }
+}

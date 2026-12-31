@@ -1,0 +1,38 @@
+{
+ "mode": "php",
+ "psr4": {
+  "map": {
+   "BookStack\\": "app/",
+   "Database\\Factories\\": "database/factories/",
+   "Database\\Seeders\\": "database/seeders/",
+   "Tests\\": "tests/"
+  },
+  "types_checked": 696,
+  "consistent": 695,
+  "inconsistent": 1,
+  "examples": [
+   [
+    "tests/Theme/LogicalThemeTest.php",
+    "Tests\\Theme\\MyCustomCommand"
+   ]
+  ]
+ },
+ "routes": {
+  "source_literal_verb_registrations": {
+   "routes/api.php": 80,
+   "routes/web.php": 260
+  },
+  "analyzer_verb_routes_by_file": {
+   "routes/api.php": 80,
+   "routes/web.php": 260
+  },
+  "analyzer_routes_total": 340,
+  "analyzer_routes_by_registrar": {
+   "laravel:Route::delete": 33,
+   "laravel:Route::get": 195,
+   "laravel:Route::post": 62,
+   "laravel:Route::put": 45,
+   "laravel:Route::patch": 5
+  }
+ }
+}

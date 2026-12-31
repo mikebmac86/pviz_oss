@@ -1,0 +1,125 @@
+{
+ "_comment": "The packages the committed L2 packs are built from (accuracy overhaul). Versions are exact; images are pinned by digest. dev/overhaul/fetch_packages.py fetches them ONLY through deploy/fetch (internal network, allowlist proxy, no package script runs).",
+ "fetch": [
+  {
+   "profile": "composer",
+   "image": "composer@sha256:faffbcaa22e8687143d4d26d474105f78a9ab13cd2835e3292b52d2768d75e50",
+   "script": "composer.sh",
+   "items": [
+    [
+     "phpunit/phpunit",
+     "9.6.39"
+    ],
+    [
+     "phpunit/phpunit",
+     "10.5.67"
+    ],
+    [
+     "phpunit/phpunit",
+     "11.5.58"
+    ],
+    [
+     "phpunit/phpunit",
+     "12.5.48"
+    ],
+    [
+     "laravel/framework",
+     "13.35.0"
+    ],
+    [
+     "nesbot/carbon",
+     "3.14.2"
+    ],
+    [
+     "mockery/mockery",
+     "1.6.15"
+    ],
+    [
+     "ssddanbrown/asserthtml",
+     "3.2.0"
+    ]
+   ]
+  },
+  {
+   "profile": "gem",
+   "image": "ruby@sha256:cda9dadf8f3f78c2e0021dc2932170ddf461ff1269ab96e0f931320a315c7b7c",
+   "script": "gem.sh",
+   "items": [
+    [
+     "rspec-core",
+     "3.13.6"
+    ],
+    [
+     "rspec-expectations",
+     "3.13.5"
+    ],
+    [
+     "rspec-mocks",
+     "3.13.7"
+    ],
+    [
+     "minitest",
+     "5.26.0"
+    ],
+    [
+     "activerecord",
+     "8.0.2.1"
+    ],
+    [
+     "activemodel",
+     "8.0.2.1"
+    ],
+    [
+     "factory_bot",
+     "6.5.5"
+    ],
+    [
+     "capybara",
+     "3.40.0"
+    ],
+    [
+     "actionpack",
+     "8.0.2.1"
+    ],
+    [
+     "rspec-rails",
+     "8.0.2"
+    ]
+   ]
+  },
+  {
+   "profile": "npm",
+   "image": "node@sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+   "script": "npm.sh",
+   "items": [
+    [
+     "supertest",
+     "7.1.4"
+    ],
+    [
+     "superagent",
+     "10.2.3"
+    ],
+    [
+     "typescript",
+     "5.9.3"
+    ]
+   ]
+  },
+  {
+   "profile": "maven",
+   "image": "curlimages/curl@sha256:d9b4541e214bcd85196d6e92e2753ac6d0ea699f0af5741f8c6cccbfcf00ef4b",
+   "script": "maven.sh",
+   "items": [
+    [
+     "org.jetbrains.kotlin:kotlin-stdlib",
+     "2.1.20"
+    ]
+   ]
+  }
+ ],
+ "offline_images": {
+  "node": "node@sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+  "jdk": "eclipse-temurin@sha256:856cb055a80d60ce4277600291550129b1d000c7c86a2dcbea28d1e89a36a105"
+ }
+}

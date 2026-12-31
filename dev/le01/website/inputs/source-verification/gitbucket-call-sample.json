@@ -1,0 +1,412 @@
+{
+ "demo": "gitbucket",
+ "engine": "pviz_engine@60160bda651ee809",
+ "bundle_sha256": "2dcff7845167ce6e4c293a89110601556f0093b1a1c7f46eb4e1c28d30890ddc",
+ "seed": 20261203,
+ "population": 1712,
+ "sample_size": 40,
+ "labeller": "AI reviewer (a separate Claude session; source and named callee only; not audited by a person)",
+ "method": "resolved call sites (one row per call-graph edge and line) drawn at random from the published bundle; each labelled correct / incorrect / unclear from the source, without the analyzer's reasoning, by: AI reviewer (a separate Claude session; source and named callee only; not audited by a person)",
+ "rows": [
+  {
+   "file": "src/main/scala/gitbucket/core/service/RepositoryCreationService.scala",
+   "line": 115,
+   "caller": "gitbucket.core.service.RepositoryCreationService.createRepository",
+   "callee": "gitbucket.core.service.RepositoryCreationService.insertDefaultPriorities",
+   "callee_file": "src/main/scala/gitbucket/core/service/RepositoryCreationService.scala",
+   "id": 1,
+   "label": "correct",
+   "note": "RepositoryCreationService.scala:115 calls insertDefaultPriorities, defined at :276 in the same trait."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/service/MergeService.scala",
+   "line": 71,
+   "caller": "gitbucket.core.service.MergeService.mergeWithMergeCommit",
+   "callee": "gitbucket.core.service.MergeService.MergeCacheInfo.merge",
+   "callee_file": "src/main/scala/gitbucket/core/service/MergeService.scala",
+   "id": 2,
+   "label": "correct",
+   "note": "MergeService.scala:70-71 builds new MergeCacheInfo(...).merge(...); def merge is at :676 in class MergeCacheInfo."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/util/JGitUtil.scala",
+   "line": 845,
+   "caller": "gitbucket.core.util.JGitUtil.getDiff",
+   "callee": "gitbucket.core.util.JGitUtil.getTextContent",
+   "callee_file": "src/main/scala/gitbucket/core/util/JGitUtil.scala",
+   "id": 3,
+   "label": "correct",
+   "note": "JGitUtil.scala:845 getTextContent(git, ...) resolves to private def at :917 in the same object."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/controller/FileUploadController.scala",
+   "line": 185,
+   "caller": "gitbucket.core.controller.FileUploadController.onlyRepositoryReadableUser",
+   "callee": "gitbucket.core.servlet.Database.getSession",
+   "callee_file": "src/main/scala/gitbucket/core/servlet/TransactionFilter.scala",
+   "id": 4,
+   "label": "correct",
+   "note": "FileUploadController.scala:185 Database.getSession(request); imports gitbucket.core.servlet.Database (:6); def getSession at TransactionFilter.scala:74 in object Database (:47)."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/controller/PreProcessController.scala",
+   "line": 125,
+   "caller": "gitbucket.core.controller.PreProcessControllerBase.csrfToken",
+   "callee": "gitbucket.core.controller.CsrfCookie.update",
+   "callee_file": "src/main/scala/gitbucket/core/controller/PreProcessController.scala",
+   "id": 5,
+   "label": "correct",
+   "note": "PreProcessController.scala:125 CsrfCookie.update(request, token) matches the 2-arg overload at :153 of object CsrfCookie."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/view/LinkConverter.scala",
+   "line": 16,
+   "caller": "gitbucket.core.view.LinkConverter.createIssueLink",
+   "callee": "gitbucket.core.service.RequestCache.getIssueFromCache",
+   "callee_file": "src/main/scala/gitbucket/core/service/RequestCache.scala",
+   "id": 6,
+   "label": "correct",
+   "note": "LinkConverter.scala:16 getIssueFromCache via self-type RequestCache; defined at RequestCache.scala:28."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/view/helpers.scala",
+   "line": 202,
+   "caller": "gitbucket.core.view.helpers.avatar",
+   "callee": "gitbucket.core.view.AvatarImageProvider.getAvatarImageHtml",
+   "callee_file": "src/main/scala/gitbucket/core/view/AvatarImageProvider.scala",
+   "id": 7,
+   "label": "correct",
+   "note": "helpers.scala:202 getAvatarImageHtml inherited from AvatarImageProvider (object helpers extends it, :21); defined at AvatarImageProvider.scala:14."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/controller/RepositoryViewerController.scala",
+   "line": 610,
+   "caller": "gitbucket.core.controller.RepositoryViewerControllerBase.createNewBranchForPullRequest",
+   "callee": "gitbucket.core.util.JGitUtil.createBranch",
+   "callee_file": "src/main/scala/gitbucket/core/util/JGitUtil.scala",
+   "id": 8,
+   "label": "correct",
+   "note": "RepositoryViewerController.scala:610 JGitUtil.createBranch(git, ...) is defined at JGitUtil.scala:1058."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/service/SystemSettingsService.scala",
+   "line": 181,
+   "caller": "gitbucket.core.service.SystemSettingsService.loadSystemSettings",
+   "callee": "gitbucket.core.service.SystemSettingsService.getOptionValue",
+   "callee_file": "src/main/scala/gitbucket/core/service/SystemSettingsService.scala",
+   "id": 9,
+   "label": "correct",
+   "note": "SystemSettingsService.scala:181 getOptionValue(props, LdapBindDN, None) is the private def at :506."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/util/JGitUtil.scala",
+   "line": 758,
+   "caller": "gitbucket.core.util.JGitUtil.getLatestCommitFromPath",
+   "callee": "gitbucket.core.util.JGitUtil.getLatestCommitFromPaths",
+   "callee_file": "src/main/scala/gitbucket/core/util/JGitUtil.scala",
+   "id": 10,
+   "label": "correct",
+   "note": "JGitUtil.scala:758 calls getLatestCommitFromPaths, defined at :768 in the same object."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/model/ProtectedBranch.scala",
+   "line": 16,
+   "caller": "gitbucket.core.model.ProtectedBranchComponent.ProtectedBranches.byPrimaryKey",
+   "callee": "gitbucket.core.model.TemplateComponent.BranchTemplate.byBranch",
+   "callee_file": "src/main/scala/gitbucket/core/model/BasicTemplate.scala",
+   "id": 11,
+   "label": "correct",
+   "note": "ProtectedBranch.scala:16 byBranch(...) with Rep args; ProtectedBranches mixes in BranchTemplate whose byBranch overloads are at BasicTemplate.scala:81-84."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/service/WebHookService.scala",
+   "line": 284,
+   "caller": "gitbucket.core.service.WebHookService.callWebHookOf",
+   "callee": "gitbucket.core.service.WebHookService.getAccountWebHooksByEvent",
+   "callee_file": "src/main/scala/gitbucket/core/service/WebHookService.scala",
+   "id": 12,
+   "label": "correct",
+   "note": "WebHookService.scala:284 getAccountWebHooksByEvent(owner, event) is defined at :218 in the same trait."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/ssh/GitCommand.scala",
+   "line": 66,
+   "caller": "gitbucket.core.ssh.GitCommand.start",
+   "callee": "gitbucket.core.ssh.GitCommand.newTask",
+   "callee_file": "src/main/scala/gitbucket/core/ssh/GitCommand.scala",
+   "id": 13,
+   "label": "correct",
+   "note": "GitCommand.scala:66 new Thread(newTask()) calls private newTask defined at :44."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/service/WebHookService.scala",
+   "line": 797,
+   "caller": "gitbucket.core.service.WebHookService.WebHookPullRequestPayload.apply",
+   "callee": "gitbucket.core.api.ApiUser.apply",
+   "callee_file": "src/main/scala/gitbucket/core/api/ApiUser.scala",
+   "id": 14,
+   "label": "correct",
+   "note": "WebHookService.scala:797 ApiUser(sender) with an Account arg is ApiUser.apply at ApiUser.scala:23."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/model/BasicTemplate.scala",
+   "line": 50,
+   "caller": "gitbucket.core.model.TemplateComponent.PriorityTemplate.byPriority",
+   "callee": "gitbucket.core.model.TemplateComponent.BasicTemplate.byRepository",
+   "callee_file": "src/main/scala/gitbucket/core/model/BasicTemplate.scala",
+   "id": 15,
+   "label": "correct",
+   "note": "BasicTemplate.scala:50 byRepository(owner, repository) with String args is the BasicTemplate overload at :14 (PriorityTemplate extends BasicTemplate)."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/controller/api/ApiPullRequestControllerBase.scala",
+   "line": 313,
+   "caller": "gitbucket.core.controller.api.ApiPullRequestControllerBase.getApiPullRequest",
+   "callee": "gitbucket.core.service.AccountService.getAccountsByUserNames",
+   "callee_file": "src/main/scala/gitbucket/core/service/AccountService.scala",
+   "id": 16,
+   "label": "correct",
+   "note": "ApiPullRequestControllerBase.scala:313 getAccountsByUserNames(Set, Set) is defined at AccountService.scala:135."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/service/WebHookService.scala",
+   "line": 900,
+   "caller": "gitbucket.core.service.WebHookService.WebHookPullRequestReviewCommentPayload.apply",
+   "callee": "gitbucket.core.api.ApiUser.apply",
+   "callee_file": "src/main/scala/gitbucket/core/api/ApiUser.scala",
+   "id": 17,
+   "label": "correct",
+   "note": "WebHookService.scala:900 user = ApiUser(issueUser) inside object WebHookPullRequestReviewCommentPayload (:867); ApiUser.apply at ApiUser.scala:23."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/ssh/GitCommand.scala",
+   "line": 48,
+   "caller": "gitbucket.core.ssh.GitCommand.newTask",
+   "callee": "gitbucket.core.ssh.GitCommand.runTask",
+   "callee_file": "src/main/scala/gitbucket/core/ssh/GitCommand.scala",
+   "id": 18,
+   "label": "correct",
+   "note": "GitCommand.scala:48 runTask(authType) in newTask resolves to the abstract protected def runTask at :42 of GitCommand."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/controller/PullRequestsController.scala",
+   "line": 767,
+   "caller": "gitbucket.core.controller.PullRequestsControllerBase.searchPullRequests",
+   "callee": "gitbucket.core.service.MilestonesService.getMilestones",
+   "callee_file": "src/main/scala/gitbucket/core/service/MilestonesService.scala",
+   "id": 19,
+   "label": "correct",
+   "note": "PullRequestsController.scala:767 getMilestones(owner, name); the controller mixes in MilestonesService (:26, :43); def at MilestonesService.scala:72."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/service/SystemSettingsService.scala",
+   "line": 130,
+   "caller": "gitbucket.core.service.SystemSettingsService.loadSystemSettings",
+   "callee": "gitbucket.core.service.SystemSettingsService.getValue",
+   "callee_file": "src/main/scala/gitbucket/core/service/SystemSettingsService.scala",
+   "id": 20,
+   "label": "correct",
+   "note": "SystemSettingsService.scala:130 getValue(props, RepositoryOperationDelete, true) is the private def at :485."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/ssh/GitCommand.scala",
+   "line": 202,
+   "caller": "gitbucket.core.ssh.PluginGitUploadPack.runTask",
+   "callee": "gitbucket.core.ssh.PublicKeyAuthenticator.AuthType.userName",
+   "callee_file": "src/main/scala/gitbucket/core/ssh/PublicKeyAuthenticator.scala",
+   "id": 21,
+   "label": "correct",
+   "note": "GitCommand.scala:202 AuthType.userName(authType) imported from PublicKeyAuthenticator.AuthType; def userName at PublicKeyAuthenticator.scala:34."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/service/WebHookService.scala",
+   "line": 280,
+   "caller": "gitbucket.core.service.WebHookService.callWebHookOf",
+   "callee": "gitbucket.core.service.WebHookService.getWebHooksByEvent",
+   "callee_file": "src/main/scala/gitbucket/core/service/WebHookService.scala",
+   "id": 22,
+   "label": "correct",
+   "note": "WebHookService.scala:280 getWebHooksByEvent(owner, repository, event) is defined at :79 in the same trait."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/service/WebHookService.scala",
+   "line": 449,
+   "caller": "gitbucket.core.service.WebHookPullRequestService.callIssuesWebHook",
+   "callee": "gitbucket.core.api.ApiUser.apply",
+   "callee_file": "src/main/scala/gitbucket/core/api/ApiUser.scala",
+   "id": 23,
+   "label": "correct",
+   "note": "WebHookService.scala:449 ApiUser(issueUser) with an Account arg is ApiUser.apply at ApiUser.scala:23."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/util/Mailer.scala",
+   "line": 18,
+   "caller": "gitbucket.core.util.Mailer.send",
+   "callee": "gitbucket.core.util.Mailer.createMail",
+   "callee_file": "src/main/scala/gitbucket/core/util/Mailer.scala",
+   "id": 24,
+   "label": "correct",
+   "note": "Mailer.scala:18 createMail(...) is defined at :38 in class Mailer."
+  },
+  {
+   "file": "src/test/scala/gitbucket/core/TestingGitBucketServer.scala",
+   "line": 293,
+   "caller": "gitbucket.core.TestingGitBucketServer.getAnonymousApiStatus",
+   "callee": "gitbucket.core.util.HttpClientUtil.withHttpClient",
+   "callee_file": "src/main/scala/gitbucket/core/util/HttpClientUtil.scala",
+   "id": 25,
+   "label": "correct",
+   "note": "TestingGitBucketServer.scala:293 HttpClientUtil.withHttpClient(None){...}; def at HttpClientUtil.scala:21."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/service/MilestonesService.scala",
+   "line": 39,
+   "caller": "gitbucket.core.service.MilestonesService.closeMilestone",
+   "callee": "gitbucket.core.service.MilestonesService.updateMilestone",
+   "callee_file": "src/main/scala/gitbucket/core/service/MilestonesService.scala",
+   "id": 26,
+   "label": "correct",
+   "note": "MilestonesService.scala:39 updateMilestone(...) is defined at :29 in the same trait."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/service/IssuesService.scala",
+   "line": 1174,
+   "caller": "gitbucket.core.service.IssuesService.IssueSearchCondition.apply",
+   "callee": "gitbucket.core.service.IssuesService.IssueSearchCondition.param",
+   "callee_file": "src/main/scala/gitbucket/core/service/IssuesService.scala",
+   "id": 27,
+   "label": "correct",
+   "note": "IssuesService.scala:1174 param(request, \"sort\", Seq(...)) is the private def param at :1063 in object IssueSearchCondition."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/service/WebHookService.scala",
+   "line": 950,
+   "caller": "gitbucket.core.service.WebHookService.WebHookGollumPayload.apply",
+   "callee": "gitbucket.core.util.RepositoryName.apply",
+   "callee_file": "src/main/scala/gitbucket/core/util/RepositoryName.scala",
+   "id": 28,
+   "label": "correct",
+   "note": "WebHookService.scala:950 RepositoryName(repository) with a RepositoryService.RepositoryInfo arg is an apply overload at RepositoryName.scala:19."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/util/Authenticator.scala",
+   "line": 58,
+   "caller": "gitbucket.core.util.UsersAuthenticator.usersOnly",
+   "callee": "gitbucket.core.util.UsersAuthenticator.authenticate",
+   "callee_file": "src/main/scala/gitbucket/core/util/Authenticator.scala",
+   "id": 29,
+   "label": "correct",
+   "note": "Authenticator.scala:58 authenticate(action) is the private def at :61 in trait UsersAuthenticator."
+  },
+  {
+   "file": "src/test/scala/gitbucket/core/util/GitSpecUtil.scala",
+   "line": 37,
+   "caller": "gitbucket.core.util.GitSpecUtil.createTestRepository",
+   "callee": "gitbucket.core.util.JGitUtil.initRepository",
+   "callee_file": "src/main/scala/gitbucket/core/util/JGitUtil.scala",
+   "id": 30,
+   "label": "correct",
+   "note": "GitSpecUtil.scala:37 JGitUtil.initRepository(dir, \"main\"); def at JGitUtil.scala:999 (same package gitbucket.core.util)."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/service/CommitsService.scala",
+   "line": 153,
+   "caller": "gitbucket.core.service.CommitsService.loadCommitCommentDiff",
+   "callee": "gitbucket.core.util.FileUtil.checkFilename",
+   "callee_file": "src/main/scala/gitbucket/core/util/FileUtil.scala",
+   "id": 31,
+   "label": "correct",
+   "note": "CommitsService.scala:153 FileUtil.checkFilename(commitId); def at FileUtil.scala:95."
+  },
+  {
+   "file": "src/test/scala/gitbucket/core/controller/CsrfControllerSpec.scala",
+   "line": 107,
+   "caller": "gitbucket.core.controller.CsrfControllerSpec.fullName",
+   "callee": "gitbucket.core.controller.CsrfControllerSpec.get",
+   "callee_file": "src/test/scala/gitbucket/core/controller/CsrfControllerSpec.scala",
+   "id": 32,
+   "label": "correct",
+   "note": "CsrfControllerSpec.scala:107 get(client, \"/root/_edit\") is the private def get at :45 in the same spec."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/service/AccountService.scala",
+   "line": 50,
+   "caller": "gitbucket.core.service.AccountService.defaultAuthentication",
+   "callee": "gitbucket.core.service.AccountService.updateAccount",
+   "callee_file": "src/main/scala/gitbucket/core/service/AccountService.scala",
+   "id": 33,
+   "label": "correct",
+   "note": "AccountService.scala:50 updateAccount(account.copy(...)) is defined at :214 in the same trait."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/service/SystemSettingsService.scala",
+   "line": 180,
+   "caller": "gitbucket.core.service.SystemSettingsService.loadSystemSettings",
+   "callee": "gitbucket.core.service.SystemSettingsService.getOptionValue",
+   "callee_file": "src/main/scala/gitbucket/core/service/SystemSettingsService.scala",
+   "id": 34,
+   "label": "correct",
+   "note": "SystemSettingsService.scala:180 getOptionValue(props, LdapPort, Some(DefaultLdapPort)) is the private def at :506."
+  },
+  {
+   "file": "src/main/scala/ScalatraBootstrap.scala",
+   "line": 60,
+   "caller": "ScalatraBootstrap.init",
+   "callee": "gitbucket.core.servlet.CompositeScalatraFilter.mount",
+   "callee_file": "src/main/scala/gitbucket/core/servlet/CompositeScalatraFilter.scala",
+   "id": 35,
+   "label": "correct",
+   "note": "ScalatraBootstrap.scala:48,60 filter = new CompositeScalatraFilter(); filter.mount(...) is def mount at CompositeScalatraFilter.scala:41."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/service/IssuesService.scala",
+   "line": 1172,
+   "caller": "gitbucket.core.service.IssuesService.IssueSearchCondition.apply",
+   "callee": "gitbucket.core.service.IssuesService.IssueSearchCondition.param",
+   "callee_file": "src/main/scala/gitbucket/core/service/IssuesService.scala",
+   "id": 36,
+   "label": "correct",
+   "note": "IssuesService.scala:1172 param(request, \"mentioned\") is the private def param at :1063 (default arg for allow)."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/controller/DashboardController.scala",
+   "line": 143,
+   "caller": "gitbucket.core.controller.DashboardControllerBase.searchPullRequests",
+   "callee": "gitbucket.core.service.IssuesService.IssueSearchCondition.page",
+   "callee_file": "src/main/scala/gitbucket/core/service/IssuesService.scala",
+   "id": 37,
+   "label": "correct",
+   "note": "DashboardController.scala:143 IssueSearchCondition.page(request) is def page at IssuesService.scala:1186 in object IssueSearchCondition (imported via IssuesService.*)."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/view/helpers.scala",
+   "line": 119,
+   "caller": "gitbucket.core.view.helpers.markdown",
+   "callee": "gitbucket.core.view.Markdown.toHtml",
+   "callee_file": "src/main/scala/gitbucket/core/view/Markdown.scala",
+   "id": 38,
+   "label": "correct",
+   "note": "helpers.scala:119 Markdown.toHtml(...) in gitbucket.core.view; def toHtml at Markdown.scala:29 in object Markdown (:14)."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/util/Authenticator.scala",
+   "line": 122,
+   "caller": "gitbucket.core.util.ReadableUsersAuthenticator.authenticate",
+   "callee": "gitbucket.core.controller.ControllerBase.Unauthorized",
+   "callee_file": "src/main/scala/gitbucket/core/controller/ControllerBase.scala",
+   "id": 39,
+   "label": "correct",
+   "note": "Authenticator.scala:122 Unauthorized() via self-type ControllerBase; defined at ControllerBase.scala:184."
+  },
+  {
+   "file": "src/main/scala/gitbucket/core/service/SystemSettingsService.scala",
+   "line": 218,
+   "caller": "gitbucket.core.service.SystemSettingsService.loadSystemSettings",
+   "callee": "gitbucket.core.service.SystemSettingsService.getValue",
+   "callee_file": "src/main/scala/gitbucket/core/service/SystemSettingsService.scala",
+   "id": 40,
+   "label": "correct",
+   "note": "SystemSettingsService.scala:218 getValue(props, UploadLargeTimeout, ...) is the private def at :485."
+  }
+ ]
+}

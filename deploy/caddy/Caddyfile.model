@@ -1,0 +1,84 @@
+# deploy/caddy/Caddyfile.model - version-controlled MODEL of the live edge, with the
+# remaining proposed changes marked.
+#
+# The live /home/pviz/pviz/deploy/Caddyfile is authoritative and already blocks
+# /internal/* (SEC-1), /health, /health/* (SEC-12) and /billing/stripe-webhook/health
+# (Phase 6C) - keep those rules until the S2 backend is live (the webhook rule is obsolete
+# after it: billing is gone).
+#
+# OPS-EDGE-1 (PVIZ-RELAUNCH-007; documented, NOT applied): adopting this model and
+# api_edge.caddy in the live edge (trusted Cloudflare ranges, CF-Connecting-IP client IP,
+# X-Forwarded-For overwrite, body limits, closed docs) is a separately approved edge window,
+# together with PVIZ_RATE_LIMIT_CLIENT_IP=xff-last / PVIZ_RATE_LIMIT_ROUTE_KEYS=1 and a
+# narrowed PVIZ_TRUSTED_PROXY_CIDRS in the release manifest. See validation/P4b/REPORT.md. This model reproduces the observed routing (3 hosts,
+# www redirect, catch-all rejection, source-map block)
+# so the live file can be brought under version control: diff it against the live file
+# and keep the live value wherever they differ, except for blocks marked PROPOSED, which
+# change only in a separately approved edge window (deploy.sh --with-edge validates the
+# file before recreating caddy).
+#
+# P2a (PVIZ-RELAUNCH-004): the API site's rules moved to api_edge.caddy (imported below) so the
+# isolated edge test runs exactly these rules; adopt both files together in the edge window.
+#
+# Validate: docker run --rm -v "$PWD:/etc/caddy:ro" caddy@sha256:<digest> \
+#             caddy validate --config /etc/caddy/Caddyfile --adapter caddyfile
+
+{
+	# PROPOSED (SEC-5; only if Cloudflare proxies these hosts, E-S7) - REQUIRED with the P2a API
+	# (AP-A02-04): trust Cloudflare's edge so {client_ip} is the visitor (from CF-Connecting-IP).
+	# The ranges are NOT kept here: cloudflare-trusted.sh writes cloudflare-trusted.caddy from
+	# Cloudflare's published lists. Verified in the isolated edge test (tests/edge).
+	servers {
+		import cloudflare-trusted.caddy
+		client_ip_headers CF-Connecting-IP
+	}
+}
+
+# The API site's rules (internal/health/docs blocks, body limits, client-IP forwarding).
+import api_edge.caddy
+
+# PROPOSED (SEC-4): access logs without credentials carried in query strings (email
+# verification / password reset ?token=, OAuth ?code= ?state=).
+# Caddy already omits Authorization and Cookie headers.
+(redacted_log) {
+	log {
+		output file /var/log/caddy/{args[0]}.log {
+			roll_size 50MiB
+			roll_keep 10
+			roll_keep_for 720h
+		}
+		format filter {
+			request>uri query {
+				replace token REDACTED
+				replace code REDACTED
+				replace state REDACTED
+				replace session_id REDACTED
+			}
+		}
+	}
+}
+
+www.pvizgenerator.com {
+	redir https://pvizgenerator.com{uri} permanent
+}
+
+pvizgenerator.com {
+	import redacted_log website-access
+	@sourcemaps path *.js.map
+	respond @sourcemaps 404
+	reverse_proxy frontend:3000
+}
+
+api.pvizgenerator.com {
+	import redacted_log api-access
+	# P2a: every API rule lives in api_edge.caddy (one copy, exercised by tests/edge). It keeps
+	# the LIVE blocks (SEC-1 /internal, SEC-12 /health) and adds the P2a blocks: API docs
+	# closed (AP-A02-11), body limits 16 KB auth / 64 KB API (AP-A02-12), X-Forwarded-For
+	# replaced by {client_ip} (AP-A02-04).
+	import api_edge api:8000
+}
+
+# Unknown hosts: reject (as live).
+:80, :443 {
+	abort
+}

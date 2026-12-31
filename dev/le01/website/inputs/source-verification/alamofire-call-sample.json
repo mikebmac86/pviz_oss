@@ -1,0 +1,412 @@
+{
+ "demo": "alamofire",
+ "engine": "pviz_engine@60160bda651ee809",
+ "bundle_sha256": "447e453d0e42cd05ee96e0b624431badf55adbb91ae94654ceafc4c7527db594",
+ "seed": 20261203,
+ "population": 5796,
+ "sample_size": 40,
+ "labeller": "AI reviewer (a separate Claude session; source and named callee only; not audited by a person)",
+ "method": "resolved call sites (one row per call-graph edge and line) drawn at random from the published bundle; each labelled correct / incorrect / unclear from the source, without the analyzer's reasoning, by: AI reviewer (a separate Claude session; source and named callee only; not audited by a person)",
+ "rows": [
+  {
+   "file": "Tests/DownloadTests.swift",
+   "line": 643,
+   "caller": "DownloadResumeDataTestCase.cancelledDownloadRequestDoesNotProduceResumeData",
+   "callee": "Completion.complete",
+   "callee_file": "Tests/Completion.swift",
+   "id": 1,
+   "label": "correct",
+   "note": "DownloadTests.swift:643 expectation.complete() on a Completion; defined Tests/Completion.swift:86."
+  },
+  {
+   "file": "Tests/UploadTests.swift",
+   "line": 36,
+   "caller": "UploadFileInitializationTestCase.uploadClassMethodWithMethodURLAndFile",
+   "callee": "Endpoint.method",
+   "callee_file": "Tests/TestHelpers.swift",
+   "id": 2,
+   "label": "correct",
+   "note": "UploadTests.swift:36 Endpoint.method(.post) is static func at TestHelpers.swift:207."
+  },
+  {
+   "file": "Tests/DataStreamTests.swift",
+   "line": 520,
+   "caller": "DataStreamTests.dataStreamIsAutomaticallyCanceledOnStreamClosureError",
+   "callee": "Session.independent",
+   "callee_file": "Tests/Session+AlamofireTests.swift",
+   "id": 3,
+   "label": "correct",
+   "note": "DataStreamTests.swift:520 Session.independent() is defined in Tests/Session+AlamofireTests.swift:36."
+  },
+  {
+   "file": "Tests/SessionTests.swift",
+   "line": 2018,
+   "caller": "SessionMassActionTestCase.lazyManuallyResumedRequestsCanBeMassCancelled",
+   "callee": "ClosureEventMonitor.init",
+   "callee_file": "Source/Features/EventMonitor.swift",
+   "id": 4,
+   "label": "correct",
+   "note": "SessionTests.swift:2018 ClosureEventMonitor() uses public init(queue:) at EventMonitor.swift:723 in that class."
+  },
+  {
+   "file": "Tests/DownloadTests.swift",
+   "line": 487,
+   "caller": "DownloadResponseTests.downloadOptionsCanRemovePreviousFilePriorToMovingFile",
+   "callee": "DownloadRequest.response",
+   "callee_file": "Source/Core/DownloadRequest.swift",
+   "id": 5,
+   "label": "correct",
+   "note": "DownloadTests.swift:487 .response { resp in } on the DownloadRequest from session.download; DownloadRequest.response(queue:completionHandler:) at DownloadRequest.swift:358."
+  },
+  {
+   "file": "Tests/InternalRequestTests.swift",
+   "line": 66,
+   "caller": "InternalRequestTests.requestCompressorProperlyCalculatesAdler32",
+   "callee": "DeflateRequestCompressor.adler32Checksum",
+   "callee_file": "Source/Features/RequestCompression.swift",
+   "id": 6,
+   "label": "correct",
+   "note": "InternalRequestTests.swift:66 compressor is a DeflateRequestCompressor; adler32Checksum(of:) at RequestCompression.swift:111."
+  },
+  {
+   "file": "Tests/RequestModifierTests.swift",
+   "line": 58,
+   "caller": "RequestModifierTests.dataRequestsCallRequestModifiersOnRetry",
+   "callee": "Completion.init",
+   "callee_file": "Tests/Completion.swift",
+   "id": 7,
+   "label": "correct",
+   "note": "RequestModifierTests.swift:58 Completion(\"request completed\") calls Completion.init at Completion.swift:70."
+  },
+  {
+   "file": "Tests/Completion.swift",
+   "line": 374,
+   "caller": "CompletionTests.extraCompletionRecordsIssue",
+   "callee": "Completion.init",
+   "callee_file": "Tests/Completion.swift",
+   "id": 8,
+   "label": "correct",
+   "note": "Completion.swift:374 Completion(\"completed twice\") calls init at Completion.swift:70."
+  },
+  {
+   "file": "Source/Features/Combine.swift",
+   "line": 593,
+   "caller": "DownloadRequest.publishDecodable",
+   "callee": "DownloadRequest.publishResponse",
+   "callee_file": "Source/Features/Combine.swift",
+   "id": 9,
+   "label": "correct",
+   "note": "Combine.swift:593 publishResponse(using:) on self (DownloadRequest); defined in the DownloadRequest extension at Combine.swift:501 and 515 (overloads)."
+  },
+  {
+   "file": "Tests/CacheTests.swift",
+   "line": 283,
+   "caller": "CacheTestCase.useLocalCacheDataIfExistsOtherwiseLoadFromNetworkPolicy",
+   "callee": "CacheTestCase.executeTest",
+   "callee_file": "Tests/CacheTests.swift",
+   "id": 10,
+   "label": "correct",
+   "note": "CacheTests.swift:283 executeTest(...) is a method of the same CacheTestCase class, defined at CacheTests.swift:186."
+  },
+  {
+   "file": "Tests/ValidationTests.swift",
+   "line": 251,
+   "caller": "ContentTypeValidationTestCase.validationForRequestWithUnacceptableContentTypeResponseFails",
+   "callee": "DownloadRequest.validate",
+   "callee_file": "Source/Core/DownloadRequest.swift",
+   "id": 11,
+   "label": "incorrect",
+   "note": "ValidationTests.swift:251 session.download(endpoint).validate(contentType:) resolves to the DownloadRequest extension in Source/Features/Validation.swift (around :280); DownloadRequest.swift:325 only has validate(_:)."
+  },
+  {
+   "file": "Tests/WebSocketTests.swift",
+   "line": 113,
+   "caller": "WebSocketTests.webSocketsCanReceiveAMessage",
+   "callee": "Session.independent",
+   "callee_file": "Tests/Session+AlamofireTests.swift",
+   "id": 12,
+   "label": "correct",
+   "note": "WebSocketTests.swift:113 Session.independent() at Session+AlamofireTests.swift:36."
+  },
+  {
+   "file": "Tests/OfflineRetrierTests.swift",
+   "line": 143,
+   "caller": "OfflineRetrierTests.sessionWideRetrierCanRetryMultipleRequestsTwice",
+   "callee": "Session.independent",
+   "callee_file": "Tests/Session+AlamofireTests.swift",
+   "id": 13,
+   "label": "correct",
+   "note": "OfflineRetrierTests.swift:143 Session.independent(interceptor:) at Session+AlamofireTests.swift:36."
+  },
+  {
+   "file": "Tests/DataStreamTests.swift",
+   "line": 1060,
+   "caller": "DataStreamIntegrationTests.dataStreamCallsCachedResponseHandler",
+   "callee": "Session.independent",
+   "callee_file": "Tests/Session+AlamofireTests.swift",
+   "id": 14,
+   "label": "correct",
+   "note": "DataStreamTests.swift:1060 Session.independent() at Session+AlamofireTests.swift:36."
+  },
+  {
+   "file": "Tests/RequestTests.swift",
+   "line": 92,
+   "caller": "RequestResponseTestCase.dataRequestOnHTTPResponseCanAllow",
+   "callee": "Session.independent",
+   "callee_file": "Tests/Session+AlamofireTests.swift",
+   "id": 15,
+   "label": "correct",
+   "note": "RequestTests.swift:92 Session.independent() at Session+AlamofireTests.swift:36."
+  },
+  {
+   "file": "Tests/DownloadTests.swift",
+   "line": 741,
+   "caller": "DownloadResumeDataTestCase.cancelledDownloadResumeDataIsAvailableWithDecodableResponseSerializer",
+   "callee": "Session.download",
+   "callee_file": "Source/Core/Session.swift",
+   "id": 16,
+   "label": "incorrect",
+   "note": "DownloadTests.swift:741 session.download(.download(10_000_000)) passes an Endpoint, so it calls the test helper Session.download(_ endpoint: Endpoint, ...) at Tests/TestHelpers.swift:444/463, not Session.swift."
+  },
+  {
+   "file": "Tests/RequestTests.swift",
+   "line": 263,
+   "caller": "RequestResponseTestCase.postRequestWithBase64EncodedImages",
+   "callee": "Completion.init",
+   "callee_file": "Tests/Completion.swift",
+   "id": 17,
+   "label": "correct",
+   "note": "RequestTests.swift:263 Completion(\"request should succeed\") calls Completion.init (Completion.swift:70)."
+  },
+  {
+   "file": "Tests/ResponseTests.swift",
+   "line": 275,
+   "caller": "ResponseJSONTestCase.responseJSONReturnsSuccessResultForGETRequest",
+   "callee": "Completion.wait",
+   "callee_file": "Tests/Completion.swift",
+   "id": 18,
+   "label": "correct",
+   "note": "ResponseTests.swift:275 expectation.wait() on a Completion; Completion.wait at Completion.swift:177."
+  },
+  {
+   "file": "Tests/CombineTests.swift",
+   "line": 1392,
+   "caller": "DownloadRequestCombineTests.publishedDownloadRequestCanBeCancelledAutomatically",
+   "callee": "Completion.init",
+   "callee_file": "Tests/Completion.swift",
+   "id": 19,
+   "label": "correct",
+   "note": "CombineTests.swift:1392 Completion(\"response should be received\") calls Completion.init (Completion.swift:70)."
+  },
+  {
+   "file": "Tests/RequestTests.swift",
+   "line": 1680,
+   "caller": "RequestInstanceInterceptorTests.sessionRetrierIsCalledBeforeInstanceRetrier",
+   "callee": "InspectorInterceptor.init",
+   "callee_file": "Tests/RequestInterceptorTests.swift",
+   "id": 20,
+   "label": "correct",
+   "note": "RequestTests.swift:1680 InspectorInterceptor(...) calls init(_:...) at RequestInterceptorTests.swift:698 in the class declared at :659."
+  },
+  {
+   "file": "Tests/DataStreamTests.swift",
+   "line": 1177,
+   "caller": "DataStreamIntegrationTests.dataStreamWorksCorrectlyWithMultipleSerialQueues",
+   "callee": "wait",
+   "callee_file": "Tests/Completion.swift",
+   "id": 21,
+   "label": "correct",
+   "note": "DataStreamTests.swift:1177 await wait(for:enforceOrder:) is the global func at Completion.swift:262."
+  },
+  {
+   "file": "Tests/ValidationTests.swift",
+   "line": 84,
+   "caller": "StatusCodeValidationTestCase.validationForRequestWithUnacceptableStatusCodeResponseFails",
+   "callee": "Completion.complete",
+   "callee_file": "Tests/Completion.swift",
+   "id": 22,
+   "label": "correct",
+   "note": "ValidationTests.swift:84 expectation1.complete() is Completion.complete (Completion.swift:86)."
+  },
+  {
+   "file": "Source/Features/EventMonitor.swift",
+   "line": 546,
+   "caller": "CompositeEventMonitor.request",
+   "callee": "CompositeEventMonitor.performEvent",
+   "callee_file": "Source/Features/EventMonitor.swift",
+   "id": 23,
+   "label": "correct",
+   "note": "EventMonitor.swift:546 performEvent{} inside CompositeEventMonitor (class at :315) calls performEvent at :336."
+  },
+  {
+   "file": "Tests/RequestTests.swift",
+   "line": 480,
+   "caller": "RequestResponseTestCase.instanceAutomaticallyResumedRequestReceivesAppropriateLifetimeEvents",
+   "callee": "Completion.complete",
+   "callee_file": "Tests/Completion.swift",
+   "id": 24,
+   "label": "correct",
+   "note": "RequestTests.swift:480 closure body expect.complete() on a Completion (expect.complete used in the preceding lines too); Completion.complete at Completion.swift:86."
+  },
+  {
+   "file": "Tests/RequestModifierTests.swift",
+   "line": 80,
+   "caller": "RequestModifierTests.uploadRequestsCanHaveCustomTimeoutValueSet",
+   "callee": "Endpoint.delay",
+   "callee_file": "Tests/TestHelpers.swift",
+   "id": 25,
+   "label": "correct",
+   "note": "RequestModifierTests.swift:80 Endpoint.delay(10) is static func at TestHelpers.swift:177."
+  },
+  {
+   "file": "Tests/MultipartFormDataTests.swift",
+   "line": 443,
+   "caller": "MultipartFormDataWriteEncodedDataToDiskTestCase.writingEncodedDataBodyPartToDisk",
+   "callee": "MultipartFormData.writeEncodedData",
+   "callee_file": "Source/Features/MultipartFormData.swift",
+   "id": 26,
+   "label": "correct",
+   "note": "MultipartFormDataTests.swift:443 multipartFormData.writeEncodedData(to:) defined at MultipartFormData.swift:345."
+  },
+  {
+   "file": "Tests/SessionTests.swift",
+   "line": 898,
+   "caller": "SessionTestCase.sessionCallsRequestAdaptersWhenCreatingUploadRequestWithData",
+   "callee": "Session.upload",
+   "callee_file": "Source/Core/Session.swift",
+   "id": 27,
+   "label": "incorrect",
+   "note": "SessionTests.swift:898 session.upload(data, to: endpoint) has endpoint = Endpoint.method(.post) (line 886), so it calls the test helper upload(_:to: Endpoint) at Tests/TestHelpers.swift:473, not Session.swift."
+  },
+  {
+   "file": "Tests/CombineTests.swift",
+   "line": 1049,
+   "caller": "DownloadRequestCombineTests.downloadRequestCanBePublished",
+   "callee": "Completion.init",
+   "callee_file": "Tests/Completion.swift",
+   "id": 28,
+   "label": "correct",
+   "note": "CombineTests.swift:1049 Completion(\"publisher should complete\") calls Completion.init (Completion.swift:70)."
+  },
+  {
+   "file": "Tests/UploadTests.swift",
+   "line": 906,
+   "caller": "UploadRequestEventsTestCase.uploadRequestTriggersAllAppropriateLifetimeEvents",
+   "callee": "Completion.complete",
+   "callee_file": "Tests/Completion.swift",
+   "id": 29,
+   "label": "correct",
+   "note": "UploadTests.swift:906 didFinish.complete() on a Completion; Completion.swift:86."
+  },
+  {
+   "file": "Tests/ResponseTests.swift",
+   "line": 447,
+   "caller": "ResponseMapTestCase.mapPreservesFailureError",
+   "callee": "Session.independent",
+   "callee_file": "Tests/Session+AlamofireTests.swift",
+   "id": 30,
+   "label": "correct",
+   "note": "ResponseTests.swift:447 Session.independent() at Session+AlamofireTests.swift:36."
+  },
+  {
+   "file": "Tests/DownloadTests.swift",
+   "line": 1079,
+   "caller": "DownloadResponseMapErrorTestCase.mapErrorPreservesSuccessValue",
+   "callee": "Session.independent",
+   "callee_file": "Tests/Session+AlamofireTests.swift",
+   "id": 31,
+   "label": "correct",
+   "note": "DownloadTests.swift:1079 Session.independent() at Session+AlamofireTests.swift:36."
+  },
+  {
+   "file": "Source/Features/URLEncodedFormEncoder.swift",
+   "line": 729,
+   "caller": "_URLEncodedFormEncoder.KeyedContainer.encodeIfPresent",
+   "callee": "_URLEncodedFormEncoder.KeyedContainer._encodeIfPresent",
+   "callee_file": "Source/Features/URLEncodedFormEncoder.swift",
+   "id": 32,
+   "label": "correct",
+   "note": "URLEncodedFormEncoder.swift:729 _encodeIfPresent(value, forKey:) is a sibling method of KeyedContainer defined at :752."
+  },
+  {
+   "file": "Tests/AuthenticationInterceptorTests.swift",
+   "line": 1262,
+   "caller": "AuthenticationInterceptorTestCase.interceptorDoesNotDeadlockWhenAuthenticatorCallsRefreshCompletionSynchronouslyOnRetryPath",
+   "callee": "AuthenticationInterceptor.init",
+   "callee_file": "Source/Features/AuthenticationInterceptor.swift",
+   "id": 33,
+   "label": "correct",
+   "note": "AuthenticationInterceptorTests.swift:1262 AuthenticationInterceptor(authenticator:credential:) calls init at AuthenticationInterceptor.swift:258."
+  },
+  {
+   "file": "Source/Features/Concurrency.swift",
+   "line": 557,
+   "caller": "DownloadRequest.serializingDownload",
+   "callee": "DownloadRequest.response",
+   "callee_file": "Source/Core/DownloadRequest.swift",
+   "id": 34,
+   "label": "correct",
+   "note": "Concurrency.swift:557 response(queue:responseSerializer:...) on self (DownloadRequest); overloads at DownloadRequest.swift:466/485."
+  },
+  {
+   "file": "Tests/TLSEvaluationTests.swift",
+   "line": 457,
+   "caller": "TLSEvaluationExpiredLeafCertificateTestCase.expiredCertificateRequestSucceedsWhenPinningLeafPublicKeyWithoutCertificateChainOrHostValidation",
+   "callee": "stored",
+   "callee_file": "Tests/TestLifetimes.swift",
+   "id": 35,
+   "label": "correct",
+   "note": "TLSEvaluationTests.swift:457 stored(...) is the global func at TestLifetimes.swift:257."
+  },
+  {
+   "file": "Tests/CombineTests.swift",
+   "line": 1106,
+   "caller": "DownloadRequestCombineTests.downloadRequestCanPublishData",
+   "callee": "wait",
+   "callee_file": "Tests/Completion.swift",
+   "id": 36,
+   "label": "correct",
+   "note": "CombineTests.swift:1106 await wait(for:) is the global func at Completion.swift:262."
+  },
+  {
+   "file": "Tests/CombineTests.swift",
+   "line": 229,
+   "caller": "DataRequestCombineTests.dataRequestCanPublishValueWithFailure",
+   "callee": "Completion.init",
+   "callee_file": "Tests/Completion.swift",
+   "id": 37,
+   "label": "correct",
+   "note": "CombineTests.swift:229 Completion(\"stream should complete\") calls Completion.init (Completion.swift:70)."
+  },
+  {
+   "file": "Tests/CombineTests.swift",
+   "line": 1220,
+   "caller": "DownloadRequestCombineTests.downloadRequestCanPublishResult",
+   "callee": "DownloadRequest.publishDecodable",
+   "callee_file": "Source/Features/Combine.swift",
+   "id": 38,
+   "label": "correct",
+   "note": "CombineTests.swift:1220 session.download(.default) returns a DownloadRequest (helper TestHelpers.swift:463); .publishDecodable(type:) at Combine.swift:587."
+  },
+  {
+   "file": "Tests/RequestInterceptorTests.swift",
+   "line": 379,
+   "caller": "InterceptorTests.thatInterceptorCanAdaptRequestWithMultipleAdaptersUsingStateAPI",
+   "callee": "Interceptor.init",
+   "callee_file": "Source/Features/RequestInterceptor.swift",
+   "id": 39,
+   "label": "correct",
+   "note": "RequestInterceptorTests.swift:379 Interceptor(adapters:) calls init(adapters:...) at RequestInterceptor.swift:253 (class at :221)."
+  },
+  {
+   "file": "Tests/TLSEvaluationTests.swift",
+   "line": 287,
+   "caller": "TLSEvaluationExpiredLeafCertificateTestCase.expiredCertificateRequestFailsWhenPinningLeafCertificateWithCertificateChainValidation",
+   "callee": "Completion.wait",
+   "callee_file": "Tests/Completion.swift",
+   "id": 40,
+   "label": "correct",
+   "note": "TLSEvaluationTests.swift:287 expectation.wait() on a Completion; Completion.swift:177."
+  }
+ ]
+}

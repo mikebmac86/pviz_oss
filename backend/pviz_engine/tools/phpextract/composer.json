@@ -1,0 +1,16 @@
+{
+    "name": "pviz/php-extract",
+    "description": "PViz PHP extractor (fork patch 0050): trusted helper; the only dependency is the pinned parser.",
+    "type": "project",
+    "license": "AGPL-3.0-only",
+    "require": {
+        "php": ">=8.1",
+        "nikic/php-parser": "5.6.2"
+    },
+    "config": {
+        "allow-plugins": false,
+        "platform-check": false,
+        "optimize-autoloader": true,
+        "classmap-authoritative": true
+    }
+}

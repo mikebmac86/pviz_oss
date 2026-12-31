@@ -1,0 +1,113 @@
+# deploy/fetch/docker-compose.fetch.yml -- the dependency-fetch sandbox (accuracy overhaul phase 2: Rust first, then npm, gem,
+# composer and maven through the `pkgfetch` service).
+#
+#   SRC_DIR=<repo checkout> OUT_DIR=<empty output dir> \
+#     docker compose -f deploy/fetch/docker-compose.fetch.yml run --rm fetch
+#
+# What runs: `cargo vendor --locked --versioned-dirs` over the repository's Cargo.toml / Cargo.lock. It resolves ONLY
+# the lock file's versions, downloads each crate archive, verifies it against the lock file's checksum, and unpacks
+# the sources. It builds nothing and runs no build script, procedural macro or test: the repository's own code is
+# never executed. The sources it writes are only ever parsed afterwards (analyzer/rust/std_pack.py build-deps).
+#
+# Containment (the same conditions as the analysis sandbox, plus a proxy):
+#   - networks: `fetch_net` is internal (no route out); the only host on it besides `fetch` is `proxy`, which holds the
+#     registry allowlist (squid.conf). `proxy` is also the only service on `egress`.
+#   - no secrets, no Docker socket, a read-only root, every capability dropped, no-new-privileges, non-root, limits.
+#   - the repository checkout is mounted read-only; `.cargo/` and toolchain files in it are never read (cargo's
+#     configuration is discovered from the working directory, which is /work, not the checkout).
+#   - the only writable places are /work (scratch, tmpfs) and /out (the vendor directory).
+# Live on a droplet only after the owner approves outbound network for it (design doc, open decisions); the gVisor
+# runtime is NOT needed here because nothing of the repository runs.
+
+name: pviz-fetch
+
+networks:
+  fetch_net:
+    internal: true
+  egress: {}
+
+services:
+  proxy:
+    image: ubuntu/squid:5.2-22.04_beta
+    networks: [fetch_net, egress]
+    volumes:
+      - ./squid.conf:/etc/squid/squid.conf:ro
+      - ./profiles/${FETCH_PROFILE:-crates}.hosts:/etc/squid/registry_hosts.txt:ro   # this run's ecosystem allowlist
+    read_only: true
+    tmpfs:
+      - /var/run
+      - /var/spool/squid
+      - /var/log/squid:rw,uid=13,gid=13,mode=0755   # the `proxy` user's log directory
+    cap_drop: [ALL]
+    cap_add: [SETUID, SETGID]   # squid drops to its own user at start
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 256m
+    pids_limit: 64
+
+  fetch:
+    # Newer than the analysis toolchain on purpose: this only needs to PARSE manifests (edition2024 manifests need
+    # Cargo >= 1.85); it never builds anything.
+    image: rust:1.90-slim@sha256:7fa728f3678acf5980d5db70960cf8491aff9411976789086676bdf0c19db39e
+    networks: [fetch_net]
+    depends_on: [proxy]
+    user: "65534:65534"
+    working_dir: /work
+    environment:
+      HOME: /work
+      CARGO_HOME: /work/cargo
+      HTTPS_PROXY: http://proxy:3128
+      https_proxy: http://proxy:3128
+      HTTP_PROXY: http://proxy:3128
+      NO_PROXY: ""
+      CARGO_REGISTRIES_CRATES_IO_PROTOCOL: sparse
+      CARGO_TERM_COLOR: never
+    volumes:
+      - ${SRC_DIR:?repository checkout}:/src:ro
+      - ${OUT_DIR:?empty output directory}:/out
+    tmpfs: ["/work:rw,nosuid,nodev,size=1g,mode=1777"]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 1g
+    pids_limit: 256
+    entrypoint: ["cargo"]
+    command:
+      - vendor
+      - --locked
+      - --versioned-dirs
+      - --manifest-path
+      - /src/Cargo.toml
+      - /out/vendor
+
+  # Package fetch for one non-Rust ecosystem (dev/overhaul/fetch_packages.py): the image and the fetcher script come from the
+  # driver (FETCH_IMAGE, FETCH_SCRIPT = one of fetchers/*.sh), the package from its arguments (validated names and versions, never
+  # repository content). Same containment as `fetch`: the fetchers only download and unpack; none installs, builds or runs
+  # anything of the package (`npm pack`, `gem fetch` + `gem unpack`, `composer create-project --no-scripts --no-plugins`, curl).
+  pkgfetch:
+    image: ${FETCH_IMAGE:-busybox:1.36}   # the driver always sets it; the default only lets the file parse for the other services
+    networks: [fetch_net]
+    depends_on: [proxy]
+    user: "65534:65534"
+    working_dir: /work
+    environment:
+      HOME: /work
+      HTTPS_PROXY: http://proxy:3128
+      https_proxy: http://proxy:3128
+      HTTP_PROXY: http://proxy:3128
+      NO_PROXY: ""
+      NPM_CONFIG_CACHE: /work/npm-cache
+      NPM_CONFIG_UPDATE_NOTIFIER: "false"
+      GEM_HOME: /work/gem
+      COMPOSER_HOME: /work/composer
+      TMPDIR: /work   # the root is read-only: php / curl temporary files
+      COMPOSER_NO_INTERACTION: "1"
+    volumes:
+      - ./fetchers:/fetchers:ro
+      - ${OUT_DIR:?empty output directory}:/out
+    tmpfs: ["/work:rw,nosuid,nodev,size=1g,mode=1777"]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 1g
+    pids_limit: 256
+    entrypoint: ["sh"]

@@ -1,0 +1,51 @@
+{
+ "mode": "scala",
+ "files": 269,
+ "include_path": null,
+ "files_on_disk": 269,
+ "files_on_disk_only": 0,
+ "files_on_disk_only_examples": [],
+ "types": {
+  "files_identical": 265,
+  "files_different": 4,
+  "source_total": 651,
+  "analyzer_total": 649,
+  "only_in_source": 3,
+  "only_in_analyzer": 1,
+  "differences": [
+   [
+    "src/main/scala/gitbucket/core/model/package.scala",
+    [
+     "model"
+    ],
+    []
+   ],
+   [
+    "src/main/scala/gitbucket/core/service/WikiService.scala",
+    [
+     "RevertInfo"
+    ],
+    []
+   ],
+   [
+    "src/main/scala/gitbucket/core/util/SyntaxSugars.scala",
+    [],
+    [
+     "~"
+    ]
+   ],
+   [
+    "src/test/scala/gitbucket/core/service/SystemSettingsServiceSpec.scala",
+    [
+     "MockContext"
+    ],
+    []
+   ]
+  ],
+  "differences_truncated": false
+ },
+ "parse_status": {
+  "ok": 268,
+  "recovered": 1
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "mode": "csharp",
+ "projects": 28,
+ "types": {
+  "files": 547,
+  "files_identical": 547,
+  "source_declarations": 575,
+  "analyzer_declarations": 575,
+  "differences": [],
+  "files_different": 0
+ },
+ "routes": {
+  "source_literal_map_calls": 31,
+  "analyzer_minimal_api_routes": 3,
+  "analyzer_routes_total": 17,
+  "path_status": {
+   "UNRESOLVED": 14,
+   "EXACT": 3
+  },
+  "target_status": {
+   "EXACT": 14,
+   "UNRESOLVED": 3
+  }
+ }
+}

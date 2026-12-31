@@ -1,0 +1,412 @@
+{
+ "demo": "leveldb",
+ "engine": "pviz_engine@60160bda651ee809",
+ "bundle_sha256": "651e16398d033ab3c3fc3dcbaa4a22751e9482613fb9156d3193f09383e5c24a",
+ "seed": 20261203,
+ "population": 6908,
+ "sample_size": 40,
+ "labeller": "AI reviewer (a separate Claude session; source and named callee only; not audited by a person)",
+ "method": "resolved call sites (one row per call-graph edge and line) drawn at random from the published bundle; each labelled correct / incorrect / unclear from the source, without the analyzer's reasoning, by: AI reviewer (a separate Claude session; source and named callee only; not audited by a person)",
+ "rows": [
+  {
+   "file": "db/db_test.cc",
+   "line": 1679,
+   "caller": "leveldb::DBTest::DBOpen_Options_Test",
+   "callee": "leveldb::Options::Options",
+   "callee_file": "util/options.cc",
+   "id": 1,
+   "label": "correct",
+   "note": "db_test.cc:1679 `Options opts;` runs Options::Options defined at util/options.cc:12."
+  },
+  {
+   "file": "table/table.cc",
+   "line": 224,
+   "caller": "leveldb::Table::InternalGet",
+   "callee": "leveldb::Status::ok",
+   "callee_file": "include/leveldb/status.h",
+   "id": 2,
+   "label": "correct",
+   "note": "table.cc:224 `handle.DecodeFrom(&handle_value).ok()` calls Status::ok on the returned Status."
+  },
+  {
+   "file": "table/table_test.cc",
+   "line": 857,
+   "caller": "leveldb::CompressionTableTest::ApproximateOffsetOfCompressed_Test",
+   "callee": "leveldb::Slice::Slice",
+   "callee_file": "include/leveldb/slice.h",
+   "id": 3,
+   "label": "correct",
+   "note": "table_test.cc:857 passes \"k01\" to ApproximateOffsetOf(const Slice&) (table_test.cc:242), so Slice(const char*) (slice.h:39) runs."
+  },
+  {
+   "file": "table/table_test.cc",
+   "line": 765,
+   "caller": "leveldb::TEST@table/table_test.cc",
+   "callee": "leveldb::Slice::ToString",
+   "callee_file": "include/leveldb/slice.h",
+   "id": 4,
+   "label": "correct",
+   "note": "table_test.cc:765 `iter->key().ToString()` is Slice::ToString on the Slice returned by key()."
+  },
+  {
+   "file": "db/version_set.cc",
+   "line": 886,
+   "caller": "leveldb::VersionSet::Recover",
+   "callee": "leveldb::Slice::Slice",
+   "callee_file": "include/leveldb/slice.h",
+   "id": 5,
+   "label": "correct",
+   "note": "version_set.cc:886 `s.ToString()` is a std::string passed to Status::Corruption(const Slice&, const Slice&), so Slice(const std::string&) (slice.h:36) runs."
+  },
+  {
+   "file": "benchmarks/db_bench.cc",
+   "line": 596,
+   "caller": "leveldb::Benchmark@benchmarks/db_bench.cc::Run",
+   "callee": "leveldb::Slice::Slice",
+   "callee_file": "include/leveldb/slice.h",
+   "id": 6,
+   "label": "correct",
+   "note": "db_bench.cc:596 `name == Slice(\"fillsync\")` constructs Slice(const char*) (slice.h:39)."
+  },
+  {
+   "file": "db/db_impl.cc",
+   "line": 1052,
+   "caller": "leveldb::DBImpl::DoCompactionWork",
+   "callee": "leveldb::DBImpl::RecordBackgroundError",
+   "callee_file": "db/db_impl.cc",
+   "id": 7,
+   "label": "correct",
+   "note": "db_impl.cc:1052 calls DBImpl::RecordBackgroundError, defined at db_impl.cc:660."
+  },
+  {
+   "file": "benchmarks/db_bench.cc",
+   "line": 608,
+   "caller": "leveldb::Benchmark@benchmarks/db_bench.cc::Run",
+   "callee": "leveldb::Slice::Slice",
+   "callee_file": "include/leveldb/slice.h",
+   "id": 8,
+   "label": "correct",
+   "note": "db_bench.cc:608 `name == Slice(\"readreverse\")` constructs Slice(const char*)."
+  },
+  {
+   "file": "db/log_reader.cc",
+   "line": 239,
+   "caller": "leveldb::log::Reader::ReadPhysicalRecord",
+   "callee": "leveldb::Slice::clear",
+   "callee_file": "include/leveldb/slice.h",
+   "id": 9,
+   "label": "correct",
+   "note": "log_reader.cc:239 `buffer_.clear()`; buffer_ is a Slice member, so Slice::clear runs."
+  },
+  {
+   "file": "db/dumpfile.cc",
+   "line": 203,
+   "caller": "leveldb::DumpTable",
+   "callee": "leveldb::Slice::Slice",
+   "callee_file": "include/leveldb/slice.h",
+   "id": 10,
+   "label": "correct",
+   "note": "dumpfile.cc:203 passes a std::string to WritableFile::Append(const Slice&), so Slice(const std::string&) runs."
+  },
+  {
+   "file": "util/cache.cc",
+   "line": 221,
+   "caller": "leveldb::LRUCache::Ref",
+   "callee": "leveldb::LRUCache::LRU_Remove",
+   "callee_file": "util/cache.cc",
+   "id": 11,
+   "label": "correct",
+   "note": "cache.cc:221 calls LRUCache::LRU_Remove, defined at cache.cc:241."
+  },
+  {
+   "file": "benchmarks/db_bench_tree_db.cc",
+   "line": 450,
+   "caller": "leveldb::Benchmark@benchmarks/db_bench_tree_db.cc::Write",
+   "callee": "leveldb::Random::Next",
+   "callee_file": "util/random.h",
+   "id": 12,
+   "label": "correct",
+   "note": "db_bench_tree_db.cc:450 `rand_.Next()` with rand_ a Random (line 143), so Random::Next at util/random.h:26 runs."
+  },
+  {
+   "file": "db/log_reader.cc",
+   "line": 64,
+   "caller": "leveldb::log::Reader::ReadRecord",
+   "callee": "leveldb::Slice::clear",
+   "callee_file": "include/leveldb/slice.h",
+   "id": 13,
+   "label": "correct",
+   "note": "log_reader.cc:64 `record->clear()` where record is Slice*, so Slice::clear runs."
+  },
+  {
+   "file": "util/arena_test.cc",
+   "line": 46,
+   "caller": "leveldb::TEST@util/arena_test.cc",
+   "callee": "leveldb::Arena::MemoryUsage",
+   "callee_file": "util/arena.h",
+   "id": 14,
+   "label": "correct",
+   "note": "arena_test.cc:46 `arena.MemoryUsage()` is Arena::MemoryUsage."
+  },
+  {
+   "file": "db/db_test.cc",
+   "line": 1097,
+   "caller": "leveldb::DBTest::MinorCompactionsHappen_Test",
+   "callee": "leveldb::DBTest::Get",
+   "callee_file": "db/db_test.cc",
+   "id": 15,
+   "label": "correct",
+   "note": "db_test.cc:1097 `Get(Key(i))` is the DBTest::Get member helper."
+  },
+  {
+   "file": "util/logging.cc",
+   "line": 60,
+   "caller": "leveldb::ConsumeDecimalNumber",
+   "callee": "leveldb::Slice::size",
+   "callee_file": "include/leveldb/slice.h",
+   "id": 16,
+   "label": "correct",
+   "note": "logging.cc:60 `in->size()` with in a Slice*, so Slice::size runs."
+  },
+  {
+   "file": "db/recovery_test.cc",
+   "line": 205,
+   "caller": "leveldb::RecoveryTest::LargeManifestCompacted_Test",
+   "callee": "leveldb::RecoveryTest::Open",
+   "callee_file": "db/recovery_test.cc",
+   "id": 17,
+   "label": "correct",
+   "note": "recovery_test.cc:205 `Open();` is the RecoveryTest::Open member at recovery_test.cc:65."
+  },
+  {
+   "file": "db/version_edit.cc",
+   "line": 122,
+   "caller": "leveldb::VersionEdit::DecodeFrom",
+   "callee": "leveldb::GetLengthPrefixedSlice@util/coding.cc",
+   "callee_file": "util/coding.cc",
+   "id": 18,
+   "label": "correct",
+   "note": "version_edit.cc:122 calls GetLengthPrefixedSlice(Slice*, Slice*), defined at util/coding.cc:145."
+  },
+  {
+   "file": "db/recovery_test.cc",
+   "line": 216,
+   "caller": "leveldb::RecoveryTest::NoLogFiles_Test",
+   "callee": "leveldb::RecoveryTest::Get",
+   "callee_file": "db/recovery_test.cc",
+   "id": 19,
+   "label": "correct",
+   "note": "recovery_test.cc:216 `Get(\"foo\")` is the RecoveryTest::Get member at recovery_test.cc:74."
+  },
+  {
+   "file": "db/db_iter.cc",
+   "line": 162,
+   "caller": "leveldb::DBIter::Next",
+   "callee": "leveldb::Iterator::key",
+   "callee_file": "include/leveldb/iterator.h",
+   "id": 20,
+   "label": "correct",
+   "note": "db_iter.cc:162 `iter_->key()` is a call on the abstract Iterator::key."
+  },
+  {
+   "file": "util/env_posix.cc",
+   "line": 282,
+   "caller": "leveldb::PosixWritableFile::PosixWritableFile",
+   "callee": "leveldb::PosixWritableFile::IsManifest",
+   "callee_file": "util/env_posix.cc",
+   "id": 21,
+   "label": "correct",
+   "note": "env_posix.cc:282 the constructor's init list calls the static member PosixWritableFile::IsManifest (env_posix.cc:453)."
+  },
+  {
+   "file": "db/log_reader.cc",
+   "line": 125,
+   "caller": "leveldb::log::Reader::ReadRecord",
+   "callee": "leveldb::log::Reader::ReportCorruption",
+   "callee_file": "db/log_reader.cc",
+   "id": 22,
+   "label": "correct",
+   "note": "log_reader.cc:125 calls Reader::ReportCorruption, defined at log_reader.cc:178."
+  },
+  {
+   "file": "table/table_test.cc",
+   "line": 75,
+   "caller": "leveldb::Increment",
+   "callee": "leveldb::Reverse",
+   "callee_file": "table/table_test.cc",
+   "id": 23,
+   "label": "correct",
+   "note": "table_test.cc:75 calls the static Reverse(const Slice&) at table_test.cc:30."
+  },
+  {
+   "file": "db/dbformat_test.cc",
+   "line": 27,
+   "caller": "leveldb::ShortSuccessor",
+   "callee": "leveldb::InternalKeyComparator::FindShortSuccessor",
+   "callee_file": "db/dbformat.cc",
+   "id": 24,
+   "label": "correct",
+   "note": "dbformat_test.cc:27 calls InternalKeyComparator::FindShortSuccessor on a temporary, defined at dbformat.cc:84."
+  },
+  {
+   "file": "benchmarks/db_bench.cc",
+   "line": 885,
+   "caller": "leveldb::Benchmark@benchmarks/db_bench.cc::ReadReverse",
+   "callee": "leveldb::Iterator::Valid",
+   "callee_file": "include/leveldb/iterator.h",
+   "id": 25,
+   "label": "correct",
+   "note": "db_bench.cc:885 `iter->Valid()` is a call on the abstract Iterator::Valid."
+  },
+  {
+   "file": "db/version_set.cc",
+   "line": 768,
+   "caller": "leveldb::VersionSet::AppendVersion",
+   "callee": "leveldb::Version::Ref",
+   "callee_file": "db/version_set.cc",
+   "id": 26,
+   "label": "correct",
+   "note": "version_set.cc:768 `v->Ref()` with v a Version*, so Version::Ref runs."
+  },
+  {
+   "file": "db/db_test.cc",
+   "line": 603,
+   "caller": "leveldb::DBTest::ReadWrite_Test",
+   "callee": "leveldb::DBTest::Put",
+   "callee_file": "db/db_test.cc",
+   "id": 27,
+   "label": "correct",
+   "note": "db_test.cc:603 `Put(\"foo\",\"v3\")` is the DBTest::Put member helper."
+  },
+  {
+   "file": "db/fault_injection_test.cc",
+   "line": 412,
+   "caller": "leveldb::FaultInjectionTest::ReadValue",
+   "callee": "leveldb::FaultInjectionTest::Value",
+   "callee_file": "db/fault_injection_test.cc",
+   "id": 28,
+   "label": "correct",
+   "note": "fault_injection_test.cc:412 `Value(i, &value_space)` is the FaultInjectionTest::Value member at line 448."
+  },
+  {
+   "file": "db/version_set_test.cc",
+   "line": 94,
+   "caller": "leveldb::FindFileTest::Multiple_Test",
+   "callee": "leveldb::FindFileTest::Add",
+   "callee_file": "db/version_set_test.cc",
+   "id": 29,
+   "label": "correct",
+   "note": "version_set_test.cc:94 `Add(\"200\",\"250\")` is the FindFileTest::Add member."
+  },
+  {
+   "file": "db/db_test.cc",
+   "line": 1834,
+   "caller": "leveldb::DBTest::WriteSyncError_Test",
+   "callee": "leveldb::Status::ok",
+   "callee_file": "include/leveldb/status.h",
+   "id": 30,
+   "label": "correct",
+   "note": "db_test.cc:1834 `db_->Put(...).ok()` calls Status::ok on the returned Status."
+  },
+  {
+   "file": "db/db_test.cc",
+   "line": 1682,
+   "caller": "leveldb::DBTest::DBOpen_Options_Test",
+   "callee": "leveldb::Status::ToString",
+   "callee_file": "util/status.cc",
+   "id": 31,
+   "label": "correct",
+   "note": "db_test.cc:1682 `s.ToString()` with s a Status, so Status::ToString (util/status.cc) runs."
+  },
+  {
+   "file": "benchmarks/db_bench_tree_db.cc",
+   "line": 493,
+   "caller": "main@benchmarks/db_bench_tree_db.cc",
+   "callee": "leveldb::Slice::starts_with",
+   "callee_file": "include/leveldb/slice.h",
+   "id": 32,
+   "label": "correct",
+   "note": "db_bench_tree_db.cc:493 `Slice(argv[i]).starts_with(...)` calls Slice::starts_with."
+  },
+  {
+   "file": "db/db_test.cc",
+   "line": 912,
+   "caller": "leveldb::DBTest::IterMulti_Test",
+   "callee": "leveldb::Iterator::Next",
+   "callee_file": "include/leveldb/iterator.h",
+   "id": 33,
+   "label": "correct",
+   "note": "db_test.cc:912 `iter->Next()` is a call on the abstract Iterator::Next."
+  },
+  {
+   "file": "db/skiplist.h",
+   "line": 371,
+   "caller": "leveldb::SkipList<Key, Comparator>::Contains",
+   "callee": "leveldb::SkipList::Equal",
+   "callee_file": "db/skiplist.h",
+   "id": 34,
+   "label": "correct",
+   "note": "skiplist.h:371 `Equal(key, x->key)` calls the SkipList::Equal member."
+  },
+  {
+   "file": "helpers/memenv/memenv.cc",
+   "line": 253,
+   "caller": "leveldb::InMemoryEnv::NewRandomAccessFile",
+   "callee": "leveldb::Status::OK",
+   "callee_file": "include/leveldb/status.h",
+   "id": 35,
+   "label": "correct",
+   "note": "memenv.cc:253 `return Status::OK()` calls the static Status::OK."
+  },
+  {
+   "file": "table/table.cc",
+   "line": 187,
+   "caller": "leveldb::Table::BlockReader",
+   "callee": "leveldb::ReadBlock",
+   "callee_file": "table/format.cc",
+   "id": 36,
+   "label": "correct",
+   "note": "table.cc:187 `ReadBlock(...)` is the free function declared in table/format.h and defined in table/format.cc."
+  },
+  {
+   "file": "benchmarks/db_bench.cc",
+   "line": 1068,
+   "caller": "main@benchmarks/db_bench.cc",
+   "callee": "leveldb::Options::Options",
+   "callee_file": "util/options.cc",
+   "id": 37,
+   "label": "correct",
+   "note": "db_bench.cc:1068 `leveldb::Options()` runs Options::Options (util/options.cc:12)."
+  },
+  {
+   "file": "table/iterator_wrapper.h",
+   "line": 40,
+   "caller": "leveldb::IteratorWrapper::key",
+   "callee": "leveldb::Slice::Slice",
+   "callee_file": "include/leveldb/slice.h",
+   "id": 38,
+   "label": "correct",
+   "note": "iterator_wrapper.h:40 `return key_;` copy-constructs a Slice via the defaulted copy constructor (slice.h:42)."
+  },
+  {
+   "file": "db/version_set_test.cc",
+   "line": 55,
+   "caller": "leveldb::FindFileTest::Empty_Test",
+   "callee": "leveldb::FindFileTest::Find",
+   "callee_file": "db/version_set_test.cc",
+   "id": 39,
+   "label": "correct",
+   "note": "version_set_test.cc:55 `Find(\"foo\")` is the FindFileTest::Find member."
+  },
+  {
+   "file": "db/log_writer.cc",
+   "line": 100,
+   "caller": "leveldb::log::Writer::EmitPhysicalRecord",
+   "callee": "leveldb::Status::ok",
+   "callee_file": "include/leveldb/status.h",
+   "id": 40,
+   "label": "correct",
+   "note": "log_writer.cc:100 `if (s.ok())` calls Status::ok."
+  }
+ ]
+}

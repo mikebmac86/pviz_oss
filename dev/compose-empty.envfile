@@ -1,0 +1,2 @@
+# Intentionally empty. Passed as --env-file by dev/local-stack.sh so Compose never
+# loads a project-level .env file for interpolation. Do not add values here.

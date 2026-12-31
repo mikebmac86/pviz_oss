@@ -1,0 +1,49 @@
+# Isolated test environment. Every value is a local placeholder; nothing here is a real credential.
+DATABASE_URL=postgresql+psycopg://pviz:pviz-test-db@pg:5432/pvizdb
+REDIS_URL=redis://valkey:6379/0
+VALKEY_URL=redis://valkey:6379/0
+PVIZ_APP_BASE_URL=http://api.test
+PVIZ_APP_FRONT_URL=http://frontend.test
+JWT_SECRET_KEY=test-only-jwt-secret-not-for-production-000000000000
+PVIZ_ACCESS_TOKEN_EXPIRE_MINUTES=60
+GITHUB_CLIENT_ID=test-github-client
+GITHUB_CLIENT_SECRET=test-github-secret
+GOOGLE_CLIENT_ID=test-google-client
+GOOGLE_CLIENT_SECRET=test-google-secret
+PVIZ_S3_ENDPOINT_INTERNAL=http://s3:9000
+PVIZ_S3_ENDPOINT_PUBLIC=http://s3:9000
+PVIZ_ARTIFACTS_BUCKET=pviz-test-artifacts
+PVIZ_ARTIFACTS_PREFIX=artifacts
+AWS_ACCESS_KEY_ID=pviztestminio
+AWS_SECRET_ACCESS_KEY=pviz-test-minio-secret
+AWS_REGION=us-east-1
+PVIZ_WORK_DIR=/tmp/pviz-work
+PVIZ_MAX_JOB_RETRIES=2
+PVIZ_EMAIL_MODE=file
+PVIZ_EMAIL_OUTPUT_DIR=/tmp/pviz-emails
+PVIZ_FROM_EMAIL=noreply@example.test
+# PVIZ-RELAUNCH-009: an explicit non-production environment (unset = production, which requires
+# Turnstile keys). The challenge is off unless a test enables it (PVIZ_TURNSTILE_ENFORCE).
+PVIZ_DEPLOYMENT_ENV=test
+# The suite keeps the earlier, stricter signup limit (3/h, 10/day per client) so the limiter
+# tests exercise a small budget; the code default is 10/3600,30/86400 (test_p6b_anti_abuse.py).
+PVIZ_SIGNUP_RATE_LIMIT=3/3600,10/86400
+GIT_TERMINAL_PROMPT=0
+# S2 usage policy for the suite: generous, so ordinary tests are not limited; quota tests
+# tighten them per test (PVIZ_QUOTA_* are read on every admission).
+PVIZ_ADMISSION_SLOTS_ANALYSIS=20
+PVIZ_ADMISSION_SLOTS_SLICES=20
+PVIZ_QUOTA_CONCURRENT_ANALYSES=20
+PVIZ_QUOTA_ANALYSES_PER_DAY=200
+PVIZ_QUOTA_ANALYSES_PER_30D=2000
+PVIZ_QUOTA_NEW_ACCOUNT_ANALYSES_PER_DAY=200
+PVIZ_QUOTA_CONCURRENT_SLICES=20
+PVIZ_QUOTA_SLICES_PER_DAY=2000
+PVIZ_JOB_RATE_LIMIT=1000/3600
+PVIZ_SLICE_RATE_LIMIT=1000/60
+PVIZ_GITHUB_TOKEN_KEY=cHZpei10ZXN0LW9ubHkta2V5LTAxMjM0NTY3ODlhYmM=
+
+# REMEDIATION Phase 2 item 5: the suite hashes hundreds of passwords; production uses 600,000 rounds
+# (s0/passwords.py refuses a lower value there). The default is exercised in test_p2_dependencies.py.
+PVIZ_PASSWORD_PBKDF2_ROUNDS=20000
+PVIZ_OAUTH_RATE_LIMIT=1000/60

@@ -1,0 +1,2 @@
+# Scripts and fixtures here are mounted into Linux containers: keep LF even with core.autocrlf=true.
+* text=auto eol=lf

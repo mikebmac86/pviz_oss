@@ -1,0 +1,62 @@
+{
+ "pairs_before": 966,
+ "pairs_after": 805,
+ "gained": 0,
+ "lost": 161,
+ "lost_to_reopening_files": 150,
+ "lost_misread_requires": 2,
+ "lost_constant_uses": 9,
+ "reopening_files": [
+  "config/initializers/console_methods.rb",
+  "lib/tasks/build.rake"
+ ],
+ "gained_pairs": [],
+ "lost_misread_require_pairs": [
+  [
+   "app/controllers/mod/stories_controller.rb",
+   "app/models/story.rb"
+  ],
+  [
+   "app/controllers/settings_controller.rb",
+   "app/models/user.rb"
+  ]
+ ],
+ "lost_constant_use_pairs": [
+  [
+   "app/models/origin.rb",
+   "extras/utils.rb"
+  ],
+  [
+   "spec/controllers/home_controller_spec.rb",
+   "app/models/stories_paginator.rb"
+  ],
+  [
+   "spec/factories/user.rb",
+   "app/models/user.rb"
+  ],
+  [
+   "spec/features/story_spec.rb",
+   "app/models/story.rb"
+  ],
+  [
+   "spec/features/user_administration_spec.rb",
+   "app/models/user.rb"
+  ],
+  [
+   "spec/helpers/users_helper_spec.rb",
+   "app/models/user.rb"
+  ],
+  [
+   "spec/requests/comments_spec.rb",
+   "app/models/comment.rb"
+  ],
+  [
+   "spec/requests/moderations_spec.rb",
+   "app/controllers/moderations_controller.rb"
+  ],
+  [
+   "spec/requests/stories_spec.rb",
+   "app/models/story.rb"
+  ]
+ ]
+}

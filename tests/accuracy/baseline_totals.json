@@ -1,0 +1,332 @@
+{
+ "boutique": {
+  "analysis_health": "complete",
+  "by_language": {
+   "csharp": {
+    "AMBIGUOUS": 0,
+    "DYNAMIC": 0,
+    "EXTERNAL": 179,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 1,
+    "UNRESOLVED": 13,
+    "call_sites_total": 193
+   },
+   "go": {
+    "AMBIGUOUS": 0,
+    "DYNAMIC": 120,
+    "EXTERNAL": 2307,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 878,
+    "UNRESOLVED": 39,
+    "call_sites_total": 3344
+   },
+   "java": {
+    "AMBIGUOUS": 0,
+    "DYNAMIC": 0,
+    "EXTERNAL": 110,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 17,
+    "UNRESOLVED": 6,
+    "call_sites_total": 133
+   },
+   "python": {
+    "AMBIGUOUS": 5,
+    "DYNAMIC": 0,
+    "EXTERNAL": 415,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 20,
+    "UNRESOLVED": 12,
+    "call_sites_total": 452
+   },
+   "typescript_javascript": {
+    "AMBIGUOUS": 0,
+    "DYNAMIC": 8,
+    "EXTERNAL": 108,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 13,
+    "UNRESOLVED": 6,
+    "call_sites_total": 135
+   }
+  },
+  "engine": "pviz_engine@6016"
+ },
+ "click": {
+  "analysis_health": "complete",
+  "by_language": {
+   "python": {
+    "AMBIGUOUS": 533,
+    "DYNAMIC": 53,
+    "EXTERNAL": 2564,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 3575,
+    "UNRESOLVED": 416,
+    "call_sites_total": 7141
+   }
+  },
+  "engine": "pviz_engine@6016"
+ },
+ "cobra": {
+  "analysis_health": "complete",
+  "by_language": {
+   "go": {
+    "AMBIGUOUS": 0,
+    "DYNAMIC": 19,
+    "EXTERNAL": 2138,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 2227,
+    "UNRESOLVED": 24,
+    "call_sites_total": 4408
+   }
+  },
+  "engine": "pviz_engine@6016"
+ },
+ "express": {
+  "analysis_health": "complete",
+  "by_language": {
+   "typescript_javascript": {
+    "AMBIGUOUS": 0,
+    "DYNAMIC": 227,
+    "EXTERNAL": 7821,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 2460,
+    "UNRESOLVED": 1324,
+    "call_sites_total": 11832
+   }
+  },
+  "engine": "pviz_engine@6016"
+ },
+ "fastify": {
+  "analysis_health": "complete",
+  "by_language": {
+   "typescript_javascript": {
+    "AMBIGUOUS": 0,
+    "DYNAMIC": 1043,
+    "EXTERNAL": 20657,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 8427,
+    "UNRESOLVED": 4828,
+    "call_sites_total": 34955
+   }
+  },
+  "engine": "pviz_engine@6016"
+ },
+ "fmt": {
+  "analysis_health": "complete",
+  "by_language": {
+   "cpp": {
+    "AMBIGUOUS": 12,
+    "DYNAMIC": 67,
+    "EXTERNAL": 4113,
+    "MACRO": 357,
+    "RESOLVED_INTERNAL": 15979,
+    "UNRESOLVED": 3207,
+    "call_sites_total": 23735
+   },
+   "python": {
+    "AMBIGUOUS": 59,
+    "DYNAMIC": 0,
+    "EXTERNAL": 361,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 150,
+    "UNRESOLVED": 8,
+    "call_sites_total": 578
+   },
+   "ruby": {
+    "AMBIGUOUS": 1,
+    "DYNAMIC": 0,
+    "EXTERNAL": 5,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 0,
+    "UNRESOLVED": 0,
+    "call_sites_total": 6
+   },
+   "typescript_javascript": {
+    "AMBIGUOUS": 0,
+    "DYNAMIC": 0,
+    "EXTERNAL": 2,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 0,
+    "UNRESOLVED": 0,
+    "call_sites_total": 2
+   }
+  },
+  "engine": "pviz_engine@6016"
+ },
+ "gson": {
+  "analysis_health": "complete",
+  "by_language": {
+   "java": {
+    "AMBIGUOUS": 488,
+    "DYNAMIC": 2,
+    "EXTERNAL": 11469,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 10642,
+    "UNRESOLVED": 1313,
+    "call_sites_total": 23914
+   }
+  },
+  "engine": "pviz_engine@6016"
+ },
+ "libuv": {
+  "analysis_health": "complete",
+  "by_language": {
+   "cpp": {
+    "AMBIGUOUS": 2106,
+    "DYNAMIC": 153,
+    "EXTERNAL": 4490,
+    "MACRO": 1337,
+    "RESOLVED_INTERNAL": 4336,
+    "UNRESOLVED": 191,
+    "call_sites_total": 12613
+   },
+   "python": {
+    "AMBIGUOUS": 0,
+    "DYNAMIC": 0,
+    "EXTERNAL": 53,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 8,
+    "UNRESOLVED": 1,
+    "call_sites_total": 62
+   }
+  },
+  "engine": "pviz_engine@6016"
+ },
+ "monolog": {
+  "analysis_health": "complete",
+  "by_language": {
+   "php": {
+    "AMBIGUOUS": 0,
+    "DYNAMIC": 86,
+    "EXTERNAL": 4323,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 3556,
+    "UNRESOLVED": 516,
+    "call_sites_total": 8481
+   }
+  },
+  "engine": "pviz_engine@6016"
+ },
+ "okio": {
+  "analysis_health": "complete",
+  "by_language": {
+   "java": {
+    "AMBIGUOUS": 4,
+    "DYNAMIC": 0,
+    "EXTERNAL": 149,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 281,
+    "UNRESOLVED": 153,
+    "call_sites_total": 587
+   },
+   "kotlin": {
+    "AMBIGUOUS": 382,
+    "DYNAMIC": 89,
+    "EXTERNAL": 8955,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 11908,
+    "UNRESOLVED": 802,
+    "call_sites_total": 22136
+   }
+  },
+  "engine": "pviz_engine@6016"
+ },
+ "ripgrep": {
+  "analysis_health": "complete",
+  "by_language": {
+   "ruby": {
+    "AMBIGUOUS": 0,
+    "DYNAMIC": 0,
+    "EXTERNAL": 4,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 0,
+    "UNRESOLVED": 4,
+    "call_sites_total": 8
+   },
+   "rust": {
+    "AMBIGUOUS": 10,
+    "DYNAMIC": 20,
+    "EXTERNAL": 6440,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 7280,
+    "UNRESOLVED": 2736,
+    "call_sites_total": 16486
+   }
+  },
+  "engine": "pviz_engine@6016"
+ },
+ "scalaparse": {
+  "analysis_health": "complete",
+  "by_language": {
+   "scala": {
+    "AMBIGUOUS": 0,
+    "DYNAMIC": 35,
+    "EXTERNAL": 457,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 181,
+    "UNRESOLVED": 359,
+    "call_sites_total": 1032
+   }
+  },
+  "engine": "pviz_engine@6016"
+ },
+ "serilog": {
+  "analysis_health": "complete",
+  "by_language": {
+   "csharp": {
+    "AMBIGUOUS": 0,
+    "DYNAMIC": 55,
+    "EXTERNAL": 2334,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 3406,
+    "UNRESOLVED": 32,
+    "call_sites_total": 5827
+   }
+  },
+  "engine": "pviz_engine@6016"
+ },
+ "sinatra": {
+  "analysis_health": "complete",
+  "by_language": {
+   "ruby": {
+    "AMBIGUOUS": 159,
+    "DYNAMIC": 27,
+    "EXTERNAL": 1739,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 658,
+    "UNRESOLVED": 1515,
+    "call_sites_total": 4098
+   }
+  },
+  "engine": "pviz_engine@6016"
+ },
+ "swiftargs": {
+  "analysis_health": "complete",
+  "by_language": {
+   "swift": {
+    "AMBIGUOUS": 0,
+    "DYNAMIC": 70,
+    "EXTERNAL": 1147,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 1927,
+    "UNRESOLVED": 818,
+    "call_sites_total": 3962
+   }
+  },
+  "engine": "pviz_engine@5ac4"
+ },
+ "zod": {
+  "analysis_health": "complete",
+  "by_language": {
+   "typescript_javascript": {
+    "AMBIGUOUS": 357,
+    "DYNAMIC": 170,
+    "EXTERNAL": 24398,
+    "MACRO": 0,
+    "RESOLVED_INTERNAL": 25945,
+    "UNRESOLVED": 2884,
+    "call_sites_total": 53754
+   }
+  },
+  "engine": "pviz_engine@6016"
+ }
+}

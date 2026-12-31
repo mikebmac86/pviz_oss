@@ -1,0 +1,3792 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "call_diagnostics",
+  "generated_at": "2026-12-12T13:17:25.350341+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "jq",
+    "node_count": 57,
+    "edge_count": 233
+  },
+  "params": {
+    "command": "call-diagnostics",
+    "language": null,
+    "status": [
+      "RESOLVED_INTERNAL"
+    ],
+    "reason": null,
+    "symbol": "src/jv.c#jv_free",
+    "match": "exact",
+    "identity_only": false,
+    "max_rows": 200,
+    "diagnostics_source": "auto"
+  },
+  "result": {
+    "schema": "pviz.slice.call_diagnostics.v1",
+    "format": {
+      "encoding": "call-diagnostics",
+      "notes": [
+        "UNRESOLVED/AMBIGUOUS/EXTERNAL rows are call_graph.diagnostics samples; RESOLVED_INTERNAL rows are aggregated caller->callee call_graph.edges (summary.count_units; opt-in: --status all).",
+        "dispatch_owner names the interface/owner of a dynamic-dispatch site; possible_callee_symbols are POSSIBLE targets, never resolved edges; external_symbol/external_source give a proven external callee identity.",
+        "Symbol matching (shared with symbol-detail): identity fields match on the full id, the qualified name after '<file>#', or -- for unqualified queries only -- the trailing member leaf; callee_name matches only as 'spelling'. rows[].match_basis names each matching field and its basis.",
+        "PVIZ-236: Go package-level initializers call as '<file>#<pkgvar:NAME>'; query the exact qualified '<pkgvar:NAME>' (query_suggestions offers it for a bare name).",
+        "bundle_coverage.*.bundle_sampled / bundle_truncated: the bundle itself is bounded; summary.rows_truncated: this output is bounded by --max-rows.",
+        "PVIZ-231: with the bundle's full-population sidecar present (diagnostics_population.state 'used'), UNRESOLVED/AMBIGUOUS/EXTERNAL rows are EVERY call site (bundle_coverage.*.rows_source 'sidecar', rows_complete); otherwise they are the bundle samples (rows_source 'bundle_sample')."
+      ]
+    },
+    "filters": {
+      "language": [],
+      "status": [
+        "RESOLVED_INTERNAL"
+      ],
+      "reason": [],
+      "symbol": "src/jv.c#jv_free",
+      "match": "exact",
+      "identity_only": false,
+      "diagnostics_source": "auto"
+    },
+    "summary": {
+      "rows_source": "bundle",
+      "rows_in_bundle_scope": 2470,
+      "rows_in_source_scope": 2470,
+      "rows_matched": 177,
+      "rows_emitted": 177,
+      "rows_total": 177,
+      "rows_truncated": false,
+      "max_rows": 200,
+      "resolved_internal_rows": 177,
+      "resolved_internal_call_sites_total": 642,
+      "resolved_internal_incoming_rows": 167,
+      "resolved_internal_incoming_call_sites_total": 624,
+      "count_units": "*_rows: aggregated caller->callee rows; *_call_sites_total: concrete call sites = sum(call_site_count), not len(lines)",
+      "rows_with_external_symbol": 0,
+      "rows_with_dispatch_owner": 0,
+      "rows_with_possible_callees": 0
+    },
+    "bundle_coverage": {
+      "RESOLVED_INTERNAL": {
+        "call_sites_total": 5066,
+        "edge_rows_in_bundle": 2470,
+        "bundle_truncated": false
+      }
+    },
+    "diagnostics_population": {
+      "state": "not_published"
+    },
+    "by_status": {
+      "RESOLVED_INTERNAL": 177
+    },
+    "by_status_total": 1,
+    "by_status_truncated": false,
+    "by_language": {
+      "cpp": 177
+    },
+    "by_language_total": 1,
+    "by_language_truncated": false,
+    "by_reason": {
+      "cpp_semantic_target": 174,
+      "cpp_function_call": 3
+    },
+    "by_reason_total": 2,
+    "by_reason_truncated": false,
+    "rows": [
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#ret_error",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          82
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#ret_error2",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          87,
+          88
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#binop_plus",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          94,
+          97,
+          102,
+          103
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_negate",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          261
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_startswith",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          276,
+          277
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_endswith",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          295,
+          296
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#binop_minus",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 9,
+        "lines": [
+          303,
+          304,
+          313,
+          314,
+          315,
+          316,
+          326,
+          328,
+          329
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#binop_multiply",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          341,
+          342,
+          353
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#binop_divide",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          368,
+          369
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#binop_mod",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          384,
+          385,
+          393,
+          394
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_json_parse",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          469
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_tonumber",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          496
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_toboolean",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          513,
+          516
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_length",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          532,
+          535
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#escape_string",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          623
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_format",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 23,
+        "lines": [
+          630,
+          635,
+          638,
+          655,
+          664,
+          673,
+          685,
+          686,
+          690,
+          693,
+          696,
+          714,
+          717,
+          754,
+          757,
+          779,
+          780,
+          784,
+          787,
+          807,
+          810,
+          848,
+          852
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_bsearch",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 6,
+        "lines": [
+          899,
+          909,
+          910,
+          911,
+          926,
+          927
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_match_name_iter",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.85,
+        "reason": "cpp_function_call",
+        "call_site_count": 1,
+        "lines": [
+          969
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_match",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 20,
+        "lines": [
+          1003,
+          1004,
+          1009,
+          1010,
+          1045,
+          1046,
+          1047,
+          1052,
+          1055,
+          1056,
+          1060,
+          1068,
+          1069,
+          1173,
+          1182,
+          1183,
+          1188,
+          1189,
+          1190,
+          1191
+        ],
+        "container_key": null,
+        "reasons": [
+          "cpp_function_call",
+          "cpp_semantic_target"
+        ],
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#minmax_by",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 13,
+        "lines": [
+          1205,
+          1206,
+          1215,
+          1216,
+          1217,
+          1218,
+          1219,
+          1223,
+          1225,
+          1228,
+          1231,
+          1232,
+          1233
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_type",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1256
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_isinfinite",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          1263,
+          1267
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_isnan",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          1274,
+          1278
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_isnormal",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          1285,
+          1289
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_infinite",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1294
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_nan",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1299
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_env",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1313
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_halt",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1328
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_halt_error",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1335
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_get_search_list",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1343
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_get_prog_origin",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1348
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_get_jq_origin",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1353
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#ascii_case",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1389
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_string_indexes",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          1403,
+          1407
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#string_trim",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1457
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_string_implode",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          1476,
+          1477,
+          1482,
+          1490
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_input",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1510
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_strptime",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          1697,
+          1731
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_fromdateiso8601",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1742
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#jv2tm",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          1764,
+          1765,
+          1773,
+          1796
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_gmtime",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          1822,
+          1836,
+          1844
+        ],
+        "container_key": null,
+        "reasons": [
+          "cpp_function_call",
+          "cpp_semantic_target"
+        ],
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_localtime",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          1857,
+          1871,
+          1879
+        ],
+        "container_key": null,
+        "reasons": [
+          "cpp_function_call",
+          "cpp_semantic_target"
+        ],
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_strftime",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          1889,
+          1937,
+          1948,
+          1949
+        ],
+        "container_key": null,
+        "reasons": [
+          "cpp_function_call",
+          "cpp_semantic_target"
+        ],
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_strflocaltime",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          1959,
+          1977,
+          1988,
+          1989
+        ],
+        "container_key": null,
+        "reasons": [
+          "cpp_function_call",
+          "cpp_semantic_target"
+        ],
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_now",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          1996,
+          2004
+        ],
+        "container_key": null,
+        "reasons": [
+          "cpp_function_call",
+          "cpp_semantic_target"
+        ],
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_current_filename",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          2010,
+          2015
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_current_line",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          2019
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/builtin.c",
+        "caller_symbol": "src/builtin.c#f_have_decnum",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          2024
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/bytecode.c",
+        "caller_symbol": "src/bytecode.c#symbol_table_free",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          60
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/bytecode.c",
+        "caller_symbol": "src/bytecode.c#dump_disassembly",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          72,
+          74,
+          82
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/bytecode.c",
+        "caller_symbol": "src/bytecode.c#dump_operation",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          118,
+          127,
+          139
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/bytecode.c",
+        "caller_symbol": "src/bytecode.c#bytecode_free",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          153,
+          159
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/compile.c",
+        "caller_symbol": "src/compile.c#inst_free",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          92
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/compile.c",
+        "caller_symbol": "src/compile.c#gen_import",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          536
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/compile.c",
+        "caller_symbol": "src/compile.c#gen_const_object",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          661,
+          662,
+          663
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/compile.c",
+        "caller_symbol": "src/compile.c#gen_const_array",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          725
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/compile.c",
+        "caller_symbol": "src/compile.c#bind_alternation_matchers",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          809,
+          811
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/compile.c",
+        "caller_symbol": "src/compile.c#block_compile",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          1392,
+          1393
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/execute.c",
+        "caller_symbol": "src/execute.c#frame_pop",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          156
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/execute.c",
+        "caller_symbol": "src/execute.c#path_intact",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          229
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/execute.c",
+        "caller_symbol": "src/execute.c#path_append",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          240,
+          243,
+          244
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/execute.c",
+        "caller_symbol": "src/execute.c#_jq_path_append",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          254,
+          255,
+          259,
+          266
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/execute.c",
+        "caller_symbol": "src/execute.c#stack_restore",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          273,
+          296
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/execute.c",
+        "caller_symbol": "src/execute.c#jq_reset",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 5,
+        "lines": [
+          310,
+          314,
+          316,
+          319,
+          321
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/execute.c",
+        "caller_symbol": "src/execute.c#set_error",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          334
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/execute.c",
+        "caller_symbol": "src/execute.c#is_break_error",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          345,
+          350
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/execute.c",
+        "caller_symbol": "src/execute.c#jq_next",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 32,
+        "lines": [
+          430,
+          484,
+          513,
+          514,
+          515,
+          516,
+          530,
+          531,
+          538,
+          539,
+          542,
+          543,
+          569,
+          584,
+          607,
+          616,
+          636,
+          668,
+          682,
+          689,
+          714,
+          718,
+          797,
+          798,
+          800,
+          804,
+          848,
+          865,
+          874,
+          896,
+          903,
+          936
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/execute.c",
+        "caller_symbol": "src/execute.c#jq_format_error",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          1018,
+          1037,
+          1044,
+          1047
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/execute.c",
+        "caller_symbol": "src/execute.c#default_err_cb",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1061
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/execute.c",
+        "caller_symbol": "src/execute.c#jq_teardown",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1150
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/execute.c",
+        "caller_symbol": "src/execute.c#args2obj",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          1236,
+          1237,
+          1238
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/execute.c",
+        "caller_symbol": "src/execute.c#jq_compile_args",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          1259,
+          1261
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/execute.c",
+        "caller_symbol": "src/execute.c#jq_set_attrs",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1289
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jq_test.c",
+        "caller_symbol": "src/jq_test.c#jq_testsuite",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          52
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jq_test.c",
+        "caller_symbol": "src/jq_test.c#test_err_cb",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          88
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jq_test.c",
+        "caller_symbol": "src/jq_test.c#run_jq_tests",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 7,
+        "lines": [
+          203,
+          204,
+          225,
+          226,
+          228,
+          229,
+          240
+        ],
+        "container_key": null,
+        "reasons": [
+          "cpp_function_call",
+          "cpp_semantic_target"
+        ],
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jq_test.c",
+        "caller_symbol": "src/jq_test.c#test_start_state",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          284,
+          291
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jq_test.c",
+        "caller_symbol": "src/jq_test.c#test_jq_start_resets_state",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          318
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jq_test.c",
+        "caller_symbol": "src/jq_test.c#compile_args_and_check",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          349
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jq_test.c",
+        "caller_symbol": "src/jq_test.c#run_jq_recompile_tests",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 8,
+        "lines": [
+          413,
+          416,
+          425,
+          428,
+          441,
+          444,
+          453,
+          456
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jq_test.c",
+        "caller_symbol": "src/jq_test.c#run_jq_exhaust_and_reuse_tests",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 8,
+        "lines": [
+          478,
+          482,
+          489,
+          493,
+          496,
+          502,
+          509,
+          512
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_invalid_get_msg",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          177
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_invalid_has_msg",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          184
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jvp_array_write",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          892
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jvp_array_contains",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          939
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jvp_array_slice",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          961,
+          969
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_array_length",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          993
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_array_get",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1006
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_array_set",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 5,
+        "lines": [
+          1016,
+          1017,
+          1021,
+          1022,
+          1027
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_array_concat",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1046
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_array_indexes",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 5,
+        "lines": [
+          1064,
+          1065,
+          1066,
+          1078,
+          1079
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jvp_string_append",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1182
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_string_length_bytes",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1335
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_string_length_codepoints",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1345
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_string_indexes",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          1374,
+          1375
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_string_repeat",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          1382,
+          1388,
+          1392,
+          1401
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_string_split",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          1435,
+          1436
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_string_explode",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1451
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_string_implode",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          1467,
+          1475
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_string_hash",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1482
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_string_slice",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          1507,
+          1511,
+          1523,
+          1536
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_string_concat",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1543
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jvp_object_unshare",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1755
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jvp_object_delete",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1802
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_object_get",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          1868,
+          1869
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_object_has",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          1878,
+          1879
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_object_set",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          1889,
+          1890,
+          1893
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_object_delete",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1902
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_object_length",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1909
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_object_merge",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1919
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jvp_object_merge_recursive",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 7,
+        "lines": [
+          1932,
+          1933,
+          1944,
+          1945,
+          1946,
+          1951,
+          1956
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_free",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jvp_refcnt_dec",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          2025,
+          2037,
+          2054
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_free",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jvp_array_ptr",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          2026
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_free",
+        "callee_file": "src/jv_alloc.c",
+        "callee_symbol": "src/jv_alloc.c#jv_mem_realloc",
+        "confidence": 0.85,
+        "reason": "cpp_function_call",
+        "call_site_count": 3,
+        "lines": [
+          2029,
+          2041,
+          2057
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_free",
+        "callee_file": "src/jv_alloc.c",
+        "callee_symbol": "src/jv_alloc.c#jv_mem_free",
+        "confidence": 0.85,
+        "reason": "cpp_function_call",
+        "call_site_count": 4,
+        "lines": [
+          2033,
+          2050,
+          2060,
+          2073
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_free",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jvp_object_size",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          2038
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_free",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jvp_object_get_slot",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          2044
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_free",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_get_kind",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          2045
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_free",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jvp_string_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          2046,
+          2064
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_free",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jvp_object_ptr",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          2050
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_free",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jvp_number_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          2067
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jvp_equal",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          2094,
+          2095,
+          2126,
+          2127
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jv_identical",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          2149,
+          2150
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv.c",
+        "caller_symbol": "src/jv.c#jvp_contains",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          2160,
+          2161,
+          2182,
+          2183
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#jv_number_get_value_and_consume",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#parse_slice",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 9,
+        "lines": [
+          42,
+          55,
+          56,
+          57,
+          61,
+          66,
+          67,
+          75,
+          76
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#jv_get",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 10,
+        "lines": [
+          103,
+          108,
+          119,
+          123,
+          130,
+          139,
+          148,
+          149,
+          158,
+          159
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#jv_set",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 17,
+        "lines": [
+          166,
+          167,
+          178,
+          179,
+          180,
+          188,
+          219,
+          221,
+          222,
+          226,
+          227,
+          231,
+          232,
+          233,
+          240,
+          241,
+          242
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#jv_has",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 8,
+        "lines": [
+          253,
+          254,
+          260,
+          265,
+          272,
+          274,
+          279,
+          280
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#jv_dels",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 13,
+        "lines": [
+          302,
+          315,
+          320,
+          323,
+          363,
+          364,
+          365,
+          366,
+          367,
+          372,
+          375,
+          383,
+          386
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#jv_setpath",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 18,
+        "lines": [
+          396,
+          397,
+          398,
+          402,
+          403,
+          404,
+          408,
+          409,
+          413,
+          414,
+          433,
+          434,
+          435,
+          436,
+          444,
+          445,
+          446,
+          447
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#jv_getpath",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 6,
+        "lines": [
+          455,
+          456,
+          460,
+          461,
+          465,
+          469
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#delpaths_sorted",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 8,
+        "lines": [
+          497,
+          498,
+          502,
+          503,
+          507,
+          508,
+          518,
+          522
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#jv_delpaths",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 12,
+        "lines": [
+          528,
+          529,
+          535,
+          536,
+          539,
+          543,
+          544,
+          545,
+          548,
+          552,
+          557,
+          558
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#jv_keys_unsorted",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          582,
+          584
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#jv_keys",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          592,
+          599,
+          607
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#jvp_cmp",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 7,
+        "lines": [
+          624,
+          625,
+          631,
+          632,
+          694,
+          699,
+          700
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#sort_entry_array_free",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          718,
+          719
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#sort_items",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          743,
+          744,
+          753,
+          754
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#jv_sort",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          776
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#jv_group",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 6,
+        "lines": [
+          799,
+          800,
+          802,
+          806,
+          808,
+          815
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_aux.c",
+        "caller_symbol": "src/jv_aux.c#jv_unique",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 6,
+        "lines": [
+          836,
+          838,
+          842,
+          843,
+          845,
+          850
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_file.c",
+        "caller_symbol": "src/jv_file.c#jv_load_file",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          79,
+          83,
+          90
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_parse.c",
+        "caller_symbol": "src/jv_parse.c#parser_reset",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          100,
+          105,
+          107,
+          110
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_parse.c",
+        "caller_symbol": "src/jv_parse.c#parser_free",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          118,
+          119
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_parse.c",
+        "caller_symbol": "src/jv_parse.c#value",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          128,
+          137,
+          141
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_parse.c",
+        "caller_symbol": "src/jv_parse.c#parse_token",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          213,
+          234
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_parse.c",
+        "caller_symbol": "src/jv_parse.c#stream_token",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 10,
+        "lines": [
+          255,
+          274,
+          288,
+          291,
+          330,
+          333,
+          346,
+          359,
+          381,
+          406
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_parse.c",
+        "caller_symbol": "src/jv_parse.c#scan",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          671
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_parse.c",
+        "caller_symbol": "src/jv_parse.c#jv_parser_next",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          785,
+          811,
+          842
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_parse.c",
+        "caller_symbol": "src/jv_parse.c#jv_parse_sized_custom_flags",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 6,
+        "lines": [
+          858,
+          859,
+          863,
+          867,
+          873,
+          884
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_print.c",
+        "caller_symbol": "src/jv_print.c#jv_dump_term",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          320,
+          349,
+          371
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/jv_print.c",
+        "caller_symbol": "src/jv_print.c#jv_dump_string_trunc",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          429
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/linker.c",
+        "caller_symbol": "src/linker.c#path_is_relative",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          49
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/linker.c",
+        "caller_symbol": "src/linker.c#build_lib_search_chain",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 6,
+        "lines": [
+          65,
+          70,
+          91,
+          93,
+          94,
+          95
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/linker.c",
+        "caller_symbol": "src/linker.c#validate_relpath",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 10,
+        "lines": [
+          105,
+          110,
+          116,
+          117,
+          119,
+          123,
+          124,
+          127,
+          130,
+          132
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/linker.c",
+        "caller_symbol": "src/linker.c#jv_basename",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          143
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/linker.c",
+        "caller_symbol": "src/linker.c#find_lib",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 26,
+        "lines": [
+          150,
+          151,
+          152,
+          156,
+          157,
+          158,
+          159,
+          163,
+          164,
+          165,
+          166,
+          182,
+          187,
+          197,
+          207,
+          217,
+          218,
+          219,
+          220,
+          221,
+          224,
+          225,
+          237,
+          238,
+          239,
+          240
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/linker.c",
+        "caller_symbol": "src/linker.c#default_search",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          247
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/linker.c",
+        "caller_symbol": "src/linker.c#process_dependencies",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 12,
+        "lines": [
+          275,
+          288,
+          290,
+          295,
+          296,
+          297,
+          298,
+          319,
+          333,
+          335,
+          336,
+          337
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/linker.c",
+        "caller_symbol": "src/linker.c#load_library",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          353,
+          409,
+          410
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/linker.c",
+        "caller_symbol": "src/linker.c#load_module_meta",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          437,
+          438
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/linker.c",
+        "caller_symbol": "src/linker.c#load_program",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          465
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/locfile.c",
+        "caller_symbol": "src/locfile.c#locfile_free",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          43
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/locfile.c",
+        "caller_symbol": "src/locfile.c#locfile_locate",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          75,
+          88,
+          89
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/main.c",
+        "caller_symbol": "src/main.c#process",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 7,
+        "lines": [
+          184,
+          193,
+          223,
+          237,
+          251,
+          252,
+          254
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/main.c",
+        "caller_symbol": "src/main.c#stderr_cb",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          273
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/main.c",
+        "caller_symbol": "src/main.c#umain",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 8,
+        "lines": [
+          501,
+          619,
+          627,
+          641,
+          703,
+          708,
+          722,
+          723
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/parser.c",
+        "caller_symbol": "src/parser.c#yylex",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          420,
+          421
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/parser.c",
+        "caller_symbol": "src/parser.c#yydestruct",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 8,
+        "lines": [
+          1986,
+          1992,
+          1998,
+          2004,
+          2010,
+          2016,
+          2088,
+          2166
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "src/parser.c",
+        "caller_symbol": "src/parser.c#yyparse",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 18,
+        "lines": [
+          2583,
+          2584,
+          2870,
+          2879,
+          2904,
+          2913,
+          2938,
+          3014,
+          3015,
+          3105,
+          3370,
+          3379,
+          3404,
+          3414,
+          3503,
+          3603,
+          3824,
+          3872
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "tests/jq_fuzz_execute.cpp",
+        "caller_symbol": "tests/jq_fuzz_execute.cpp#LLVMFuzzerTestOneInput@tests/jq_fuzz_execute.cpp",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          35,
+          37,
+          41
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "tests/jq_fuzz_fixed.cpp",
+        "caller_symbol": "tests/jq_fuzz_fixed.cpp#LLVMFuzzerTestOneInput@tests/jq_fuzz_fixed.cpp",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          284,
+          286,
+          290
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "tests/jq_fuzz_load_file.c",
+        "caller_symbol": "tests/jq_fuzz_load_file.c#LLVMFuzzerTestOneInput@tests/jq_fuzz_load_file.c",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          20,
+          22
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "tests/jq_fuzz_parse.c",
+        "caller_symbol": "tests/jq_fuzz_parse.c#LLVMFuzzerTestOneInput@tests/jq_fuzz_parse.c",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "tests/jq_fuzz_parse_extended.c",
+        "caller_symbol": "tests/jq_fuzz_parse_extended.c#LLVMFuzzerTestOneInput@tests/jq_fuzz_parse_extended.c",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          29
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "tests/jq_fuzz_parse_stream.c",
+        "caller_symbol": "tests/jq_fuzz_parse_stream.c#LLVMFuzzerTestOneInput@tests/jq_fuzz_parse_stream.c",
+        "callee_file": "src/jv.c",
+        "callee_symbol": "src/jv.c#jv_free",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          23,
+          25
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      }
+    ],
+    "warnings": [],
+    "match_resolution": {
+      "query_qualified": true,
+      "identities_matched": 1,
+      "leaf_only_identities_matched": 0,
+      "name_level_union": false,
+      "identities": [
+        "src/jv.c#jv_free"
+      ],
+      "identities_total": 1,
+      "identities_truncated": false,
+      "leaf_only_identities": [],
+      "leaf_only_identities_total": 0,
+      "leaf_only_identities_truncated": false,
+      "rows_matched_by_callee_spelling_only": 0
+    },
+    "query_suggestions": []
+  }
+}

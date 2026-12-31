@@ -1,0 +1,1736 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "affected_tests",
+  "generated_at": "2026-12-12T13:16:16.777055+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "flask",
+    "node_count": 83,
+    "edge_count": 272
+  },
+  "params": {
+    "command": "affected-tests",
+    "symbol": "src/flask/app.py#Flask",
+    "file": null,
+    "match": "exact",
+    "depth": 8,
+    "max_nodes": 5000,
+    "max_rows": 100,
+    "include_candidates": false
+  },
+  "result": {
+    "schema": "pviz.slice.affected_tests.v1",
+    "query": {
+      "symbol": "src/flask/app.py#Flask",
+      "file": null,
+      "match": "exact",
+      "resolved_as": "symbol",
+      "depth": 8,
+      "include_candidates": false
+    },
+    "framework": {
+      "rows_source": "sidecar",
+      "population": {
+        "state": "used",
+        "location": "bundle",
+        "rows_total": 66
+      },
+      "rows_complete": true
+    },
+    "call_graph_complete": true,
+    "call_diagnostics": {
+      "rows_source": "bundle_sample",
+      "population": {
+        "state": "not_published"
+      }
+    },
+    "seeds": [
+      "src/flask/app.py#Flask"
+    ],
+    "seeds_total": 1,
+    "seeds_truncated": false,
+    "reach_tests": [],
+    "reach_tests_total": 0,
+    "reach_tests_truncated": false,
+    "reach_test_files": [],
+    "reach_test_files_total": 0,
+    "reach_test_files_truncated": false,
+    "tests": [
+      {
+        "test": "tests/conftest.py#app",
+        "test_file": "tests/conftest.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/conftest.py#app",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_apps/blueprintapp/__init__.py#<file>",
+        "test_file": "tests/test_apps/blueprintapp/__init__.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_apps/blueprintapp/__init__.py#<file>",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_apps/cliapp/app.py#<file>",
+        "test_file": "tests/test_apps/cliapp/app.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_apps/cliapp/app.py#<file>",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_apps/cliapp/factory.py#create_app",
+        "test_file": "tests/test_apps/cliapp/factory.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_apps/cliapp/factory.py#create_app",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_apps/cliapp/factory.py#create_app2",
+        "test_file": "tests/test_apps/cliapp/factory.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_apps/cliapp/factory.py#create_app2",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_apps/cliapp/importerrorapp.py#<file>",
+        "test_file": "tests/test_apps/cliapp/importerrorapp.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_apps/cliapp/importerrorapp.py#<file>",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_apps/cliapp/inner1/__init__.py#<file>",
+        "test_file": "tests/test_apps/cliapp/inner1/__init__.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_apps/cliapp/inner1/__init__.py#<file>",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_apps/cliapp/multiapp.py#<file>",
+        "test_file": "tests/test_apps/cliapp/multiapp.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_apps/cliapp/multiapp.py#<file>",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_apps/helloworld/hello.py#<file>",
+        "test_file": "tests/test_apps/helloworld/hello.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_apps/helloworld/hello.py#<file>",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_async.py#_async_app",
+        "test_file": "tests/test_async.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_async.py#_async_app",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_async.py#test_async_before_after_request",
+        "test_file": "tests/test_async.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_async.py#test_async_before_after_request",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_basic.py#test_app_freed_on_zero_refcount",
+        "test_file": "tests/test_basic.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_basic.py#test_app_freed_on_zero_refcount",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_basic.py#test_response_type_errors",
+        "test_file": "tests/test_basic.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_basic.py#test_response_type_errors",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_basic.py#test_server_name_matching",
+        "test_file": "tests/test_basic.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_basic.py#test_server_name_matching",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_basic.py#test_server_name_subdomain",
+        "test_file": "tests/test_basic.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_basic.py#test_server_name_subdomain",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_basic.py#test_static_folder_with_ending_slash",
+        "test_file": "tests/test_basic.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_basic.py#test_static_folder_with_ending_slash",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_basic.py#test_static_folder_with_pathlib_path",
+        "test_file": "tests/test_basic.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_basic.py#test_static_folder_with_pathlib_path",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_basic.py#test_static_route_with_host_matching",
+        "test_file": "tests/test_basic.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_basic.py#test_static_route_with_host_matching",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_basic.py#test_static_url_empty_path",
+        "test_file": "tests/test_basic.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_basic.py#test_static_url_empty_path",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_basic.py#test_static_url_empty_path_default",
+        "test_file": "tests/test_basic.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_basic.py#test_static_url_empty_path_default",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_basic.py#test_static_url_path",
+        "test_file": "tests/test_basic.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_basic.py#test_static_url_path",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_basic.py#test_static_url_path_with_ending_slash",
+        "test_file": "tests/test_basic.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_basic.py#test_static_url_path_with_ending_slash",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_basic.py#test_subdomain_basic_support",
+        "test_file": "tests/test_basic.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_basic.py#test_subdomain_basic_support",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_basic.py#test_subdomain_matching",
+        "test_file": "tests/test_basic.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_basic.py#test_subdomain_matching",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_basic.py#test_subdomain_matching_other_name",
+        "test_file": "tests/test_basic.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_basic.py#test_subdomain_matching_other_name",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_basic.py#test_subdomain_matching_with_ports",
+        "test_file": "tests/test_basic.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_basic.py#test_subdomain_matching_with_ports",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_blueprints.py#test_templates_and_static",
+        "test_file": "tests/test_blueprints.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_blueprints.py#test_templates_and_static",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_cli.py#TestRoutes.app",
+        "test_file": "tests/test_cli.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_cli.py#TestRoutes.app",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_cli.py#TestRoutes.test_host",
+        "test_file": "tests/test_cli.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_cli.py#TestRoutes.test_host",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_cli.py#TestRoutes.test_no_routes",
+        "test_file": "tests/test_cli.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_cli.py#TestRoutes.test_no_routes",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_cli.py#TestRoutes.test_subdomain",
+        "test_file": "tests/test_cli.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_cli.py#TestRoutes.test_subdomain",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_cli.py#test_appgroup_app_context",
+        "test_file": "tests/test_cli.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_cli.py#test_appgroup_app_context",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_cli.py#test_find_best_app.Module",
+        "test_file": "tests/test_cli.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_cli.py#test_find_best_app.Module",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_cli.py#test_find_best_app.Module.create_app",
+        "test_file": "tests/test_cli.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_cli.py#test_find_best_app.Module.create_app",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_cli.py#test_find_best_app.Module.make_app",
+        "test_file": "tests/test_cli.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_cli.py#test_find_best_app.Module.make_app",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_cli.py#test_flaskgroup_app_context.create_app",
+        "test_file": "tests/test_cli.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_cli.py#test_flaskgroup_app_context.create_app",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_cli.py#test_flaskgroup_debug.create_app",
+        "test_file": "tests/test_cli.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_cli.py#test_flaskgroup_debug.create_app",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_cli.py#test_scriptinfo.create_app",
+        "test_file": "tests/test_cli.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_cli.py#test_scriptinfo.create_app",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_cli.py#test_with_appcontext",
+        "test_file": "tests/test_cli.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_cli.py#test_with_appcontext",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_config.py#test_config_from_class",
+        "test_file": "tests/test_config.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_config.py#test_config_from_class",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_config.py#test_config_from_envvar",
+        "test_file": "tests/test_config.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_config.py#test_config_from_envvar",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_config.py#test_config_from_envvar_missing",
+        "test_file": "tests/test_config.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_config.py#test_config_from_envvar_missing",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_config.py#test_config_from_file_json",
+        "test_file": "tests/test_config.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_config.py#test_config_from_file_json",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_config.py#test_config_from_file_toml",
+        "test_file": "tests/test_config.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_config.py#test_config_from_file_toml",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_config.py#test_config_from_mapping",
+        "test_file": "tests/test_config.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_config.py#test_config_from_mapping",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_config.py#test_config_from_object",
+        "test_file": "tests/test_config.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_config.py#test_config_from_object",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_config.py#test_config_from_pyfile",
+        "test_file": "tests/test_config.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_config.py#test_config_from_pyfile",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_config.py#test_config_missing",
+        "test_file": "tests/test_config.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_config.py#test_config_missing",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_config.py#test_config_missing_file",
+        "test_file": "tests/test_config.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_config.py#test_config_missing_file",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_config.py#test_from_prefixed_env",
+        "test_file": "tests/test_config.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_config.py#test_from_prefixed_env",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_config.py#test_from_prefixed_env_custom_prefix",
+        "test_file": "tests/test_config.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_config.py#test_from_prefixed_env_custom_prefix",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_config.py#test_from_prefixed_env_nested",
+        "test_file": "tests/test_config.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_config.py#test_from_prefixed_env_nested",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_config.py#test_from_pyfile_weird_encoding",
+        "test_file": "tests/test_config.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_config.py#test_from_pyfile_weird_encoding",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_config.py#test_get_namespace",
+        "test_file": "tests/test_config.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_config.py#test_get_namespace",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_config.py#test_session_lifetime",
+        "test_file": "tests/test_config.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_config.py#test_session_lifetime",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_helpers.py#TestHelpers.test_make_response",
+        "test_file": "tests/test_helpers.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_helpers.py#TestHelpers.test_make_response",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_helpers.py#TestNoImports.test_name_with_import_error",
+        "test_file": "tests/test_helpers.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_helpers.py#TestNoImports.test_name_with_import_error",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_helpers.py#test_open_resource",
+        "test_file": "tests/test_helpers.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_helpers.py#test_open_resource",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_helpers.py#test_open_resource_exceptions",
+        "test_file": "tests/test_helpers.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_helpers.py#test_open_resource_exceptions",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_helpers.py#test_open_resource_with_encoding",
+        "test_file": "tests/test_helpers.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_helpers.py#test_open_resource_with_encoding",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_instance_config.py#test_explicit_instance_paths",
+        "test_file": "tests/test_instance_config.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_instance_config.py#test_explicit_instance_paths",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_session_interface.py#test_open_session_with_endpoint",
+        "test_file": "tests/test_session_interface.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_session_interface.py#test_open_session_with_endpoint",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_signals.py#test_before_render_template",
+        "test_file": "tests/test_signals.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_signals.py#test_before_render_template",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_signals.py#test_request_exception_signal",
+        "test_file": "tests/test_signals.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_signals.py#test_request_exception_signal",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_signals.py#test_request_signals",
+        "test_file": "tests/test_signals.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_signals.py#test_request_signals",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_templating.py#test_templates_auto_reload",
+        "test_file": "tests/test_templating.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_templating.py#test_templates_auto_reload",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_testing.py#test_blueprint_with_subdomain",
+        "test_file": "tests/test_testing.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_testing.py#test_blueprint_with_subdomain",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_testing.py#test_session_transactions_no_null_sessions",
+        "test_file": "tests/test_testing.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_testing.py#test_session_transactions_no_null_sessions",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_testing.py#test_subdomain",
+        "test_file": "tests/test_testing.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_testing.py#test_subdomain",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/test_user_error_handler.py#test_default_error_handler",
+        "test_file": "tests/test_user_error_handler.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/test_user_error_handler.py#test_default_error_handler",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/type_check/typing_app_decorators.py#<file>",
+        "test_file": "tests/type_check/typing_app_decorators.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/type_check/typing_app_decorators.py#<file>",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/type_check/typing_error_handler.py#<file>",
+        "test_file": "tests/type_check/typing_error_handler.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/type_check/typing_error_handler.py#<file>",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/type_check/typing_route.py#<file>",
+        "test_file": "tests/type_check/typing_route.py",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "tests/type_check/typing_route.py#<file>",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "examples/tutorial/tests/conftest.py#app",
+        "test_file": "examples/tutorial/tests/conftest.py",
+        "basis": "call_graph",
+        "depth": 2,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "examples/tutorial/tests/conftest.py#app",
+            "hop": "call",
+            "reason": "python_module_qualified_call"
+          },
+          {
+            "node": "examples/tutorial/flaskr/__init__.py#create_app",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "examples/tutorial/tests/test_factory.py#test_config",
+        "test_file": "examples/tutorial/tests/test_factory.py",
+        "basis": "call_graph",
+        "depth": 2,
+        "seed": "src/flask/app.py#Flask",
+        "chain": [
+          {
+            "node": "examples/tutorial/tests/test_factory.py#test_config",
+            "hop": "call",
+            "reason": "python_module_qualified_call"
+          },
+          {
+            "node": "examples/tutorial/flaskr/__init__.py#create_app",
+            "hop": "call",
+            "reason": "python_reexported_symbol_call"
+          },
+          {
+            "node": "src/flask/app.py#Flask",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      }
+    ],
+    "tests_total": 75,
+    "tests_truncated": false,
+    "test_import_bindings": [],
+    "test_import_bindings_total": 0,
+    "test_import_bindings_truncated": false,
+    "test_files": [
+      "examples/tutorial/tests/conftest.py",
+      "examples/tutorial/tests/test_factory.py",
+      "tests/conftest.py",
+      "tests/test_apps/blueprintapp/__init__.py",
+      "tests/test_apps/cliapp/app.py",
+      "tests/test_apps/cliapp/factory.py",
+      "tests/test_apps/cliapp/importerrorapp.py",
+      "tests/test_apps/cliapp/inner1/__init__.py",
+      "tests/test_apps/cliapp/multiapp.py",
+      "tests/test_apps/helloworld/hello.py",
+      "tests/test_async.py",
+      "tests/test_basic.py",
+      "tests/test_blueprints.py",
+      "tests/test_cli.py",
+      "tests/test_config.py",
+      "tests/test_helpers.py",
+      "tests/test_instance_config.py",
+      "tests/test_session_interface.py",
+      "tests/test_signals.py",
+      "tests/test_templating.py",
+      "tests/test_testing.py",
+      "tests/test_user_error_handler.py",
+      "tests/type_check/typing_app_decorators.py",
+      "tests/type_check/typing_error_handler.py",
+      "tests/type_check/typing_route.py"
+    ],
+    "test_files_total": 25,
+    "test_files_truncated": false,
+    "file_level_test_importers": [
+      {
+        "test_file": "tests/conftest.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_apps/blueprintapp/__init__.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_apps/cliapp/app.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_apps/cliapp/factory.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_apps/cliapp/importerrorapp.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_apps/cliapp/inner1/__init__.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_apps/cliapp/multiapp.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_apps/helloworld/hello.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_async.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_basic.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_blueprints.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_cli.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_config.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_helpers.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_instance_config.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_reqctx.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_session_interface.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_signals.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_subclassing.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_templating.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_testing.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/test_user_error_handler.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/type_check/typing_app_decorators.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/type_check/typing_error_handler.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      },
+      {
+        "test_file": "tests/type_check/typing_route.py",
+        "imports_file": "src/flask/app.py",
+        "basis": "file_import",
+        "seed": "src/flask/app.py#Flask"
+      }
+    ],
+    "file_level_test_importers_total": 25,
+    "file_level_test_importers_truncated": false,
+    "tests_with_unproven_call_sites": {
+      "tests/test_basic.py": 80,
+      "tests/test_blueprints.py": 63,
+      "tests/test_cli.py": 51,
+      "tests/test_signals.py": 33,
+      "tests/test_reqctx.py": 31,
+      "tests/test_templating.py": 31,
+      "tests/test_json.py": 27,
+      "tests/test_helpers.py": 24,
+      "tests/test_views.py": 22,
+      "tests/test_appctx.py": 19,
+      "tests/test_instance_config.py": 19,
+      "tests/type_check/typing_route.py": 18,
+      "tests/test_user_error_handler.py": 15,
+      "tests/test_testing.py": 13,
+      "examples/tutorial/tests/test_blog.py": 8,
+      "tests/test_logging.py": 7,
+      "tests/type_check/typing_error_handler.py": 7,
+      "tests/conftest.py": 5,
+      "tests/test_config.py": 5,
+      "examples/javascript/tests/test_js_example.py": 4,
+      "examples/tutorial/tests/conftest.py": 4,
+      "tests/test_async.py": 4,
+      "tests/test_json_tag.py": 4,
+      "tests/test_regression.py": 4,
+      "tests/test_subclassing.py": 4,
+      "tests/test_session_interface.py": 3,
+      "examples/tutorial/tests/test_auth.py": 2,
+      "tests/test_apps/blueprintapp/apps/admin/__init__.py": 2,
+      "tests/test_apps/blueprintapp/apps/frontend/__init__.py": 2,
+      "tests/test_converters.py": 2,
+      "examples/javascript/tests/conftest.py": 1,
+      "examples/tutorial/tests/test_db.py": 1,
+      "tests/test_apps/helloworld/hello.py": 1,
+      "tests/test_apps/subdomaintestmodule/__init__.py": 1
+    },
+    "tests_with_unproven_call_sites_total": 34,
+    "tests_with_unproven_call_sites_truncated": false,
+    "reverse_reach_truncated": false,
+    "test_visibility": {
+      "python": {
+        "files": 83,
+        "test_files": 48
+      }
+    },
+    "warnings": [],
+    "notes": [
+      "A test is a symbol whose file is a test path (directory markers, Go *_test.go, pytest test_*.py / *_test.py, __tests__/). basis call_graph: every hop is a resolved call; framework_relation: the chain crosses REGISTERS / CROSS_RUNTIME_CALL / EVENT_PUBLISHES / GENERATED_BINDING / ORM_ACCESS / MIDDLEWARE hops.",
+      "tests_with_unproven_call_sites counts UNRESOLVED/AMBIGUOUS call sites inside test files: those tests may also be affected but the bundle cannot prove it.",
+      "With include_candidates, chains may also cross candidate edges (call_graph.candidate_edges: the one method of the repository with the called name, receiver type unknown); such tests have basis candidate."
+    ]
+  }
+}

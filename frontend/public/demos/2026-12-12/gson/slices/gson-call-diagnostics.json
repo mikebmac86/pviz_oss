@@ -1,0 +1,3924 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "call_diagnostics",
+  "generated_at": "2026-12-12T13:16:45.750708+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "gson",
+    "node_count": 264,
+    "edge_count": 3416
+  },
+  "params": {
+    "command": "call-diagnostics",
+    "language": null,
+    "status": [
+      "RESOLVED_INTERNAL"
+    ],
+    "reason": null,
+    "symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+    "match": "exact",
+    "identity_only": false,
+    "max_rows": 200,
+    "diagnostics_source": "auto"
+  },
+  "result": {
+    "schema": "pviz.slice.call_diagnostics.v1",
+    "format": {
+      "encoding": "call-diagnostics",
+      "notes": [
+        "UNRESOLVED/AMBIGUOUS/EXTERNAL rows are call_graph.diagnostics samples; RESOLVED_INTERNAL rows are aggregated caller->callee call_graph.edges (summary.count_units; opt-in: --status all).",
+        "dispatch_owner names the interface/owner of a dynamic-dispatch site; possible_callee_symbols are POSSIBLE targets, never resolved edges; external_symbol/external_source give a proven external callee identity.",
+        "Symbol matching (shared with symbol-detail): identity fields match on the full id, the qualified name after '<file>#', or -- for unqualified queries only -- the trailing member leaf; callee_name matches only as 'spelling'. rows[].match_basis names each matching field and its basis.",
+        "PVIZ-236: Go package-level initializers call as '<file>#<pkgvar:NAME>'; query the exact qualified '<pkgvar:NAME>' (query_suggestions offers it for a bare name).",
+        "bundle_coverage.*.bundle_sampled / bundle_truncated: the bundle itself is bounded; summary.rows_truncated: this output is bounded by --max-rows.",
+        "PVIZ-231: with the bundle's full-population sidecar present (diagnostics_population.state 'used'), UNRESOLVED/AMBIGUOUS/EXTERNAL rows are EVERY call site (bundle_coverage.*.rows_source 'sidecar', rows_complete); otherwise they are the bundle samples (rows_source 'bundle_sample')."
+      ]
+    },
+    "filters": {
+      "language": [],
+      "status": [
+        "RESOLVED_INTERNAL"
+      ],
+      "reason": [],
+      "symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+      "match": "exact",
+      "identity_only": false,
+      "diagnostics_source": "auto"
+    },
+    "summary": {
+      "rows_source": "bundle",
+      "rows_in_bundle_scope": 7907,
+      "rows_in_source_scope": 7907,
+      "rows_matched": 284,
+      "rows_emitted": 200,
+      "rows_total": 284,
+      "rows_truncated": true,
+      "max_rows": 200,
+      "resolved_internal_rows": 284,
+      "resolved_internal_call_sites_total": 300,
+      "resolved_internal_incoming_rows": 284,
+      "resolved_internal_incoming_call_sites_total": 300,
+      "count_units": "*_rows: aggregated caller->callee rows; *_call_sites_total: concrete call sites = sum(call_site_count), not len(lines)",
+      "rows_with_external_symbol": 0,
+      "rows_with_dispatch_owner": 0,
+      "rows_with_possible_callees": 0
+    },
+    "bundle_coverage": {
+      "RESOLVED_INTERNAL": {
+        "call_sites_total": 10499,
+        "edge_rows_in_bundle": 7907,
+        "bundle_truncated": false
+      }
+    },
+    "diagnostics_population": {
+      "state": "not_published"
+    },
+    "by_status": {
+      "RESOLVED_INTERNAL": 284
+    },
+    "by_status_total": 1,
+    "by_status_truncated": false,
+    "by_language": {
+      "java": 284
+    },
+    "by_language_total": 1,
+    "by_language_truncated": false,
+    "by_reason": {
+      "java_constructor_call": 284
+    },
+    "by_reason_total": 1,
+    "by_reason_truncated": false,
+    "rows": [
+      {
+        "language": "java",
+        "caller_file": "extras/src/test/java/com/google/gson/interceptors/InterceptorTest.java",
+        "caller_symbol": "extras/src/test/java/com/google/gson/interceptors/InterceptorTest.java#com.google.gson.interceptors.InterceptorTest.setUp",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          50
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "extras/src/test/java/com/google/gson/interceptors/InterceptorTest.java",
+        "caller_symbol": "extras/src/test/java/com/google/gson/interceptors/InterceptorTest.java#com.google.gson.interceptors.InterceptorTest.testCustomTypeAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          112
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "extras/src/test/java/com/google/gson/typeadapters/PostConstructAdapterFactoryTest.java",
+        "caller_symbol": "extras/src/test/java/com/google/gson/typeadapters/PostConstructAdapterFactoryTest.java#com.google.gson.typeadapters.PostConstructAdapterFactoryTest.test",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          34
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "extras/src/test/java/com/google/gson/typeadapters/PostConstructAdapterFactoryTest.java",
+        "caller_symbol": "extras/src/test/java/com/google/gson/typeadapters/PostConstructAdapterFactoryTest.java#com.google.gson.typeadapters.PostConstructAdapterFactoryTest.testList",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          54
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+        "caller_symbol": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testRuntimeTypeAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          34
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+        "caller_symbol": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testRuntimeTypeAdapterRecognizeSubtypes",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          54
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+        "caller_symbol": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testRuntimeTypeIsBaseType",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          70
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+        "caller_symbol": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testDeserializeMissingTypeField",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          132
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+        "caller_symbol": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testDeserializeMissingSubtype",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          149
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+        "caller_symbol": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testSerializeMissingSubtype",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          166
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+        "caller_symbol": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testSerializeCollidingTypeFieldName",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          183
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java",
+        "caller_symbol": "extras/src/test/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactoryTest.java#com.google.gson.typeadapters.RuntimeTypeAdapterFactoryTest.testSerializeWrappedNullValue",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          201
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "extras/src/test/java/com/google/gson/typeadapters/UtcDateTypeAdapterTest.java",
+        "caller_symbol": "extras/src/test/java/com/google/gson/typeadapters/UtcDateTypeAdapterTest.java#com.google.gson.typeadapters.UtcDateTypeAdapterTest",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          35
+        ],
+        "container_key": null,
+        "caller_legacy_symbol": "extras/src/test/java/com/google/gson/typeadapters/UtcDateTypeAdapterTest.java#com.google.gson.typeadapters.UtcDateTypeAdapterTest.<fieldinit>",
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "extras/src/test/java/com/google/gson/typeadapters/UtcDateTypeAdapterTest.java",
+        "caller_symbol": "extras/src/test/java/com/google/gson/typeadapters/UtcDateTypeAdapterTest.java#com.google.gson.typeadapters.UtcDateTypeAdapterTest.testUtcDatesOnJdkBefore1_7",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          64
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "caller_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          123
+        ],
+        "container_key": null,
+        "caller_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<clinit>",
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testCreatingMoreThanOnce",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          55
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testModificationAfterCreate",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          74
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testExcludeFieldsWithModifiers",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          156
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testTransientFieldExclusion",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          170
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeAdapterForCoreType",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          184
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testDisableJdkUnsafe",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          190
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetVersionInvalid",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          211
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testDefaultStrictness",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          221
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetLenient",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          232
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetStrictness",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          244
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeAdapterNotAdapterClass",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          253
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeAdapterForObjectAndJsonElements",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          274
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeAdapterForJsonElements",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          290
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeHierarchyAdapterNotAdapterClass",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          299
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeHierarchyAdapterJsonElements",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          320
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testRegisterTypeHierarchyAdapterJsonElements_Allowed",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          340
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatWithInvalidPattern",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          349
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatWithValidPattern",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          360
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatNullPattern",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          368
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatEmptyPattern",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          387
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatValidStyle",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          400
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonBuilderTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonBuilderTest.java#com.google.gson.GsonBuilderTest.testSetDateFormatInvalidStyle",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          413
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.createGson",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          53
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testFromJson_WrongResultType",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 3,
+        "lines": [
+          120,
+          134,
+          151
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testGetAdapter_Concurrency",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          182
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testGetAdapter_FutureAdapterConcurrency",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          270
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testGetDelegateAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          391
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testNewJsonWriter_Custom",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          443
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testNewJsonReader_Custom",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          478
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonTest.java#com.google.gson.GsonTest.testNewBuilderModification",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          545
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonTypeAdapterTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonTypeAdapterTest.java#com.google.gson.GsonTypeAdapterTest.setUp",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          41
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/GsonTypeAdapterTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/GsonTypeAdapterTest.java#com.google.gson.GsonTypeAdapterTest.assertSerialized",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          159
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java#com.google.gson.LongSerializationPolicyTest.testDefaultLongSerializationIntegration",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          45
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java#com.google.gson.LongSerializationPolicyTest.testDefaultLongSerializationNull",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          55
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java#com.google.gson.LongSerializationPolicyTest.testStringLongSerializationIntegration",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          73
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/LongSerializationPolicyTest.java#com.google.gson.LongSerializationPolicyTest.testStringLongSerializationNull",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          83
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/MixedStreamTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/MixedStreamTest.java#com.google.gson.MixedStreamTest.testWriteHtmlSafeWithoutEscaping",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          201
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/MixedStreamTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/MixedStreamTest.java#com.google.gson.MixedStreamTest.testWriteLenient",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          214
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/ObjectTypeAdapterTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/ObjectTypeAdapterTest.java#com.google.gson.ObjectTypeAdapterTest",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          32
+        ],
+        "container_key": null,
+        "caller_legacy_symbol": "gson/src/test/java/com/google/gson/ObjectTypeAdapterTest.java#com.google.gson.ObjectTypeAdapterTest.<fieldinit>",
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java#com.google.gson.OverrideCoreTypeAdaptersTest.testOverrideWrapperBooleanAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          62
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java#com.google.gson.OverrideCoreTypeAdaptersTest.testOverridePrimitiveBooleanAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          72
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java#com.google.gson.OverrideCoreTypeAdaptersTest.testOverrideStringAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          82
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ArrayTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ArrayTest.java#com.google.gson.functional.ArrayTest.testNullsInArrayWithSerializeNullPropertySetSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          120
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CircularReferenceTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CircularReferenceTest.java#com.google.gson.functional.CircularReferenceTest.testSelfReferenceCustomHandlerSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          83
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CollectionTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CollectionTest.java#com.google.gson.functional.CollectionTest.testCollectionWithoutNoArgsConstructor",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          221
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CollectionTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CollectionTest.java#com.google.gson.functional.CollectionTest.testUserCollectionTypeAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          418
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.setUp",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          49
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.testJsonTypeFieldBasedDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          123
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.testCustomDeserializerReturnsNullForTopLevelObject",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          168
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.testCustomDeserializerReturnsNull",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          180
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.testCustomDeserializerReturnsNullForArrayElements",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          192
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java#com.google.gson.functional.CustomDeserializerTest.testCustomDeserializerReturnsNullForArrayElementsForArrayField",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          205
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java#com.google.gson.functional.CustomSerializerTest.testBaseClassSerializerInvokedForBaseClassFields",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          46
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java#com.google.gson.functional.CustomSerializerTest.testSubClassSerializerInvokedForBaseClassFieldsHoldingSubClassInstances",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          59
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java#com.google.gson.functional.CustomSerializerTest.testSubClassSerializerInvokedForBaseClassFieldsHoldingArrayOfSubClassInstances",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          72
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java#com.google.gson.functional.CustomSerializerTest.testBaseClassSerializerInvokedForBaseClassFieldsHoldingSubClassInstances",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          87
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomSerializerTest.java#com.google.gson.functional.CustomSerializerTest.testSerializerReturnsNull",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          97
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.setUp",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          57
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomDeserializers",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          81
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomNestedSerializers",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          125
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomNestedDeserializers",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          137
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomTypeAdapterDoesNotAppliesToSubClasses",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          154
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomTypeAdapterAppliesToSubClassesSerializedAsBaseClass",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          175
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.createGsonObjectWithFooTypeAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          204
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomSerializerInvokedForPrimitives",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          237
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomDeserializerInvokedForPrimitives",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          250
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomByteArraySerializer",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          262
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomByteArrayDeserializerAndInstanceCreator",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          282
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForCollectionElementSerializationWithType",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          348
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForCollectionElementSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          363
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForCollectionElementDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          377
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForMapElementSerializationWithType",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          392
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForMapElementSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          407
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testCustomAdapterInvokedForMapElementDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          421
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testEnsureCustomSerializerNotInvokedForNullValues",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          435
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testEnsureCustomDeserializerNotInvokedForNullValues",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          446
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java#com.google.gson.functional.CustomTypeAdaptersTest.testRegisterHierarchyAdapterForDate",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          459
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testClassSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          122
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testClassDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          138
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testOverrideBigIntegerTypeAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          364
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testOverrideBigDecimalTypeAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          374
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDefaultDateSerializationUsingBuilder",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          470
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDefaultDateDeserializationUsingBuilder",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          478
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDefaultCalendarSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          487
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDefaultCalendarDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          499
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDefaultGregorianCalendarSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          517
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDefaultGregorianCalendarDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          535
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateSerializationWithStyle",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          566
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateSerializationWithDateStyle",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          596
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateStyleOverwritesPattern",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          616
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateSerializationWithPattern",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          633
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateDeserializationWithPattern",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          644
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateSerializationWithPatternNotOverriddenByTypeAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          657
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testDateSerializationInCollection",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          678
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java#com.google.gson.functional.DefaultTypeAdaptersTest.testJavaTimeZonedDateTimeWithZoneIdThatHasAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          1018
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/DelegateTypeAdapterTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/DelegateTypeAdapterTest.java#com.google.gson.functional.DelegateTypeAdapterTest.setUp",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          47
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/EnumTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/EnumTest.java#com.google.gson.functional.EnumTest.testEnumSubclassWithRegisteredTypeAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          143
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/EscapingTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/EscapingTest.java#com.google.gson.functional.EscapingTest.testGsonAcceptsEscapedAndNonEscapedJsonDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 2,
+        "lines": [
+          79,
+          80
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ExclusionStrategyFunctionalTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ExclusionStrategyFunctionalTest.java#com.google.gson.functional.ExclusionStrategyFunctionalTest.testExcludeTopLevelClassSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          129
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ExclusionStrategyFunctionalTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ExclusionStrategyFunctionalTest.java#com.google.gson.functional.ExclusionStrategyFunctionalTest.testExcludeTopLevelClassSerializationDoesNotImpactDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          138
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ExclusionStrategyFunctionalTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ExclusionStrategyFunctionalTest.java#com.google.gson.functional.ExclusionStrategyFunctionalTest.testExcludeTopLevelClassDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          151
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ExclusionStrategyFunctionalTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ExclusionStrategyFunctionalTest.java#com.google.gson.functional.ExclusionStrategyFunctionalTest.testExcludeTopLevelClassDeserializationDoesNotImpactSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          162
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ExclusionStrategyFunctionalTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ExclusionStrategyFunctionalTest.java#com.google.gson.functional.ExclusionStrategyFunctionalTest.createGson",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          172
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ExposeFieldsTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ExposeFieldsTest.java#com.google.gson.functional.ExposeFieldsTest.setUp",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          42
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/FieldExclusionTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/FieldExclusionTest.java#com.google.gson.functional.FieldExclusionTest.testDefaultInnerClassExclusion",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          50
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/FieldExclusionTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/FieldExclusionTest.java#com.google.gson.functional.FieldExclusionTest.testInnerClassExclusion",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          58
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/FieldExclusionTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/FieldExclusionTest.java#com.google.gson.functional.FieldExclusionTest.testDefaultNestedStaticClassIncluded",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          71
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/FieldNamingTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/FieldNamingTest.java#com.google.gson.functional.FieldNamingTest.getGsonWithNamingPolicy",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          95
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/FormattingStyleTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/FormattingStyleTest.java#com.google.gson.functional.FormattingStyleTest.testDefault",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          67
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/FormattingStyleTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/FormattingStyleTest.java#com.google.gson.functional.FormattingStyleTest.testVariousCombinationsParse",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          83
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/FormattingStyleTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/FormattingStyleTest.java#com.google.gson.functional.FormattingStyleTest.toJson",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          97
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/GsonVersionDiagnosticsTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/GsonVersionDiagnosticsTest.java#com.google.gson.functional.GsonVersionDiagnosticsTest.setUp",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          45
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/InstanceCreatorTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/InstanceCreatorTest.java#com.google.gson.functional.InstanceCreatorTest.testInstanceCreatorReturnsBaseType",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          46
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/InstanceCreatorTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/InstanceCreatorTest.java#com.google.gson.functional.InstanceCreatorTest.testInstanceCreatorReturnsSubTypeForTopLevelObject",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          57
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/InstanceCreatorTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/InstanceCreatorTest.java#com.google.gson.functional.InstanceCreatorTest.testInstanceCreatorReturnsSubTypeForField",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          73
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/InstanceCreatorTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/InstanceCreatorTest.java#com.google.gson.functional.InstanceCreatorTest.testInstanceCreatorForCollectionType",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          89
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/InstanceCreatorTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/InstanceCreatorTest.java#com.google.gson.functional.InstanceCreatorTest.testInstanceCreatorForParametrizedType",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          100
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java#com.google.gson.functional.Java17RecordTest.testFieldNamingStrategy",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          110
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java#com.google.gson.functional.Java17RecordTest.testPrimitiveAdapterNullValue",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          255
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java#com.google.gson.functional.Java17RecordTest.testStaticFieldSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          314
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java#com.google.gson.functional.Java17RecordTest.testStaticFieldDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          336
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java#com.google.gson.functional.Java17RecordTest.testExposeAnnotation",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          361
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java#com.google.gson.functional.Java17RecordTest.testFieldExclusionStrategy",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          371
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java#com.google.gson.functional.Java17RecordTest.testClassReflectionFilter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          416
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java#com.google.gson.functional.Java17RecordTest.testReflectionFilterBlockInaccessible",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          437
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/JavaUtilConcurrentAtomicTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/JavaUtilConcurrentAtomicTest.java#com.google.gson.functional.JavaUtilConcurrentAtomicTest.testAtomicLongWithStringSerializationPolicy",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          73
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/JavaUtilConcurrentAtomicTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/JavaUtilConcurrentAtomicTest.java#com.google.gson.functional.JavaUtilConcurrentAtomicTest.testAtomicLongArrayWithStringSerializationPolicy",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          105
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java#com.google.gson.functional.JsonAdapterAnnotationOnClassesTest.testRegisteredAdapterOverridesJsonAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          91
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java#com.google.gson.functional.JsonAdapterAnnotationOnClassesTest.testRegisteredSerializerOverridesJsonAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          101
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java#com.google.gson.functional.JsonAdapterAnnotationOnClassesTest.testRegisteredDeserializerOverridesJsonAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          112
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java#com.google.gson.functional.JsonAdapterAnnotationOnClassesTest.testDelegating_SameFactoryClass",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          505
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java#com.google.gson.functional.JsonAdapterAnnotationOnClassesTest.testDelegating_SameFactoryInstance",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          530
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java#com.google.gson.functional.JsonAdapterAnnotationOnClassesTest.testDelegating_SameFactoryClass_OnClassAndField",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          563
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java#com.google.gson.functional.JsonAdapterAnnotationOnClassesTest.testDelegating_SameFactoryInstance_OnClassAndField",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          607
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java#com.google.gson.functional.JsonAdapterAnnotationOnClassesTest.testAdapterCreatedByInstanceCreator",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          749
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnFieldsTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnFieldsTest.java#com.google.gson.functional.JsonAdapterAnnotationOnFieldsTest.testRegisteredTypeAdapterTakesPrecedenceOverClassAnnotationAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          68
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnFieldsTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnFieldsTest.java#com.google.gson.functional.JsonAdapterAnnotationOnFieldsTest.testFieldAnnotationTakesPrecedenceOverRegisteredTypeAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          78
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnFieldsTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnFieldsTest.java#com.google.gson.functional.JsonAdapterAnnotationOnFieldsTest.testExcludeSerializePrecedence",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          415
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnFieldsTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnFieldsTest.java#com.google.gson.functional.JsonAdapterAnnotationOnFieldsTest.testExcludeDeserializePrecedence",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          452
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnFieldsTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnFieldsTest.java#com.google.gson.functional.JsonAdapterAnnotationOnFieldsTest.testExcludePrecedence",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          493
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/JsonAdapterSerializerDeserializerTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/JsonAdapterSerializerDeserializerTest.java#com.google.gson.functional.JsonAdapterSerializerDeserializerTest.testJsonAdapterNullSafe",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          207
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/LeniencyTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/LeniencyTest.java#com.google.gson.functional.LeniencyTest.setUp",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          36
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java#com.google.gson.functional.MapAsArrayTypeAdapterTest.testSerializeComplexMapWithTypeAdapter",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          40
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java#com.google.gson.functional.MapAsArrayTypeAdapterTest.testTwoTypesCollapseToOneSerialize",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          65
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java#com.google.gson.functional.MapAsArrayTypeAdapterTest.testTwoTypesCollapseToOneDeserialize",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          77
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java#com.google.gson.functional.MapAsArrayTypeAdapterTest.testDuplicateKeyWithNullFirstValueArrayForm",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          87
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java#com.google.gson.functional.MapAsArrayTypeAdapterTest.testMultipleEnableComplexKeyRegistrationHasNoEffect",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          99
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java#com.google.gson.functional.MapAsArrayTypeAdapterTest.testMapWithTypeVariableSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          114
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java#com.google.gson.functional.MapAsArrayTypeAdapterTest.testMapWithTypeVariableDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          124
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java#com.google.gson.functional.MapAsArrayTypeAdapterTest.testDeserializationWithNullKey",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          136
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java#com.google.gson.functional.MapAsArrayTypeAdapterTest.testDeserializeRawMapNullKey",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          146
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java#com.google.gson.functional.MapAsArrayTypeAdapterTest.testDeserializeRawMapNonComparableKey",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          160
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapAsArrayTypeAdapterTest.java#com.google.gson.functional.MapAsArrayTypeAdapterTest.testDeserializationWithoutExplicitlyEnabled",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          187
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapTest.java#com.google.gson.functional.MapTest.testMapSerializationWithNullValueButSerializeNulls",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          137
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapTest.java#com.google.gson.functional.MapTest.testStringMapDeserializationWithCustomAdapterNullKey",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          178
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapTest.java#com.google.gson.functional.MapTest.testMapSubclassDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          367
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapTest.java#com.google.gson.functional.MapTest.testCustomSerializerForSpecificMapType",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          380
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapTest.java#com.google.gson.functional.MapTest.testMapWithoutNoArgsConstructor",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          436
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapTest.java#com.google.gson.functional.MapTest.testMapSerializationWithNullValuesSerialized",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          465
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapTest.java#com.google.gson.functional.MapTest.testSerializeMaps",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 4,
+        "lines": [
+          561,
+          564,
+          569,
+          571
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapTest.java#com.google.gson.functional.MapTest.testInterfaceTypeMap",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          593
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapTest.java#com.google.gson.functional.MapTest.testInterfaceTypeMapWithSerializer",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 2,
+        "lines": [
+          620,
+          627
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/MapTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/MapTest.java#com.google.gson.functional.MapTest.testGeneralMapField",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          644
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/NamingPolicyTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/NamingPolicyTest.java#com.google.gson.functional.NamingPolicyTest.setUp",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          45
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/NullObjectAndFieldTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/NullObjectAndFieldTest.java#com.google.gson.functional.NullObjectAndFieldTest.setUp",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          47
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/NullObjectAndFieldTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/NullObjectAndFieldTest.java#com.google.gson.functional.NullObjectAndFieldTest.testPrintPrintingObjectWithNulls",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          137
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/NullObjectAndFieldTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/NullObjectAndFieldTest.java#com.google.gson.functional.NullObjectAndFieldTest.testPrintPrintingArraysWithNulls",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          149
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/NullObjectAndFieldTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/NullObjectAndFieldTest.java#com.google.gson.functional.NullObjectAndFieldTest.testCustomTypeAdapterPassesNullSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          228
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/NullObjectAndFieldTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/NullObjectAndFieldTest.java#com.google.gson.functional.NullObjectAndFieldTest.testCustomTypeAdapterPassesNullDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          243
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ObjectTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ObjectTest.java#com.google.gson.functional.ObjectTest.testClassWithDuplicateFields",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          191
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ObjectTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ObjectTest.java#com.google.gson.functional.ObjectTest.testAnonymousLocalClassesCustomSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 2,
+        "lines": [
+          385,
+          401
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ObjectTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ObjectTest.java#com.google.gson.functional.ObjectTest.testAnonymousLocalClassesCustomDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 2,
+        "lines": [
+          413,
+          427
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ObjectTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ObjectTest.java#com.google.gson.functional.ObjectTest.testInnerClassDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          472
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ObjectTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ObjectTest.java#com.google.gson.functional.ObjectTest.testJsonObjectSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          598
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ObjectTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ObjectTest.java#com.google.gson.functional.ObjectTest.testStaticFieldSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          666
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ObjectTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ObjectTest.java#com.google.gson.functional.ObjectTest.testStaticFieldDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          693
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ParameterizedTypesTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ParameterizedTypesTest.java#com.google.gson.functional.ParameterizedTypesTest.testParameterizedTypeDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          73
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ParameterizedTypesTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ParameterizedTypesTest.java#com.google.gson.functional.ParameterizedTypesTest.testParameterizedTypeWithCustomSerializer",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          117
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ParameterizedTypesTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ParameterizedTypesTest.java#com.google.gson.functional.ParameterizedTypesTest.testParameterizedTypesWithCustomDeserializer",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          135
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/ParameterizedTypesTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/ParameterizedTypesTest.java#com.google.gson.functional.ParameterizedTypesTest.testParameterizedTypeWithReaderDeserialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          169
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/PrettyPrintingTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/PrettyPrintingTest.java#com.google.gson.functional.PrettyPrintingTest.setUp",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          46
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/PrimitiveTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/PrimitiveTest.java#com.google.gson.functional.PrimitiveTest.testFloatSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          190
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/PrimitiveTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/PrimitiveTest.java#com.google.gson.functional.PrimitiveTest.testDoubleNaNSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          545
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/PrimitiveTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/PrimitiveTest.java#com.google.gson.functional.PrimitiveTest.testFloatNaNSerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          571
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "java",
+        "caller_file": "gson/src/test/java/com/google/gson/functional/PrimitiveTest.java",
+        "caller_symbol": "gson/src/test/java/com/google/gson/functional/PrimitiveTest.java#com.google.gson.functional.PrimitiveTest.testDoubleInfinitySerialization",
+        "callee_file": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+        "callee_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()",
+        "confidence": 0.85,
+        "reason": "java_constructor_call",
+        "call_site_count": 1,
+        "lines": [
+          609
+        ],
+        "container_key": null,
+        "callee_legacy_symbol": "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      }
+    ],
+    "warnings": [],
+    "match_resolution": {
+      "query_qualified": true,
+      "identities_matched": 1,
+      "leaf_only_identities_matched": 0,
+      "name_level_union": false,
+      "identities": [
+        "gson/src/main/java/com/google/gson/GsonBuilder.java#com.google.gson.GsonBuilder.<init>()"
+      ],
+      "identities_total": 1,
+      "identities_truncated": false,
+      "leaf_only_identities": [],
+      "leaf_only_identities_total": 0,
+      "leaf_only_identities_truncated": false,
+      "rows_matched_by_callee_spelling_only": 0
+    },
+    "query_suggestions": []
+  }
+}

@@ -1,0 +1,95 @@
+# .github/workflows/trace-matrix.yml
+#
+# The test trace matrix (docs/TRACE_MATRIX.md): which tests execute which code.
+#
+# Weekly, and on demand. Builds the backend image from this commit, runs the engine and backend
+# suites with a per-test coverage context (about three times slower than the gate's run, which is
+# why this is not part of release-gates), and regenerates the matrix with dev/trace/trace_matrix.py.
+#
+# It never fails on a percentage. It reports whether docs/TRACE_MATRIX.md is still what the suites
+# measure, and uploads the regenerated Markdown and the interactive page (the area by test-file
+# matrix, with timings) as the `trace-matrix` artifact. Committing the regenerated file is a
+# person's decision.
+name: trace-matrix
+
+on:
+  schedule:
+    - cron: "41 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: trace-matrix-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  trace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - name: Free runner disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup \
+                      /opt/hostedtoolcache/CodeQL /usr/share/swift /usr/local/share/boost
+          docker image prune --all --force >/dev/null
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - name: Build the backend image (load locally, no push)
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: ./backend
+          file: ./backend/Dockerfile
+          load: true
+          build-args: GIT_SHA=${{ github.sha }}
+          tags: pviz-ci/backend:${{ github.sha }}
+          cache-from: type=gha,scope=backend-image      # the layers release-gates exports (2026-12-03)
+      - name: Engine suite with a per-test coverage context
+        env: { PVIZ_TEST_COVERAGE: "1", PVIZ_TEST_COVERAGE_CONTEXTS: "1" }
+        run: bash tests/run_engine_tests.sh pviz-ci/backend:${{ github.sha }} "$RUNNER_TEMP/trace/engine" 1 -q
+      - name: Backend suite with a per-test coverage context
+        env: { PVIZ_TEST_COVERAGE: "1", PVIZ_TEST_COVERAGE_CONTEXTS: "1" }
+        run: bash tests/run_backend_tests.sh pviz-ci/backend:${{ github.sha }} "$RUNNER_TEMP/trace/backend" -q
+      - name: Extract the per-test coverage inside the test image (it has the sources and the coverage library)
+        run: |
+          set -euo pipefail
+          IMG="pviz-p1/backend-test:$(echo "pviz-ci/backend:${{ github.sha }}" | tr '/:@' '___')"
+          chmod -R a+rwX "$RUNNER_TEMP/trace"
+          for pair in "engine:engine/run1/.coverage" "backend:backend/.coverage"; do
+            name="${pair%%:*}"; data="${pair##*:}"
+            docker run --rm --network none -v "$PWD/dev/trace:/trace:ro" -v "$RUNNER_TEMP/trace:/data" -w /app \
+              --entrypoint python "$IMG" /trace/trace_matrix.py extract "/data/$data" "/data/$name.json"
+          done
+      - name: Regenerate the matrix and compare it with the committed one
+        run: |
+          set +e
+          python3 dev/trace/trace_matrix.py build \
+            --engine "$RUNNER_TEMP/trace/engine.json" --backend "$RUNNER_TEMP/trace/backend.json" \
+            --junit-engine "$RUNNER_TEMP/trace/engine/run1/engine-junit.xml" \
+            --junit-backend "$RUNNER_TEMP/trace/backend/backend-junit.xml" \
+            --commit "${GITHUB_SHA::7}" --html "$RUNNER_TEMP/trace/trace-matrix.html" \
+            --check --write-candidate "$RUNNER_TEMP/trace/TRACE_MATRIX.md" | tee "$RUNNER_TEMP/trace/status.txt"
+          rc=${PIPESTATUS[0]}
+          {
+            echo "### Trace matrix"
+            echo
+            cat "$RUNNER_TEMP/trace/status.txt"
+            if [ "$rc" -ne 0 ]; then
+              echo
+              echo "docs/TRACE_MATRIX.md no longer matches what the suites measure. The regenerated file is in the"
+              echo "\`trace-matrix\` artifact (TRACE_MATRIX.md): review it and commit it in place of the old one."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit 0
+      - name: Upload the matrix
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: trace-matrix
+          path: |
+            ${{ runner.temp }}/trace/trace-matrix.html
+            ${{ runner.temp }}/trace/TRACE_MATRIX.md
+            ${{ runner.temp }}/trace/status.txt
+          retention-days: 90

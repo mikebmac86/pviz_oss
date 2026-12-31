@@ -1,0 +1,7 @@
+# Test runner: the application backend image plus test-only tools.
+# The application image itself is unchanged; tests live outside backend/ (its build context).
+ARG BACKEND_IMAGE=pviz-p1/backend:1cece2c
+FROM ${BACKEND_IMAGE}
+USER root
+RUN pip install --no-cache-dir pytest==8.3.3 pytest-timeout==2.3.1 jsonschema==4.23.0 pytest-cov==6.0.0 pytest-xdist==3.8.0 execnet==2.1.2
+USER appuser

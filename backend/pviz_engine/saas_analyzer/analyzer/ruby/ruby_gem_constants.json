@@ -1,0 +1,22 @@
+{
+ "schema": "ruby_gem_constants@v1",
+ "note": "Top-level constants whose gem is not named after them. Everything else is matched by Ruby's naming convention in ruby_call_graph._gem_backed_constant. Each row is the constant a gem's lib/ directory defines at top level (the Rails family from the rails gems' lib/, FactoryBot from factory_bot / factory_bot_rails, RSpec from rspec-core).",
+ "constants": {
+  "ActionCable": ["actioncable", "rails"],
+  "ActionController": ["actionpack", "rails"],
+  "ActionDispatch": ["actionpack", "rails"],
+  "ActionMailbox": ["actionmailbox", "rails"],
+  "ActionMailer": ["actionmailer", "rails"],
+  "ActionText": ["actiontext", "rails"],
+  "ActionView": ["actionview", "rails"],
+  "ActiveJob": ["activejob", "rails"],
+  "ActiveModel": ["activemodel", "rails"],
+  "ActiveRecord": ["activerecord", "rails"],
+  "ActiveStorage": ["activestorage", "rails"],
+  "ActiveSupport": ["activesupport", "rails"],
+  "Arel": ["activerecord", "rails"],
+  "FactoryBot": ["factory_bot", "factory_bot_rails"],
+  "Rails": ["railties", "rails"],
+  "RSpec": ["rspec", "rspec-core", "rspec-rails"]
+ }
+}

@@ -1,0 +1,52 @@
+# Core web stack
+# REMEDIATION Phase 2 item 5: starlette 0.41.3 had six published advisories (multipart and Range
+# header denial of service among them); 1.3.1 is the first release with all of them fixed.
+fastapi==0.162.5
+starlette==1.10.0
+uvicorn[standard]==0.54.0
+fastapi-limiter==0.1.6
+tree-sitter-language-pack==1.8.1
+tree-sitter==0.25.2
+# clang's front end for the C / C++ call bindings (analyzer/treesitter_structural/clang_refine.py); the wheel
+# carries libclang.so, the headers come from the image's build-essential
+libclang==18.1.1
+
+# Database
+SQLAlchemy>=2.0,<3.0
+psycopg2-binary
+alembic>=1.13,<2.0
+
+# Redis / background jobs
+redis
+rq
+psycopg[binary]
+
+# Auth / security
+# REMEDIATION Phase 2 item 5: PyJWT replaces python-jose (an open advisory with no fixed release,
+# and it pulled in ecdsa, rsa and pyasn1, each with advisories, for algorithms the service never
+# uses: sessions are HS256). cryptography is a direct dependency (services/job_secrets.py: Fernet);
+# it used to arrive through python-jose's extra. bcrypt and GitPython were installed but never
+# imported (passwords are pbkdf2_sha256; clones run the git binary).
+PyJWT==2.15.1
+cryptography
+passlib
+python-multipart
+pydantic[email]
+pydantic_settings
+
+# HTTP (OAuth provider calls)
+httpx
+
+# S3 / MinIO
+boto3
+
+# Settings / env
+python-dotenv
+
+# Email
+aiosmtplib
+
+# AI Wrapper
+
+# Rust support
+tomli>=2.5.0; python_version < '3.11'

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "pviz-slice@v1 envelope (as emitted by backend/pviz_engine/slicer)",
+  "type": "object",
+  "required": ["pviz_slice", "schema_version", "tool", "generated_at", "bundle", "params", "result"],
+  "properties": {
+    "pviz_slice": {"const": true},
+    "schema_version": {"const": "pviz-slice@v1"},
+    "tool": {"type": "string", "pattern": "^[a-z_]+$"},
+    "generated_at": {"type": "string"},
+    "bundle": {"type": "object", "required": ["node_count", "edge_count"],
+               "properties": {"node_count": {"type": "integer", "minimum": 0}, "edge_count": {"type": "integer", "minimum": 0}}},
+    "params": {"type": "object"},
+    "result": {"type": "object"}
+  }
+}

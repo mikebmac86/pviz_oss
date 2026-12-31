@@ -1,0 +1,43 @@
+# dev/phase6b/rehearsal/rehearsal.override.yml - local deploy/rollback rehearsal of
+# deploy/docker-compose.yml (compose project pviz-rehearsal). Never used in production.
+#
+# * Every service is on internal-only networks: no egress to Stripe, Gemini, SMTP, GHCR.
+# * Backend services also join the dev stack's internal network to reach its Postgres
+#   (database pviz_rehearsal), Valkey (DB index 1) and MinIO (prefix rehearsal-*).
+# * Caddy alone joins a bridge network to publish 127.0.0.1:18080 and runs the
+#   rehearsal Caddyfile (the model with *.localhost hosts over plain HTTP).
+
+x-dev-net: &dev-net
+  networks: [default, pviz-dev]
+
+services:
+  caddy:
+    ports: !override
+      - "127.0.0.1:18080:80"
+    volumes: !override
+      - ./caddy-rehearsal:/etc/caddy:ro
+      - ../logs/caddy:/var/log/caddy
+      - caddy_data:/data
+      - caddy_config:/config
+    networks: [default, edge]
+  api: *dev-net
+  worker: *dev-net
+  worker_slice: *dev-net
+  worker_llm: *dev-net
+  worker_llm_export: *dev-net
+  frontend:
+    networks: [default]
+  pviz-mcp-server:
+    networks: [default]
+    environment:
+      # Rehearsal host name; production uses the default allowlist (mcp.pvizgenerator.com).
+      ALLOWED_HOSTS: mcp.localhost,localhost,127.0.0.1,pviz-mcp-server
+      MCP_ALLOWED_HOSTS: mcp.localhost,localhost,127.0.0.1,pviz-mcp-server
+
+networks:
+  default:
+    internal: true
+  edge: {}
+  pviz-dev:
+    external: true
+    name: pviz-local_pviz-internal
