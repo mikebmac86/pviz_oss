@@ -1,8 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 // Small builders shared by the page tests: API errors as lib/api/client.ts throws them, JSON responses for a
 // stubbed fetch, and a readable view of the requests a page sent through that stub.
-import type { Mock } from "vitest";
-
 import type { ApiError } from "@/lib/api/client";
 
 export function apiError(status: number, code: string, message = "", more: Partial<ApiError> = {}): ApiError {
@@ -25,7 +23,8 @@ export interface SentRequest {
 }
 
 /** Every request made through a stubbed fetch, with the JSON body parsed. */
-export function sentRequests(fetchMock: Mock): SentRequest[] {
+// Typed by the one thing it reads, so any vi.fn() fits (the Mock type changed between Vitest majors).
+export function sentRequests(fetchMock: { mock: { calls: unknown[][] } }): SentRequest[] {
   return fetchMock.mock.calls.map(([url, init]) => {
     const i = (init ?? {}) as RequestInit;
     const rawBody = typeof i.body === "string" ? i.body : undefined;

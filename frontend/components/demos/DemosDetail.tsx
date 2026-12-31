@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 import Link from "next/link";
 import { Fragment, type ReactNode } from "react";
-import { Download, Github, ArrowRight, FileArchive, Layers } from "lucide-react";
+import { Download, FolderGit2, ArrowRight, FileArchive, Layers } from "lucide-react";
 import type { CallScope, Demo, FindingKind } from "@/lib/demos";
 import { formatBytes } from "@/lib/demos";
 import { DemoGlance } from "@/components/demos/DemoGlance";
@@ -91,7 +91,7 @@ export function DemoDetail({ demo, archivedIn }: { demo: Demo; archivedIn?: { id
         <Fact label="Source">
           {demo.githubUrl ? (
             <a href={`${demo.githubUrl}/tree/${p.commit}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-emerald-400 hover:text-emerald-300">
-              <Github className="h-3.5 w-3.5" />
+              <FolderGit2 className="h-3.5 w-3.5" />
               {p.repository}
             </a>
           ) : (
