@@ -3,7 +3,7 @@
 // (POST /jobs/github for GitHub, POST /jobs/repo for the others).
 "use client";
 
-import { FileJson, FolderGit2, GitBranch, Github, Gitlab, Info, Loader2, Lock, Scissors } from "lucide-react";
+import { FileJson, FolderGit2, GitBranch, Info, Loader2, Lock, Scissors } from "lucide-react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useRef, useState, type FormEvent } from "react";
@@ -129,14 +129,8 @@ function NewAnalysisForm() {
             Repository
           </label>
           <div className="relative mt-1.5">
-            {/* the host's own mark where the icon set has one; Bitbucket gets a neutral repository icon */}
-            {provider === "gitlab" ? (
-              <Gitlab aria-hidden className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-            ) : provider === "bitbucket" ? (
-              <FolderGit2 aria-hidden className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-            ) : (
-              <Github aria-hidden className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-            )}
+            {/* one neutral repository icon for every host (the icon set has no brand marks) */}
+            <FolderGit2 aria-hidden className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
               id="repo"
               name="repo"

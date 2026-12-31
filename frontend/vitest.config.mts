@@ -7,7 +7,7 @@ export default defineConfig({
   resolve: {
     alias: { "@": fileURLToPath(new URL("./", import.meta.url)) },
   },
-  esbuild: { jsx: "automatic" },
+  oxc: { jsx: { runtime: "automatic" } },
   test: {
     environment: "jsdom",
     setupFiles: ["./tests/setup.ts"],
@@ -17,10 +17,7 @@ export default defineConfig({
     unstubEnvs: true,
     // Node 25 and later define a global `localStorage` that does not work without --localstorage-file and hides
     // jsdom's, so every test that touches storage failed on Node 26. The flag keeps Node's out of the workers.
-    poolOptions: {
-      forks: { execArgv: ["--no-experimental-webstorage"] },
-      threads: { execArgv: ["--no-experimental-webstorage"] },
-    },
+    execArgv: ["--no-experimental-webstorage"],
     // `npm run test:coverage`: line coverage of the application code (not measured in CI).
     coverage: {
       provider: "v8",

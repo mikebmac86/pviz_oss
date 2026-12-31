@@ -2,7 +2,7 @@
 // components/demos/DemosShell.tsx
 import Link from "next/link";
 import { SiteNav } from "@/components/SiteNav";
-import { ArrowLeft, Github } from "lucide-react";
+import { ArrowLeft, FolderGit2 } from "lucide-react";
 import type { ReactNode } from "react";
 import { DEMOS, ANALYSIS_DATE, type Demo } from "@/lib/demos";
 import { SiteFooter } from "@/components/layout/SiteFooter";
@@ -69,7 +69,7 @@ export function DemosShell({
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 transition-colors"
                   >
-                    <Github className="h-4 w-4" />
+                    <FolderGit2 className="h-4 w-4" />
                     <span>View on GitHub</span>
                   </a>
                 </div>
