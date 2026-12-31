@@ -156,7 +156,7 @@ PY
 # (Microsoft.CodeAnalysis.CSharp, from nuget.org at image build time), self-contained publish; the
 # SDK's reference packs ship with it as the trusted references of its compilations. Analyzed
 # repositories are never built or restored (no MSBuild at analysis time).
-FROM mcr.microsoft.com/dotnet/sdk:8.0@sha256:6ba9644da07bb5b560a402acec9ca38711a0762969f1b61da261df5c9f6f85da AS engine_csharpextract_build
+FROM mcr.microsoft.com/dotnet/sdk:8.0@sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5 AS engine_csharpextract_build
 COPY pviz_engine/tools/csharpextract /src/tools/csharpextract
 WORKDIR /src/tools/csharpextract
 ENV DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1
