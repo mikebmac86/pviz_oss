@@ -7,13 +7,13 @@
 # (Caddy's "respond") or the application (the API adds X-Frame-Options to every response),
 # the expectation, and PASS/FAIL.
 #
-#   /health, /health/ready, /health/live, /internal/llm-report,
-#   /billing/stripe-webhook/health          404 from the edge (blocked)
-#   GET /billing/stripe-webhook             405 from the API: the receiver route is reachable
-#                                           (only POST is allowed; a blocking matcher would
-#                                           answer 404 from the edge)
-#   /auth/me without a token                401 from the API
 #   website /                               200
+#   api /                                   200
+#   /health, /health/ready, /health/live,
+#   /internal/llm-report, /billing/*        404 from the edge or the API: these routes are retired or
+#                                           never public (billing was removed with the S2 backend), so
+#                                           anything but 404 means something is exposed
+#   /auth/me without a token                401 from the API
 #
 # usage: public_edge_check.sh [SITE_URL API_URL] [-- extra curl args]
 #   defaults: https://pvizgenerator.com https://api.pvizgenerator.com
@@ -37,12 +37,13 @@ probe() {  # url expected-status expected-origin(edge|app|any) label
 }
 
 probe "$SITE/" 200 any "website"
-probe "$API/health" 404 edge "api /health blocked"
-probe "$API/health/ready" 404 edge "api /health/ready blocked"
-probe "$API/health/live" 404 edge "api /health/live blocked"
-probe "$API/internal/llm-report" 404 edge "api /internal/llm-report blocked"
-probe "$API/billing/stripe-webhook/health" 404 edge "api /billing/stripe-webhook/health blocked"
-probe "$API/billing/stripe-webhook" 405 app "api webhook receiver reachable (GET -> 405)"
+probe "$API/" 200 app "api root"
+probe "$API/health" 404 any "api /health not served"
+probe "$API/health/ready" 404 any "api /health/ready not served"
+probe "$API/health/live" 404 any "api /health/live not served"
+probe "$API/internal/llm-report" 404 any "api /internal/llm-report not served"
+probe "$API/billing/stripe-webhook" 404 any "api /billing/stripe-webhook retired"
+probe "$API/billing/stripe-webhook/health" 404 any "api /billing/stripe-webhook/health retired"
 probe "$API/auth/me" 401 app "api /auth/me without a token"
 echo "PUBLIC_EDGE=$([ "$fails" = 0 ] && echo PASS || echo FAIL) ($fails failed)"
 [ "$fails" = 0 ]
