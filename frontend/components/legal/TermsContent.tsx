@@ -21,6 +21,10 @@ export function TermsContent() {
           to reading them, and focused “slices” of those results for you to download. The service is free to use with
           an account.
         </p>
+        <p>
+          The PViz software is published separately under the GNU AGPL-3.0 (see the source repository). These terms
+          cover your use of this hosted service, not your rights to the software.
+        </p>
       </section>
       <section>
         <h2>2. Your account</h2>

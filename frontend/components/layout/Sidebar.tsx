@@ -7,6 +7,7 @@ import { usePathname } from "next/navigation";
 import { NavLinks } from "./NavLinks";
 import { APP_FOOTER_LINKS } from "./navItems";
 import { PVizMark } from "@/components/PVizMark";
+import { SourceLink } from "./SourceLink";
 
 export default function Sidebar() {
   const pathname = usePathname();
@@ -43,6 +44,9 @@ export function FooterLinks({ onNavigate }: { onNavigate?: () => void }) {
             </Link>
           </li>
         ))}
+        <li>
+          <SourceLink className="text-slate-400 hover:text-emerald-300 transition-colors" />
+        </li>
       </ul>
       <p className="mt-2 text-xs text-slate-400">© {new Date().getFullYear()} PViz</p>
     </div>
