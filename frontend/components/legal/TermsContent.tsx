@@ -1,9 +1,8 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 // components/legal/TermsContent.tsx — Terms of Service for the free service.
 //
-// PROVISIONAL (PVIZ-RELAUNCH-008, revised in 009: verification checks, no automated sign-ups,
-// support expectations): written to match the implemented free service. Not legal advice and not
-// approved; every section needs owner / legal review before publication (validation/P6b/REPORT.md, L-1). The paid-service terms it replaces are in git history.
+// Written to match the implemented free service: verification checks, no automated sign-ups, support expectations.
+// The paid-service terms it replaces are in git history.
 import Link from "next/link";
 import { SUPPORT_EMAIL } from "@/lib/faqContent";
 import { LegalDoc } from "./LegalDoc";
