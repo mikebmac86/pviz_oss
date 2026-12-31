@@ -1,11 +1,9 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 // components/legal/PrivacyContent.tsx — Privacy policy for the free service.
 //
-// PROVISIONAL (PVIZ-RELAUNCH-008, revised in 009 for the anti-abuse checks and the feedback form):
-// describes the data handling actually implemented by the backend. Not legal advice and not
-// approved; owner / legal review required before publication (validation/P6b/REPORT.md, L-2),
-// including the naming of hosting, storage and email providers, which this draft describes only
-// by role. Cloudflare is named because its Turnstile check is visible on the forms.
+// Describes the data handling the backend actually implements (including the anti-abuse checks and the feedback form).
+// Hosting, storage and email providers are described by role; Cloudflare is named because its Turnstile check is
+// visible on the forms.
 import { SUPPORT_EMAIL } from "@/lib/faqContent";
 import { LegalDoc } from "./LegalDoc";
 

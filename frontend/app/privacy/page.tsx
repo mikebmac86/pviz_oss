@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-// app/privacy/page.tsx — public Privacy Policy (provisional text: components/legal/PrivacyContent.tsx).
+// app/privacy/page.tsx — public Privacy Policy (text: components/legal/PrivacyContent.tsx).
 import { SiteNav } from "@/components/SiteNav";
 import { PrivacyContent } from "@/components/legal/PrivacyContent";
 import { SiteFooter } from "@/components/layout/SiteFooter";
