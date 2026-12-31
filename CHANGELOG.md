@@ -7,10 +7,18 @@ entries before s2-13 are shorter than later ones.
 
 ## Unreleased (on `main`, not yet deployed)
 
-- The frontend image runs Node 26 (LTS) instead of Node 20, which reached end of life in April 2026.
-- The backend image also carries the license files of the Rust crates and of the Java and Kotlin jars.
-- A "PViz is now open source" notice on the public pages and a "Source code" link in the footer. They point at the new
-  repository, so this ships after the export.
+Nothing yet.
+
+## s2-17, 2026-12-31
+
+The first release built from the public repository. The site now says it is open source: a dismissible notice on the
+public pages, a "Source code" link in the footer of every page and in the footer of the signed-in app, a new FAQ entry,
+a paragraph on the About page and a line in the Terms that separates the software license from the terms of the hosted
+service. The feedback answer names the issue tracker and private security reporting. The GitHub and GitLab icons in the
+site are replaced by one neutral repository icon. The frontend image runs Node 26 (LTS) instead of Node 20, which
+reached end of life in April 2026. The backend image also carries the license files of the Rust crates and of the Java
+and Kotlin jars, and the C# helper is built on the .NET 8.0.428 SDK. No change to analysis results. Test tooling was
+upgraded (Vitest 5, jsdom 31, jest-dom 8, lucide-react 1) and does not ship in the images.
 
 ## s2-16, 2026-12-31
 
