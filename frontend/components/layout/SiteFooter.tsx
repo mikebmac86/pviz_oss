@@ -9,7 +9,7 @@
 // sidebar carries the same links, Feedback included (components/layout/navItems.tsx).
 import Link from "next/link";
 import { PVizMark } from "@/components/PVizMark";
-import { OPEN_SOURCE_NOTICE_ENABLED, OPEN_SOURCE_REPO_URL } from "@/lib/openSource";
+import { SourceLink } from "./SourceLink";
 
 type Variant = "public" | "compact";
 
@@ -33,16 +33,6 @@ const LINKS: Record<Variant, { href: string; label: string }[]> = {
     { href: "/contact", label: "Feedback" },
   ],
 };
-
-// The AGPL (section 13) asks a hosted modified version to offer its users the source: a link on every page's footer.
-function SourceLink({ className }: { className: string }) {
-  if (!OPEN_SOURCE_NOTICE_ENABLED) return null;
-  return (
-    <a href={OPEN_SOURCE_REPO_URL} target="_blank" rel="noopener noreferrer" className={className}>
-      Source code
-    </a>
-  );
-}
 
 export function SiteFooter({ variant = "public", className = "" }: { variant?: Variant; className?: string }) {
   const links = LINKS[variant];

@@ -2,6 +2,7 @@
 // components/about/AboutContent.tsx — the About page body, shared by /about and the
 // signed-in /dashboard/about (PVIZ-RELAUNCH-009: the signed-in copy had drifted into unsupported claims).
 import Link from "next/link";
+import { OPEN_SOURCE_REPO_URL } from "@/lib/openSource";
 
 function Card({ title, subtitle, children }: {
   title: string;
@@ -156,6 +157,18 @@ export function AboutContent({ inApp = false }: { inApp?: boolean }) {
               <p className="text-slate-400">
                 The guiding principle has been consistent: make implicit structure explicit, then let
                 understanding follow.
+              </p>
+              <p>
+                PViz is free software under the AGPL-3.0. The source for the analyzer, the API and this site is{" "}
+                <a
+                  href={OPEN_SOURCE_REPO_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-emerald-300 underline underline-offset-4 hover:no-underline"
+                >
+                  on GitHub
+                </a>
+                ; bug reports and fixes are welcome.
               </p>
             </div>
           </Card>

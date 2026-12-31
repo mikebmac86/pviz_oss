@@ -7,6 +7,7 @@
 // each account's actual limits).
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { OPEN_SOURCE_REPO_URL } from "@/lib/openSource";
 
 export type FAQItem = {
   id: string;
@@ -37,6 +38,24 @@ export const FAQS: FAQItem[] = [
     answer:
       "Yes. PViz is free to use with an account. To keep it available for everyone, each account has fair-use limits on the number of analyses and slices and on repository size. Your usage page shows your exact limits and when used allowance frees up.",
     searchText: "price cost free limits quota",
+  },
+  {
+    id: "open-source",
+    category: "Overview",
+    question: "Is PViz open source? Can I run it myself?",
+    answer: (
+      <>
+        Yes. PViz is free software under the GNU AGPL-3.0, and the source for the analyzer, the API and this website is
+        on{" "}
+        <a href={OPEN_SOURCE_REPO_URL} target="_blank" rel="noopener noreferrer" className={a}>
+          GitHub
+        </a>
+        . You can read it, run your own copy, or send a fix. The README shows how to analyze a repository from the
+        command line with Docker. The software&apos;s licence is separate from the Terms, which cover use of this hosted
+        service.
+      </>
+    ),
+    searchText: "open source license licence agpl github source code self host run locally docker command line",
   },
   {
     id: "what-does-pviz-produce",
@@ -369,7 +388,12 @@ export const FAQS: FAQItem[] = [
         <a href={`mailto:${SUPPORT_EMAIL}`} className={a}>
           {SUPPORT_EMAIL}
         </a>
-        . Include the analysis ID from the analysis page if your question is about a specific analysis. Replies and
+        . Bug reports and ideas can also go to the project&apos;s{" "}
+        <a href={`${OPEN_SOURCE_REPO_URL}/issues`} target="_blank" rel="noopener noreferrer" className={a}>
+          issue tracker
+        </a>{" "}
+        on GitHub; please report a security problem privately, as the repository&apos;s security policy describes.
+        Include the analysis ID from the analysis page if your question is about a specific analysis. Replies and
         fixes depend on availability; there are no support hours or guaranteed response times.
       </>
     ),
