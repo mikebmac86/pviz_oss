@@ -57,6 +57,16 @@ updates:
       # Types for the Node.js major the image runs (node:26).
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
+      # Test and icon libraries: majors change the test runner, the DOM environment and every icon import, so they
+      # are planned with the frontend suites rather than merged from a bot. vitest and its coverage plugin move together.
+      - dependency-name: vitest
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@vitest/coverage-v8"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: jsdom
+        update-types: ["version-update:semver-major"]
+      - dependency-name: lucide-react
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: docker
     directory: /backend
     schedule: { interval: weekly }
@@ -74,6 +84,9 @@ updates:
       - dependency-name: gradle
         update-types: ["version-update:semver-major", "version-update:semver-minor"]
       - dependency-name: mcr.microsoft.com/dotnet/sdk
+        update-types: ["version-update:semver-major"]
+      # Dependabot reports the same image as dotnet/sdk on some hosts; both names are held.
+      - dependency-name: dotnet/sdk
         update-types: ["version-update:semver-major"]
       - dependency-name: composer
         update-types: ["version-update:semver-major"]
