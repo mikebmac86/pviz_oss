@@ -13,10 +13,10 @@ checks). The history of the private repository is not published.
    `dev/oss/export_clean.sh --ref main --out ../pviz-export --repo OWNER/REPO --author "Name <ID+user@users.noreply.github.com>"`
 5. Scan the result with the pinned secret scanner (no history is involved, so use `--no-git`):
    `docker run --rm -v "$PWD/../pviz-export:/repo:ro" -w /repo zricethezav/gitleaks:v8.21.2 detect --source . --no-git --redact --no-banner`
-6. Create the empty GitHub repository (it stays private until step 8). Before the first push, add the Actions secrets
-   the publish job needs. A moved repository publishes with the job's own `GITHUB_TOKEN`; no secret is needed once each
-   package's "Manage Actions access" lists the new repository with the Write role (set this before the first push to
-   `main`, which starts that job).
+6. Create the empty GitHub repository (it stays private until step 8). The publish job logs in to GHCR with the job's
+   own `GITHUB_TOKEN`, so no secret is needed, but each package (`pviz-api`, `pviz-worker`, `pviz-frontend`) must list
+   the new repository under "Manage Actions access" with the Write role. Set that before the first push to `main`,
+   which starts the job.
 7. Push the export. Check that the `release-gates` run is green.
 8. Make the repository public, and then, in the same sitting, apply the settings below. On a free GitHub plan a
    private repository cannot have rulesets, branch protection or private vulnerability reporting (the API answers
