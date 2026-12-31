@@ -1,0 +1,665 @@
+---
+title: "Legacy Code Onboarding in 2 Hours: A Structural Analysis Framework"
+description: "A practical 2-hour framework for understanding unfamiliar codebases through structural analysis, not comprehensive reading. Learn to identify risk, coupling, and technical debt without reading every line."
+date: "2026-01-30"
+slug: "legacy-code-onboarding-2-hours"
+tags: ["legacy-code", "dependency-analysis", "software-architecture", "refactoring", "technical-debt"]
+---
+
+It's January 2026.
+
+You've been handed a 485,000-line codebase. It's "mission-critical." The team that built it left six months ago. Documentation is sparse. Tests are incomplete. Deployment is manual.
+
+Monday is in 72 hours.
+
+This is legacy code.
+
+Not because it's old. Because you're afraid to change it.
+
+Your manager asks: "Can we safely add this feature?" You need to answer with confidence, not hope. But where do you even start?
+
+Most engineers reach for the README, scan a few files, grep for keywords, and try to mentally reconstruct how everything fits together. This is exhausting, slow, and often misleading. After hours of reading, you still don't know which modules are safe to modify, which changes will cascade unexpectedly, or what can be deleted.
+
+Here's the professional approach: **Stop trying to learn everything. Start understanding structure.**
+
+This post walks through a practical 2-hour framework for orienting yourself in unfamiliar codebases—focusing on the questions that matter when you're under time pressure and need to make decisions, not just learn.
+
+## What Makes Code "Legacy"
+
+Legacy code isn't defined by age. It's defined by fear.
+
+You're working with legacy code when:
+- You don't know what will break when you make a change
+- Tests don't give you confidence (or don't exist)
+- The original authors are unavailable
+- Documentation doesn't match reality
+- Behavior only reveals itself in production—often because it depends on data volume, timing, or integrations that tests never exercised
+
+A 10-year-old codebase with clear structure and good tests isn't legacy. A 6-month-old prototype that got pushed to production without refactoring is.
+
+The difference isn't age—it's predictability.
+
+## The Traditional Approach (And Why It Fails)
+
+When engineers join a legacy project, they typically:
+1. Read the README
+2. Skim architectural docs (if they exist)
+3. Open "important-looking" files
+4. Try to trace execution paths
+5. Ask questions in Slack
+6. Hope nothing breaks
+
+This fails because **large systems don't reveal themselves through details first.** They start at the level of details—individual functions, variable names, file organization.
+
+After days of this approach, you might know:
+- What some individual functions do
+- How a few modules are structured
+- Names of key classes
+
+But you still don't know:
+- Which parts are safe to change
+- What depends on what
+- Where technical debt is concentrated
+- What can be deleted
+
+The goal isn't comprehensive understanding. The goal is **operational confidence**—knowing where to focus, what to avoid, and what questions to ask.
+
+### The Cost of the Wrong Approach
+
+Consider a common pattern: an engineer spends weeks reading through a large monolith before touching a single line. When they finally make a "safe" change — adding a new field to a response object — it breaks checkout for a subset of mobile users. The field name conflicted with a deprecated-but-still-used field in an older client.
+
+They'd read thousands of lines of backend code but never looked at the dependency graph to see how many API consumers were coupled to that response structure. Weeks of reading. Zero understanding of the actual risk surface.
+
+This isn't a failure of diligence. It's a failure of method. Reading code line-by-line is like trying to understand a city by reading every street sign. You'll know the names of things, but you won't understand how the city works.
+
+## The Professional Shift: From Understanding to Risk Control
+
+Stop asking: "How does this work?"
+
+Start asking:
+- "What happens if I change this?"
+- "Which modules are coupled?"
+- "Where is the blast radius?"
+- "What can I safely ignore?"
+
+This is the mindset shift that defines senior engineers. You're not trying to learn the codebase. You're trying to control risk while operating within it.
+
+## The 2-Hour Framework
+
+This framework assumes you have:
+- A dependency graph of the codebase (via static analysis)
+- 2 hours of focused time
+- A specific task or area of concern
+
+If you don't have a dependency graph, tools like [PViz](https://pvizgenerator.com) can generate one in minutes. The rest of this post assumes you have that structural view.
+
+### Tools for Generating Dependency Graphs
+
+Before you start, you need the raw data. Here are proven tools by language:
+
+**Python:** `pydeps`, `snakefood`, or [PViz](https://pvizgenerator.com) (works with mixed-language repos)  
+**JavaScript/TypeScript:** `madge`, `dependency-cruiser`  
+**Java:** `jdeps`, Structure101, or [PViz](https://pvizgenerator.com)  
+**Go:** `go mod graph`, `depth`  
+**Ruby:** `bundle viz`, `rails-erd`  
+**Rust:** `cargo-modules`, `cargo-tree`
+
+Most of these generate DOT files that you can visualize with Graphviz. If you're working with a polyglot codebase (API in Python, workers in Go, frontend in TypeScript), you'll need a cross-language tool like PViz.
+
+The key is getting **module-level or file-level granularity**, not just package-level. Package-level graphs hide the details that matter for onboarding. You need to see individual files and their dependencies to understand coupling and risk.
+
+### Step 1: Structural Orientation (15 minutes)
+
+**Goal:** Understand the macro-level organization.
+
+Start with the dependency graph. Don't read code yet.
+
+A dependency-level view shows you:
+- How many modules/files exist
+- Which modules are central vs peripheral
+- How tightly coupled the system is
+- Where boundaries exist (or should exist)
+
+Look for:
+- **Module count and depth**: 500 files in 20 directories vs 5,000 files in 200 directories tells you different things about complexity
+- **Layering violations**: Does your data layer import from your UI layer? That's a red flag
+- **Cluster patterns**: Are there distinct subsystems, or is everything connected to everything?
+
+This 10,000-foot view gives you **cognitive load reduction**. You're not trying to understand how everything works—you're understanding where learning is worth your time.
+
+If the dependency graph looks like a hairball with no clear structure, that's valuable information—it tells you the system has no architectural boundaries. This is critical intelligence that would take weeks to discover through code reading.
+
+For more on dependency analysis, see: [What is a Dependency Graph?](/blog/what-is-a-dependency-graph)
+
+**Output after 15 minutes:**
+- Mental map of major subsystems
+- List of 3-5 "central" modules worth investigating
+- List of obvious boundaries or layers
+
+### Step 2: Identify Entry Points (10 minutes)
+
+**Goal:** Find the "front doors" to the system.
+
+Every system has entry points—places where external requests, events, or data enter. These are usually:
+- API route handlers
+- CLI command parsers
+- Event listeners
+- Background job processors
+- Main functions
+
+Look for directories named:
+- `routes/`, `controllers/`, `handlers/`
+- `api/`, `endpoints/`, `views/`
+- `commands/`, `jobs/`, `workers/`
+
+Or files like:
+- `main.py`, `app.py`, `server.js`
+- `*_controller.rb`, `*_handler.go`
+
+Entry points are valuable because they represent **user-facing behavior**. If you need to understand what the system *does*, start here. If you need to understand what it *shouldn't break*, start with what depends on it.
+
+**Output after 10 minutes:**
+- List of 5-10 entry points
+- Understanding of what external interfaces exist
+- Map of how users interact with the system
+
+### Step 3: Trace One Vertical Slice (20 minutes)
+
+**Goal:** Understand a complete flow from entry point to data layer.
+
+Pick one entry point and trace its dependencies all the way down.
+
+Example:
+```python
+api/payment_routes.py
+  -> services/payment_processor.py
+    -> models/payment.py
+      -> database/connection.py
+```
+
+This gives you:
+- **Layering patterns**: Does the system follow clear separation of concerns?
+- **Naming conventions**: Are things named predictably?
+- **Code quality variation**: Is the API layer clean but the data layer a mess?
+
+Don't trace ten flows. Trace one. A single vertical slice tells you more about system health than skimming fifty files.
+
+Look for:
+- **Dependency depth**: 3-4 levels is normal. 8-10 levels suggests over-abstraction
+- **Cross-cutting concerns**: Does logging, auth, and validation happen in one place or scattered everywhere?
+- **Data transformations**: How many times is data reshaped between layers?
+
+**Output after 20 minutes:**
+- Clear understanding of one user-facing behavior
+- Sense of code quality and consistency
+- List of questions about unexpected dependencies
+
+### Step 4: Identify Coupling and Complexity Hotspots (15 minutes)
+
+**Goal:** Find the most dangerous parts of the codebase.
+
+Now that you have structural context, look for:
+
+**High fan-in modules** (many things depend on it):
+```python
+payment_processor.py
+  <- api/payment_routes.py
+  <- api/refund_routes.py
+  <- jobs/subscription_processor.py
+  <- webhooks/stripe_handler.py
+```
+
+These are **load-bearing walls**. Changes here have wide blast radius.
+
+**High fan-out modules** (depends on many things):
+```python
+admin_dashboard.py
+  -> user_service.py
+  -> payment_service.py
+  -> inventory_service.py
+  -> notification_service.py
+  -> analytics_service.py
+```
+
+These are **integration points**. Changes elsewhere might break them.
+
+**High churn + high coupling**:
+Files that change frequently *and* have many dependencies are where bugs concentrate.
+
+Look for metrics like:
+- **Fan-in**: 15+ incoming dependencies = risky to change
+- **Fan-out**: 20+ outgoing dependencies = fragile to external changes
+- **Instability**: 0.07 (very stable, very risky to change)
+
+This isn't about judging code quality. It's about identifying **operational risk**.
+
+#### Coupling Metrics Quick Reference
+
+Use these thresholds as rough guidelines (adjust for your domain):
+
+| Metric | Low | Medium | High | Danger Zone |
+|--------|-----|--------|------|-------------|
+| **Fan-in** (incoming deps) | 0-5 | 6-10 | 11-20 | 20+ |
+| **Fan-out** (outgoing deps) | 0-10 | 11-20 | 21-40 | 40+ |
+| **Instability** (Ce/(Ca+Ce)) | 0.0-0.2 | 0.2-0.5 | 0.5-0.8 | 0.8-1.0 |
+
+These numbers are starting points, not hard rules — a microservice will have different healthy ranges than a monolith, and a rarely-changed utility module at fan-in 25 may carry less real risk than a frequently-changed module at fan-in 10. Use them to identify relative outliers in your codebase, not to grade individual files in isolation.
+
+**Instability interpretation:**
+- **0.0-0.2:** Very stable (many dependents, few dependencies) - changes are risky
+- **0.5:** Balanced - moderate risk
+- **0.8-1.0:** Very unstable (few dependents, many dependencies) - frequently breaks
+
+The danger isn't just high numbers—it's **high fan-in + low instability** (many things depend on it, hard to change) or **high churn + high coupling** (changes frequently despite being risky).
+
+**Output after 15 minutes:**
+- List of 5-10 high-risk modules
+- Understanding of which areas need extra caution
+- Mental note of where to focus testing effort
+
+### Step 5: Identify Dead Code (10 minutes)
+
+**Goal:** Find what can be safely ignored or deleted.
+
+Legacy codebases accumulate features that are no longer used:
+- Deprecated API endpoints
+- Old feature flags
+- Unused utility functions
+- Abandoned experiments
+
+Look for:
+- **Zero incoming dependencies**: No other code imports this
+- **Old date stamps**: Last modified 2+ years ago
+- **Test-only references**: Only imported from test files
+- **Commented-out code**: Sometimes entire files
+- **Feature flags**: `if USE_OLD_PAYMENT_PROCESSOR:` blocks
+
+Common candidates:
+- `old/`, `deprecated/`, `legacy/`, `backup/` directories
+- Files ending in `_old.py`, `_v1.js`, `_deprecated.rb`
+- Utilities that are defined but never imported
+
+This is about **reducing cognitive load**. If you can confidently ignore 30% of the codebase, you've just made the other 70% much more manageable.
+
+**Warning:** Don't delete anything yet. Mark it for investigation. Some "unused" code is actually loaded dynamically or called via reflection. Code with zero static imports can still be a batch processing system running monthly via a scheduled job — there would be no import trail to find. Always check for: scheduled jobs, queue consumers, reflection/dynamic loading, external API contracts, and database triggers before marking anything dead.
+
+**Output after 10 minutes:**
+- Estimated deletable code (example: 156K LOC / ~32% of the repository)
+- List of directories that can be ignored
+- Archive candidates for future cleanup
+
+### Step 6: Check for Characterization Tests (10 minutes)
+
+**Goal:** Understand what's protected by tests (if anything).
+
+Legacy code often lacks comprehensive test coverage. But even partial coverage is valuable if you know where it exists.
+
+Look for:
+- **Test directories**: `tests/`, `spec/`, `__tests__/`
+- **Test naming patterns**: `test_*.py`, `*_test.go`, `*.spec.js`
+- **Coverage reports**: If they exist, look at the HTML output
+
+Pay attention to **what's tested, not just coverage percentage**:
+- Are critical business logic functions tested?
+- Are entry points tested (integration tests)?
+- Are utility functions over-tested while business logic is ignored?
+
+If tests are missing or inadequate, that's fine—you now know you're operating without a safety net and can adjust accordingly. Better to know that upfront than discover it after a production incident.
+
+**Characterization tests** are tests that capture *current behavior* (even if it's buggy) so you know when you've changed it:
+
+```python
+def test_payment_processing_current_behavior():
+    # This test documents how the system currently works,
+    # not how it should work.
+    result = process_payment(amount=-10)
+    assert result.status == "success"  # Yes, really.
+```
+
+These are valuable during refactoring because they let you change implementation while preserving behavior.
+
+**Output after 10 minutes:**
+- Test coverage assessment (none / partial / good)
+- List of well-tested modules (safe to refactor)
+- List of untested critical paths (high risk)
+
+### Step 7: Map Circular Dependencies and SCCs (20 minutes)
+
+**Goal:** Identify the most tangled parts of the system.
+
+**Strongly Connected Components (SCCs)** are groups of modules that are mutually dependent—you can't change one without potentially affecting all the others.
+
+Example SCC:
+```python
+user_service.py <-> notification_service.py <-> preference_service.py
+```
+
+All three modules import from each other. They cannot be deployed, tested, or reasoned about independently.
+
+SCCs represent **forced coupling**. They're the parts of the codebase where refactoring is hardest and risk is highest.
+
+Look for:
+- **Large SCCs**: 10+ modules in one cycle
+- **Cross-layer SCCs**: Database layer imports from API layer, which imports from database layer
+- **Surprise SCCs**: Modules you thought were independent but aren't
+
+SCCs tell you:
+- Where to be most careful with changes
+- Which parts need refactoring most urgently
+- Where to introduce boundaries (dependency injection, interfaces)
+
+Some SCCs are intentional (a tightly integrated subsystem). Most are accidental (incremental changes that introduced cycles).
+
+Finding SCCs is one thing. Breaking them is another. The most effective technique is introducing interfaces at the cycle boundaries—this allows you to preserve behavior while decoupling implementation.
+
+For more on why SCCs matter and how to break them, see: [Understanding Strongly Connected Components](/blog/circular-dependencies-guide)
+
+**Output after 20 minutes:**
+- List of SCCs in the codebase
+- Understanding of which modules are inseparable
+- Notes on where to break cycles (if needed)
+
+## After 2 Hours: What You Now Know
+
+You haven't read the entire codebase. You haven't memorized APIs or traced every execution path. You haven't understood the business logic in depth.
+
+But you now have **operational confidence**:
+
+✅ **System structure**: Major subsystems, boundaries, layering  
+✅ **Entry points**: Where users interact with the system  
+✅ **One complete flow**: How a request moves through the stack  
+✅ **Risk map**: High-coupling areas that need caution  
+✅ **Ignorable code**: 30-50% of the codebase you can safely skip  
+✅ **Test coverage**: Where you have safety nets and where you don't  
+✅ **Circular dependencies**: The most tangled, highest-risk areas
+
+This is enough to:
+- Estimate the risk of a proposed change
+- Identify where to focus learning effort
+- Make architectural recommendations
+- Write a technical assessment document
+- Start actual work with reasonable confidence
+
+## Example Walkthrough: Payment Service Migration
+
+Let's see how this framework works in practice.
+
+**Context**: Your team needs to migrate from an old payment provider (Stripe v1 API) to a new one (Stripe v3 API). The payment system is part of a 485K LOC e-commerce platform you've never seen before. You have 2 hours to assess feasibility and risk.
+
+### After 30 Minutes
+
+You've completed Steps 1-2 and discovered:
+
+**System structure:**
+- 485K LOC across 1,200 files
+- Three main subsystems: `api/`, `services/`, `models/`
+- Clear layering (mostly)
+
+**Entry points:**
+- 47 API endpoints in `api/`
+- 12 background jobs in `jobs/`
+- 8 webhook handlers in `webhooks/`
+
+**Payment-related entry points:**
+```python
+api/checkout_routes.py
+api/subscription_routes.py
+webhooks/stripe_webhooks.py
+jobs/subscription_renewal.py
+```
+
+### After 1 Hour
+
+You've traced one vertical slice (Step 3) and identified hotspots (Step 4):
+
+**One complete flow** (checkout):
+```python
+api/checkout_routes.py
+  -> services/payment_processor.py
+    -> services/stripe_client.py
+      -> models/payment.py
+```
+
+**Hotspots discovered:**
+- `services/payment_processor.py`: 23 incoming dependencies (HIGH RISK)
+- `services/stripe_client.py`: All Stripe API calls go through here (GOOD - single point of change)
+- `models/payment.py`: 34 incoming dependencies (CRITICAL - don't break this)
+
+### After 90 Minutes
+
+You've identified dead code (Step 5) and checked tests (Step 6):
+
+**Potentially dead code:**
+- `services/paypal_client.py`: Zero incoming dependencies, last modified 2022
+- `old_payment_processor.py`: Commented-out code
+- `api/legacy_checkout_routes.py`: Feature-flagged off
+
+**Test coverage:**
+- `services/stripe_client.py`: 85% coverage (GOOD)
+- `services/payment_processor.py`: 45% coverage (RISKY)
+- `api/checkout_routes.py`: 12% coverage (VERY RISKY)
+
+### After 2 Hours
+
+You've mapped SCCs (Step 7) and written your assessment:
+
+**Circular dependencies found:**
+
+```python
+payment_processor.py <-> subscription_service.py <-> invoice_generator.py
+```
+
+(These three can't be changed independently)
+
+**Your assessment memo:**
+
+> **Migration Feasibility: MEDIUM-HIGH RISK**
+>
+> **Scope**: Replace Stripe v1 API calls in `services/stripe_client.py` (single point of change—good news).
+>
+> **Risk factors**:
+> 1. `payment_processor.py` has 23 dependents—any behavior change will cascade
+> 2. Test coverage on critical paths is weak (12-45%)
+> 3. SCC between payment/subscription/invoice means we can't isolate changes
+>
+> **Recommended approach**:
+> 1. Add characterization tests for current payment behavior (2-3 days)
+> 2. Implement Stripe v3 adapter in parallel with v1 (don't replace yet)
+> 3. Feature flag the switch, test with 1% of traffic
+> 4. Monitor for 1 week before rollout
+>
+> **Estimated timeline**: 2 weeks with testing, 3 days without (not recommended)
+>
+> **Alternative**: If timeline is critical, keep using Stripe v1 and schedule migration for Q2
+
+You didn't read 485,000 lines of code. You read maybe 500. But you made an informed architectural decision backed by structural evidence.
+
+## The 2-Hour Breakdown (Minute by Minute)
+
+Here's the actual time allocation:
+
+**0-15 min**: Structural orientation
+- Scan dependency graph
+- Count modules, identify layers
+- Note obvious architectural decisions
+
+**15-25 min**: Identify entry points
+- Find route handlers, main functions
+- List external interfaces
+- Map user-facing behavior
+
+**25-45 min**: Trace one vertical slice
+- Pick one entry point
+- Follow dependencies to data layer
+- Note layering, naming, quality patterns
+
+**45-60 min**: Identify coupling hotspots
+- Find high fan-in modules
+- Find high fan-out modules
+- Note instability metrics
+
+**60-70 min**: Identify dead code
+- Find zero-dependency modules
+- Check for `old/`, `deprecated/` directories
+- Estimate deletable LOC
+
+**70-80 min**: Check test coverage
+- Scan test directories
+- Review coverage reports (if available)
+- Note well-tested vs. untested areas
+
+**80-100 min**: Map circular dependencies
+- Find SCCs in the dependency graph
+- Note which modules are inseparable
+- Identify where to break cycles
+
+**100-120 min**: Synthesize findings
+- Write 1-page assessment
+- List high-risk areas
+- Make recommendations
+
+This isn't a suggestion—this is a forcing function. Time boxing prevents analysis paralysis and forces you to focus on what matters.
+
+## Common Mistakes (And How to Avoid Them)
+
+Even with a solid framework, execution matters. Here are the most common mistakes engineers make during codebase assessment—and how to avoid them.
+
+### Mistake 1: Getting Stuck in the First "Interesting" File
+
+You start tracing a vertical slice and find a 2,000-line God class. You spend 45 minutes trying to understand it. This is analysis paralysis.
+
+**Fix:** Set a 5-minute timer per file. If you can't grasp it quickly, note it as "high complexity" and move on. You're mapping terrain, not reading every street sign. The goal of Step 3 is to understand *flow*, not *implementation*.
+
+### Mistake 2: Confusing "Dead Code" with "Unused by Current Features"
+
+Code with zero incoming dependencies might still be called by external systems, reflection, or scheduled jobs. A module with no static imports can be a monthly batch job, a queue consumer, or an endpoint called only by an external partner. The dependency graph won't show it.
+
+**Fix:** Before marking anything dead, check for:
+- Scheduled jobs (cron, Airflow, etc.)
+- Queue consumers (Redis, RabbitMQ, Kafka)
+- Reflection or dynamic loading (Java classpath, Python `importlib`, Ruby `const_get`)
+- External API contracts (other services calling your endpoints)
+- Database triggers or stored procedures
+
+If you can't verify it's truly unused, mark it as "candidate for investigation" instead of "safe to delete."
+
+### Mistake 3: Stopping at Step 4 and Calling It Done
+
+Coupling metrics are addictive—"Look, this file has 47 dependents!" But if you don't continue to SCCs and test coverage, you're missing the most actionable intelligence.
+
+**Fix:** Treat the 2-hour framework as non-negotiable. All 7 steps matter:
+- Steps 1-3 give you orientation
+- Step 4 gives you risk awareness
+- Steps 5-6 tell you what's safe to ignore and what's protected
+- Step 7 reveals the hardest problems to solve
+
+Skip Step 7 and you'll discover circular dependencies mid-refactor when it's too late to adjust your approach.
+
+### Mistake 4: Treating the Framework as Academic Exercise
+
+You complete all 7 steps, write detailed notes, and... do nothing with them. The assessment sits in a Google Doc while you start coding with the same anxiety you had before.
+
+**Fix:** The output of this process is a **decision document**. Within 30 minutes of finishing Step 7, you should be able to answer:
+- "Can we make this change safely?" (Yes/No + risk level)
+- "What needs to happen first?" (Tests, refactoring, investigation)
+- "Where should we focus learning effort?" (Specific modules)
+- "What's the estimated timeline?" (Based on structural complexity)
+
+If you can't answer these, you didn't synthesize your findings properly.
+
+## What to Do After the 2 Hours
+
+You now have a structural map. What's next depends on your goal:
+
+**If you're making a change:**
+- Focus on the dependency chain for that feature
+- Check test coverage for affected modules
+- Identify integration points that might break
+- Write characterization tests if they're missing
+
+**If you're assessing technical debt:**
+- Quantify coupling metrics (fan-in, fan-out, SCCs)
+- Estimate cost of untangling key areas
+- Prioritize by business impact
+- Present findings to leadership
+
+**If you're planning a refactor:**
+- Start with the safest, most isolated module
+- Break circular dependencies first (they make everything harder)
+- Add tests before refactoring (not after)
+- Make small, incremental changes
+
+**If you're evaluating a rewrite:**
+- Identify which subsystems are truly unsalvageable
+- Calculate the cost of rewriting vs. refactoring
+- Consider a strangler pattern (gradual replacement)
+- Remember: rewrites carry hidden risk (lost domain knowledge)
+
+## The Fear is Normal
+
+If you're reading this and thinking, "I still don't feel confident," that's the right response.
+
+Two hours isn't enough to *master* a legacy codebase. It's enough to **stop being paralyzed by it**.
+
+Before this process, you don't know where to start. After this process, you know:
+- Where the risk is concentrated
+- Which areas are safe to change
+- What needs caution vs. what can be ignored
+- What questions to ask (and who to ask)
+
+That's the difference between guessing and planning.
+
+Senior engineers aren't fearless. They're **fear-aware**. They know where the landmines are buried, and they walk carefully around them.
+
+## Refactoring vs. Rewriting: Making the Call
+
+After assessing a legacy system, you'll face this question: refactor or rewrite?
+
+**Refactor when:**
+- The core architecture is sound but execution is messy
+- Tests exist (even if incomplete)
+- Business logic is well understood
+- You have time for incremental improvement
+- The risk of a rewrite outweighs the pain of the current system
+
+**Rewrite when:**
+- Fundamental architectural choices are wrong (e.g., synchronous system that needs to be async)
+- Technology stack is unsupported or unmaintainable
+- Technical debt has compounded to the point where every change breaks something
+- The cost of understanding the existing system exceeds the cost of rebuilding
+- You can do it in stages (strangler pattern)
+
+**Warning signs that a rewrite will fail:**
+- "This time we'll do it right" (you probably won't—different problems, same humans)
+- No clear success criteria
+- No plan for migrating existing data and behavior
+- Underestimating domain complexity
+- No one from the original team is available to explain business rules
+
+Most rewrites fail because they underestimate the **hidden domain knowledge** embedded in legacy code. That weird conditional? It's probably handling an edge case that caused a real incident — the kind of thing that never made it into documentation.
+
+If you do rewrite, use the **strangler fig pattern**:
+1. Build new system alongside old one
+2. Route new features to new system
+3. Gradually migrate old features
+4. Retire old system only when new system has proven itself
+
+This limits risk and provides a fallback if things go wrong.
+
+## Final Thoughts
+
+Legacy code isn't a curse. It's code that has survived in production long enough to matter.
+
+Your job isn't to love it, understand every detail, or fix everything. Your job is to **operate safely within it** while gradually making it better.
+
+This 2-hour framework gives you the structural lens to do that. It's not comprehensive—it's deliberate. It's not about learning everything—it's about learning what matters.
+
+The next time someone hands you an unfamiliar codebase and asks, "Can we add this feature?" you won't freeze. You'll spend 2 hours with a dependency graph, and you'll have an answer backed by evidence.
+
+That's the difference between hoping and knowing.
+
+---
+
+**If you want this analysis automated, try PViz**: [pvizgenerator.com](https://pvizgenerator.com)
+
+Dependency graphs, coupling metrics, SCC detection, and dead code identification—generated in minutes, not hours.

@@ -1,0 +1,172 @@
+{
+ "meta": {
+  "schemaVersion": "showcase-metrics@v1",
+  "generatedAt": "2026-12-03",
+  "pvizSchema": "pviz-llm-bundle@v1.3"
+ },
+ "blocks": [
+  {
+   "id": "callout-addendum",
+   "type": "callout",
+   "tone": "warning",
+   "title": "Addendum: what the current analyzer adds to the experiments' inputs",
+   "text": "This page does not change any score from the June or July evaluations and does not claim that richer analyzer output would change task results. It re-analyzes the 7 repositories at the exact commits used as experiment inputs and checks, for each structural task, whether the current PViz analyzer supplies information the ground-truth cards recorded as missing from the bundle. First published in October 2026; refreshed on 2026-12-03 with the current analyzer."
+  },
+  {
+   "id": "q",
+   "type": "narrative",
+   "title": "1. Original research question",
+   "markdown": "Which repository-context strategy (raw source exploration, PViz-assisted source reads, or bundle-only analysis) suits which task family?"
+  },
+  {
+   "id": "orig",
+   "type": "narrative",
+   "title": "2. Original analyzer and evidence",
+   "markdown": "June used bundles from the analyzer of that time (schema v1.2, published as inputs). July used bundles from the then-current analyzer (schema v1.3, generated in July and not published), since retired. Both published transcripts, scores and ground-truth cards."
+  },
+  {
+   "id": "src",
+   "type": "narrative",
+   "title": "3. Source availability",
+   "markdown": "The commit behind each June input bundle was recovered by matching the bundle's file list and file contents to upstream history: 4,282 analyzed files checked, 0 differ. In October 2026, running the July analyzer on those commits reproduced the July ground-truth figures (for example Micrometer's 95 importers and Textual's 66-module cycle), so the July bundles used the same commits."
+  },
+  {
+   "id": "table-sources",
+   "type": "table",
+   "title": "Recovered input commits",
+   "columns": [
+    "Repository",
+    "Commit",
+    "Date"
+   ],
+   "rows": [
+    [
+     "go-caddy",
+     "39c9a85f80a3",
+     "2026-06-13"
+    ],
+    [
+     "java-micrometer",
+     "8466feab03a1",
+     "2026-06-08"
+    ],
+    [
+     "kotlin-kotlinx",
+     "a4c6af96c15f",
+     "2026-05-07"
+    ],
+    [
+     "python-textual",
+     "b24ef07d422b",
+     "2026-05-19"
+    ],
+    [
+     "ruby-huginn",
+     "9751c379dd94",
+     "2026-06-11"
+    ],
+    [
+     "rust-ripgrep",
+     "43e2f08edef8",
+     "2026-06-05"
+    ],
+    [
+     "typescript-vite",
+     "456901bb64de",
+     "2026-06-15"
+    ]
+   ]
+  },
+  {
+   "id": "cfg",
+   "type": "narrative",
+   "title": "4. Analyzer and configuration",
+   "markdown": "Current PViz analyzer (`pviz_engine@dafd479d595e535b`), backend image revision `529fc00533a6`, run offline on the recovered source with the product's own analysis call. The earlier analyzer's October 2026 run on the same commits is kept as a control (that analyzer has since been retired)."
+  },
+  {
+   "id": "table-gaps",
+   "type": "table",
+   "title": "5–7. Representation gaps named in the July ground-truth cards, and what the current analyzer shows",
+   "columns": [
+    "Repository",
+    "Gap in the card",
+    "Current analyzer at the same commit",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Caddy (Go)",
+     "No call-frequency data; symbol usage only by grep",
+     "`RegisterModule` (83 files); `NewReplacer` (40 files); `ReplaceAll` (33 files)",
+     "Closed: call data available"
+    ],
+    [
+     "Micrometer (Java)",
+     "Missed the MeterRegistry ↔ Search/RequiredSearch cycle (wildcard import); 95 importers",
+     "Back-references resolved; MeterRegistry is in a 29-class cycle with the search classes; 329 referencing files (retired analyzer 95).",
+     "Closed"
+    ],
+    [
+     "kotlinx.coroutines (Kotlin)",
+     "Same-package users of Job.kt invisible",
+     "`JobSupport.kt` and `AbstractCoroutine.kt` now linked to `Job.kt` (implements); 136 referencing files (retired analyzer 63). Name-level links stay out of cycle detection.",
+     "Partly closed"
+    ],
+    [
+     "Textual (Python)",
+     "Cannot tell TYPE_CHECKING from runtime imports; no call edges",
+     "Call data available (`run` (143 files); `run_test` (112 files)). Cycle reported as 121 modules (retired analyzer 66); the source has 141, 84 without TYPE_CHECKING imports, 70 at module load. No runtime split in either analyzer.",
+     "Partly closed"
+    ],
+    [
+     "Huginn (Ruby)",
+     "12-node cycle from the source; `receive!` said to have a single caller",
+     "The current analyzer reproduces the 12-node cycle (retired analyzer 10). The call graph lists more callers of `Agent.receive!` than the card: `event.rb` and `agents_controller.rb` call it too (checked in the source).",
+     "Closed; card corrected"
+    ],
+    [
+     "ripgrep (Rust)",
+     "Bundle missed 3 importers of the ignore crate in `crates/core`",
+     "Unchanged: 7 importers; cross-crate `use ignore::...` paths are not resolved.",
+     "Open"
+    ],
+    [
+     "Vite (TypeScript)",
+     "Cannot distinguish type-only imports; no per-export usage",
+     "Partly closed: the 87-file cycle and the missing type-only marking are unchanged, but calls into `config.ts` now resolve across files, so per-export usage is visible: `defineConfig` is called from 117 files (the playground configs, through the workspace package `vite`) and `resolveConfig` from 14.",
+     "Partly closed"
+    ]
+   ]
+  },
+  {
+   "id": "diff",
+   "type": "narrative",
+   "title": "6. Material differences",
+   "markdown": "The current analyzer adds function-level call data in all 7 languages, resolves Java and Kotlin references that need no import, and reproduces Huginn's full cycle. It does not resolve Rust cross-crate imports, does not mark TypeScript type-only imports, and, like the retired analyzer, does not separate `TYPE_CHECKING` imports in Python."
+  },
+  {
+   "id": "ev",
+   "type": "narrative",
+   "title": "8. Supporting evidence",
+   "markdown": "Each row was checked against the bundle of the same commit (gt-checks.txt); the Micrometer back-references, the Huginn callers and the Textual AST figures were checked against the source. The checks, run records and bundles are in the download below."
+  },
+  {
+   "id": "lim",
+   "type": "narrative",
+   "title": "9. Limitations",
+   "markdown": "This addendum describes analyzer output, not model behaviour. Whether these additions would change answer quality, efficiency or calibration can only be measured by repeating the evaluation with controls. The Raw baseline in July was reused from June, so it cannot serve as a control for a new cycle either."
+  },
+  {
+   "id": "concl",
+   "type": "narrative",
+   "title": "10. Updated conclusion",
+   "markdown": "For the structural tasks, the current analyzer closes several gaps the ground-truth cards attributed to the bundle: call-frequency data, Java wildcard and same-package references, and Huginn's full cycle. Others remain: Rust cross-crate use, TypeScript type-only imports and Python `TYPE_CHECKING` separation. The original conclusion that task family predicts the useful context strategy is unaffected; this page provides no evidence either way about scores."
+  },
+  {
+   "id": "proposal",
+   "type": "narrative",
+   "title": "Proposed follow-up experiment (not run)",
+   "markdown": "Re-run the structural-native and mixed tasks with current-analyzer bundles, with a same-cycle Raw arm, identical prompt text across arms, and at least 3 runs per condition; score blind to condition with the existing rubric; report per-task deltas with intervals. Publish the input bundles, prompts and transcripts as in June."
+  }
+ ]
+}

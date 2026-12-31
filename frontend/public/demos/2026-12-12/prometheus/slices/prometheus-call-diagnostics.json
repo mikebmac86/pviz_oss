@@ -1,0 +1,4990 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "call_diagnostics",
+  "generated_at": "2026-12-12T13:16:35.287088+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "prometheus",
+    "node_count": 417,
+    "edge_count": 2414
+  },
+  "params": {
+    "command": "call-diagnostics",
+    "language": null,
+    "status": [
+      "RESOLVED_INTERNAL"
+    ],
+    "reason": null,
+    "symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+    "match": "exact",
+    "identity_only": false,
+    "max_rows": 200,
+    "diagnostics_source": "auto"
+  },
+  "result": {
+    "schema": "pviz.slice.call_diagnostics.v1",
+    "format": {
+      "encoding": "call-diagnostics",
+      "notes": [
+        "UNRESOLVED/AMBIGUOUS/EXTERNAL rows are call_graph.diagnostics samples; RESOLVED_INTERNAL rows are aggregated caller->callee call_graph.edges (summary.count_units; opt-in: --status all).",
+        "dispatch_owner names the interface/owner of a dynamic-dispatch site; possible_callee_symbols are POSSIBLE targets, never resolved edges; external_symbol/external_source give a proven external callee identity.",
+        "Symbol matching (shared with symbol-detail): identity fields match on the full id, the qualified name after '<file>#', or -- for unqualified queries only -- the trailing member leaf; callee_name matches only as 'spelling'. rows[].match_basis names each matching field and its basis.",
+        "PVIZ-236: Go package-level initializers call as '<file>#<pkgvar:NAME>'; query the exact qualified '<pkgvar:NAME>' (query_suggestions offers it for a bare name).",
+        "bundle_coverage.*.bundle_sampled / bundle_truncated: the bundle itself is bounded; summary.rows_truncated: this output is bounded by --max-rows.",
+        "PVIZ-231: with the bundle's full-population sidecar present (diagnostics_population.state 'used'), UNRESOLVED/AMBIGUOUS/EXTERNAL rows are EVERY call site (bundle_coverage.*.rows_source 'sidecar', rows_complete); otherwise they are the bundle samples (rows_source 'bundle_sample')."
+      ]
+    },
+    "filters": {
+      "language": [],
+      "status": [
+        "RESOLVED_INTERNAL"
+      ],
+      "reason": [],
+      "symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+      "match": "exact",
+      "identity_only": false,
+      "diagnostics_source": "auto"
+    },
+    "summary": {
+      "rows_source": "bundle",
+      "rows_in_bundle_scope": 32692,
+      "rows_in_source_scope": 32692,
+      "rows_matched": 954,
+      "rows_emitted": 200,
+      "rows_total": 954,
+      "rows_truncated": true,
+      "max_rows": 200,
+      "resolved_internal_rows": 954,
+      "resolved_internal_call_sites_total": 3458,
+      "resolved_internal_incoming_rows": 953,
+      "resolved_internal_incoming_call_sites_total": 3457,
+      "count_units": "*_rows: aggregated caller->callee rows; *_call_sites_total: concrete call sites = sum(call_site_count), not len(lines)",
+      "rows_with_external_symbol": 0,
+      "rows_with_dispatch_owner": 0,
+      "rows_with_possible_callees": 0
+    },
+    "bundle_coverage": {
+      "RESOLVED_INTERNAL": {
+        "call_sites_total": 52604,
+        "edge_rows_in_bundle": 32692,
+        "bundle_truncated": false
+      }
+    },
+    "diagnostics_population": {
+      "state": "not_published"
+    },
+    "by_status": {
+      "RESOLVED_INTERNAL": 954
+    },
+    "by_status_total": 1,
+    "by_status_truncated": false,
+    "by_language": {
+      "go": 954
+    },
+    "by_language_total": 1,
+    "by_language_truncated": false,
+    "by_reason": {
+      "go_imported_package_function_call": 928,
+      "go_same_package_function_call": 26
+    },
+    "by_reason_total": 2,
+    "by_reason_truncated": false,
+    "rows": [
+      {
+        "language": "go",
+        "caller_file": "cmd/prometheus/main_test.go",
+        "caller_symbol": "cmd/prometheus/main_test.go#TestSendAlerts",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 8,
+        "lines": [
+          346,
+          347,
+          355,
+          356,
+          366,
+          367,
+          375,
+          376
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "cmd/prometheus/main_test.go",
+        "caller_symbol": "cmd/prometheus/main_test.go#TestTimeMetrics",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          695,
+          697,
+          699
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "cmd/promtool/backfill_test.go",
+        "caller_symbol": "cmd/promtool/backfill_test.go#TestBackfill",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 40,
+        "lines": [
+          149,
+          154,
+          185,
+          190,
+          195,
+          225,
+          230,
+          261,
+          266,
+          271,
+          303,
+          308,
+          313,
+          345,
+          350,
+          355,
+          387,
+          392,
+          397,
+          429,
+          434,
+          439,
+          444,
+          479,
+          484,
+          489,
+          494,
+          499,
+          504,
+          509,
+          541,
+          546,
+          551,
+          556,
+          583,
+          609,
+          636,
+          669,
+          674,
+          679
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "cmd/promtool/rules_test.go",
+        "caller_symbol": "cmd/promtool/rules_test.go#TestBackfillRuleIntegration.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          138
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "cmd/promtool/rules_test.go#TestBackfillRuleIntegration",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "cmd/promtool/rules_test.go",
+        "caller_symbol": "cmd/promtool/rules_test.go#TestBackfillLabels.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          262
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "cmd/promtool/rules_test.go#TestBackfillLabels",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "cmd/promtool/sd_test.go",
+        "caller_symbol": "cmd/promtool/sd_test.go#TestSDCheckResult",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          56,
+          65
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "cmd/promtool/tsdb_test.go",
+        "caller_symbol": "cmd/promtool/tsdb_test.go#TestTSDBDumpNativeHistogram",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          203
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "cmd/promtool/tsdb_test.go",
+        "caller_symbol": "cmd/promtool/tsdb_test.go#TestFormatSeriesSetRejectsUnknownSampleType",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          235
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "config/config_test.go",
+        "caller_symbol": "config/config_test.go#<pkgvar:expectedConf>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          100
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "config/config_test.go",
+        "caller_symbol": "config/config_test.go#TestExpandExternalLabels",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          3042,
+          3047
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/histogram/convert_test.go",
+        "caller_symbol": "model/histogram/convert_test.go#TestConvertNHCBToClassicHistogram",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 79,
+        "lines": [
+          53,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          75,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          95,
+          97,
+          98,
+          99,
+          111,
+          117,
+          132,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          152,
+          154,
+          155,
+          156,
+          157,
+          158,
+          171,
+          186,
+          188,
+          189,
+          190,
+          191,
+          206,
+          208,
+          209,
+          210,
+          211,
+          233,
+          250,
+          252,
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260,
+          261,
+          262,
+          263,
+          264,
+          281,
+          283,
+          284,
+          285,
+          286,
+          287,
+          288,
+          289,
+          290,
+          291,
+          292,
+          293,
+          294,
+          295,
+          308,
+          310,
+          311,
+          312,
+          313,
+          314
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/histogram/convert_test.go",
+        "caller_symbol": "model/histogram/convert_test.go#TestConvertNHCBToClassicIntFloatAgreement.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          377
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "model/histogram/convert_test.go#TestConvertNHCBToClassicIntFloatAgreement",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_dedupelabels.go",
+        "caller_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#New",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          480
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#<pkgvar:testCaseLabels>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          35,
+          37,
+          38,
+          39,
+          40
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_MatchLabels",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          107,
+          130,
+          146,
+          159,
+          173
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_HasDuplicateLabelNames",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          196
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_WithoutEmpty",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 10,
+        "lines": [
+          215,
+          222,
+          230,
+          235,
+          242,
+          248,
+          255,
+          262,
+          269,
+          277
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_IsValid",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 9,
+        "lines": [
+          296,
+          304,
+          312,
+          316,
+          320,
+          324,
+          328,
+          332,
+          336
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_ValidationModes",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          353,
+          362,
+          371,
+          380,
+          389
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_Equal",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          403,
+          413,
+          421,
+          428,
+          435
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_FromStrings",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          450
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_FromStrings.<closure#2>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          464
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "model/labels/labels_test.go#TestLabels_FromStrings",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_Compare",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 10,
+        "lines": [
+          468,
+          478,
+          485,
+          492,
+          499,
+          506,
+          513,
+          520,
+          526,
+          535
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_Has",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          580
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_Get",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          592,
+          593,
+          594
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_DropMetricName",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 6,
+        "lines": [
+          598,
+          599,
+          601,
+          603
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_DropReserved",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 8,
+        "lines": [
+          611,
+          612,
+          613,
+          615,
+          617
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_Copy",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          760
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_Map",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          764
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_BytesWithLabels",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          768,
+          769
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_BytesWithoutLabels",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 6,
+        "lines": [
+          773,
+          774,
+          775
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestBuilder",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 24,
+        "lines": [
+          788,
+          789,
+          794,
+          797,
+          799,
+          802,
+          804,
+          809,
+          812,
+          814,
+          817,
+          819,
+          822,
+          825,
+          828,
+          829,
+          832,
+          834,
+          837,
+          839,
+          842,
+          844,
+          847,
+          851
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestBuilder.<closure#5>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          886,
+          889
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "model/labels/labels_test.go#TestBuilder",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestScratchBuilder",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          905,
+          909,
+          913,
+          917
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestLabels_Hash",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          934,
+          937
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#BenchmarkLabels_Hash.<closure#3>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          978
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "model/labels/labels_test.go#BenchmarkLabels_Hash",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/labels_test.go",
+        "caller_symbol": "model/labels/labels_test.go#TestMarshaling",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1029
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/labels/sharding_test.go",
+        "caller_symbol": "model/labels/sharding_test.go#TestStableHash",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.9,
+        "reason": "go_same_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          27,
+          28
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/relabel/relabel_test.go",
+        "caller_symbol": "model/relabel/relabel_test.go#BenchmarkRelabel",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          913,
+          1003,
+          1051
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/nhcbparse_test.go",
+        "caller_symbol": "model/textparse/nhcbparse_test.go#TestNHCBParserOnOMParser",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 48,
+        "lines": [
+          137,
+          141,
+          145,
+          158,
+          162,
+          166,
+          177,
+          191,
+          198,
+          212,
+          214,
+          215,
+          223,
+          224,
+          228,
+          229,
+          236,
+          237,
+          241,
+          242,
+          249,
+          256,
+          260,
+          264,
+          271,
+          275,
+          279,
+          289,
+          291,
+          296,
+          298,
+          309,
+          314,
+          319,
+          324,
+          342,
+          353,
+          370,
+          382,
+          393,
+          398,
+          403,
+          408,
+          419,
+          424,
+          429,
+          434,
+          442
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/nhcbparse_test.go",
+        "caller_symbol": "model/textparse/nhcbparse_test.go#TestNHCBParserOMParser_MultipleHistograms",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 7,
+        "lines": [
+          491,
+          493,
+          494,
+          495,
+          507,
+          509,
+          510
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/nhcbparse_test.go",
+        "caller_symbol": "model/textparse/nhcbparse_test.go#TestNHCBParser_DoesNotConvertSumOnlyHistogram",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          555,
+          579
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/nhcbparse_test.go",
+        "caller_symbol": "model/textparse/nhcbparse_test.go#TestNHCBParser_NoNHCBWhenExponential",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 8,
+        "lines": [
+          763,
+          776,
+          783,
+          790,
+          797,
+          804,
+          811,
+          831
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/nhcbparse_test.go",
+        "caller_symbol": "model/textparse/nhcbparse_test.go#TestNHCBParserErrorHandling",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1039
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/nhcbparse_test.go",
+        "caller_symbol": "model/textparse/nhcbparse_test.go#TestNHCBParserResetLastExponential",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          1150,
+          1172
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/nhcbparse_test.go",
+        "caller_symbol": "model/textparse/nhcbparse_test.go#TestNHCBUngroupedHistogramSeries",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          1313,
+          1325,
+          1339,
+          1351
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2Parse",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 14,
+        "lines": [
+          59,
+          64,
+          69,
+          74,
+          81,
+          87,
+          92,
+          97,
+          103,
+          109,
+          114,
+          120,
+          127,
+          128
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseStartTimestamp",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          149
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseStartTimestampNoMainTimestamp",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          169
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseMultipleExemplars",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          188,
+          190,
+          191
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseExemplarMultipleLabels",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          212,
+          215
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseExemplarExceedsOM1Limit",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          243,
+          246
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseExemplarQuotedUTF8LabelKey",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          274,
+          275
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseCompositeClassicGaugeHistogram",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 6,
+        "lines": [
+          297,
+          302,
+          307,
+          312,
+          317,
+          322
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseCompositeSummary",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          344,
+          349,
+          354,
+          359,
+          364
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseCompositeClassicHistogram",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          394,
+          399,
+          404,
+          409,
+          414
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseClassicHistogramNegInfBucket",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          436,
+          441,
+          446,
+          451,
+          456
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseCompositeNativeAndClassicHistogram",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 8,
+        "lines": [
+          479,
+          480,
+          487,
+          500,
+          501,
+          502,
+          503,
+          504
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseConvertClassicHistogramToNHCB",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 12,
+        "lines": [
+          563,
+          566,
+          592,
+          595,
+          605,
+          606,
+          607,
+          613,
+          614,
+          616,
+          630,
+          653
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseNativeHistogram",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          686
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseNativeHistogramOmittedEmptyFields",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          715
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseNativeHistogramOmittedPositiveFields",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          743
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseUTF8MetricName",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          771
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseUnknown",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          799,
+          812,
+          829
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseHistogramNativeDetectionRequiresSchema",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          1128,
+          1133,
+          1138
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseCompositeExtraLabelsUTF8",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          1166,
+          1171,
+          1176,
+          1181
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseCompositeExtraLabels",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          1200,
+          1205,
+          1210,
+          1215,
+          1220
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseCompositeExtraLabelsQuoted",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 10,
+        "lines": [
+          1249,
+          1254,
+          1259,
+          1274,
+          1279,
+          1284,
+          1289,
+          1304,
+          1309,
+          1314
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseCompositeExtraLabelsQuotedWithEquals",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          1341,
+          1346,
+          1351
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseCompositeWithTimestamp",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          1420,
+          1427,
+          1434
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseFloatHistogram",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1452
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseNativeHistogramIntVsFloatDiscriminator.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1579
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseNativeHistogramIntVsFloatDiscriminator",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseCompositeGaugeHistogram",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1600
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseTypeAndUnitLabels",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          1636,
+          1643,
+          1648,
+          1653,
+          1659
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseTypeAndUnitLabelsScalarTypes",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          1689,
+          1695,
+          1701,
+          1707
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseTypeAndUnitLabelsClassicHistogram",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 8,
+        "lines": [
+          1729,
+          1734,
+          1739,
+          1744,
+          1749,
+          1754,
+          1759,
+          1764
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseTypeAndUnitLabelsGaugeHistogram",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          1795,
+          1800,
+          1805,
+          1810,
+          1815
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseExemplarOnCompositeLine",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 20,
+        "lines": [
+          1859,
+          1864,
+          1869,
+          1870,
+          1875,
+          1877,
+          1878,
+          1884,
+          1889,
+          1891,
+          1892,
+          1899,
+          1904,
+          1909,
+          1910,
+          1915,
+          1921,
+          1926,
+          1931,
+          1932
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseDescriptorOrderTypeBeforeHelp",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1956
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseDescriptorOrderUnitBeforeType",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1977
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseFamilyResetOnUndeclaredMetric",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          2000,
+          2005
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseFamilyResetOnSuffixedMetric",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          2035,
+          2050
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseExemplarEscapedLabelNamesAndNullBytes",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          2072,
+          2075
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseIgnoreNativeHistograms.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          2102,
+          2108,
+          2114
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseIgnoreNativeHistograms",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseIgnoreNativeHistograms.<closure#2>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          2134,
+          2139,
+          2144,
+          2149,
+          2154
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseIgnoreNativeHistograms",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseIgnoreNativeHistograms.<closure#3>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          2175
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseIgnoreNativeHistograms",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseIgnoreNativeHistograms.<closure#4>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          2202
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseIgnoreNativeHistograms",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetrics2parse_test.go",
+        "caller_symbol": "model/textparse/openmetrics2parse_test.go#TestOpenMetrics2ParseCarriageReturnInHelp",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          2327
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetricsparse_test.go",
+        "caller_symbol": "model/textparse/openmetricsparse_test.go#TestOpenMetricsParse.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 109,
+        "lines": [
+          147,
+          148,
+          155,
+          156,
+          163,
+          164,
+          180,
+          181,
+          188,
+          189,
+          194,
+          207,
+          208,
+          218,
+          219,
+          229,
+          230,
+          240,
+          241,
+          244,
+          251,
+          252,
+          255,
+          265,
+          266,
+          269,
+          276,
+          277,
+          280,
+          290,
+          291,
+          294,
+          301,
+          302,
+          305,
+          315,
+          316,
+          326,
+          327,
+          334,
+          335,
+          342,
+          343,
+          351,
+          355,
+          359,
+          371,
+          372,
+          376,
+          384,
+          385,
+          389,
+          397,
+          398,
+          406,
+          407,
+          420,
+          421,
+          429,
+          430,
+          438,
+          439,
+          447,
+          448,
+          462,
+          463,
+          471,
+          472,
+          480,
+          481,
+          489,
+          490,
+          504,
+          505,
+          518,
+          519,
+          527,
+          528,
+          536,
+          537,
+          545,
+          546,
+          554,
+          555,
+          569,
+          570,
+          578,
+          579,
+          587,
+          588,
+          596,
+          597,
+          611,
+          612,
+          620,
+          621,
+          629,
+          630,
+          638,
+          639,
+          652,
+          653,
+          659,
+          660,
+          667,
+          668,
+          675,
+          676,
+          684
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "model/textparse/openmetricsparse_test.go#TestOpenMetricsParse",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/openmetricsparse_test.go",
+        "caller_symbol": "model/textparse/openmetricsparse_test.go#TestOpenMetricsParse_UTF8",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 12,
+        "lines": [
+          730,
+          735,
+          740,
+          744,
+          748,
+          752,
+          756,
+          760,
+          765,
+          767,
+          772,
+          774
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/promparse_test.go",
+        "caller_symbol": "model/textparse/promparse_test.go#TestPromParse.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 41,
+        "lines": [
+          130,
+          131,
+          139,
+          140,
+          148,
+          149,
+          157,
+          158,
+          166,
+          167,
+          183,
+          184,
+          192,
+          193,
+          201,
+          202,
+          210,
+          211,
+          219,
+          220,
+          236,
+          237,
+          257,
+          262,
+          267,
+          272,
+          278,
+          283,
+          288,
+          304,
+          305,
+          321,
+          322,
+          332,
+          337,
+          342,
+          347,
+          362,
+          363,
+          373,
+          382
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "model/textparse/promparse_test.go#TestPromParse",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/promparse_test.go",
+        "caller_symbol": "model/textparse/promparse_test.go#TestUTF8PromParse",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 11,
+        "lines": [
+          421,
+          425,
+          429,
+          433,
+          437,
+          441,
+          445,
+          449,
+          453,
+          457,
+          461
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/protobufparse_test.go",
+        "caller_symbol": "model/textparse/protobufparse_test.go#TestProtobufParse",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 301,
+        "lines": [
+          859,
+          881,
+          885,
+          900,
+          932,
+          936,
+          968,
+          972,
+          1003,
+          1007,
+          1039,
+          1043,
+          1057,
+          1064,
+          1071,
+          1079,
+          1084,
+          1090,
+          1095,
+          1101,
+          1117,
+          1124,
+          1131,
+          1139,
+          1144,
+          1150,
+          1155,
+          1161,
+          1187,
+          1205,
+          1230,
+          1245,
+          1253,
+          1261,
+          1270,
+          1279,
+          1296,
+          1303,
+          1322,
+          1338,
+          1354,
+          1362,
+          1382,
+          1402,
+          1434,
+          1438,
+          1439,
+          1470,
+          1474,
+          1494,
+          1517,
+          1523,
+          1538,
+          1570,
+          1575,
+          1607,
+          1612,
+          1643,
+          1648,
+          1680,
+          1685,
+          1699,
+          1707,
+          1715,
+          1724,
+          1730,
+          1736,
+          1742,
+          1748,
+          1765,
+          1773,
+          1781,
+          1790,
+          1796,
+          1802,
+          1808,
+          1814,
+          1841,
+          1860,
+          1886,
+          1902,
+          1911,
+          1920,
+          1930,
+          1940,
+          1958,
+          1966,
+          1986,
+          2003,
+          2020,
+          2029,
+          2050,
+          2071,
+          2104,
+          2109,
+          2110,
+          2141,
+          2146,
+          2166,
+          2188,
+          2192,
+          2207,
+          2239,
+          2243,
+          2250,
+          2258,
+          2266,
+          2275,
+          2280,
+          2287,
+          2292,
+          2299,
+          2333,
+          2337,
+          2344,
+          2352,
+          2360,
+          2369,
+          2374,
+          2381,
+          2386,
+          2393,
+          2426,
+          2430,
+          2437,
+          2445,
+          2453,
+          2462,
+          2467,
+          2474,
+          2479,
+          2486,
+          2520,
+          2524,
+          2531,
+          2539,
+          2547,
+          2556,
+          2561,
+          2568,
+          2573,
+          2580,
+          2596,
+          2603,
+          2610,
+          2618,
+          2623,
+          2629,
+          2634,
+          2640,
+          2656,
+          2663,
+          2670,
+          2678,
+          2683,
+          2689,
+          2694,
+          2700,
+          2726,
+          2734,
+          2742,
+          2750,
+          2759,
+          2768,
+          2787,
+          2795,
+          2803,
+          2811,
+          2820,
+          2829,
+          2855,
+          2870,
+          2878,
+          2886,
+          2895,
+          2904,
+          2921,
+          2928,
+          2947,
+          2963,
+          2979,
+          2987,
+          3007,
+          3027,
+          3059,
+          3063,
+          3064,
+          3071,
+          3079,
+          3087,
+          3096,
+          3101,
+          3108,
+          3113,
+          3120,
+          3153,
+          3157,
+          3164,
+          3172,
+          3180,
+          3189,
+          3198,
+          3207,
+          3229,
+          3251,
+          3255,
+          3270,
+          3286,
+          3294,
+          3302,
+          3311,
+          3316,
+          3323,
+          3328,
+          3335,
+          3352,
+          3360,
+          3368,
+          3377,
+          3382,
+          3389,
+          3394,
+          3401,
+          3418,
+          3426,
+          3434,
+          3443,
+          3448,
+          3455,
+          3460,
+          3467,
+          3484,
+          3492,
+          3500,
+          3509,
+          3514,
+          3521,
+          3526,
+          3533,
+          3549,
+          3556,
+          3563,
+          3571,
+          3576,
+          3582,
+          3587,
+          3593,
+          3609,
+          3616,
+          3623,
+          3631,
+          3636,
+          3642,
+          3647,
+          3653,
+          3669,
+          3677,
+          3685,
+          3694,
+          3703,
+          3712,
+          3720,
+          3728,
+          3737,
+          3746,
+          3763,
+          3770,
+          3777,
+          3793,
+          3801,
+          3809,
+          3818,
+          3827,
+          3844,
+          3851,
+          3866,
+          3873,
+          3880,
+          3897,
+          3913,
+          3921,
+          3937,
+          3945,
+          3953,
+          3970,
+          3978,
+          3986,
+          4003,
+          4011,
+          4019,
+          4028,
+          4033,
+          4040,
+          4045,
+          4052,
+          4069,
+          4077,
+          4085,
+          4094,
+          4103,
+          4112
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/protobufparse_test.go",
+        "caller_symbol": "model/textparse/protobufparse_test.go#TestProtobufParseWithNHCB",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 129,
+        "lines": [
+          4320,
+          4324,
+          4354,
+          4358,
+          4359,
+          4384,
+          4403,
+          4423,
+          4445,
+          4452,
+          4459,
+          4467,
+          4472,
+          4478,
+          4483,
+          4489,
+          4508,
+          4512,
+          4531,
+          4538,
+          4545,
+          4553,
+          4558,
+          4564,
+          4569,
+          4575,
+          4594,
+          4598,
+          4599,
+          4613,
+          4621,
+          4629,
+          4638,
+          4647,
+          4667,
+          4675,
+          4683,
+          4691,
+          4700,
+          4709,
+          4729,
+          4749,
+          4782,
+          4786,
+          4816,
+          4820,
+          4821,
+          4846,
+          4865,
+          4887,
+          4909,
+          4916,
+          4923,
+          4931,
+          4936,
+          4942,
+          4947,
+          4953,
+          4972,
+          4976,
+          4995,
+          5002,
+          5009,
+          5017,
+          5022,
+          5028,
+          5033,
+          5039,
+          5058,
+          5062,
+          5063,
+          5077,
+          5085,
+          5093,
+          5102,
+          5111,
+          5131,
+          5139,
+          5147,
+          5155,
+          5164,
+          5173,
+          5193,
+          5208,
+          5214,
+          5220,
+          5233,
+          5266,
+          5271,
+          5301,
+          5307,
+          5308,
+          5333,
+          5353,
+          5374,
+          5397,
+          5405,
+          5413,
+          5422,
+          5428,
+          5434,
+          5440,
+          5446,
+          5466,
+          5471,
+          5490,
+          5499,
+          5508,
+          5518,
+          5525,
+          5531,
+          5538,
+          5544,
+          5565,
+          5571,
+          5572,
+          5586,
+          5595,
+          5604,
+          5614,
+          5624,
+          5645,
+          5654,
+          5663,
+          5672,
+          5682,
+          5692,
+          5713,
+          5734
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/protobufparse_test.go",
+        "caller_symbol": "model/textparse/protobufparse_test.go#TestProtobufParseMixedNativeAndClassicHistograms",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 11,
+        "lines": [
+          6144,
+          6152,
+          6160,
+          6168,
+          6177,
+          6186,
+          6195,
+          6203,
+          6211,
+          6220,
+          6229
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "model/textparse/protobufparse_test.go",
+        "caller_symbol": "model/textparse/protobufparse_test.go#TestProtobufParseMixedClassicAndNativeHistogramsReverseOrder",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 11,
+        "lines": [
+          6319,
+          6327,
+          6335,
+          6344,
+          6353,
+          6376,
+          6384,
+          6392,
+          6400,
+          6409,
+          6418
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/manager_test.go",
+        "caller_symbol": "notifier/manager_test.go#TestHandlerSendAll",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          172,
+          175
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/manager_test.go",
+        "caller_symbol": "notifier/manager_test.go#TestHandlerSendAllRemapPerAm",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          302,
+          305,
+          311,
+          313,
+          318
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/manager_test.go",
+        "caller_symbol": "notifier/manager_test.go#TestExternalLabels",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          373,
+          394,
+          400,
+          404,
+          405
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/manager_test.go",
+        "caller_symbol": "notifier/manager_test.go#TestHandlerRelabel",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          442,
+          447,
+          451
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/manager_test.go",
+        "caller_symbol": "notifier/manager_test.go#TestHandlerQueuing",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          527
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/manager_test.go",
+        "caller_symbol": "notifier/manager_test.go#TestHangingNotifier.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          799
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "notifier/manager_test.go#TestHangingNotifier",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/manager_test.go",
+        "caller_symbol": "notifier/manager_test.go#TestStop_DrainingDisabled.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          891,
+          896
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "notifier/manager_test.go#TestStop_DrainingDisabled",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/manager_test.go",
+        "caller_symbol": "notifier/manager_test.go#TestStop_DrainingEnabled.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          966,
+          972
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "notifier/manager_test.go#TestStop_DrainingEnabled",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/manager_test.go",
+        "caller_symbol": "notifier/manager_test.go#TestQueuesDrainingOnApplyConfig.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1008
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "notifier/manager_test.go#TestQueuesDrainingOnApplyConfig",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/manager_test.go",
+        "caller_symbol": "notifier/manager_test.go#TestAlerstRelabelingIsIsolated",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          1257,
+          1261,
+          1266
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/manager_test.go",
+        "caller_symbol": "notifier/manager_test.go#TestNotifierQueueIndependentOfFailedAlertmanager.<closure#4>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1329
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "notifier/manager_test.go#TestNotifierQueueIndependentOfFailedAlertmanager",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/manager_test.go",
+        "caller_symbol": "notifier/manager_test.go#TestApplyConfigSendLoopsNotStoppedOnKeyChange",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          1431,
+          1476
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/sendloop_test.go",
+        "caller_symbol": "notifier/sendloop_test.go#TestHandlerNextBatch",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          67
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/sendloop_test.go",
+        "caller_symbol": "notifier/sendloop_test.go#TestAddAlertsToQueue",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          79,
+          80,
+          87,
+          88
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/sendloop_test.go",
+        "caller_symbol": "notifier/sendloop_test.go#TestAddAlertsToQueueExceedingCapacity",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          100,
+          101,
+          106,
+          107
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/sendloop_test.go",
+        "caller_symbol": "notifier/sendloop_test.go#TestAddAlertsToQueueExceedingTotalCapacity",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 6,
+        "lines": [
+          118,
+          119,
+          124,
+          125,
+          126,
+          127
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/sendloop_test.go",
+        "caller_symbol": "notifier/sendloop_test.go#TestNextBatchAlertsFromQueue",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          140,
+          141,
+          142,
+          150,
+          151
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/util_test.go",
+        "caller_symbol": "notifier/util_test.go#TestLabelsToOpenAPILabelSet",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          27
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/util_test.go",
+        "caller_symbol": "notifier/util_test.go#TestLabelsToOpenAPILabelSetSpecialCharacters",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          38
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/util_test.go",
+        "caller_symbol": "notifier/util_test.go#TestAlertsToOpenAPIAlertsSingle",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          65,
+          66
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "notifier/util_test.go",
+        "caller_symbol": "notifier/util_test.go#TestAlertsToOpenAPIAlertsMultiple",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          86,
+          87,
+          92,
+          93
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "prompb/io/prometheus/write/v2/symbols_test.go",
+        "caller_symbol": "prompb/io/prometheus/write/v2/symbols_test.go#TestSymbolsTable",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          49,
+          58
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "prompb/rwcommon/codec_test.go",
+        "caller_symbol": "prompb/rwcommon/codec_test.go#TestToLabels",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          30
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/bench_test.go",
+        "caller_symbol": "promql/bench_test.go#setupRangeQueryTestData",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 13,
+        "lines": [
+          49,
+          50,
+          52,
+          54,
+          57,
+          58,
+          60,
+          62,
+          66,
+          67,
+          69,
+          71,
+          87
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/bench_test.go",
+        "caller_symbol": "promql/bench_test.go#setupJoinQueryTestData",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          107
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/bench_test.go",
+        "caller_symbol": "promql/bench_test.go#generateInfoFunctionTestSeries",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          692,
+          701
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/bench_test.go",
+        "caller_symbol": "promql/bench_test.go#generateNativeHistogramSeries",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          749
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/bench_test.go",
+        "caller_symbol": "promql/bench_test.go#generateNativeHistogramCustomBucketsSeries",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          775
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/engine_test.go",
+        "caller_symbol": "promql/engine_test.go#TestInfoIncludesMetadataLookbackInQuerierBounds",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          777
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/engine_test.go",
+        "caller_symbol": "promql/engine_test.go#TestEngineEvalStmtTimestamps",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          860,
+          870,
+          893,
+          905
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/engine_test.go",
+        "caller_symbol": "promql/engine_test.go#TestQueryCostMaxSamplesReadMatrix.<closure#2>.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          2683
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "promql/engine_test.go#TestQueryCostMaxSamplesReadMatrix",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/engine_test.go",
+        "caller_symbol": "promql/engine_test.go#countingSeriesSet.At",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          3472
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/engine_test.go",
+        "caller_symbol": "promql/engine_test.go#TestExtendedRangeSelectors",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 12,
+        "lines": [
+          3534,
+          3544,
+          3554,
+          3564,
+          3574,
+          3584,
+          3594,
+          3604,
+          3614,
+          3624,
+          3634,
+          3644
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/engine_test.go",
+        "caller_symbol": "promql/engine_test.go#TestAtModifier",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 7,
+        "lines": [
+          3710,
+          3711,
+          3712,
+          3713,
+          3714,
+          3715,
+          3728
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/engine_test.go",
+        "caller_symbol": "promql/engine_test.go#TestSubquerySelector",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 20,
+        "lines": [
+          3978,
+          3992,
+          4006,
+          4020,
+          4034,
+          4048,
+          4062,
+          4076,
+          4099,
+          4113,
+          4127,
+          4141,
+          4155,
+          4160,
+          4165,
+          4170,
+          4185,
+          4190,
+          4195,
+          4200
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/engine_test.go",
+        "caller_symbol": "promql/engine_test.go#TestInvalidHistogramBucketLayoutFailsQuery.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          6089
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "promql/engine_test.go#TestInvalidHistogramBucketLayoutFailsQuery",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/engine_test.go",
+        "caller_symbol": "promql/engine_test.go#mockSeries.Labels",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          6165
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/engine_test.go",
+        "caller_symbol": "promql/engine_test.go#TestInconsistentHistogramCount",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          6377
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/estimate_resource_test.go",
+        "caller_symbol": "promql/estimate_resource_test.go#TestEstimateCost_RemoteSamplingFallback.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          41
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "promql/estimate_resource_test.go#TestEstimateCost_RemoteSamplingFallback",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/estimate_resource_test.go",
+        "caller_symbol": "promql/estimate_resource_test.go#TestEstimateCost_SamplingSeriesBudgets",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          181
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/estimate_resource_test.go",
+        "caller_symbol": "promql/estimate_resource_test.go#TestEstimateCost_CancellationAtBoundaries.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          225
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "promql/estimate_resource_test.go#TestEstimateCost_CancellationAtBoundaries",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/functions_test.go",
+        "caller_symbol": "promql/functions_test.go#TestDeriv",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          54
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/functions_test.go",
+        "caller_symbol": "promql/functions_test.go#TestTsOfLastOverTimeBeforeEpoch",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          84,
+          86
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/functions_test.go",
+        "caller_symbol": "promql/functions_test.go#TestStartTimestampOutputWhenUseStartTimestampIsDisabled",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          124
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/info_internal_test.go",
+        "caller_symbol": "promql/info_internal_test.go#BenchmarkInfoIdentifyingMatcherSets.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          42,
+          48,
+          50,
+          52
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "promql/info_internal_test.go#BenchmarkInfoIdentifyingMatcherSets",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/parser/parse_test.go",
+        "caller_symbol": "promql/parser/parse_test.go#TestParseSeriesDesc",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          5894,
+          5905
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/parser/parse_test.go",
+        "caller_symbol": "promql/parser/parse_test.go#<pkgvar:testSeries>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 14,
+        "lines": [
+          5970,
+          5974,
+          5978,
+          5982,
+          5986,
+          5990,
+          6005,
+          6012,
+          6016,
+          6020,
+          6024,
+          6029,
+          6034,
+          6039
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/parser/unquoted_utf8_test.go",
+        "caller_symbol": "promql/parser/unquoted_utf8_test.go#TestUnquotedUTF8Names",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          122
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/promqltest/test_test.go",
+        "caller_symbol": "promql/promqltest/test_test.go#TestLazyLoader_WithSamplesTill",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          65,
+          76,
+          87,
+          107,
+          113
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/promqltest/test_test.go",
+        "caller_symbol": "promql/promqltest/test_test.go#TestParseLoad_STLine",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1208
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/promqltest/test_test.go",
+        "caller_symbol": "promql/promqltest/test_test.go#TestAssertMatrixSorted",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 11,
+        "lines": [
+          1326,
+          1331,
+          1332,
+          1337,
+          1338,
+          1344,
+          1345,
+          1346,
+          1351,
+          1352,
+          1353
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/query_cost_duration_test.go",
+        "caller_symbol": "promql/query_cost_duration_test.go#TestQuery_Exec_QueryCostDurationInput.<closure#2>.<closure#1>.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          112
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "promql/query_cost_duration_test.go#TestQuery_Exec_QueryCostDurationInput",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/value_test.go",
+        "caller_symbol": "promql/value_test.go#TestVector_ContainsSameLabelset",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 8,
+        "lines": [
+          36,
+          42,
+          43,
+          49,
+          50,
+          56,
+          57,
+          58
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "promql/value_test.go",
+        "caller_symbol": "promql/value_test.go#TestMatrix_ContainsSameLabelset",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 8,
+        "lines": [
+          80,
+          86,
+          87,
+          93,
+          94,
+          100,
+          101,
+          102
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/alerting_test.go",
+        "caller_symbol": "rules/alerting_test.go#TestAlertingRuleTemplateWithHistogram",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          127,
+          140
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/alerting_test.go",
+        "caller_symbol": "rules/alerting_test.go#TestAlertingRuleLabelsUpdate",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          174,
+          181,
+          194,
+          207,
+          220
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/alerting_test.go",
+        "caller_symbol": "rules/alerting_test.go#TestAlertingRuleExternalLabelsInTemplate",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          276,
+          287,
+          289,
+          295,
+          306
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/alerting_test.go",
+        "caller_symbol": "rules/alerting_test.go#TestAlertingRuleExternalURLInTemplate",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          370,
+          381,
+          389,
+          400
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/alerting_test.go",
+        "caller_symbol": "rules/alerting_test.go#TestAlertingRuleEmptyLabelFromTemplate",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          464,
+          472
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/alerting_test.go",
+        "caller_symbol": "rules/alerting_test.go#TestAlertingRuleQueryInTemplate",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          519,
+          520
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/alerting_test.go",
+        "caller_symbol": "rules/alerting_test.go#TestAlertingRuleDuplicate",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          605
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/alerting_test.go",
+        "caller_symbol": "rules/alerting_test.go#TestAlertingRuleLimit",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          648
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/alerting_test.go",
+        "caller_symbol": "rules/alerting_test.go#TestQueryForStateSeries.<closure#4>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          723
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "rules/alerting_test.go#TestQueryForStateSeries",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/alerting_test.go",
+        "caller_symbol": "rules/alerting_test.go#TestQueryForStateSeriesTemplateLabels",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          765
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/alerting_test.go",
+        "caller_symbol": "rules/alerting_test.go#TestSendAlertsDontAffectActiveAlerts",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          794,
+          799,
+          836
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/alerting_test.go",
+        "caller_symbol": "rules/alerting_test.go#TestKeepFiringFor",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          860,
+          872,
+          884,
+          896,
+          909
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/alerting_test.go",
+        "caller_symbol": "rules/alerting_test.go#TestPendingAndKeepFiringFor",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          968
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/alerting_test.go",
+        "caller_symbol": "rules/alerting_test.go#TestAlertingEvalWithOrigin",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1012
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/alerting_test.go",
+        "caller_symbol": "rules/alerting_test.go#TestAlertingRule_SetDependentRules",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1047
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/alerting_test.go",
+        "caller_symbol": "rules/alerting_test.go#TestAlertingRule_SetDependencyRules",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1072
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/alerting_test.go",
+        "caller_symbol": "rules/alerting_test.go#TestAlertingRule_ActiveAlertsCount",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          1095,
+          1102
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/manager_test.go",
+        "caller_symbol": "rules/manager_test.go#TestAlertingRule",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          76,
+          81,
+          93,
+          105,
+          117
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/manager_test.go",
+        "caller_symbol": "rules/manager_test.go#TestForStateAddSamples.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          218,
+          223,
+          234,
+          245,
+          256
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "rules/manager_test.go#TestForStateAddSamples",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/manager_test.go",
+        "caller_symbol": "rules/manager_test.go#TestForStateRestore.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          550
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "rules/manager_test.go#TestForStateRestore",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/manager_test.go",
+        "caller_symbol": "rules/manager_test.go#TestForStateRestore.<closure#1>.<closure#3>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          629
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "rules/manager_test.go#TestForStateRestore",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/manager_test.go",
+        "caller_symbol": "rules/manager_test.go#TestStaleness",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          727,
+          729,
+          731,
+          755
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/manager_test.go",
+        "caller_symbol": "rules/manager_test.go#TestCopyState",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 17,
+        "lines": [
+          837,
+          838,
+          839,
+          840,
+          846,
+          847,
+          848,
+          849,
+          856,
+          857,
+          858,
+          861,
+          862,
+          871,
+          872,
+          876,
+          883
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/manager_test.go",
+        "caller_symbol": "rules/manager_test.go#TestDeletedRuleMarkedStale",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          891,
+          894,
+          921
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/manager_test.go",
+        "caller_symbol": "rules/manager_test.go#TestUpdate",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          931
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/manager_test.go",
+        "caller_symbol": "rules/manager_test.go#TestNotify",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          1106,
+          1108,
+          1110,
+          1112
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/manager_test.go",
+        "caller_symbol": "rules/manager_test.go#countStaleNaN",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1351
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/manager_test.go",
+        "caller_symbol": "rules/manager_test.go#TestRuleHealthUpdates",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          1483,
+          1485
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/manager_test.go",
+        "caller_symbol": "rules/manager_test.go#TestRuleGroupEvalIterationFunc.<closure#3>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1585
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "rules/manager_test.go#TestRuleGroupEvalIterationFunc",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/manager_test.go",
+        "caller_symbol": "rules/manager_test.go#TestNativeHistogramsInRecordingRules",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          1638,
+          1674
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/manager_test.go",
+        "caller_symbol": "rules/manager_test.go#optsFactory.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          2764
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "rules/manager_test.go#optsFactory",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/origin_test.go",
+        "caller_symbol": "rules/origin_test.go#TestNewRuleDetail.<closure#2>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          97
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "rules/origin_test.go#TestNewRuleDetail",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/recording_test.go",
+        "caller_symbol": "rules/recording_test.go#<pkgvar:ruleEvalTestScenarios>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 10,
+        "lines": [
+          52,
+          57,
+          65,
+          69,
+          74,
+          82,
+          86,
+          91,
+          103,
+          108
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/recording_test.go",
+        "caller_symbol": "rules/recording_test.go#TestRuleEvalDuplicate",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          176
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/recording_test.go",
+        "caller_symbol": "rules/recording_test.go#TestRecordingRuleLimit",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          212
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "rules/recording_test.go",
+        "caller_symbol": "rules/recording_test.go#TestRecordingEvalWithOrigin",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          240
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "schema/labels_test.go",
+        "caller_symbol": "schema/labels_test.go#TestMetadata.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          91
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "schema/labels_test.go#TestMetadata",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "schema/labels_test.go",
+        "caller_symbol": "schema/labels_test.go#TestIgnoreOverriddenMetadataLabelsScratchBuilder",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          103,
+          117,
+          124,
+          131,
+          139
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "scrape/scrape_test.go",
+        "caller_symbol": "scrape/scrape_test.go#runScrapeLoopTest",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 2,
+        "lines": [
+          205,
+          210
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "scrape/scrape_test.go",
+        "caller_symbol": "scrape/scrape_test.go#testScrapeAppendMetadataUpdate",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 6,
+        "lines": [
+          262,
+          263,
+          274,
+          275,
+          288,
+          289
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "scrape/scrape_test.go",
+        "caller_symbol": "scrape/scrape_test.go#testScrapeReportMetadata",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          309,
+          310,
+          311,
+          312,
+          313
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "scrape/scrape_test.go",
+        "caller_symbol": "scrape/scrape_test.go#TestScrapePoolStop",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          627
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "scrape/scrape_test.go",
+        "caller_symbol": "scrape/scrape_test.go#TestScrapePoolReload",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          721
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "scrape/scrape_test.go",
+        "caller_symbol": "scrape/scrape_test.go#TestScrapePoolReloadPreserveRelabeledIntervalTimeout",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          779
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "scrape/scrape_test.go",
+        "caller_symbol": "scrape/scrape_test.go#testScrapeLoopFailWithInvalidLabelsAfterRelabel",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1563
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "scrape/scrape_test.go",
+        "caller_symbol": "scrape/scrape_test.go#TestScrapeLoopAppend_WithStorage.<closure#1>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          1922,
+          1927,
+          1932
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "scrape/scrape_test.go#TestScrapeLoopAppend_WithStorage",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "scrape/scrape_test.go",
+        "caller_symbol": "scrape/scrape_test.go#TestScrapeLoopAppend_WithStorage.<closure#2>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 3,
+        "lines": [
+          1951,
+          1961,
+          1971
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "scrape/scrape_test.go#TestScrapeLoopAppend_WithStorage",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "scrape/scrape_test.go",
+        "caller_symbol": "scrape/scrape_test.go#TestScrapeLoopAppend_WithStorage.<closure#3>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 5,
+        "lines": [
+          1995,
+          1997,
+          2007,
+          2014,
+          2019
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "scrape/scrape_test.go#TestScrapeLoopAppend_WithStorage",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "scrape/scrape_test.go",
+        "caller_symbol": "scrape/scrape_test.go#TestScrapeLoopAppend_WithStorage.<closure#4>",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 4,
+        "lines": [
+          2027,
+          2029,
+          2033,
+          2035
+        ],
+        "container_key": null,
+        "caller_enclosing_symbol": "scrape/scrape_test.go#TestScrapeLoopAppend_WithStorage",
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "go",
+        "caller_file": "scrape/scrape_test.go",
+        "caller_symbol": "scrape/scrape_test.go#testScrapeLoopSeriesRefChange",
+        "callee_file": "model/labels/labels_dedupelabels.go",
+        "callee_symbol": "model/labels/labels_dedupelabels.go#FromStrings",
+        "confidence": 0.85,
+        "reason": "go_imported_package_function_call",
+        "call_site_count": 1,
+        "lines": [
+          3333
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      }
+    ],
+    "warnings": [],
+    "match_resolution": {
+      "query_qualified": true,
+      "identities_matched": 1,
+      "leaf_only_identities_matched": 0,
+      "name_level_union": false,
+      "identities": [
+        "model/labels/labels_dedupelabels.go#FromStrings"
+      ],
+      "identities_total": 1,
+      "identities_truncated": false,
+      "leaf_only_identities": [],
+      "leaf_only_identities_total": 0,
+      "leaf_only_identities_truncated": false,
+      "rows_matched_by_callee_spelling_only": 0
+    },
+    "query_suggestions": []
+  }
+}

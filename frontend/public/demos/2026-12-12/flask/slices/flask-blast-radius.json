@@ -1,0 +1,1346 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "blast_radius",
+  "generated_at": "2026-12-12T13:16:16.261375+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "flask",
+    "node_count": 83,
+    "edge_count": 272
+  },
+  "params": {
+    "command": "blast-radius",
+    "target": "src/flask/__init__.py",
+    "direction": "incoming",
+    "depth": 2,
+    "max_nodes": 300,
+    "max_edges": 1500
+  },
+  "result": {
+    "schema": "pviz.slice.blast_radius.v1",
+    "target": {
+      "input": "src/flask/__init__.py",
+      "resolved": "src/flask/__init__.py",
+      "found": true,
+      "node": {
+        "id": "src/flask/__init__.py",
+        "directory": "src/flask",
+        "file": "src/flask/__init__.py",
+        "name": "flask",
+        "language": "python",
+        "loc": 39,
+        "sloc": 39,
+        "scc_id": "src/flask/__init__.py",
+        "scc_size": 20,
+        "scc_id_runtime": "src/flask/__init__.py",
+        "scc_size_runtime": 20
+      }
+    },
+    "params": {
+      "direction": "incoming",
+      "depth": 2,
+      "max_nodes": 300,
+      "max_edges": 1500
+    },
+    "summary": {
+      "reachable_nodes": 55,
+      "reachable_edges": 74,
+      "max_depth_reached": 2,
+      "touched_directories": 15,
+      "touched_sccs": 50,
+      "touched_nontrivial_sccs": 2,
+      "touched_runtime_sccs": 50,
+      "touched_nontrivial_runtime_sccs": 2,
+      "truncated": false,
+      "cross_runtime_edges": 0,
+      "reachable_nodes_total": 55,
+      "reachable_nodes_truncated": false,
+      "reachable_edges_total": 74,
+      "reachable_edges_truncated": false
+    },
+    "layers": {
+      "0": [
+        {
+          "id": "src/flask/__init__.py",
+          "directory": "src/flask",
+          "file": "src/flask/__init__.py",
+          "name": "flask",
+          "language": "python",
+          "loc": 39,
+          "sloc": 39,
+          "scc_id": "src/flask/__init__.py",
+          "scc_size": 20,
+          "scc_id_runtime": "src/flask/__init__.py",
+          "scc_size_runtime": 20
+        }
+      ],
+      "1": [
+        {
+          "id": "examples/celery/src/task_app/__init__.py",
+          "directory": "examples/celery/src/task_app",
+          "file": "examples/celery/src/task_app/__init__.py",
+          "name": "task_app",
+          "language": "python",
+          "loc": 39,
+          "sloc": 31,
+          "scc_id": "examples/celery/src/task_app/__init__.py",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/celery/src/task_app/__init__.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/celery/src/task_app/views.py",
+          "directory": "examples/celery/src/task_app",
+          "file": "examples/celery/src/task_app/views.py",
+          "name": "views",
+          "language": "python",
+          "loc": 38,
+          "sloc": 28,
+          "scc_id": "examples/celery/src/task_app/views.py",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/celery/src/task_app/views.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/javascript/js_example/__init__.py",
+          "directory": "examples/javascript/js_example",
+          "file": "examples/javascript/js_example/__init__.py",
+          "name": "js_example",
+          "language": "python",
+          "loc": 5,
+          "sloc": 3,
+          "scc_id": "examples/javascript/js_example/__init__.py",
+          "scc_size": 2,
+          "scc_id_runtime": "examples/javascript/js_example/__init__.py",
+          "scc_size_runtime": 2
+        },
+        {
+          "id": "examples/javascript/js_example/views.py",
+          "directory": "examples/javascript/js_example",
+          "file": "examples/javascript/js_example/views.py",
+          "name": "views",
+          "language": "python",
+          "loc": 18,
+          "sloc": 13,
+          "scc_id": "examples/javascript/js_example/__init__.py",
+          "scc_size": 2,
+          "scc_id_runtime": "examples/javascript/js_example/__init__.py",
+          "scc_size_runtime": 2
+        },
+        {
+          "id": "examples/javascript/tests/test_js_example.py",
+          "directory": "examples/javascript/tests",
+          "file": "examples/javascript/tests/test_js_example.py",
+          "name": "test_js_example",
+          "language": "python",
+          "loc": 27,
+          "sloc": 22,
+          "scc_id": "examples/javascript/tests/test_js_example.py",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/javascript/tests/test_js_example.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/tutorial/flaskr/__init__.py",
+          "directory": "examples/tutorial/flaskr",
+          "file": "examples/tutorial/flaskr/__init__.py",
+          "name": "flaskr",
+          "language": "python",
+          "loc": 48,
+          "sloc": 24,
+          "scc_id": "examples/tutorial/flaskr/__init__.py",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/tutorial/flaskr/__init__.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/tutorial/flaskr/auth.py",
+          "directory": "examples/tutorial/flaskr",
+          "file": "examples/tutorial/flaskr/auth.py",
+          "name": "auth",
+          "language": "python",
+          "loc": 116,
+          "sloc": 77,
+          "scc_id": "examples/tutorial/flaskr/auth.py",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/tutorial/flaskr/auth.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/tutorial/flaskr/blog.py",
+          "directory": "examples/tutorial/flaskr",
+          "file": "examples/tutorial/flaskr/blog.py",
+          "name": "blog",
+          "language": "python",
+          "loc": 125,
+          "sloc": 84,
+          "scc_id": "examples/tutorial/flaskr/blog.py",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/tutorial/flaskr/blog.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/tutorial/flaskr/db.py",
+          "directory": "examples/tutorial/flaskr",
+          "file": "examples/tutorial/flaskr/db.py",
+          "name": "db",
+          "language": "python",
+          "loc": 56,
+          "sloc": 28,
+          "scc_id": "examples/tutorial/flaskr/db.py",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/tutorial/flaskr/db.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/tutorial/tests/test_auth.py",
+          "directory": "examples/tutorial/tests",
+          "file": "examples/tutorial/tests/test_auth.py",
+          "name": "test_auth",
+          "language": "python",
+          "loc": 69,
+          "sloc": 46,
+          "scc_id": "examples/tutorial/tests/test_auth.py",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/tutorial/tests/test_auth.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "src/flask/cli.py",
+          "directory": "src/flask",
+          "file": "src/flask/cli.py",
+          "name": "cli",
+          "language": "python",
+          "loc": 1126,
+          "sloc": 695,
+          "scc_id": "src/flask/__init__.py",
+          "scc_size": 20,
+          "scc_id_runtime": "src/flask/__init__.py",
+          "scc_size_runtime": 20
+        },
+        {
+          "id": "tests/conftest.py",
+          "directory": "tests",
+          "file": "tests/conftest.py",
+          "name": "conftest",
+          "language": "python",
+          "loc": 112,
+          "sloc": 72,
+          "scc_id": "tests/conftest.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/conftest.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_appctx.py",
+          "directory": "tests",
+          "file": "tests/test_appctx.py",
+          "name": "test_appctx",
+          "language": "python",
+          "loc": 259,
+          "sloc": 181,
+          "scc_id": "tests/test_appctx.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_appctx.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_apps/blueprintapp/__init__.py",
+          "directory": "tests/test_apps/blueprintapp",
+          "file": "tests/test_apps/blueprintapp/__init__.py",
+          "name": "blueprintapp",
+          "language": "python",
+          "loc": 9,
+          "sloc": 7,
+          "scc_id": "tests/test_apps/blueprintapp/__init__.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_apps/blueprintapp/__init__.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_apps/blueprintapp/apps/admin/__init__.py",
+          "directory": "tests/test_apps/blueprintapp/apps/admin",
+          "file": "tests/test_apps/blueprintapp/apps/admin/__init__.py",
+          "name": "admin",
+          "language": "python",
+          "loc": 20,
+          "sloc": 15,
+          "scc_id": "tests/test_apps/blueprintapp/apps/admin/__init__.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_apps/blueprintapp/apps/admin/__init__.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_apps/blueprintapp/apps/frontend/__init__.py",
+          "directory": "tests/test_apps/blueprintapp/apps/frontend",
+          "file": "tests/test_apps/blueprintapp/apps/frontend/__init__.py",
+          "name": "frontend",
+          "language": "python",
+          "loc": 14,
+          "sloc": 9,
+          "scc_id": "tests/test_apps/blueprintapp/apps/frontend/__init__.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_apps/blueprintapp/apps/frontend/__init__.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_apps/cliapp/app.py",
+          "directory": "tests/test_apps/cliapp",
+          "file": "tests/test_apps/cliapp/app.py",
+          "name": "app",
+          "language": "python",
+          "loc": 3,
+          "sloc": 2,
+          "scc_id": "tests/test_apps/cliapp/app.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_apps/cliapp/app.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_apps/cliapp/factory.py",
+          "directory": "tests/test_apps/cliapp",
+          "file": "tests/test_apps/cliapp/factory.py",
+          "name": "factory",
+          "language": "python",
+          "loc": 13,
+          "sloc": 7,
+          "scc_id": "tests/test_apps/cliapp/factory.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_apps/cliapp/factory.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_apps/cliapp/importerrorapp.py",
+          "directory": "tests/test_apps/cliapp",
+          "file": "tests/test_apps/cliapp/importerrorapp.py",
+          "name": "importerrorapp",
+          "language": "python",
+          "loc": 5,
+          "sloc": 3,
+          "scc_id": "tests/test_apps/cliapp/importerrorapp.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_apps/cliapp/importerrorapp.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_apps/cliapp/inner1/__init__.py",
+          "directory": "tests/test_apps/cliapp/inner1",
+          "file": "tests/test_apps/cliapp/inner1/__init__.py",
+          "name": "inner1",
+          "language": "python",
+          "loc": 3,
+          "sloc": 2,
+          "scc_id": "tests/test_apps/cliapp/inner1/__init__.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_apps/cliapp/inner1/__init__.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_apps/cliapp/multiapp.py",
+          "directory": "tests/test_apps/cliapp",
+          "file": "tests/test_apps/cliapp/multiapp.py",
+          "name": "multiapp",
+          "language": "python",
+          "loc": 4,
+          "sloc": 3,
+          "scc_id": "tests/test_apps/cliapp/multiapp.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_apps/cliapp/multiapp.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_apps/helloworld/hello.py",
+          "directory": "tests/test_apps/helloworld",
+          "file": "tests/test_apps/helloworld/hello.py",
+          "name": "hello",
+          "language": "python",
+          "loc": 8,
+          "sloc": 5,
+          "scc_id": "tests/test_apps/helloworld/hello.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_apps/helloworld/hello.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_apps/subdomaintestmodule/__init__.py",
+          "directory": "tests/test_apps/subdomaintestmodule",
+          "file": "tests/test_apps/subdomaintestmodule/__init__.py",
+          "name": "subdomaintestmodule",
+          "language": "python",
+          "loc": 3,
+          "sloc": 2,
+          "scc_id": "tests/test_apps/subdomaintestmodule/__init__.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_apps/subdomaintestmodule/__init__.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_async.py",
+          "directory": "tests",
+          "file": "tests/test_async.py",
+          "name": "test_async",
+          "language": "python",
+          "loc": 145,
+          "sloc": 104,
+          "scc_id": "tests/test_async.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_async.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_basic.py",
+          "directory": "tests",
+          "file": "tests/test_basic.py",
+          "name": "test_basic",
+          "language": "python",
+          "loc": 1974,
+          "sloc": 1438,
+          "scc_id": "tests/test_basic.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_basic.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_blueprints.py",
+          "directory": "tests",
+          "file": "tests/test_blueprints.py",
+          "name": "test_blueprints",
+          "language": "python",
+          "loc": 1115,
+          "sloc": 776,
+          "scc_id": "tests/test_blueprints.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_blueprints.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_cli.py",
+          "directory": "tests",
+          "file": "tests/test_cli.py",
+          "name": "test_cli",
+          "language": "python",
+          "loc": 703,
+          "sloc": 488,
+          "scc_id": "tests/test_cli.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_cli.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_config.py",
+          "directory": "tests",
+          "file": "tests/test_config.py",
+          "name": "test_config",
+          "language": "python",
+          "loc": 250,
+          "sloc": 191,
+          "scc_id": "tests/test_config.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_config.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_converters.py",
+          "directory": "tests",
+          "file": "tests/test_converters.py",
+          "name": "test_converters",
+          "language": "python",
+          "loc": 42,
+          "sloc": 29,
+          "scc_id": "tests/test_converters.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_converters.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_helpers.py",
+          "directory": "tests",
+          "file": "tests/test_helpers.py",
+          "name": "test_helpers",
+          "language": "python",
+          "loc": 377,
+          "sloc": 248,
+          "scc_id": "tests/test_helpers.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_helpers.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_instance_config.py",
+          "directory": "tests",
+          "file": "tests/test_instance_config.py",
+          "name": "test_instance_config",
+          "language": "python",
+          "loc": 111,
+          "sloc": 80,
+          "scc_id": "tests/test_instance_config.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_instance_config.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_json.py",
+          "directory": "tests",
+          "file": "tests/test_json.py",
+          "name": "test_json",
+          "language": "python",
+          "loc": 346,
+          "sloc": 263,
+          "scc_id": "tests/test_json.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_json.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_regression.py",
+          "directory": "tests",
+          "file": "tests/test_regression.py",
+          "name": "test_regression",
+          "language": "python",
+          "loc": 30,
+          "sloc": 21,
+          "scc_id": "tests/test_regression.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_regression.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_reqctx.py",
+          "directory": "tests",
+          "file": "tests/test_reqctx.py",
+          "name": "test_reqctx",
+          "language": "python",
+          "loc": 249,
+          "sloc": 183,
+          "scc_id": "tests/test_reqctx.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_reqctx.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_request.py",
+          "directory": "tests",
+          "file": "tests/test_request.py",
+          "name": "test_request",
+          "language": "python",
+          "loc": 70,
+          "sloc": 50,
+          "scc_id": "tests/test_request.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_request.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_session_interface.py",
+          "directory": "tests",
+          "file": "tests/test_session_interface.py",
+          "name": "test_session_interface",
+          "language": "python",
+          "loc": 28,
+          "sloc": 17,
+          "scc_id": "tests/test_session_interface.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_session_interface.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_signals.py",
+          "directory": "tests",
+          "file": "tests/test_signals.py",
+          "name": "test_signals",
+          "language": "python",
+          "loc": 181,
+          "sloc": 139,
+          "scc_id": "tests/test_signals.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_signals.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_subclassing.py",
+          "directory": "tests",
+          "file": "tests/test_subclassing.py",
+          "name": "test_subclassing",
+          "language": "python",
+          "loc": 21,
+          "sloc": 15,
+          "scc_id": "tests/test_subclassing.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_subclassing.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_templating.py",
+          "directory": "tests",
+          "file": "tests/test_templating.py",
+          "name": "test_templating",
+          "language": "python",
+          "loc": 532,
+          "sloc": 381,
+          "scc_id": "tests/test_templating.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_templating.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_testing.py",
+          "directory": "tests",
+          "file": "tests/test_testing.py",
+          "name": "test_testing",
+          "language": "python",
+          "loc": 398,
+          "sloc": 276,
+          "scc_id": "tests/test_testing.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_testing.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/test_user_error_handler.py",
+          "directory": "tests",
+          "file": "tests/test_user_error_handler.py",
+          "name": "test_user_error_handler",
+          "language": "python",
+          "loc": 295,
+          "sloc": 203,
+          "scc_id": "tests/test_user_error_handler.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_user_error_handler.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/type_check/typing_app_decorators.py",
+          "directory": "tests/type_check",
+          "file": "tests/type_check/typing_app_decorators.py",
+          "name": "typing_app_decorators",
+          "language": "python",
+          "loc": 32,
+          "sloc": 18,
+          "scc_id": "tests/type_check/typing_app_decorators.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/type_check/typing_app_decorators.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/type_check/typing_error_handler.py",
+          "directory": "tests/type_check",
+          "file": "tests/type_check/typing_error_handler.py",
+          "name": "typing_error_handler",
+          "language": "python",
+          "loc": 33,
+          "sloc": 21,
+          "scc_id": "tests/type_check/typing_error_handler.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/type_check/typing_error_handler.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "tests/type_check/typing_route.py",
+          "directory": "tests/type_check",
+          "file": "tests/type_check/typing_route.py",
+          "name": "typing_route",
+          "language": "python",
+          "loc": 112,
+          "sloc": 71,
+          "scc_id": "tests/type_check/typing_route.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/type_check/typing_route.py",
+          "scc_size_runtime": 1
+        }
+      ],
+      "2": [
+        {
+          "id": "examples/javascript/tests/conftest.py",
+          "directory": "examples/javascript/tests",
+          "file": "examples/javascript/tests/conftest.py",
+          "name": "conftest",
+          "language": "python",
+          "loc": 15,
+          "sloc": 10,
+          "scc_id": "examples/javascript/tests/conftest.py",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/javascript/tests/conftest.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/tutorial/tests/conftest.py",
+          "directory": "examples/tutorial/tests",
+          "file": "examples/tutorial/tests/conftest.py",
+          "name": "conftest",
+          "language": "python",
+          "loc": 62,
+          "sloc": 36,
+          "scc_id": "examples/tutorial/tests/conftest.py",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/tutorial/tests/conftest.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/tutorial/tests/test_blog.py",
+          "directory": "examples/tutorial/tests",
+          "file": "examples/tutorial/tests/test_blog.py",
+          "name": "test_blog",
+          "language": "python",
+          "loc": 83,
+          "sloc": 58,
+          "scc_id": "examples/tutorial/tests/test_blog.py",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/tutorial/tests/test_blog.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/tutorial/tests/test_db.py",
+          "directory": "examples/tutorial/tests",
+          "file": "examples/tutorial/tests/test_db.py",
+          "name": "test_db",
+          "language": "python",
+          "loc": 29,
+          "sloc": 19,
+          "scc_id": "examples/tutorial/tests/test_db.py",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/tutorial/tests/test_db.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "examples/tutorial/tests/test_factory.py",
+          "directory": "examples/tutorial/tests",
+          "file": "examples/tutorial/tests/test_factory.py",
+          "name": "test_factory",
+          "language": "python",
+          "loc": 12,
+          "sloc": 7,
+          "scc_id": "examples/tutorial/tests/test_factory.py",
+          "scc_size": 1,
+          "scc_id_runtime": "examples/tutorial/tests/test_factory.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "src/flask/__main__.py",
+          "directory": "src/flask",
+          "file": "src/flask/__main__.py",
+          "name": "main",
+          "language": "python",
+          "loc": 3,
+          "sloc": 2,
+          "scc_id": "src/flask/__main__.py",
+          "scc_size": 1,
+          "scc_id_runtime": "src/flask/__main__.py",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "src/flask/app.py",
+          "directory": "src/flask",
+          "file": "src/flask/app.py",
+          "name": "app",
+          "language": "python",
+          "loc": 1625,
+          "sloc": 684,
+          "scc_id": "src/flask/__init__.py",
+          "scc_size": 20,
+          "scc_id_runtime": "src/flask/__init__.py",
+          "scc_size_runtime": 20
+        },
+        {
+          "id": "src/flask/blueprints.py",
+          "directory": "src/flask",
+          "file": "src/flask/blueprints.py",
+          "name": "blueprints",
+          "language": "python",
+          "loc": 128,
+          "sloc": 63,
+          "scc_id": "src/flask/__init__.py",
+          "scc_size": 20,
+          "scc_id_runtime": "src/flask/__init__.py",
+          "scc_size_runtime": 20
+        },
+        {
+          "id": "src/flask/testing.py",
+          "directory": "src/flask",
+          "file": "src/flask/testing.py",
+          "name": "testing",
+          "language": "python",
+          "loc": 298,
+          "sloc": 170,
+          "scc_id": "src/flask/__init__.py",
+          "scc_size": 20,
+          "scc_id_runtime": "src/flask/__init__.py",
+          "scc_size_runtime": 20
+        },
+        {
+          "id": "tests/test_apps/helloworld/wsgi.py",
+          "directory": "tests/test_apps/helloworld",
+          "file": "tests/test_apps/helloworld/wsgi.py",
+          "name": "wsgi",
+          "language": "python",
+          "loc": 1,
+          "sloc": 1,
+          "scc_id": "tests/test_apps/helloworld/wsgi.py",
+          "scc_size": 1,
+          "scc_id_runtime": "tests/test_apps/helloworld/wsgi.py",
+          "scc_size_runtime": 1
+        }
+      ]
+    },
+    "edges": [
+      {
+        "src": "examples/celery/src/task_app/__init__.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/celery/src/task_app/views.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/javascript/js_example/__init__.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/javascript/js_example/views.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/javascript/tests/test_js_example.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/tutorial/flaskr/__init__.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/tutorial/flaskr/auth.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/tutorial/flaskr/blog.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/tutorial/flaskr/db.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/tutorial/tests/test_auth.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "src/flask/cli.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/conftest.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_appctx.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_apps/blueprintapp/__init__.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_apps/blueprintapp/apps/admin/__init__.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_apps/blueprintapp/apps/frontend/__init__.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_apps/cliapp/app.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_apps/cliapp/factory.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_apps/cliapp/importerrorapp.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_apps/cliapp/inner1/__init__.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_apps/cliapp/multiapp.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_apps/helloworld/hello.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_apps/subdomaintestmodule/__init__.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_async.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_basic.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_blueprints.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_cli.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_config.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_converters.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_helpers.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_instance_config.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_json.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_regression.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_reqctx.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_request.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_session_interface.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_signals.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_subclassing.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_templating.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_testing.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/test_user_error_handler.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/type_check/typing_app_decorators.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/type_check/typing_error_handler.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "tests/type_check/typing_route.py",
+        "dst": "src/flask/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "examples/celery/src/task_app/__init__.py",
+        "dst": "examples/celery/src/task_app/views.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "examples/javascript/js_example/views.py",
+        "dst": "examples/javascript/js_example/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "examples/javascript/tests/conftest.py",
+        "dst": "examples/javascript/js_example/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "examples/javascript/js_example/__init__.py",
+        "dst": "examples/javascript/js_example/views.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "examples/tutorial/tests/conftest.py",
+        "dst": "examples/tutorial/flaskr/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "examples/tutorial/tests/test_factory.py",
+        "dst": "examples/tutorial/flaskr/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "examples/tutorial/flaskr/__init__.py",
+        "dst": "examples/tutorial/flaskr/auth.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "examples/tutorial/flaskr/blog.py",
+        "dst": "examples/tutorial/flaskr/auth.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "examples/tutorial/flaskr/__init__.py",
+        "dst": "examples/tutorial/flaskr/blog.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "examples/tutorial/flaskr/__init__.py",
+        "dst": "examples/tutorial/flaskr/db.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "examples/tutorial/flaskr/auth.py",
+        "dst": "examples/tutorial/flaskr/db.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "examples/tutorial/flaskr/blog.py",
+        "dst": "examples/tutorial/flaskr/db.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "examples/tutorial/tests/conftest.py",
+        "dst": "examples/tutorial/flaskr/db.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "examples/tutorial/tests/test_auth.py",
+        "dst": "examples/tutorial/flaskr/db.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "examples/tutorial/tests/test_blog.py",
+        "dst": "examples/tutorial/flaskr/db.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "examples/tutorial/tests/test_db.py",
+        "dst": "examples/tutorial/flaskr/db.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "src/flask/__main__.py",
+        "dst": "src/flask/cli.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "src/flask/app.py",
+        "dst": "src/flask/cli.py",
+        "reason": "construct",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "src/flask/app.py",
+        "dst": "src/flask/cli.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "src/flask/blueprints.py",
+        "dst": "src/flask/cli.py",
+        "reason": "construct",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "src/flask/blueprints.py",
+        "dst": "src/flask/cli.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "src/flask/testing.py",
+        "dst": "src/flask/cli.py",
+        "reason": "construct",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "src/flask/testing.py",
+        "dst": "src/flask/cli.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "tests/test_cli.py",
+        "dst": "src/flask/cli.py",
+        "reason": "construct",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "tests/test_cli.py",
+        "dst": "src/flask/cli.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "tests/test_testing.py",
+        "dst": "src/flask/cli.py",
+        "reason": "construct",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "tests/test_testing.py",
+        "dst": "src/flask/cli.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "tests/test_apps/blueprintapp/__init__.py",
+        "dst": "tests/test_apps/blueprintapp/apps/admin/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "tests/test_apps/blueprintapp/__init__.py",
+        "dst": "tests/test_apps/blueprintapp/apps/frontend/__init__.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "tests/test_apps/helloworld/wsgi.py",
+        "dst": "tests/test_apps/helloworld/hello.py",
+        "reason": "import",
+        "traversal_direction": "incoming",
+        "depth": 2
+      }
+    ],
+    "aggregates": {
+      "directories": {
+        "tests": 20,
+        "src/flask": 6,
+        "examples/tutorial/tests": 5,
+        "examples/tutorial/flaskr": 4,
+        "tests/test_apps/cliapp": 4,
+        "tests/type_check": 3,
+        "examples/celery/src/task_app": 2,
+        "examples/javascript/js_example": 2,
+        "examples/javascript/tests": 2,
+        "tests/test_apps/helloworld": 2,
+        "tests/test_apps/blueprintapp": 1,
+        "tests/test_apps/blueprintapp/apps/admin": 1,
+        "tests/test_apps/blueprintapp/apps/frontend": 1,
+        "tests/test_apps/cliapp/inner1": 1,
+        "tests/test_apps/subdomaintestmodule": 1
+      },
+      "directories_total": 15,
+      "directories_truncated": false,
+      "languages": {
+        "python": 55
+      },
+      "languages_total": 1,
+      "languages_truncated": false,
+      "reasons": {
+        "import": 69,
+        "construct": 5
+      },
+      "reasons_total": 2,
+      "reasons_truncated": false,
+      "nontrivial_sccs_touched": {
+        "src/flask/__init__.py": 5,
+        "examples/javascript/js_example/__init__.py": 2
+      },
+      "nontrivial_runtime_sccs_touched": {
+        "src/flask/__init__.py": 5,
+        "examples/javascript/js_example/__init__.py": 2
+      }
+    }
+  }
+}

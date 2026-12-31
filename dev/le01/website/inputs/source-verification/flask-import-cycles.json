@@ -1,0 +1,1075 @@
+{
+ "tree": "flask",
+ "package": "flask",
+ "modules": 24,
+ "edges_by_where": {
+  "module": 129,
+  "function": 8,
+  "type_checking": 30
+ },
+ "graphs": {
+  "all": {
+   "edges": 95,
+   "scc_count": 1,
+   "scc_sizes": [
+    20
+   ],
+   "sccs": [
+    [
+     "src/flask/__init__.py",
+     "src/flask/app.py",
+     "src/flask/blueprints.py",
+     "src/flask/cli.py",
+     "src/flask/config.py",
+     "src/flask/ctx.py",
+     "src/flask/debughelpers.py",
+     "src/flask/globals.py",
+     "src/flask/helpers.py",
+     "src/flask/json/__init__.py",
+     "src/flask/json/provider.py",
+     "src/flask/json/tag.py",
+     "src/flask/logging.py",
+     "src/flask/sansio/app.py",
+     "src/flask/sansio/blueprints.py",
+     "src/flask/sansio/scaffold.py",
+     "src/flask/sessions.py",
+     "src/flask/templating.py",
+     "src/flask/testing.py",
+     "src/flask/wrappers.py"
+    ]
+   ]
+  },
+  "runtime": {
+   "edges": 71,
+   "scc_count": 1,
+   "scc_sizes": [
+    11
+   ],
+   "sccs": [
+    [
+     "src/flask/__init__.py",
+     "src/flask/app.py",
+     "src/flask/blueprints.py",
+     "src/flask/cli.py",
+     "src/flask/debughelpers.py",
+     "src/flask/sansio/app.py",
+     "src/flask/sansio/blueprints.py",
+     "src/flask/sansio/scaffold.py",
+     "src/flask/templating.py",
+     "src/flask/testing.py",
+     "src/flask/wrappers.py"
+    ]
+   ]
+  },
+  "import_time": {
+   "edges": 66,
+   "scc_count": 0,
+   "scc_sizes": [],
+   "sccs": []
+  }
+ },
+ "edges": [
+  {
+   "src": "src/flask/wrappers.py",
+   "dst": "src/flask/json/__init__.py",
+   "where": "module",
+   "line": 10
+  },
+  {
+   "src": "src/flask/wrappers.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 11
+  },
+  {
+   "src": "src/flask/wrappers.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 12
+  },
+  {
+   "src": "src/flask/wrappers.py",
+   "dst": "src/flask/debughelpers.py",
+   "where": "function",
+   "line": 208
+  },
+  {
+   "src": "src/flask/blueprints.py",
+   "dst": "src/flask/cli.py",
+   "where": "module",
+   "line": 7
+  },
+  {
+   "src": "src/flask/blueprints.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 8
+  },
+  {
+   "src": "src/flask/blueprints.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 9
+  },
+  {
+   "src": "src/flask/blueprints.py",
+   "dst": "src/flask/sansio/blueprints.py",
+   "where": "module",
+   "line": 10
+  },
+  {
+   "src": "src/flask/blueprints.py",
+   "dst": "src/flask/sansio/blueprints.py",
+   "where": "module",
+   "line": 11
+  },
+  {
+   "src": "src/flask/blueprints.py",
+   "dst": "src/flask/sansio/scaffold.py",
+   "where": "module",
+   "line": 12
+  },
+  {
+   "src": "src/flask/blueprints.py",
+   "dst": "src/flask/wrappers.py",
+   "where": "type_checking",
+   "line": 15
+  },
+  {
+   "src": "src/flask/__main__.py",
+   "dst": "src/flask/cli.py",
+   "where": "module",
+   "line": 1
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/json/__init__.py",
+   "where": "module",
+   "line": 1
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/app.py",
+   "where": "module",
+   "line": 2
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/blueprints.py",
+   "where": "module",
+   "line": 3
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/config.py",
+   "where": "module",
+   "line": 4
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/ctx.py",
+   "where": "module",
+   "line": 5
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/ctx.py",
+   "where": "module",
+   "line": 6
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/ctx.py",
+   "where": "module",
+   "line": 7
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/ctx.py",
+   "where": "module",
+   "line": 8
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 9
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 10
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 11
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 12
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 13
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 14
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 15
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 16
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 17
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 18
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 19
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 20
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 21
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 22
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/json/__init__.py",
+   "where": "module",
+   "line": 23
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 24
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 25
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 26
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 27
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 28
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 29
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 30
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 31
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 32
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 33
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/templating.py",
+   "where": "module",
+   "line": 34
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/templating.py",
+   "where": "module",
+   "line": 35
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/templating.py",
+   "where": "module",
+   "line": 36
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/templating.py",
+   "where": "module",
+   "line": 37
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/wrappers.py",
+   "where": "module",
+   "line": 38
+  },
+  {
+   "src": "src/flask/__init__.py",
+   "dst": "src/flask/wrappers.py",
+   "where": "module",
+   "line": 39
+  },
+  {
+   "src": "src/flask/ctx.py",
+   "dst": "src/flask/typing.py",
+   "where": "module",
+   "line": 11
+  },
+  {
+   "src": "src/flask/ctx.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 12
+  },
+  {
+   "src": "src/flask/ctx.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 13
+  },
+  {
+   "src": "src/flask/ctx.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 14
+  },
+  {
+   "src": "src/flask/ctx.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 15
+  },
+  {
+   "src": "src/flask/ctx.py",
+   "dst": "src/flask/app.py",
+   "where": "type_checking",
+   "line": 21
+  },
+  {
+   "src": "src/flask/ctx.py",
+   "dst": "src/flask/sessions.py",
+   "where": "type_checking",
+   "line": 22
+  },
+  {
+   "src": "src/flask/ctx.py",
+   "dst": "src/flask/wrappers.py",
+   "where": "type_checking",
+   "line": 23
+  },
+  {
+   "src": "src/flask/helpers.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 17
+  },
+  {
+   "src": "src/flask/helpers.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 18
+  },
+  {
+   "src": "src/flask/helpers.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 19
+  },
+  {
+   "src": "src/flask/helpers.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 20
+  },
+  {
+   "src": "src/flask/helpers.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 21
+  },
+  {
+   "src": "src/flask/helpers.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 22
+  },
+  {
+   "src": "src/flask/helpers.py",
+   "dst": "src/flask/wrappers.py",
+   "where": "type_checking",
+   "line": 25
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/cli.py",
+   "where": "module",
+   "line": 31
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/typing.py",
+   "where": "module",
+   "line": 32
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/ctx.py",
+   "where": "module",
+   "line": 33
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 34
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 35
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 36
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 37
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 38
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 39
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 40
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 41
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 42
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 43
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/sansio/app.py",
+   "where": "module",
+   "line": 44
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/sessions.py",
+   "where": "module",
+   "line": 45
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/sessions.py",
+   "where": "module",
+   "line": 46
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 47
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 48
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 49
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 50
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 51
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/templating.py",
+   "where": "module",
+   "line": 52
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/wrappers.py",
+   "where": "module",
+   "line": 53
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/wrappers.py",
+   "where": "module",
+   "line": 54
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/testing.py",
+   "where": "type_checking",
+   "line": 60
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/testing.py",
+   "where": "type_checking",
+   "line": 61
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/typing.py",
+   "where": "type_checking",
+   "line": 62
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/debughelpers.py",
+   "where": "function",
+   "line": 584
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/testing.py",
+   "where": "function",
+   "line": 808
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/testing.py",
+   "where": "function",
+   "line": 826
+  },
+  {
+   "src": "src/flask/app.py",
+   "dst": "src/flask/testing.py",
+   "where": "function",
+   "line": 1555
+  },
+  {
+   "src": "src/flask/config.py",
+   "dst": "src/flask/sansio/app.py",
+   "where": "type_checking",
+   "line": 14
+  },
+  {
+   "src": "src/flask/views.py",
+   "dst": "src/flask/typing.py",
+   "where": "module",
+   "line": 5
+  },
+  {
+   "src": "src/flask/views.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 6
+  },
+  {
+   "src": "src/flask/views.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 7
+  },
+  {
+   "src": "src/flask/cli.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 23
+  },
+  {
+   "src": "src/flask/cli.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 24
+  },
+  {
+   "src": "src/flask/cli.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 25
+  },
+  {
+   "src": "src/flask/cli.py",
+   "dst": "src/flask/app.py",
+   "where": "type_checking",
+   "line": 34
+  },
+  {
+   "src": "src/flask/cli.py",
+   "dst": "src/flask/__init__.py",
+   "where": "function",
+   "line": 45
+  },
+  {
+   "src": "src/flask/cli.py",
+   "dst": "src/flask/__init__.py",
+   "where": "function",
+   "line": 124
+  },
+  {
+   "src": "src/flask/testing.py",
+   "dst": "src/flask/cli.py",
+   "where": "module",
+   "line": 17
+  },
+  {
+   "src": "src/flask/testing.py",
+   "dst": "src/flask/sessions.py",
+   "where": "module",
+   "line": 18
+  },
+  {
+   "src": "src/flask/testing.py",
+   "dst": "src/flask/app.py",
+   "where": "type_checking",
+   "line": 24
+  },
+  {
+   "src": "src/flask/globals.py",
+   "dst": "src/flask/app.py",
+   "where": "type_checking",
+   "line": 9
+  },
+  {
+   "src": "src/flask/globals.py",
+   "dst": "src/flask/ctx.py",
+   "where": "type_checking",
+   "line": 10
+  },
+  {
+   "src": "src/flask/globals.py",
+   "dst": "src/flask/ctx.py",
+   "where": "type_checking",
+   "line": 11
+  },
+  {
+   "src": "src/flask/globals.py",
+   "dst": "src/flask/sessions.py",
+   "where": "type_checking",
+   "line": 12
+  },
+  {
+   "src": "src/flask/globals.py",
+   "dst": "src/flask/wrappers.py",
+   "where": "type_checking",
+   "line": 13
+  },
+  {
+   "src": "src/flask/templating.py",
+   "dst": "src/flask/ctx.py",
+   "where": "module",
+   "line": 10
+  },
+  {
+   "src": "src/flask/templating.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 11
+  },
+  {
+   "src": "src/flask/templating.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 12
+  },
+  {
+   "src": "src/flask/templating.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 13
+  },
+  {
+   "src": "src/flask/templating.py",
+   "dst": "src/flask/signals.py",
+   "where": "module",
+   "line": 14
+  },
+  {
+   "src": "src/flask/templating.py",
+   "dst": "src/flask/sansio/app.py",
+   "where": "type_checking",
+   "line": 17
+  },
+  {
+   "src": "src/flask/templating.py",
+   "dst": "src/flask/sansio/scaffold.py",
+   "where": "type_checking",
+   "line": 18
+  },
+  {
+   "src": "src/flask/templating.py",
+   "dst": "src/flask/debughelpers.py",
+   "where": "function",
+   "line": 80
+  },
+  {
+   "src": "src/flask/sessions.py",
+   "dst": "src/flask/json/tag.py",
+   "where": "module",
+   "line": 14
+  },
+  {
+   "src": "src/flask/sessions.py",
+   "dst": "src/flask/app.py",
+   "where": "type_checking",
+   "line": 19
+  },
+  {
+   "src": "src/flask/sessions.py",
+   "dst": "src/flask/wrappers.py",
+   "where": "type_checking",
+   "line": 20
+  },
+  {
+   "src": "src/flask/sessions.py",
+   "dst": "src/flask/wrappers.py",
+   "where": "type_checking",
+   "line": 21
+  },
+  {
+   "src": "src/flask/logging.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 9
+  },
+  {
+   "src": "src/flask/logging.py",
+   "dst": "src/flask/sansio/app.py",
+   "where": "type_checking",
+   "line": 12
+  },
+  {
+   "src": "src/flask/debughelpers.py",
+   "dst": "src/flask/blueprints.py",
+   "where": "module",
+   "line": 8
+  },
+  {
+   "src": "src/flask/debughelpers.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 9
+  },
+  {
+   "src": "src/flask/debughelpers.py",
+   "dst": "src/flask/sansio/app.py",
+   "where": "module",
+   "line": 10
+  },
+  {
+   "src": "src/flask/debughelpers.py",
+   "dst": "src/flask/sansio/scaffold.py",
+   "where": "type_checking",
+   "line": 13
+  },
+  {
+   "src": "src/flask/debughelpers.py",
+   "dst": "src/flask/wrappers.py",
+   "where": "type_checking",
+   "line": 14
+  },
+  {
+   "src": "src/flask/json/__init__.py",
+   "dst": "src/flask/globals.py",
+   "where": "module",
+   "line": 6
+  },
+  {
+   "src": "src/flask/json/__init__.py",
+   "dst": "src/flask/json/provider.py",
+   "where": "module",
+   "line": 7
+  },
+  {
+   "src": "src/flask/json/__init__.py",
+   "dst": "src/flask/wrappers.py",
+   "where": "type_checking",
+   "line": 10
+  },
+  {
+   "src": "src/flask/json/tag.py",
+   "dst": "src/flask/json/__init__.py",
+   "where": "module",
+   "line": 56
+  },
+  {
+   "src": "src/flask/json/tag.py",
+   "dst": "src/flask/json/__init__.py",
+   "where": "module",
+   "line": 57
+  },
+  {
+   "src": "src/flask/json/provider.py",
+   "dst": "src/flask/sansio/app.py",
+   "where": "type_checking",
+   "line": 16
+  },
+  {
+   "src": "src/flask/sansio/blueprints.py",
+   "dst": "src/flask/typing.py",
+   "where": "module",
+   "line": 8
+  },
+  {
+   "src": "src/flask/sansio/blueprints.py",
+   "dst": "src/flask/sansio/scaffold.py",
+   "where": "module",
+   "line": 9
+  },
+  {
+   "src": "src/flask/sansio/blueprints.py",
+   "dst": "src/flask/sansio/scaffold.py",
+   "where": "module",
+   "line": 10
+  },
+  {
+   "src": "src/flask/sansio/blueprints.py",
+   "dst": "src/flask/sansio/scaffold.py",
+   "where": "module",
+   "line": 11
+  },
+  {
+   "src": "src/flask/sansio/blueprints.py",
+   "dst": "src/flask/sansio/scaffold.py",
+   "where": "module",
+   "line": 12
+  },
+  {
+   "src": "src/flask/sansio/blueprints.py",
+   "dst": "src/flask/sansio/app.py",
+   "where": "type_checking",
+   "line": 15
+  },
+  {
+   "src": "src/flask/sansio/scaffold.py",
+   "dst": "src/flask/typing.py",
+   "where": "module",
+   "line": 17
+  },
+  {
+   "src": "src/flask/sansio/scaffold.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 18
+  },
+  {
+   "src": "src/flask/sansio/scaffold.py",
+   "dst": "src/flask/templating.py",
+   "where": "module",
+   "line": 19
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/typing.py",
+   "where": "module",
+   "line": 21
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/config.py",
+   "where": "module",
+   "line": 22
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/config.py",
+   "where": "module",
+   "line": 23
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/ctx.py",
+   "where": "module",
+   "line": 24
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 25
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/helpers.py",
+   "where": "module",
+   "line": 26
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/json/provider.py",
+   "where": "module",
+   "line": 27
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/json/provider.py",
+   "where": "module",
+   "line": 28
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/logging.py",
+   "where": "module",
+   "line": 29
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/templating.py",
+   "where": "module",
+   "line": 30
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/templating.py",
+   "where": "module",
+   "line": 31
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/sansio/scaffold.py",
+   "where": "module",
+   "line": 32
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/sansio/scaffold.py",
+   "where": "module",
+   "line": 33
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/sansio/scaffold.py",
+   "where": "module",
+   "line": 34
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/sansio/scaffold.py",
+   "where": "module",
+   "line": 35
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/testing.py",
+   "where": "type_checking",
+   "line": 40
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/testing.py",
+   "where": "type_checking",
+   "line": 41
+  },
+  {
+   "src": "src/flask/sansio/app.py",
+   "dst": "src/flask/sansio/blueprints.py",
+   "where": "type_checking",
+   "line": 42
+  }
+ ]
+}

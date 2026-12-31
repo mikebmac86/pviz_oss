@@ -1,0 +1,9 @@
+# /etc/systemd/system/pviz-healthwatch.service
+[Unit]
+Description=PViz health watch (read-only checks, webhook alert)
+
+[Service]
+Type=oneshot
+User=pviz
+Group=docker
+ExecStart=/home/pviz/pviz/deploy/monitoring/pviz-healthwatch.sh

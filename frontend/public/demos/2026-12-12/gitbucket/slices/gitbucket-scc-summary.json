@@ -1,0 +1,69 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "scc_summary",
+  "generated_at": "2026-12-12T13:17:35.520373+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "gitbucket",
+    "node_count": 276,
+    "edge_count": 1584
+  },
+  "params": {
+    "command": "scc-summary"
+  },
+  "result": {
+    "summary": {
+      "total_nodes": 276,
+      "total_edges": 1584,
+      "total_sccs": 1,
+      "nontrivial_sccs": 1,
+      "cycle_nodes": 85,
+      "largest_scc_size": 85
+    },
+    "size_distribution": {
+      "2": 0,
+      "3-5": 0,
+      "6-10": 0,
+      "11-25": 0,
+      "26-50": 0,
+      "51+": 1
+    },
+    "largest_sccs": [
+      {
+        "scc_id": "src/main/scala/gitbucket/core/api/ApiComment.scala",
+        "size": 85,
+        "common_prefix": "src/main/scala/gitbucket/core",
+        "top_directories": {
+          "model": 32,
+          "service": 17,
+          "api": 11,
+          "model/activity": 7,
+          "util": 4,
+          "view": 4,
+          "controller": 3,
+          "plugin": 3,
+          "ssh": 3,
+          "servlet": 1
+        },
+        "top_directories_total": 10,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "src/main/scala/gitbucket/core/api/ApiComment.scala",
+          "src/main/scala/gitbucket/core/api/ApiCommit.scala",
+          "src/main/scala/gitbucket/core/api/ApiCommits.scala",
+          "src/main/scala/gitbucket/core/api/ApiIssue.scala",
+          "src/main/scala/gitbucket/core/api/ApiLabel.scala",
+          "src/main/scala/gitbucket/core/api/ApiPersonIdent.scala",
+          "src/main/scala/gitbucket/core/api/ApiPullRequest.scala",
+          "src/main/scala/gitbucket/core/api/ApiPullRequestReviewComment.scala"
+        ],
+        "sample_nodes_total": 85,
+        "sample_nodes_truncated": true
+      }
+    ],
+    "largest_sccs_total": 1,
+    "largest_sccs_truncated": false,
+    "warnings": []
+  }
+}

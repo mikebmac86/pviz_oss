@@ -1,0 +1,423 @@
+# .github/workflows/release-gates.yml
+#
+# Gates every change, then (push to main only) publishes ONE backend build and one
+# frontend build under immutable sha-<commit> tags and records their digests.
+# Replaces docker-ghcr.yml, which pushed untested :main images on every push to main.
+# Production deploys digests from a release manifest (deploy/), never a tag.
+#
+# Not run here (they need the dev compose stack plus the Phase 0 fixtures and the
+# frozen phase evidence, which are not in Git): the integration and release-candidate
+# suites. They run locally on the candidate images with dev/phase6b/release_candidate.sh
+# (gate G4) before a release manifest is written.
+name: release-gates
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      refresh_os_packages:
+        description: "Rebuild the image's OS packages now (otherwise they are refreshed once a day)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-gates-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  changes:
+    # 2026-12-03: which gates a change needs. A pull request that touches only the site does not need the backend
+    # image and its suites (about 18 billed minutes), and one that touches only the backend does not need the site
+    # build. Pushes to main and manual runs run everything; so does a pull request whose file list cannot be read.
+    # The backend set holds everything the image, its suites and the deploy checks read; the frontend set also
+    # holds the API's side of the slice-parameter contract (tests/contract) and the redirect self-check.
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      backend: ${{ steps.f.outputs.backend }}
+      frontend: ${{ steps.f.outputs.frontend }}
+      kotlin_helper: ${{ steps.f.outputs.kotlin_helper }}
+      csharp_helper: ${{ steps.f.outputs.csharp_helper }}
+    steps:
+      - id: f
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          all=true
+          files=""
+          if [ "$EVENT" = pull_request ] && files=$(gh api "repos/$REPO/pulls/$PR/files" --paginate --jq '.[].filename') \
+             && [ -n "$files" ] && [ "$(wc -l <<< "$files")" -lt 3000 ]; then
+            all=false          # the API lists at most 3,000 files of a pull request: at that size, run everything
+          fi
+          out() {
+            # a here-string, not a pipe: under `pipefail` a `grep -q` that stops reading early fails the pipe
+            if [ "$all" = true ] || grep -qE "$2" <<< "$files"; then v=true; else v=false; fi
+            echo "$1=$v" | tee -a "$GITHUB_OUTPUT"
+          }
+          out backend '^(backend/|tests/|dev/|deploy/|cli/|\.github/)'
+          out frontend '^(frontend/|tests/contract/|dev/ci/redirects_selfcheck\.py|\.github/)'
+          out kotlin_helper '^(backend/pviz_engine/tools/kotlinparser_cli/|tests/helpers/kotlinparser/|\.github/)'
+          out csharp_helper '^(backend/pviz_engine/tools/csharpextract/|tests/helpers/csharpextract\.Tests/|\.github/)'
+
+  quick-checks:
+    # 2026-12-03: one job for the checks that take seconds (they were four jobs, each billed a full minute):
+    # tracked env files, the deploy configuration, Python lint / types, the local CLI and the Rust helper's tests.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - name: Secrets guard (tracked env files)
+        run: bash dev/ci/secrets_guard.sh
+      # Every source file the project wrote carries the one-line SPDX license header (dev/ci/spdx_headers.py).
+      - name: License headers
+        run: python3 dev/ci/spdx_headers.py --check
+      # Open-source publication tooling: the clean-export script and its gates (dev/oss/export_clean.sh).
+      - name: Open-source export checks
+        run: |
+          bash -n dev/oss/export_clean.sh
+          bash dev/ci/oss_export_test.sh
+      # REMEDIATION Phase 2 item 2: the hardening contract of deploy/docker-compose.yml, alone and
+      # with the read-only overlay (resolved with `docker compose config`; no container starts).
+      # Phase 2 item 3: deploy.sh's pre-flight guard for the rate-limit identity / edge pair.
+      - name: Deploy configuration
+        run: |
+          bash dev/ci/compose_hardening_check.sh
+          bash dev/ci/rate_limit_edge_guard_test.sh
+          bash -n deploy/deploy.sh
+          bash -n deploy/ops/frontend_env_check.sh
+          bash -n deploy/ops/make_frontend_env.sh
+          bash dev/ci/frontend_env_test.sh
+      # REMEDIATION Phase 3 item 3. Lint baseline for all Python (ruff.toml), ruff E + F and mypy on the
+      # files of dev/ci/new_code.txt.
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: { python-version: "3.12" }
+      - run: pip install --disable-pip-version-check ruff==0.8.4 mypy==1.13.0
+      - name: Python quality
+        run: bash dev/ci/python_quality.sh --here
+      - name: Local CLI (cli/pviz.py, with a fake docker)
+        run: python3 -I -B -m unittest discover -s cli -p "test_*.py"
+      # REMEDIATION Phase 3 item 3. The Rust helper's own unit tests, in the toolchain image that builds it
+      # (backend/Dockerfile engine_rustparser_build). The Ruby and PHP helpers' tests run in the backend-image job,
+      # the Kotlin and C# helpers' in the jobs below; all helpers are also tested at their process boundary by
+      # tests/engine/test_p3_helper_contracts.py.
+      - name: Rust helper tests
+        run: |
+          docker run --rm -v "$PWD/backend/pviz_engine/tools/rustparser_cli:/src" -w /src \
+            rust:1.83-slim@sha256:540c902e99c384163b688bbd8b5b8520e94e7731b27f7bd0eaa56ae1960627ab \
+            cargo test --locked
+
+  helper-tests-kotlin:
+    # 2026-12-03 (review): the Kotlin helper's 72 fixture tests ran in no workflow. Only when the helper changes.
+    needs: changes
+    if: needs.changes.outputs.kotlin_helper == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - run: |
+          docker run --rm -v "$PWD/backend/pviz_engine/tools/kotlinparser_cli:/src:ro" \
+            gradle:9.1.0-jdk17@sha256:ea24a69916fbe8840f85a0a7df253cd3c3d821adda1f6023ee10dcbe471c85d5 \
+            bash -c 'cp -r /src /tmp/w && cd /tmp/w && gradle --no-daemon --console=plain test'
+
+  helper-tests-csharp:
+    # 2026-12-03 (review): the C# helper's 84 tests ran in no workflow. Only when the helper changes.
+    needs: changes
+    if: needs.changes.outputs.csharp_helper == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - run: |
+          docker run --rm -v "$PWD:/repo" -w /repo/tests/helpers/csharpextract.Tests \
+            mcr.microsoft.com/dotnet/sdk:8.0@sha256:6ba9644da07bb5b560a402acec9ca38711a0762969f1b61da261df5c9f6f85da \
+            sh -c "dotnet restore --locked-mode && dotnet test --no-restore"
+
+  secret-scan:
+    # REMEDIATION Phase 2 item 5: credential-shaped content anywhere in the history (gitleaks,
+    # .gitleaks.toml). secrets-guard above checks tracked env FILES; this checks CONTENT.
+    # Each commit is scanned once, when a push brings it in: a pull request update scans the commits since
+    # the previous head, a new pull request its commits since the base, a push to main the commits since the
+    # previous main. Rescanning the whole history on every push took 9 to 39 minutes a run (the demo
+    # bundles are about 1 GB of history). A manual run scans the whole history, as does any range that
+    # cannot be resolved (supply_chain.sh falls back).
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { fetch-depth: 0, persist-credentials: false }
+      - name: Commits to scan
+        id: range
+        env:
+          EVENT: ${{ github.event_name }}
+          ACTION: ${{ github.event.action }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.event.after }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+          SHA: ${{ github.sha }}
+        run: |
+          zero=0000000000000000000000000000000000000000
+          r=""
+          case "$EVENT" in
+            pull_request)
+              if [ "$ACTION" = synchronize ] && [ -n "$BEFORE" ] && [ "$BEFORE" != "$zero" ] \
+                 && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+                r="$BEFORE..$PR_HEAD"
+              else
+                r="$(git merge-base "$PR_BASE" "$PR_HEAD")..$PR_HEAD"
+              fi ;;
+            push)
+              if [ -n "$BEFORE" ] && [ "$BEFORE" != "$zero" ]; then r="$BEFORE..$SHA"; fi ;;
+          esac
+          echo "range=$r" >> "$GITHUB_OUTPUT"
+          echo "Secret scan range: ${r:-whole history}"
+      - run: bash dev/ci/supply_chain.sh secrets "$RUNNER_TEMP/secret-scan"
+        env: { SECRET_SCAN_RANGE: "${{ steps.range.outputs.range }}" }
+
+  frontend:
+    needs: changes
+    if: needs.changes.outputs.frontend == 'true'
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: frontend } }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: "26", cache: npm, cache-dependency-path: frontend/package-lock.json }
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: frontend/.next/cache
+          key: next-${{ hashFiles('frontend/package-lock.json') }}-${{ github.sha }}
+          restore-keys: next-${{ hashFiles('frontend/package-lock.json') }}-
+      - run: npm ci
+      # REMEDIATION Phase 2 item 5: no known high or critical advisory in what ships (dev tooling excluded).
+      - run: npm audit --omit=dev --audit-level=high
+      - run: npx eslint . --max-warnings 1        # accepted baseline: 1 justified warning
+      - run: npx tsc --noEmit
+      # Unit, component and API-contract tests (Vitest; tests/contract/slice_params.schema.json is the API's side)
+      - run: npm test
+      # Redirect sources match case-insensitively: a destination that matches a source loops (a broken link).
+      - run: python3 ../dev/ci/redirects_selfcheck.py next.config.ts
+      - run: npm run build
+        env: { NEXT_PUBLIC_API_BASE_URL: "https://api.pvizgenerator.com" }
+
+  backend-image:
+    # The Dockerfile is itself a gate: grammar checksums, the engine preflight, the slicer
+    # preflight and the single-engine assertion (no legacy analyzer/slicer/helpers in /app)
+    # run at build time. The checkout is LF (Linux runner), which the Ruby extractor check
+    # below asserts (ENV-1).
+    needs: changes
+    if: needs.changes.outputs.backend == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      # The image, its build cache, the scanner's unpacked copy of the image and the suites' service
+      # containers do not fit beside the runner's preinstalled toolchains (the image scan ran out of
+      # disk with 79 MB left). None of these toolchains is used by this job.
+      # 2026-12-03: the deletions run in the background while the image builds (they took 59 to 102 s of
+      # the job as a step of their own); the step before the image scan waits for them.
+      - name: Free runner disk space (in the background)
+        run: |
+          df -h / | tail -1
+          docker image prune --all --force >/dev/null       # the runner's preinstalled images, before ours exists
+          {
+            echo '#!/bin/bash'
+            echo 'for d in /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL /usr/share/swift /usr/local/share/boost; do rm -rf "$d" & done'
+            echo 'wait'
+            echo 'touch /tmp/pviz-disk-freed'
+          } > "$RUNNER_TEMP/free-disk.sh"
+          sudo nohup bash "$RUNNER_TEMP/free-disk.sh" >/dev/null 2>&1 &
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      # Layer cache in the Actions cache. 2026-12-03 (review): the cache did not work. `mode=min` exported the
+      # final stage's layers only, so the helper builds (Kotlin 145 s, Rust 126 s, Java 88 s, Go 60 s, C# 48 s)
+      # ran on every push, and PVIZ_OS_PACKAGES_REFRESH was the commit, so the OS packages (122 s) and every
+      # layer after them were rebuilt and re-exported every run. `mode=max` exports the helper stages; the OS
+      # packages are refreshed once a day (the key is the UTC date), so Debian's fixes reach the image and its
+      # scan within a day. A manual run with `refresh_os_packages` rebuilds them at once.
+      - name: OS package refresh key
+        id: os
+        run: echo "key=${{ inputs.refresh_os_packages && github.sha || '' }}$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
+      - name: Build (load locally, no push)
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: ./backend
+          file: ./backend/Dockerfile
+          load: true
+          build-args: |
+            GIT_SHA=${{ github.sha }}
+            PVIZ_OS_PACKAGES_REFRESH=${{ steps.os.outputs.key }}
+          tags: pviz-ci/backend:${{ github.sha }}
+          cache-from: type=gha,scope=backend-image
+          cache-to: type=gha,scope=backend-image,mode=max
+      - name: Drop the build cache (the loaded image is all the later steps use)
+        run: |
+          docker buildx prune --all --force >/dev/null
+          df -h / | tail -1
+      - name: Offline suites in the image (no network)
+        run: |
+          set -euo pipefail
+          IMG=pviz-ci/backend:${{ github.sha }}
+          mkdir -p "$RUNNER_TEMP/out" && chmod 777 "$RUNNER_TEMP/out"
+          run() { docker run --rm --network none --env-file dev/ci/backend-offline.envfile \
+                    -v "$PWD/dev:/devtools:ro" -v "$RUNNER_TEMP/out:/out" -w /app "$IMG" "$@"; }
+          run python -m compileall -q /app/api /app/services /app/workers /app/schemas /app/s0 /app/migrations
+          run pip check
+          run python /devtools/phase5/backend_fixes.py
+          run python /devtools/phase4/exclusion_probe.py /out/excl --expect /devtools/phase4/exclusion_probe.expected.json
+          run python /devtools/phase2/queue_isolation.py
+          run python /devtools/phase6b/redaction_unit.py --out /out/redaction
+          run python /devtools/phase6b/ruby_extract_check.py --out /out/ruby
+      # REMEDIATION Phase 2 item 5 (dev/ci/supply_chain.sh): the image's Python packages have no known
+      # advisory; its OS packages and helper binaries have no fixable HIGH / CRITICAL finding beyond the
+      # accepted, explained list (dev/ci/image_scan_accepted.json).
+      - name: Wait for the freed disk space (the image scan unpacks the image)
+        run: |
+          for i in $(seq 1 150); do [ -e /tmp/pviz-disk-freed ] && break; sleep 2; done
+          test -e /tmp/pviz-disk-freed
+          df -h / | tail -1
+      - name: Python dependency audit of the image
+        run: bash dev/ci/supply_chain.sh pip-audit pviz-ci/backend:${{ github.sha }} "$RUNNER_TEMP/supply-chain"
+      - name: Image vulnerability scan (nothing new)
+        run: bash dev/ci/supply_chain.sh image pviz-ci/backend:${{ github.sha }} "$RUNNER_TEMP/supply-chain"
+      - name: Release identity label
+        run: |
+          test "$(docker image inspect pviz-ci/backend:${{ github.sha }} \
+                  --format '{{ index .Config.Labels "org.opencontainers.image.revision" }}')" = "${{ github.sha }}"
+      - name: Start-up fault suites (they start containers from the image)
+        run: |
+          IMG=pviz-ci/backend:${{ github.sha }}
+          bash dev/phase2/grammar_startup_faults.sh "$RUNNER_TEMP/faults/grammar" "$IMG"
+          bash dev/phase3/engine_startup_faults.sh "$RUNNER_TEMP/faults/engine" "$IMG"
+          bash dev/phase4/slicer_startup_faults.sh "$RUNNER_TEMP/faults/slicer" "$IMG"
+      # Regression suites (tests/README.md). They run inside the image just built.
+      # Phase 3 item 3: coverage.xml next to the junit file (report only). Measured only on main and on manual
+      # runs since 2026-12-01: it made both suites about 40% slower on every pull-request push (engine suite
+      # 6:21 -> 9:01 locally). The weekly trace-matrix workflow measures coverage on its own.
+      - name: pviz_engine contract + single-engine runtime suite (offline, golden invariants, 29 public slices)
+        env: { PVIZ_TEST_COVERAGE: "${{ github.event_name == 'pull_request' && '0' || '1' }}" }
+        run: bash tests/run_engine_tests.sh pviz-ci/backend:${{ github.sha }} "$RUNNER_TEMP/engine" 1 -q
+      - name: Backend regression suite (isolated Postgres 16 / Valkey / S3; migrated S0 schema)
+        env: { PVIZ_TEST_COVERAGE: "${{ github.event_name == 'pull_request' && '0' || '1' }}" }
+        run: bash tests/run_backend_tests.sh pviz-ci/backend:${{ github.sha }} "$RUNNER_TEMP/backend-tests" -q
+      # The Ruby and PHP extractors' own tests: their runtimes are in the image, so this costs seconds.
+      - name: Native extractor tests (Ruby Minitest, PHP) in the image
+        run: |
+          bash tests/helpers/rubyextract/run.sh pviz-ci/backend:${{ github.sha }}
+          bash tests/helpers/phpextract/run.sh pviz-ci/backend:${{ github.sha }}
+      - name: Analyzer sandbox (Phase 2 exit test; production compose + sandbox overlay, real per-analysis containers)
+        run: bash dev/phase2/sandbox_probe.sh pviz-ci/backend:${{ github.sha }} --readonly
+      - name: Edge suite (simulated Cloudflare -> Caddy api_edge.caddy -> API; identity, body limits, closed paths)
+        run: bash tests/edge/run_edge_tests.sh pviz-ci/backend:${{ github.sha }} "$RUNNER_TEMP/edge"
+      - name: S0 schema suite (backend/migrations on an empty PostgreSQL 16; alembic check; identity, tokens, usage, admission)
+        run: bash tests/run_s0_tests.sh pviz-ci/backend:${{ github.sha }} "$RUNNER_TEMP/s0-tests" -q
+      - name: Coverage report (what the two suites execute; not a gate)
+        if: always() && github.event_name != 'pull_request'
+        run: |
+          # A step before the suites failed: there is nothing to report, and that failure is the one
+          # to read. Once a suite has started, a missing report still fails this step.
+          if [ ! -d "$RUNNER_TEMP/engine" ] && [ ! -d "$RUNNER_TEMP/backend-tests" ]; then
+            echo "Coverage: the suites did not run (an earlier step failed)." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          python3 dev/ci/coverage_summary.py "engine suite=$RUNNER_TEMP/engine/run1/coverage.xml" \
+            "backend suite=$RUNNER_TEMP/backend-tests/coverage.xml" >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload test evidence
+        if: always()
+        # Not a gate: a full artifact store (2026-12-05, "Artifact storage quota has been hit") must not fail a
+        # run whose gates all passed, nor skip the publish that depends on this job.
+        continue-on-error: true
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: backend-test-evidence
+          path: |
+            ${{ runner.temp }}/engine
+            ${{ runner.temp }}/backend-tests
+            ${{ runner.temp }}/edge
+            ${{ runner.temp }}/s0-tests
+          retention-days: 90
+
+  # The visual job (e2e/visual: about 400 screenshots of 81 pages at 5 viewports, about 21 minutes a run)
+  # was removed from CI by the owner on 2026-12-01: it had no approved references, so it compared no
+  # design, and its technical gate did not justify its cost per push. The harness stays in e2e/visual
+  # for UI work, run by hand (e2e/visual/README.md).
+  publish:
+    # Only after every gate, only for main. One backend build serves api and all four
+    # workers (pviz-api and pviz-worker are two names for the same digest).
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: [quick-checks, secret-scan, frontend, backend-image]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    env:
+      NS: ghcr.io/${{ github.repository_owner }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - name: Log in to GHCR
+        uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ secrets.GHCR_USERNAME }}
+          password: ${{ secrets.GHCR_TOKEN }}
+      - name: OS package refresh key (the one the gated build used today)
+        id: os
+        run: echo "key=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
+      - name: Backend (api + workers)
+        id: backend
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: ./backend
+          file: ./backend/Dockerfile
+          push: true
+          provenance: mode=max
+          sbom: true
+          build-args: |
+            GIT_SHA=${{ github.sha }}
+            PVIZ_OS_PACKAGES_REFRESH=${{ steps.os.outputs.key }}
+          cache-from: type=gha,scope=backend-image      # layers of the backend-image job's build
+          # No :main tag (Phase 6C): the live compose file and the old deploy.sh pull :main,
+          # so moving it would let any pull deploy this build outside deploy.sh (without its
+          # internal-key, image-ID and flag gates) and would retarget today's rollback
+          # reference. Production deploys digests from a release manifest only.
+          tags: |
+            ${{ env.NS }}/pviz-api:sha-${{ github.sha }}
+            ${{ env.NS }}/pviz-worker:sha-${{ github.sha }}
+      - name: Frontend
+        id: frontend
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: ./frontend
+          file: ./frontend/Dockerfile
+          push: true
+          provenance: mode=max
+          sbom: true
+          build-args: |
+            NEXT_PUBLIC_API_BASE_URL=https://api.pvizgenerator.com
+            GIT_SHA=${{ github.sha }}
+          cache-from: type=gha,scope=frontend-image
+          cache-to: type=gha,scope=frontend-image,mode=max
+          tags: |
+            ${{ env.NS }}/pviz-frontend:sha-${{ github.sha }}
+      - name: Release candidate record (digests for deploy/releases/<id>.release)
+        run: |
+          {
+            echo "### Release candidate ${{ github.sha }}"
+            echo '```'
+            echo "PVIZ_GIT_SHA=${{ github.sha }}"
+            echo "PVIZ_BACKEND_IMAGE=${{ env.NS }}/pviz-api@${{ steps.backend.outputs.digest }}"
+            echo "PVIZ_WORKER_IMAGE=${{ env.NS }}/pviz-worker@${{ steps.backend.outputs.digest }}"
+            echo "PVIZ_FRONTEND_IMAGE=${{ env.NS }}/pviz-frontend@${{ steps.frontend.outputs.digest }}"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

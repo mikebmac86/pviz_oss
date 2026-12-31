@@ -1,0 +1,2917 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "call_diagnostics",
+  "generated_at": "2026-12-12T13:16:23.664215+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "supermemory",
+    "node_count": 403,
+    "edge_count": 651
+  },
+  "params": {
+    "command": "call-diagnostics",
+    "language": null,
+    "status": [
+      "RESOLVED_INTERNAL"
+    ],
+    "reason": null,
+    "symbol": "packages/lib/utils.ts#cn",
+    "match": "exact",
+    "identity_only": false,
+    "max_rows": 200,
+    "diagnostics_source": "auto"
+  },
+  "result": {
+    "schema": "pviz.slice.call_diagnostics.v1",
+    "format": {
+      "encoding": "call-diagnostics",
+      "notes": [
+        "UNRESOLVED/AMBIGUOUS/EXTERNAL rows are call_graph.diagnostics samples; RESOLVED_INTERNAL rows are aggregated caller->callee call_graph.edges (summary.count_units; opt-in: --status all).",
+        "dispatch_owner names the interface/owner of a dynamic-dispatch site; possible_callee_symbols are POSSIBLE targets, never resolved edges; external_symbol/external_source give a proven external callee identity.",
+        "Symbol matching (shared with symbol-detail): identity fields match on the full id, the qualified name after '<file>#', or -- for unqualified queries only -- the trailing member leaf; callee_name matches only as 'spelling'. rows[].match_basis names each matching field and its basis.",
+        "PVIZ-236: Go package-level initializers call as '<file>#<pkgvar:NAME>'; query the exact qualified '<pkgvar:NAME>' (query_suggestions offers it for a bare name).",
+        "bundle_coverage.*.bundle_sampled / bundle_truncated: the bundle itself is bounded; summary.rows_truncated: this output is bounded by --max-rows.",
+        "PVIZ-231: with the bundle's full-population sidecar present (diagnostics_population.state 'used'), UNRESOLVED/AMBIGUOUS/EXTERNAL rows are EVERY call site (bundle_coverage.*.rows_source 'sidecar', rows_complete); otherwise they are the bundle samples (rows_source 'bundle_sample')."
+      ]
+    },
+    "filters": {
+      "language": [],
+      "status": [
+        "RESOLVED_INTERNAL"
+      ],
+      "reason": [],
+      "symbol": "packages/lib/utils.ts#cn",
+      "match": "exact",
+      "identity_only": false,
+      "diagnostics_source": "auto"
+    },
+    "summary": {
+      "rows_source": "bundle",
+      "rows_in_bundle_scope": 1840,
+      "rows_in_source_scope": 1840,
+      "rows_matched": 155,
+      "rows_emitted": 155,
+      "rows_total": 155,
+      "rows_truncated": false,
+      "max_rows": 200,
+      "resolved_internal_rows": 155,
+      "resolved_internal_call_sites_total": 170,
+      "resolved_internal_incoming_rows": 155,
+      "resolved_internal_incoming_call_sites_total": 170,
+      "count_units": "*_rows: aggregated caller->callee rows; *_call_sites_total: concrete call sites = sum(call_site_count), not len(lines)",
+      "rows_with_external_symbol": 0,
+      "rows_with_dispatch_owner": 0,
+      "rows_with_possible_callees": 0
+    },
+    "bundle_coverage": {
+      "RESOLVED_INTERNAL": {
+        "call_sites_total": 2948,
+        "edge_rows_in_bundle": 1840,
+        "bundle_truncated": false
+      }
+    },
+    "diagnostics_population": {
+      "state": "not_published"
+    },
+    "by_status": {
+      "RESOLVED_INTERNAL": 155
+    },
+    "by_status_total": 1,
+    "by_status_truncated": false,
+    "by_language": {
+      "typescript_javascript": 155
+    },
+    "by_language_total": 1,
+    "by_language_truncated": false,
+    "by_reason": {
+      "ts_js_imported_named_function_call": 155
+    },
+    "by_reason_total": 1,
+    "by_reason_truncated": false,
+    "rows": [
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/button/external-auth.tsx",
+        "caller_symbol": "packages/ui/button/external-auth.tsx#ExternalAuthButton",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          18
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/accordion.tsx",
+        "caller_symbol": "packages/ui/components/accordion.tsx#AccordionItem",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          20
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/accordion.tsx",
+        "caller_symbol": "packages/ui/components/accordion.tsx#AccordionTrigger",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          35
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/accordion.tsx",
+        "caller_symbol": "packages/ui/components/accordion.tsx#AccordionContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          60
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/alert-dialog.tsx",
+        "caller_symbol": "packages/ui/components/alert-dialog.tsx#AlertDialogOverlay",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          36
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/alert-dialog.tsx",
+        "caller_symbol": "packages/ui/components/alert-dialog.tsx#AlertDialogContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          57
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/alert-dialog.tsx",
+        "caller_symbol": "packages/ui/components/alert-dialog.tsx#AlertDialogHeader",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          74
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/alert-dialog.tsx",
+        "caller_symbol": "packages/ui/components/alert-dialog.tsx#AlertDialogFooter",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          87
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/alert-dialog.tsx",
+        "caller_symbol": "packages/ui/components/alert-dialog.tsx#AlertDialogTitle",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          103
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/alert-dialog.tsx",
+        "caller_symbol": "packages/ui/components/alert-dialog.tsx#AlertDialogDescription",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          116
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/alert-dialog.tsx",
+        "caller_symbol": "packages/ui/components/alert-dialog.tsx#AlertDialogAction",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          129
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/alert-dialog.tsx",
+        "caller_symbol": "packages/ui/components/alert-dialog.tsx#AlertDialogCancel",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          141
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/avatar.tsx",
+        "caller_symbol": "packages/ui/components/avatar.tsx#Avatar",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          13
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/avatar.tsx",
+        "caller_symbol": "packages/ui/components/avatar.tsx#AvatarImage",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          29
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/avatar.tsx",
+        "caller_symbol": "packages/ui/components/avatar.tsx#AvatarFallback",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          42
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/badge.tsx",
+        "caller_symbol": "packages/ui/components/badge.tsx#Badge",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 2,
+        "lines": [
+          37,
+          46
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/breadcrumb.tsx",
+        "caller_symbol": "packages/ui/components/breadcrumb.tsx#BreadcrumbList",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          13
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/breadcrumb.tsx",
+        "caller_symbol": "packages/ui/components/breadcrumb.tsx#BreadcrumbItem",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          26
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/breadcrumb.tsx",
+        "caller_symbol": "packages/ui/components/breadcrumb.tsx#BreadcrumbLink",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 2,
+        "lines": [
+          43,
+          52
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/breadcrumb.tsx",
+        "caller_symbol": "packages/ui/components/breadcrumb.tsx#BreadcrumbPage",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          64
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/breadcrumb.tsx",
+        "caller_symbol": "packages/ui/components/breadcrumb.tsx#BreadcrumbSeparator",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          81
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/breadcrumb.tsx",
+        "caller_symbol": "packages/ui/components/breadcrumb.tsx#BreadcrumbEllipsis",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          98
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/button.tsx",
+        "caller_symbol": "packages/ui/components/button.tsx#Button",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 2,
+        "lines": [
+          60,
+          69
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/card.tsx",
+        "caller_symbol": "packages/ui/components/card.tsx#Card",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          7
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/card.tsx",
+        "caller_symbol": "packages/ui/components/card.tsx#CardHeader",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          20
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/card.tsx",
+        "caller_symbol": "packages/ui/components/card.tsx#CardTitle",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          33
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/card.tsx",
+        "caller_symbol": "packages/ui/components/card.tsx#CardDescription",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          43
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/card.tsx",
+        "caller_symbol": "packages/ui/components/card.tsx#CardAction",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          53
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/card.tsx",
+        "caller_symbol": "packages/ui/components/card.tsx#CardContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          66
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/card.tsx",
+        "caller_symbol": "packages/ui/components/card.tsx#CardFooter",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          76
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/carousel.tsx",
+        "caller_symbol": "packages/ui/components/carousel.tsx#Carousel",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          121
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/carousel.tsx",
+        "caller_symbol": "packages/ui/components/carousel.tsx#CarouselContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          142
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/carousel.tsx",
+        "caller_symbol": "packages/ui/components/carousel.tsx#CarouselItem",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          159
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/carousel.tsx",
+        "caller_symbol": "packages/ui/components/carousel.tsx#CarouselPrevious",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          181
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/carousel.tsx",
+        "caller_symbol": "packages/ui/components/carousel.tsx#CarouselNext",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          211
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/chart.tsx",
+        "caller_symbol": "packages/ui/components/chart.tsx#ChartContainer",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          54
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/chart.tsx",
+        "caller_symbol": "packages/ui/components/chart.tsx#ChartTooltipContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 6,
+        "lines": [
+          146,
+          156,
+          175,
+          189,
+          204,
+          224
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/chart.tsx",
+        "caller_symbol": "packages/ui/components/chart.tsx#ChartLegendContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 2,
+        "lines": [
+          272,
+          284
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/checkbox.tsx",
+        "caller_symbol": "packages/ui/components/checkbox.tsx#Checkbox",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/combobox.tsx",
+        "caller_symbol": "packages/ui/components/combobox.tsx#Combobox",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 3,
+        "lines": [
+          80,
+          117,
+          138
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/command.tsx",
+        "caller_symbol": "packages/ui/components/command.tsx#Command",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          21
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/command.tsx",
+        "caller_symbol": "packages/ui/components/command.tsx#CommandDialog",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          51
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/command.tsx",
+        "caller_symbol": "packages/ui/components/command.tsx#CommandInput",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          73
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/command.tsx",
+        "caller_symbol": "packages/ui/components/command.tsx#CommandList",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          90
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/command.tsx",
+        "caller_symbol": "packages/ui/components/command.tsx#CommandGroup",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          118
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/command.tsx",
+        "caller_symbol": "packages/ui/components/command.tsx#CommandSeparator",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          134
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/command.tsx",
+        "caller_symbol": "packages/ui/components/command.tsx#CommandItem",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          147
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/command.tsx",
+        "caller_symbol": "packages/ui/components/command.tsx#CommandShortcut",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          163
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/dialog.tsx",
+        "caller_symbol": "packages/ui/components/dialog.tsx#DialogOverlay",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          38
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/dialog.tsx",
+        "caller_symbol": "packages/ui/components/dialog.tsx#DialogContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          65
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/dialog.tsx",
+        "caller_symbol": "packages/ui/components/dialog.tsx#DialogHeader",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          90
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/dialog.tsx",
+        "caller_symbol": "packages/ui/components/dialog.tsx#DialogFooter",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          100
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/dialog.tsx",
+        "caller_symbol": "packages/ui/components/dialog.tsx#DialogTitle",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          116
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/dialog.tsx",
+        "caller_symbol": "packages/ui/components/dialog.tsx#DialogDescription",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          129
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/drawer.tsx",
+        "caller_symbol": "packages/ui/components/drawer.tsx#DrawerOverlay",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          37
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/drawer.tsx",
+        "caller_symbol": "packages/ui/components/drawer.tsx#DrawerContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          56
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/drawer.tsx",
+        "caller_symbol": "packages/ui/components/drawer.tsx#DrawerHeader",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          77
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/drawer.tsx",
+        "caller_symbol": "packages/ui/components/drawer.tsx#DrawerFooter",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          90
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/drawer.tsx",
+        "caller_symbol": "packages/ui/components/drawer.tsx#DrawerTitle",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          103
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/drawer.tsx",
+        "caller_symbol": "packages/ui/components/drawer.tsx#DrawerDescription",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          116
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/dropdown-menu.tsx",
+        "caller_symbol": "packages/ui/components/dropdown-menu.tsx#DropdownMenuContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          41
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/dropdown-menu.tsx",
+        "caller_symbol": "packages/ui/components/dropdown-menu.tsx#DropdownMenuItem",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          72
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/dropdown-menu.tsx",
+        "caller_symbol": "packages/ui/components/dropdown-menu.tsx#DropdownMenuCheckboxItem",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          93
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/dropdown-menu.tsx",
+        "caller_symbol": "packages/ui/components/dropdown-menu.tsx#DropdownMenuRadioItem",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          128
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/dropdown-menu.tsx",
+        "caller_symbol": "packages/ui/components/dropdown-menu.tsx#DropdownMenuLabel",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          154
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/dropdown-menu.tsx",
+        "caller_symbol": "packages/ui/components/dropdown-menu.tsx#DropdownMenuSeparator",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          171
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/dropdown-menu.tsx",
+        "caller_symbol": "packages/ui/components/dropdown-menu.tsx#DropdownMenuShortcut",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          184
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/dropdown-menu.tsx",
+        "caller_symbol": "packages/ui/components/dropdown-menu.tsx#DropdownMenuSubTrigger",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          210
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/dropdown-menu.tsx",
+        "caller_symbol": "packages/ui/components/dropdown-menu.tsx#DropdownMenuSubContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          230
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/hover-card.tsx",
+        "caller_symbol": "packages/ui/components/hover-card.tsx#HoverCardContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          33
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/input.tsx",
+        "caller_symbol": "packages/ui/components/input.tsx#Input",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          7
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/label.tsx",
+        "caller_symbol": "packages/ui/components/label.tsx#Label",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          13
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/popover.tsx",
+        "caller_symbol": "packages/ui/components/popover.tsx#PopoverContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          29
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/progress.tsx",
+        "caller_symbol": "packages/ui/components/progress.tsx#Progress",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/scroll-area.tsx",
+        "caller_symbol": "packages/ui/components/scroll-area.tsx#ScrollArea",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/scroll-area.tsx",
+        "caller_symbol": "packages/ui/components/scroll-area.tsx#ScrollBar",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          37
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/select.tsx",
+        "caller_symbol": "packages/ui/components/select.tsx#SelectTrigger",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          36
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/select.tsx",
+        "caller_symbol": "packages/ui/components/select.tsx#SelectContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 2,
+        "lines": [
+          61,
+          73
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/select.tsx",
+        "caller_symbol": "packages/ui/components/select.tsx#SelectLabel",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          93
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/select.tsx",
+        "caller_symbol": "packages/ui/components/select.tsx#SelectItem",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          107
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/select.tsx",
+        "caller_symbol": "packages/ui/components/select.tsx#SelectSeparator",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          130
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/select.tsx",
+        "caller_symbol": "packages/ui/components/select.tsx#SelectScrollUpButton",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          143
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/select.tsx",
+        "caller_symbol": "packages/ui/components/select.tsx#SelectScrollDownButton",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          161
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/separator.tsx",
+        "caller_symbol": "packages/ui/components/separator.tsx#Separator",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sheet.tsx",
+        "caller_symbol": "packages/ui/components/sheet.tsx#SheetOverlay",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          36
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sheet.tsx",
+        "caller_symbol": "packages/ui/components/sheet.tsx#SheetContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          58
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sheet.tsx",
+        "caller_symbol": "packages/ui/components/sheet.tsx#SheetHeader",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          86
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sheet.tsx",
+        "caller_symbol": "packages/ui/components/sheet.tsx#SheetFooter",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          96
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sheet.tsx",
+        "caller_symbol": "packages/ui/components/sheet.tsx#SheetTitle",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          109
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sheet.tsx",
+        "caller_symbol": "packages/ui/components/sheet.tsx#SheetDescription",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          122
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarProvider",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          132
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#Sidebar",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 3,
+        "lines": [
+          170,
+          218,
+          229
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarTrigger",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          264
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarRail",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          287
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarInset",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          309
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarInput",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          326
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarHeader",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          337
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarFooter",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          348
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarSeparator",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          362
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          373
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarGroup",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          387
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarGroupLabel",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          400
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarGroupAction",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          432
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarGroupContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          466
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarMenu",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          477
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarMenuItem",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          488
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarMenuButton",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          534
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarMenuAction",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          580
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarMenuBadge",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          619
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarMenuSkeleton",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          649
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarMenuSub",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          676
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarMenuSubItem",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          694
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/sidebar.tsx",
+        "caller_symbol": "packages/ui/components/sidebar.tsx#SidebarMenuSubButton",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          713
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/skeleton.tsx",
+        "caller_symbol": "packages/ui/components/skeleton.tsx#Skeleton",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          6
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/table.tsx",
+        "caller_symbol": "packages/ui/components/table.tsx#Table",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          13
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/table.tsx",
+        "caller_symbol": "packages/ui/components/table.tsx#TableHeader",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          24
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/table.tsx",
+        "caller_symbol": "packages/ui/components/table.tsx#TableBody",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          34
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/table.tsx",
+        "caller_symbol": "packages/ui/components/table.tsx#TableFooter",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          44
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/table.tsx",
+        "caller_symbol": "packages/ui/components/table.tsx#TableRow",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          57
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/table.tsx",
+        "caller_symbol": "packages/ui/components/table.tsx#TableHead",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          70
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/table.tsx",
+        "caller_symbol": "packages/ui/components/table.tsx#TableCell",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          83
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/table.tsx",
+        "caller_symbol": "packages/ui/components/table.tsx#TableCaption",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          99
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/tabs.tsx",
+        "caller_symbol": "packages/ui/components/tabs.tsx#Tabs",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          13
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/tabs.tsx",
+        "caller_symbol": "packages/ui/components/tabs.tsx#TabsList",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          26
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/tabs.tsx",
+        "caller_symbol": "packages/ui/components/tabs.tsx#TabsTrigger",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          42
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/tabs.tsx",
+        "caller_symbol": "packages/ui/components/tabs.tsx#TabsContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          58
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/text-separator.tsx",
+        "caller_symbol": "packages/ui/components/text-separator.tsx#TextSeparator",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/textarea.tsx",
+        "caller_symbol": "packages/ui/components/textarea.tsx#Textarea",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          7
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/toggle-group.tsx",
+        "caller_symbol": "packages/ui/components/toggle-group.tsx#ToggleGroup",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          26
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/toggle-group.tsx",
+        "caller_symbol": "packages/ui/components/toggle-group.tsx#ToggleGroupItem",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          54
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/toggle.tsx",
+        "caller_symbol": "packages/ui/components/toggle.tsx#Toggle",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          39
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/components/tooltip.tsx",
+        "caller_symbol": "packages/ui/components/tooltip.tsx#TooltipContent",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          45
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/copy-button.tsx",
+        "caller_symbol": "packages/ui/copy-button.tsx#CopyButton",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          34
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/copyable-cell.tsx",
+        "caller_symbol": "packages/ui/copyable-cell.tsx#CopyableCell",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          45
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/input/labeled-input.tsx",
+        "caller_symbol": "packages/ui/input/labeled-input.tsx#LabeledInput",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 2,
+        "lines": [
+          23,
+          28
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/heading/heading-h1-bold.tsx",
+        "caller_symbol": "packages/ui/text/heading/heading-h1-bold.tsx#HeadingH1Bold",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/heading/heading-h1-medium.tsx",
+        "caller_symbol": "packages/ui/text/heading/heading-h1-medium.tsx#HeadingH1Medium",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/heading/heading-h2-bold.tsx",
+        "caller_symbol": "packages/ui/text/heading/heading-h2-bold.tsx#HeadingH2Bold",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/heading/heading-h2-medium.tsx",
+        "caller_symbol": "packages/ui/text/heading/heading-h2-medium.tsx#HeadingH2Medium",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/heading/heading-h3-bold.tsx",
+        "caller_symbol": "packages/ui/text/heading/heading-h3-bold.tsx#HeadingH3Bold",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/heading/heading-h3-medium.tsx",
+        "caller_symbol": "packages/ui/text/heading/heading-h3-medium.tsx#HeadingH3Medium",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/heading/heading-h4-bold.tsx",
+        "caller_symbol": "packages/ui/text/heading/heading-h4-bold.tsx#HeadingH4Bold",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/heading/heading-h4-medium.tsx",
+        "caller_symbol": "packages/ui/text/heading/heading-h4-medium.tsx#HeadingH4Medium",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/label/label-1-medium.tsx",
+        "caller_symbol": "packages/ui/text/label/label-1-medium.tsx#Label1Medium",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/label/label-1-regular.tsx",
+        "caller_symbol": "packages/ui/text/label/label-1-regular.tsx#Label1Regular",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/label/label-2-medium.tsx",
+        "caller_symbol": "packages/ui/text/label/label-2-medium.tsx#Label2Medium",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/label/label-2-regular.tsx",
+        "caller_symbol": "packages/ui/text/label/label-2-regular.tsx#Label2Regular",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/label/label-3-medium.tsx",
+        "caller_symbol": "packages/ui/text/label/label-3-medium.tsx#Label3Medium",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/label/label-3-regular.tsx",
+        "caller_symbol": "packages/ui/text/label/label-3-regular.tsx#Label3Regular",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/title/title-1-bold.tsx",
+        "caller_symbol": "packages/ui/text/title/title-1-bold.tsx#Title1Bold",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/title/title-1-medium.tsx",
+        "caller_symbol": "packages/ui/text/title/title-1-medium.tsx#Title1Medium",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/title/title-2-bold.tsx",
+        "caller_symbol": "packages/ui/text/title/title-2-bold.tsx#Title2Bold",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/title/title-2-medium.tsx",
+        "caller_symbol": "packages/ui/text/title/title-2-medium.tsx#Title2Medium",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/title/title-3-bold.tsx",
+        "caller_symbol": "packages/ui/text/title/title-3-bold.tsx#Title3Bold",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "packages/ui/text/title/title-3-medium.tsx",
+        "caller_symbol": "packages/ui/text/title/title-3-medium.tsx#Title3Medium",
+        "callee_file": "packages/lib/utils.ts",
+        "callee_symbol": "packages/lib/utils.ts#cn",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      }
+    ],
+    "warnings": [],
+    "match_resolution": {
+      "query_qualified": true,
+      "identities_matched": 1,
+      "leaf_only_identities_matched": 0,
+      "name_level_union": false,
+      "identities": [
+        "packages/lib/utils.ts#cn"
+      ],
+      "identities_total": 1,
+      "identities_truncated": false,
+      "leaf_only_identities": [],
+      "leaf_only_identities_total": 0,
+      "leaf_only_identities_truncated": false,
+      "rows_matched_by_callee_spelling_only": 0
+    },
+    "query_suggestions": []
+  }
+}

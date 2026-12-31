@@ -1,0 +1,71 @@
+/* theme(static): emit every palette variable, so the light theme (theme-light.css) can point one shade at another */
+@import "tailwindcss" theme(static);
+@import "./theme-light.css";
+@source not "../public/showcases/2026-06-repository-context-strategies";
+
+:root {
+  /* Page background slate-950, the same as <body>; surfaces are slate-900 / slate-800. */
+  --background: #020617;
+  --foreground: #f8fafc;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+}
+
+/* White text that must stay white whatever the theme: on a coloured gradient pill. (text-white is the heading colour:
+   it turns dark in the light theme.) */
+.text-on-color {
+  color: #fff;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+
+html[data-theme="light"] ::-webkit-scrollbar-track {
+  background: #e2e8f0;
+}
+html[data-theme="light"] ::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+}
+html[data-theme="light"] ::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* Focus styles */
+*:focus-visible {
+  outline: 2px solid var(--focus-ring, #10b981);
+  outline-offset: 2px;
+}
+
+/* Selection */
+::selection {
+  background: #10b98140;
+  color: var(--foreground);
+}
+

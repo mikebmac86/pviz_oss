@@ -1,0 +1,412 @@
+{
+ "demo": "jq",
+ "engine": "pviz_engine@60160bda651ee809",
+ "bundle_sha256": "44891fc12d917f723b1224e429013952826e74ba4868fd32ee99c8ae06e0fb1b",
+ "seed": 20261203,
+ "population": 4865,
+ "sample_size": 40,
+ "labeller": "AI reviewer (a separate Claude session; source and named callee only; not audited by a person)",
+ "method": "resolved call sites (one row per call-graph edge and line) drawn at random from the published bundle; each labelled correct / incorrect / unclear from the source, without the analyzer's reasoning, by: AI reviewer (a separate Claude session; source and named callee only; not audited by a person)",
+ "rows": [
+  {
+   "file": "src/compile.c",
+   "line": 174,
+   "caller": "gen_op_pushk_under",
+   "callee": "inst_block",
+   "callee_file": "src/compile.c",
+   "id": 1,
+   "label": "correct",
+   "note": "compile.c:174 returns inst_block(i); static inst_block defined at compile.c:97."
+  },
+  {
+   "file": "src/builtin.c",
+   "line": 381,
+   "caller": "binop_mod",
+   "callee": "jv_number_value",
+   "callee_file": "src/jv.c",
+   "id": 2,
+   "label": "correct",
+   "note": "builtin.c:381 calls jv_number_value(a); defined jv.c:698."
+  },
+  {
+   "file": "src/builtin.c",
+   "line": 1724,
+   "caller": "f_strptime",
+   "callee": "set_tm_wday",
+   "callee_file": "src/builtin.c",
+   "id": 3,
+   "label": "correct",
+   "note": "builtin.c:1724 calls set_tm_wday(&tm); sole definition builtin.c:1622."
+  },
+  {
+   "file": "src/jv_dtoa.c",
+   "line": 3433,
+   "caller": "jvp_freedtoa",
+   "callee": "Bfree",
+   "callee_file": "src/jv_dtoa.c",
+   "id": 4,
+   "label": "correct",
+   "note": "jv_dtoa.c:3433 Bfree(C, b); Bfree defined in jv_dtoa.c (~line 551)."
+  },
+  {
+   "file": "src/jv_aux.c",
+   "line": 823,
+   "caller": "jv_unique",
+   "callee": "jv_get_kind",
+   "callee_file": "src/jv.c",
+   "id": 5,
+   "label": "correct",
+   "note": "jv_aux.c:823 assert(jv_get_kind(objects)...) calls jv_get_kind, defined jv.c:102."
+  },
+  {
+   "file": "src/iso8601.c",
+   "line": 302,
+   "caller": "parse_offset",
+   "callee": "scan_peek",
+   "callee_file": "src/iso8601.c",
+   "id": 6,
+   "label": "correct",
+   "note": "iso8601.c:302 scan_peek(s); static defined iso8601.c:119."
+  },
+  {
+   "file": "src/jv_parse.c",
+   "line": 381,
+   "caller": "stream_token",
+   "callee": "jv_free",
+   "callee_file": "src/jv.c",
+   "id": 7,
+   "label": "correct",
+   "note": "jv_parse.c:381 jv_free(last); defined jv.c:2019."
+  },
+  {
+   "file": "src/compile.c",
+   "line": 903,
+   "caller": "gen_definedor",
+   "callee": "block_join",
+   "callee_file": "src/compile.c",
+   "id": 8,
+   "label": "correct",
+   "note": "compile.c:903 BLOCK(init,...) expands via BLOCK_n to block_join (compile.h:92-93), defined in compile.c."
+  },
+  {
+   "file": "src/jv_aux.c",
+   "line": 409,
+   "caller": "jv_setpath",
+   "callee": "jv_free",
+   "callee_file": "src/jv.c",
+   "id": 9,
+   "label": "correct",
+   "note": "jv_aux.c:409 jv_free(path); defined jv.c:2019."
+  },
+  {
+   "file": "src/builtin.c",
+   "line": 1957,
+   "caller": "f_strflocaltime",
+   "callee": "f_localtime",
+   "callee_file": "src/builtin.c",
+   "id": 10,
+   "label": "correct",
+   "note": "builtin.c:1957 calls f_localtime; defined in builtin.c in three #if variants (1850/1864/1878), all same file."
+  },
+  {
+   "file": "src/jv_parse.c",
+   "line": 287,
+   "caller": "stream_token",
+   "callee": "jv_copy",
+   "callee_file": "src/jv.c",
+   "id": 11,
+   "label": "correct",
+   "note": "jv_parse.c:287 jv_array_get(jv_copy(p->path),...) calls jv_copy, defined jv.c:2007."
+  },
+  {
+   "file": "src/jq_test.c",
+   "line": 510,
+   "caller": "run_jq_exhaust_and_reuse_tests",
+   "callee": "jq_next",
+   "callee_file": "src/execute.c",
+   "id": 12,
+   "label": "correct",
+   "note": "jq_test.c:510 r = jq_next(jq); defined execute.c:356."
+  },
+  {
+   "file": "src/main.c",
+   "line": 585,
+   "caller": "umain",
+   "callee": "jv_string",
+   "callee_file": "src/jv.c",
+   "id": 13,
+   "label": "correct",
+   "note": "main.c:585 jv_string(\"$ORIGIN/../lib\"); defined jv.c:1328."
+  },
+  {
+   "file": "src/jv.c",
+   "line": 1795,
+   "caller": "jvp_object_delete",
+   "callee": "jvp_object_get_slot",
+   "callee_file": "src/jv.c",
+   "id": 14,
+   "label": "correct",
+   "note": "jv.c:1795 jvp_object_get_slot(...); static defined jv.c:1668."
+  },
+  {
+   "file": "src/main.c",
+   "line": 615,
+   "caller": "umain",
+   "callee": "jv_is_valid",
+   "callee_file": "src/jv.h",
+   "id": 15,
+   "label": "correct",
+   "note": "main.c:615 jv_is_valid(data); static inline defined jv.h:56."
+  },
+  {
+   "file": "src/compile.c",
+   "line": 157,
+   "caller": "gen_const",
+   "callee": "inst_block",
+   "callee_file": "src/compile.c",
+   "id": 16,
+   "label": "correct",
+   "note": "compile.c:157 return inst_block(i); defined compile.c:97."
+  },
+  {
+   "file": "src/builtin.c",
+   "line": 612,
+   "caller": "escape_string",
+   "callee": "jv_string_value",
+   "callee_file": "src/jv.c",
+   "id": 17,
+   "label": "correct",
+   "note": "builtin.c:612 jv_string_value(input); defined jv.c:1486."
+  },
+  {
+   "file": "src/builtin.c",
+   "line": 639,
+   "caller": "f_format",
+   "callee": "f_tostring",
+   "callee_file": "src/builtin.c",
+   "id": 18,
+   "label": "correct",
+   "note": "builtin.c:639 f_tostring(jq, input); static defined builtin.c:542."
+  },
+  {
+   "file": "src/jq_test.c",
+   "line": 447,
+   "caller": "run_jq_recompile_tests",
+   "callee": "jq_compile",
+   "callee_file": "src/execute.c",
+   "id": 19,
+   "label": "correct",
+   "note": "jq_test.c:447 jq_compile(jq, \". - 1\"); defined execute.c:1270."
+  },
+  {
+   "file": "src/jv.c",
+   "line": 1061,
+   "caller": "jv_array_indexes",
+   "callee": "jv_copy",
+   "callee_file": "src/jv.c",
+   "id": 20,
+   "label": "correct",
+   "note": "jv.c:1061 jv_array_foreach macro (jv.h:101) expands to jv_copy(a); jv_copy defined jv.c:2007."
+  },
+  {
+   "file": "src/builtin.c",
+   "line": 1513,
+   "caller": "f_input",
+   "callee": "jq_get_input_cb",
+   "callee_file": "src/execute.c",
+   "id": 21,
+   "label": "correct",
+   "note": "builtin.c:1513 jq_get_input_cb(jq,&cb,&data); defined execute.c:1310."
+  },
+  {
+   "file": "src/compile.c",
+   "line": 1267,
+   "caller": "compile",
+   "callee": "jv_array_append",
+   "callee_file": "src/jv.c",
+   "id": 22,
+   "label": "correct",
+   "note": "compile.c:1267 jv_array_append(...); defined jv.c:1032."
+  },
+  {
+   "file": "src/jv_aux.c",
+   "line": 174,
+   "caller": "jv_set",
+   "callee": "jv_object_set",
+   "callee_file": "src/jv.c",
+   "id": 23,
+   "label": "correct",
+   "note": "jv_aux.c:174 t = jv_object_set(t,k,v); defined jv.c:1883."
+  },
+  {
+   "file": "src/jv_parse.c",
+   "line": 816,
+   "caller": "jv_parser_next",
+   "callee": "parser_reset",
+   "callee_file": "src/jv_parse.c",
+   "id": 24,
+   "label": "correct",
+   "note": "jv_parse.c:816 parser_reset(p); static defined jv_parse.c:98."
+  },
+  {
+   "file": "src/jv_aux.c",
+   "line": 64,
+   "caller": "parse_slice",
+   "callee": "jv_get_kind",
+   "callee_file": "src/jv.c",
+   "id": 25,
+   "label": "correct",
+   "note": "jv_aux.c:64 jv_get_kind(start_jv); defined jv.c:102."
+  },
+  {
+   "file": "src/jq_test.c",
+   "line": 488,
+   "caller": "run_jq_exhaust_and_reuse_tests",
+   "callee": "jv_number_value",
+   "callee_file": "src/jv.c",
+   "id": 26,
+   "label": "correct",
+   "note": "jq_test.c:488 assert(jv_number_value(r)==10); defined jv.c:698."
+  },
+  {
+   "file": "src/jv_aux.c",
+   "line": 582,
+   "caller": "jv_keys_unsorted",
+   "callee": "jv_free",
+   "callee_file": "src/jv.c",
+   "id": 27,
+   "label": "correct",
+   "note": "jv_aux.c:582 jv_free(value) inside jv_object_foreach; defined jv.c:2019."
+  },
+  {
+   "file": "src/builtin.c",
+   "line": 1057,
+   "caller": "f_match",
+   "callee": "type_error",
+   "callee_file": "src/builtin.c",
+   "id": 28,
+   "label": "correct",
+   "note": "builtin.c:1057 type_error(modifiers,...); static defined builtin.c:60."
+  },
+  {
+   "file": "src/jv_parse.c",
+   "line": 523,
+   "caller": "check_literal",
+   "callee": "jv_null",
+   "callee_file": "src/jv.c",
+   "id": 29,
+   "label": "correct",
+   "note": "jv_parse.c:523 v = jv_null(); defined jv.c:134."
+  },
+  {
+   "file": "src/compile.c",
+   "line": 937,
+   "caller": "gen_and",
+   "callee": "jv_false",
+   "callee_file": "src/jv.c",
+   "id": 30,
+   "label": "correct",
+   "note": "compile.c:937 contains gen_const(jv_false()); defined jv.c:130."
+  },
+  {
+   "file": "src/execute.c",
+   "line": 778,
+   "caller": "jq_next",
+   "callee": "jv_object_iter_valid",
+   "callee_file": "src/jv.c",
+   "id": 31,
+   "label": "correct",
+   "note": "execute.c:778 jv_object_iter_valid(container,idx); defined jv.c:1970."
+  },
+  {
+   "file": "src/builtin.c",
+   "line": 1145,
+   "caller": "f_match",
+   "callee": "jv_object",
+   "callee_file": "src/jv.c",
+   "id": 32,
+   "label": "correct",
+   "note": "builtin.c:1145 jv_object_set(jv_object(), ...) includes jv_object(); defined jv.c:1854."
+  },
+  {
+   "file": "src/jv_aux.c",
+   "line": 123,
+   "caller": "jv_get",
+   "callee": "jv_free",
+   "callee_file": "src/jv.c",
+   "id": 33,
+   "label": "correct",
+   "note": "jv_aux.c:123 jv_free(k); defined jv.c:2019."
+  },
+  {
+   "file": "src/jv_aux.c",
+   "line": 559,
+   "caller": "jv_delpaths",
+   "callee": "jv_null",
+   "callee_file": "src/jv.c",
+   "id": 34,
+   "label": "correct",
+   "note": "jv_aux.c:559 return jv_null(); defined jv.c:134."
+  },
+  {
+   "file": "src/builtin.c",
+   "line": 284,
+   "caller": "f_endswith",
+   "callee": "jv_string_value",
+   "callee_file": "src/jv.c",
+   "id": 35,
+   "label": "correct",
+   "note": "builtin.c:284 jv_string_value(a); defined jv.c:1486."
+  },
+  {
+   "file": "src/builtin.c",
+   "line": 1148,
+   "caller": "f_match",
+   "callee": "jv_number",
+   "callee_file": "src/jv.c",
+   "id": 36,
+   "label": "correct",
+   "note": "builtin.c:1148 jv_object_set(cap,\"length\", jv_number(0)) includes jv_number; defined jv.c:673."
+  },
+  {
+   "file": "src/jq_test.c",
+   "line": 85,
+   "caller": "test_err_cb",
+   "callee": "jv_dump_string",
+   "callee_file": "src/jv_print.c",
+   "id": 37,
+   "label": "correct",
+   "note": "jq_test.c:85 jv_dump_string(e, JV_PRINT_INVALID); defined jv_print.c:393."
+  },
+  {
+   "file": "src/jv.c",
+   "line": 1571,
+   "caller": "jv_string_vfmt",
+   "callee": "jv_mem_alloc",
+   "callee_file": "src/jv_alloc.c",
+   "id": 38,
+   "label": "correct",
+   "note": "jv.c:1571 jv_mem_alloc(size); defined jv_alloc.c:141."
+  },
+  {
+   "file": "src/builtin.c",
+   "line": 1017,
+   "caller": "f_match",
+   "callee": "jv_copy",
+   "callee_file": "src/jv.c",
+   "id": 39,
+   "label": "correct",
+   "note": "builtin.c:1017 jv_string_explode(jv_copy(modifiers)) includes jv_copy; defined jv.c:2007."
+  },
+  {
+   "file": "src/compile.c",
+   "line": 1306,
+   "caller": "compile",
+   "callee": "jv_object_set",
+   "callee_file": "src/jv.c",
+   "id": 40,
+   "label": "correct",
+   "note": "compile.c:1306 jv_object_set(subfn->debuginfo,...); defined jv.c:1883."
+  }
+ ]
+}

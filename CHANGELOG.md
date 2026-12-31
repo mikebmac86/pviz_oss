@@ -1,0 +1,77 @@
+# Changelog
+
+PViz has no version numbers yet. The hosted service is released from `main` as dated releases (`s2-NN`), and this
+file lists them, newest first, with the changes that matter to someone reading analysis results marked **(results)**.
+Changes inside a release are in the Git history. It was written on 2026-12-30 from the release records, and the
+entries before s2-13 are shorter than later ones.
+
+## Unreleased (on `main`, not yet deployed)
+
+- The frontend image runs Node 26 (LTS) instead of Node 20, which reached end of life in April 2026.
+- The backend image also carries the license files of the Rust crates and of the Java and Kotlin jars.
+- A "PViz is now open source" notice on the public pages and a "Source code" link in the footer. They point at the new
+  repository, so this ships after the export.
+
+## s2-16, 2026-12-31
+
+Community and legal documents (contributing guide, security policy, trademark policy, contributor agreement, code of
+conduct, rebranding guide, support notes), a README with screenshots, the capability table, example output and limits, and a
+one-line license header on every source file. Dependencies: the Python group (23 updates), `rq` 3.1, `cryptography` 51,
+`croniter` 7, `js-yaml` 3.15.3, and GitHub Actions. The sign-up mail footer no longer says "All rights reserved". The login
+page reads an OAuth error at first render instead of in an effect.
+
+## s2-15, 2026-12-30
+
+Open-source preparation: the repository documents, a clean-export tool, third-party license files copied into the
+backend image, and pinned GitHub Actions. Sign-up and password-reset mails are now sent after the response, so a slow
+mail server no longer slows the request.
+
+## s2-14, 2026-12-30
+
+The per-analysis sandbox runs under gVisor (`runsc`) with a 1.5 CPU cap.
+
+## s2-13, 2026-12-30
+
+Security hardening from a four-part review: bounded matching of ignore patterns, an allowlist for the environment
+passed to `git`, a policy for the production signing secret, localhost origins only in non-production, rate limits on
+the OAuth routes, fixed error messages, HSTS (30 days), private-repository tokens discarded when a job ends. New
+accounts now set their password when they verify their email, not at sign-up.
+
+## s2-12, 2026-12-17
+
+Site copy names GitHub, GitLab and Bitbucket as supported hosts.
+
+## s2-11, 2026-12-17
+
+Clones are bounded while they download. GitLab.com and Bitbucket Cloud repositories, public and private, can be
+analyzed. Database migration 0006.
+
+## s2-10, 2026-12-15
+
+Redrawn slideshow, plainer copy, navigation fix.
+
+## s2-09, 2026-12-15
+
+Frontend overhaul. Database migration 0005.
+
+## s2-08, 2026-12-14
+
+The compressed bundle format was retired. A Swift macro fix **(results)**. Database migration 0004.
+
+## s2-07, 2026-12-12
+
+Call-graph accuracy overhaul **(results)**: a type-checker oracle for measurement, C/C++ macro invocations reported as
+their own status, calls chosen at run time reported as `DYNAMIC` rather than as edges. The demo archive was added.
+
+## s2-06, 2026-12-08
+
+Container hardening and database migration 0003.
+
+## s2-05 and s2-04, 2026-11-03
+
+Call-graph engine work and refreshed demos **(results)**. Java test files are now analyzed by default **(results)**.
+Engine and frontend modularization.
+
+## s2-03, 2026-11-02
+
+First production release of the free hosted service.

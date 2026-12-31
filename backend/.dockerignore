@@ -1,0 +1,51 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git
+.gitignore
+.env
+.env.example
+frontend/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Never bake env files, local databases or caches into the image, at any depth.
+.env*
+**/.env*
+**/*.sqlite3
+**/__pycache__/
+**/*.pyc
+
+# The engine (pviz_engine/): sources only. Its helpers are rebuilt in the
+# Dockerfile; tests, harness data and stray build outputs stay out.
+pviz_engine/**/tests/
+pviz_engine/tools/self_validation/
+pviz_engine/tools/**/target/
+pviz_engine/tools/**/build/
+pviz_engine/tools/**/.gradle/
+pviz_engine/tools/**/.kotlin/
+pviz_engine/tools/goextract/goextract
+pviz_engine/tools/goextract/goextract.*
+pviz_engine/tools/**/*.exe
+# LANGUAGE-EXPANSION-01: C# / PHP helper outputs come from their build stages, never from the context
+pviz_engine/tools/csharpextract/bin/
+pviz_engine/tools/csharpextract/obj/
+pviz_engine/tools/phpextract/vendor/
+# written by the image build (services/engine_identity.py); never from a host tree
+pviz_engine/ENGINE_DIGEST

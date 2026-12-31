@@ -1,0 +1,15 @@
+﻿{
+    "session_id":  "0e906c68-7d99-4605-a12a-a96c0f31c1ba",
+    "lang":  "typescript",
+    "repo":  "vite",
+    "condition":  "pviz",
+    "task":  "A",
+    "run":  1,
+    "size_bytes":  533475,
+    "timestamp":  "2026-06-17T16:49:30",
+    "cost":  "$1.06",
+    "duration_api":  "4m 32s",
+    "duration_wall":  "4m 34s",
+    "has_subagents":  false,
+    "status":  "valid"
+}

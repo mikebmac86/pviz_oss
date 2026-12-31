@@ -1,0 +1,26 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// tests/helpers/kotlinparser/jacoco.init.gradle - line coverage of the Kotlin helper (kotlinparser_cli) under its
+// fixture tests, without changing the helper's build file (an engine file): Gradle's own JaCoCo plugin, pinned to
+// 0.8.12, applied from outside with `gradle --init-script`. The command is in the helper's README.
+allprojects {
+    apply plugin: "jacoco"
+    jacoco { toolVersion = "0.8.12" }
+    tasks.withType(Test).configureEach { finalizedBy "jacocoTestReport" }
+    tasks.matching { it.name == "jacocoTestReport" }.configureEach {
+        reports {
+            xml.required = true
+            csv.required = true
+            html.required = false
+        }
+        doLast {
+            def total = 0, missed = 0
+            reports.csv.outputLocation.get().asFile.eachLine { line, n ->
+                if (n == 1) return
+                def c = line.split(",")
+                missed += c[7] as int
+                total += (c[7] as int) + (c[8] as int)
+            }
+            println String.format("PVIZ_KOTLIN_LINE_COVERAGE %.1f%% of %d lines", 100.0 * (total - missed) / total, total)
+        }
+    }
+}

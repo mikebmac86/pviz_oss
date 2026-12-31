@@ -1,0 +1,155 @@
+PViz
+Copyright (C) 2026 Michael B. McClellan
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public
+License, version 3 only, as published by the Free Software Foundation. It is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+file LICENSE for the full text of the license.
+
+If you run a modified version of this program so that users interact with it over a network, section 13 of the license
+requires you to offer those users the Corresponding Source of your modified version.
+
+What this license does not cover
+--------------------------------
+1. The name "PViz" and the PViz logo and other files in frontend/public/brand. No trademark or branding rights are granted.
+   You may say that your service is based on PViz; you may not present it as PViz.
+2. Analysis output. A bundle PViz writes about a repository is a description of that repository (names, paths,
+   relationships, metrics) and is not itself covered by the AGPL because PViz produced it. It can contain
+   excerpts of the analyzed project's source or text (for example docstrings and signatures), and those stay under
+   the analyzed project's own license. You decide what you do with output about your own code; for someone
+   else's code, follow their license.
+3. The third-party material listed below. It remains under the license of its own authors; the grant above does not change
+   it. The notices below are provided so that those licenses are honoured.
+
+Written content (CC-BY-4.0)
+--------------------------
+The prose written for PViz, meaning the blog posts (frontend/content/blog), the showcase reports, methodology, assessments
+and ground-truth documents (frontend/public/showcases), and similar documents, is Copyright (C) 2026 Michael B. McClellan
+and is licensed under the Creative Commons Attribution 4.0 International license (CC-BY-4.0,
+https://creativecommons.org/licenses/by/4.0/). You may copy, adapt and redistribute it, including commercially, if you give
+appropriate credit (for example "PViz, https://pvizgenerator.com"), link to the license, and say whether you made changes.
+
+Written content that other people contribute is accepted under the Contributor License Agreement (CLA.md) and is
+published under CC-BY-4.0 as well, unless its author says otherwise before it is merged. The author keeps the copyright.
+
+This grant covers only text that the copyright holder wrote. It does not cover the software (which is under the AGPL above),
+the PViz name and logo, or third-party material, including the excerpts of other projects' source and documentation that
+appear in the showcases and demos and in the session transcripts; that material stays under its own license (section A).
+
+A. Third-party content contained in this repository
+---------------------------------------------------
+The demo bundles under frontend/public/demos and the showcases under frontend/public/showcases are PViz output about the
+open-source projects below (names, paths, relationships, metrics, and short excerpts such as docstrings), and in the
+showcases, transcripts that may quote their source. Each project's own license applies to its code and text.
+
+  Project (upstream)                      License               Copyright as stated by the project
+  --------------------------------------  --------------------  ---------------------------------------------------------
+  Alamofire/Alamofire                     MIT                   Copyright (c) 2014-2022 Alamofire Software Foundation
+  arrow-kt/arrow                          Apache-2.0            Copyright (C) 2017 The Arrow Authors. Contains code
+                                                                derived from Cats (MIT, Copyright (c) 2015 Erik Osheim),
+                                                                Scalaz (BSD, Copyright (c) 2009-2014 Tony Morris, Runar
+                                                                Bjarnason, Tom Adams and others), and Katalyst (see the
+                                                                project's LICENSE)
+  BookStackApp/BookStack                  MIT                   Copyright (c) 2015-2026, Dan Brown and the BookStack
+                                                                project contributors
+  dotnet/eShop                            MIT                   Copyright (c) .NET Foundation and Contributors
+  fastify/fastify                         MIT                   Copyright (c) 2016-present The Fastify team
+  gitbucket/gitbucket                     Apache-2.0            See the project's LICENSE
+  google/gson                             Apache-2.0            See the project's LICENSE
+  google/leveldb                          BSD-3-Clause          Copyright (c) 2011 The LevelDB Authors
+  jqlang/jq                               MIT (with bundled     See the project's COPYING (includes Lucent
+                                          BSD-2 and ICU parts)  Technologies and IBM notices)
+  lobsters/lobsters                       BSD-3-Clause          Copyright (c) 2012-2019 joshua stein and the project's
+                                                                contributors
+  pallets/click (the Explorer's sample,   BSD-3-Clause          Copyright 2014 Pallets
+  frontend/public/samples)
+  pallets/flask                           BSD-3-Clause          Copyright 2010 Pallets
+  prometheus/prometheus                   Apache-2.0            Copyright 2012-2015 The Prometheus Authors; see the
+                                                                project's NOTICE for further parties
+  supermemoryai/supermemory               MIT                   Copyright (c) 2025 supermemory
+  tokio-rs/tokio                          MIT                   Copyright (c) Tokio Contributors
+
+Showcase subjects (no commit was recorded for these; the FastAPI progression names the release tags it analyzed, and
+for the seven June 2026 repositories and for VS Code the revision was inferred and is listed, with its confidence, in
+docs/THIRD_PARTY_INVENTORY.md; the Scrapy showcase's revision cannot be recovered. The licenses below were checked against each project's license file):
+
+  BurntSushi/ripgrep                      Unlicense or MIT      Copyright (c) 2015 Andrew Gallant
+  caddyserver/caddy                       Apache-2.0            See the project's LICENSE
+  fastapi/fastapi                         MIT                   Copyright (c) 2018 Sebastian Ramirez
+  huginn/huginn                           MIT                   Copyright (c) 2013, Andrew Cantino (Iteration Labs, LLC)
+  Kludex/starlette                        BSD-3-Clause          Copyright (c) 2018, Encode OSS Ltd.
+  Kotlin/kotlinx.coroutines               Apache-2.0            Copyright 2000-2020 JetBrains s.r.o. and Kotlin
+                                                                Programming Language contributors
+  micrometer-metrics/micrometer           Apache-2.0            Copyright (c) 2017-Present VMware, Inc.; see the project's
+                                                                NOTICE for further parties
+  microsoft/vscode                        MIT                   Copyright (c) 2015 - present Microsoft Corporation
+                                                                ("Visual Studio Code" and related marks belong to Microsoft)
+  scrapy/scrapy                           BSD-3-Clause          Copyright (c) Scrapy developers
+  Textualize/textual                      MIT                   Copyright (c) 2021 Will McGugan
+  vitejs/vite                             MIT                   Copyright (c) 2019-present, VoidZero Inc. and Vite contributors
+
+B. Software used to build and run PViz
+--------------------------------------
+This repository does not contain these components; they are fetched at build time under their own licenses, and they are
+listed here, with the notices their licenses ask for, so that anyone who builds or distributes an image knows what it holds.
+The per-package inventory (names, versions, licenses, and what to check) is docs/THIRD_PARTY_INVENTORY.md.
+
+Tree-sitter grammars (all MIT), loaded through tree-sitter-language-pack 1.8.1 (MIT, Copyright 2025-2026 Na'aman Hirschfeld)
+and tree-sitter 0.25.2 (MIT):
+
+  tree-sitter/tree-sitter-c, tree-sitter-cpp, tree-sitter-go, tree-sitter-html, tree-sitter-javascript
+                                                   Copyright (c) 2014 Max Brunsfeld
+  tree-sitter/tree-sitter-typescript               Copyright (c) 2017 Max Brunsfeld
+  tree-sitter/tree-sitter-scala                    Copyright (c) 2018 Max Brunsfeld and GitHub
+  tree-sitter/tree-sitter-java                     Copyright (c) 2017 Ayman Nadeem
+  tree-sitter/tree-sitter-ruby                     Copyright (c) 2016 Rob Rix
+  tree-sitter/tree-sitter-rust                     Copyright (c) 2017 Maxim Sokolov
+  tree-sitter-grammars/tree-sitter-vue             Copyright (c) 2024 Amaan Qureshi
+  Himujjal/tree-sitter-svelte                      Copyright (c) Himujjal Upadhyaya
+  virchau13/tree-sitter-astro                      Copyright (c) 2022 Vir Chaudhury
+  fwcd/tree-sitter-kotlin                          Copyright (c) 2019 fwcd
+  coder3101/tree-sitter-proto                      Copyright (c) 2024-2025 Mohammad Ashar Khan
+  LumaKernel/tree-sitter-prisma                    Copyright (c) 2021 Luma
+  alex-pinkus/tree-sitter-swift                    Copyright (c) 2021 alex-pinkus
+
+Parsers and toolchains used by the analyzer helpers:
+
+  Roslyn (Microsoft.CodeAnalysis) 4.12.0 and the .NET runtime 8.0 (helper is published self-contained)
+                                                   MIT, Copyright (c) .NET Foundation and Contributors
+                                                   (the runtime's THIRD-PARTY-NOTICES.TXT must accompany it)
+  JavaParser 3.26.3                                Apache-2.0 (offered alongside LGPL-3.0; Apache-2.0 is chosen here)
+  Kotlin compiler (kotlin-compiler-embeddable) 2.1.20, gson 2.11.0
+                                                   Apache-2.0 (the compiler's bundled third-party list is in
+                                                   license/README.md of the Kotlin repository)
+  PHP-Parser (nikic/php-parser) 5.6.2              BSD-3-Clause
+  prism 1.9.0                                      MIT
+  Go standard library (source copied into the image), go 1.27.5
+                                                   BSD-3-Clause, Copyright 2009 The Go Authors
+  Rust crates: syn, quote, proc-macro2, serde, serde_derive, serde_json, itoa
+                                                   MIT OR Apache-2.0
+  ryu 1.0.16                                       Apache-2.0 OR BSL-1.0 (Boost)
+  unicode-ident 1.0.12                             (MIT OR Apache-2.0) AND Unicode-DFS-2016
+  Node.js v26.13.1 (binary only)                   MIT and bundled components (Node's LICENSE file must accompany it)
+  TypeScript 6.0.3 (lib files only)                Apache-2.0 (ThirdPartyNoticeText.txt must accompany it)
+  typeshed-client 2.7.0 (MIT) and the typeshed stubs it contains (Apache-2.0 and MIT)
+  Rust standard library data (rust-std pack)       MIT OR Apache-2.0; see its COPYRIGHT file
+  libclang 18.1.1                                  Apache-2.0 WITH LLVM-exception
+
+Fonts: Geist and Geist Mono, loaded by the website through next/font/google and served from the site itself.
+SIL Open Font License 1.1 (https://openfontlicense.org), Copyright (c) 2023 Vercel, in collaboration with
+basement.studio (https://github.com/vercel/geist-font). The fonts are not sold by themselves.
+
+Libraries are also used under these licenses (full list and versions in docs/THIRD_PARTY_INVENTORY.md):
+
+  Permissive: MIT, BSD-2-Clause, BSD-3-Clause, Apache-2.0, ISC, PSF-2.0, Unlicense, 0BSD, MIT-0 (the large majority of the
+      Python and npm packages, including FastAPI, Starlette, SQLAlchemy, Pydantic, React and Next.js)
+  LGPL-3.0: psycopg 3, psycopg2-binary (used unmodified as libraries); the libvips builds behind the sharp image library
+  MPL-2.0: certifi, next-mdx-remote (used unmodified)
+  CC-BY-4.0: caniuse-lite (data; attribution to its authors)
+
+The texts of CC-BY-4.0 and the SIL Open Font License are in the LICENSES folder; the license files of the bundled
+toolchains and helper libraries (Rust crates, Java and Kotlin jars) are placed in the backend image at
+/opt/pviz-ref/licenses/ (see LICENSES/README.md).
+
+Each of these components is distributed under the terms of its own license and not under the license of this program.
+Their license texts are available from the upstream projects at the versions listed in the inventory.

@@ -1,0 +1,2800 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "affected_tests",
+  "generated_at": "2026-12-12T13:16:39.278905+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "fastify",
+    "node_count": 288,
+    "edge_count": 484
+  },
+  "params": {
+    "command": "affected-tests",
+    "symbol": "fastify.js#fastify",
+    "file": null,
+    "match": "exact",
+    "depth": 8,
+    "max_nodes": 5000,
+    "max_rows": 100,
+    "include_candidates": false
+  },
+  "result": {
+    "schema": "pviz.slice.affected_tests.v1",
+    "query": {
+      "symbol": "fastify.js#fastify",
+      "file": null,
+      "match": "exact",
+      "resolved_as": "symbol",
+      "depth": 8,
+      "include_candidates": false
+    },
+    "framework": {
+      "rows_source": "sidecar",
+      "population": {
+        "state": "used",
+        "location": "bundle",
+        "rows_total": 1
+      },
+      "rows_complete": true
+    },
+    "call_graph_complete": true,
+    "call_diagnostics": {
+      "rows_source": "bundle_sample",
+      "population": {
+        "state": "not_published"
+      }
+    },
+    "seeds": [
+      "fastify.js#fastify"
+    ],
+    "seeds_total": 1,
+    "seeds_truncated": false,
+    "reach_tests": [],
+    "reach_tests_total": 0,
+    "reach_tests_truncated": false,
+    "reach_test_files": [],
+    "reach_test_files_total": 0,
+    "reach_test_files_truncated": false,
+    "tests": [
+      {
+        "test": "test/404s.test.js#<file>",
+        "test_file": "test/404s.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/404s.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/500s.test.js#<file>",
+        "test_file": "test/500s.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/500s.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/allow-unsafe-regex.test.js#<file>",
+        "test_file": "test/allow-unsafe-regex.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/allow-unsafe-regex.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/als.test.js#<file>",
+        "test_file": "test/als.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/als.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/async-await.test.js#<file>",
+        "test_file": "test/async-await.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/async-await.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/async-dispose.test.js#<file>",
+        "test_file": "test/async-dispose.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/async-dispose.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/async_hooks.test.js#<file>",
+        "test_file": "test/async_hooks.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/async_hooks.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/body-limit.test.js#<file>",
+        "test_file": "test/body-limit.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/body-limit.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/buffer.test.js#<file>",
+        "test_file": "test/buffer.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/buffer.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/case-insensitive.test.js#<file>",
+        "test_file": "test/case-insensitive.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/case-insensitive.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/child-logger-factory.test.js#<file>",
+        "test_file": "test/child-logger-factory.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/child-logger-factory.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/close-disposable.test.js#<file>",
+        "test_file": "test/close-disposable.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/close-disposable.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/close-pipelining.test.js#<file>",
+        "test_file": "test/close-pipelining.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/close-pipelining.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/close.test.js#<file>",
+        "test_file": "test/close.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/close.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/connection-timeout.test.js#<file>",
+        "test_file": "test/connection-timeout.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/connection-timeout.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/constrained-routes.test.js#<file>",
+        "test_file": "test/constrained-routes.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/constrained-routes.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/content-length.test.js#<file>",
+        "test_file": "test/content-length.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/content-length.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/content-parser.test.js#<file>",
+        "test_file": "test/content-parser.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/content-parser.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/content-type-parser-async-context.test.js#<file>",
+        "test_file": "test/content-type-parser-async-context.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/content-type-parser-async-context.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/content-type.test.js#<file>",
+        "test_file": "test/content-type.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/content-type.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/context-config.test.js#<file>",
+        "test_file": "test/context-config.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/context-config.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/custom-http-server.test.js#setup",
+        "test_file": "test/custom-http-server.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/custom-http-server.test.js#setup",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/custom-parser-async.test.js#<file>",
+        "test_file": "test/custom-parser-async.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/custom-parser-async.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/custom-parser.0.test.js#<file>",
+        "test_file": "test/custom-parser.0.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/custom-parser.0.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/custom-parser.1.test.js#<file>",
+        "test_file": "test/custom-parser.1.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/custom-parser.1.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/custom-parser.2.test.js#<file>",
+        "test_file": "test/custom-parser.2.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/custom-parser.2.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/custom-parser.3.test.js#<file>",
+        "test_file": "test/custom-parser.3.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/custom-parser.3.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/custom-parser.4.test.js#<file>",
+        "test_file": "test/custom-parser.4.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/custom-parser.4.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/custom-parser.5.test.js#<file>",
+        "test_file": "test/custom-parser.5.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/custom-parser.5.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/custom-querystring-parser.test.js#<file>",
+        "test_file": "test/custom-querystring-parser.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/custom-querystring-parser.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/decorator-instance-properties.test.js#<file>",
+        "test_file": "test/decorator-instance-properties.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/decorator-instance-properties.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/decorator.test.js#<file>",
+        "test_file": "test/decorator.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/decorator.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/diagnostics-channel/404.test.js#<file>",
+        "test_file": "test/diagnostics-channel/404.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/diagnostics-channel/404.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/diagnostics-channel/async-delay-request.test.js#<file>",
+        "test_file": "test/diagnostics-channel/async-delay-request.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/diagnostics-channel/async-delay-request.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/diagnostics-channel/async-error-handler.test.js#<file>",
+        "test_file": "test/diagnostics-channel/async-error-handler.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/diagnostics-channel/async-error-handler.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/diagnostics-channel/async-request.test.js#<file>",
+        "test_file": "test/diagnostics-channel/async-request.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/diagnostics-channel/async-request.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/diagnostics-channel/error-request.test.js#<file>",
+        "test_file": "test/diagnostics-channel/error-request.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/diagnostics-channel/error-request.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/diagnostics-channel/error-status.test.js#<file>",
+        "test_file": "test/diagnostics-channel/error-status.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/diagnostics-channel/error-status.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/diagnostics-channel/sync-delay-request.test.js#<file>",
+        "test_file": "test/diagnostics-channel/sync-delay-request.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/diagnostics-channel/sync-delay-request.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/diagnostics-channel/sync-request-reply.test.js#<file>",
+        "test_file": "test/diagnostics-channel/sync-request-reply.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/diagnostics-channel/sync-request-reply.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/diagnostics-channel/sync-request.test.js#<file>",
+        "test_file": "test/diagnostics-channel/sync-request.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/diagnostics-channel/sync-request.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/encapsulated-child-logger-factory.test.js#<file>",
+        "test_file": "test/encapsulated-child-logger-factory.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/encapsulated-child-logger-factory.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/encapsulated-error-handler.test.js#<file>",
+        "test_file": "test/encapsulated-error-handler.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/encapsulated-error-handler.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/esm/esm.test.mjs#<file>",
+        "test_file": "test/esm/esm.test.mjs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/esm/esm.test.mjs#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/esm/named-exports.mjs#<file>",
+        "test_file": "test/esm/named-exports.mjs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/esm/named-exports.mjs#<file>",
+            "hop": "call",
+            "reason": "ts_js_imported_named_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/fastify-instance.test.js#<file>",
+        "test_file": "test/fastify-instance.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/fastify-instance.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/find-route.test.js#<file>",
+        "test_file": "test/find-route.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/find-route.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/fix-6411.test.js#<file>",
+        "test_file": "test/fix-6411.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/fix-6411.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/fix-root-primitive-coercion.test.js#<file>",
+        "test_file": "test/fix-root-primitive-coercion.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/fix-root-primitive-coercion.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/fluent-schema.test.js#<file>",
+        "test_file": "test/fluent-schema.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/fluent-schema.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/genReqId.test.js#<file>",
+        "test_file": "test/genReqId.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/genReqId.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/handler-context.test.js#<file>",
+        "test_file": "test/handler-context.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/handler-context.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/handler-timeout.test.js#<file>",
+        "test_file": "test/handler-timeout.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/handler-timeout.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/has-route.test.js#<file>",
+        "test_file": "test/has-route.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/has-route.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/header-overflow.test.js#<file>",
+        "test_file": "test/header-overflow.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/header-overflow.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/hooks-async.test.js#<file>",
+        "test_file": "test/hooks-async.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/hooks-async.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/hooks.on-listen.test.js#<file>",
+        "test_file": "test/hooks.on-listen.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/hooks.on-listen.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/hooks.on-ready.test.js#<file>",
+        "test_file": "test/hooks.on-ready.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/hooks.on-ready.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/hooks.test.js#<file>",
+        "test_file": "test/hooks.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/hooks.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/http-methods/custom-http-methods.test.js#<file>",
+        "test_file": "test/http-methods/custom-http-methods.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/http-methods/custom-http-methods.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/http2/closing.test.js#<file>",
+        "test_file": "test/http2/closing.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/http2/closing.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/http2/constraint.test.js#<file>",
+        "test_file": "test/http2/constraint.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/http2/constraint.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/http2/head.test.js#<file>",
+        "test_file": "test/http2/head.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/http2/head.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/http2/plain.test.js#<file>",
+        "test_file": "test/http2/plain.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/http2/plain.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/http2/secure-with-fallback.test.js#<file>",
+        "test_file": "test/http2/secure-with-fallback.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/http2/secure-with-fallback.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/http2/secure.test.js#<file>",
+        "test_file": "test/http2/secure.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/http2/secure.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/http2/unknown-http-method.test.js#<file>",
+        "test_file": "test/http2/unknown-http-method.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/http2/unknown-http-method.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/https/custom-https-server.test.js#setup",
+        "test_file": "test/https/custom-https-server.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/https/custom-https-server.test.js#setup",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/https/https.test.js#<file>",
+        "test_file": "test/https/https.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/https/https.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/inject.test.js#<file>",
+        "test_file": "test/inject.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/inject.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/internals/all.test.js#<file>",
+        "test_file": "test/internals/all.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/internals/all.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/internals/context.test.js#<file>",
+        "test_file": "test/internals/context.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/internals/context.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/internals/hooks.test.js#<file>",
+        "test_file": "test/internals/hooks.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/internals/hooks.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_reexported_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/internals/initial-config.test.js#<file>",
+        "test_file": "test/internals/initial-config.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/internals/initial-config.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/internals/logger.test.js#<file>",
+        "test_file": "test/internals/logger.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/internals/logger.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/internals/reply-serialize.test.js#<file>",
+        "test_file": "test/internals/reply-serialize.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/internals/reply-serialize.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/internals/reply.test.js#<file>",
+        "test_file": "test/internals/reply.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/internals/reply.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/internals/request-validate.test.js#<file>",
+        "test_file": "test/internals/request-validate.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/internals/request-validate.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/internals/schema-controller-perf.test.js#<file>",
+        "test_file": "test/internals/schema-controller-perf.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/internals/schema-controller-perf.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/internals/server.test.js#<file>",
+        "test_file": "test/internals/server.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/internals/server.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/issue-4959.test.js#<file>",
+        "test_file": "test/issue-4959.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/issue-4959.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/keep-alive-timeout.test.js#<file>",
+        "test_file": "test/keep-alive-timeout.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/keep-alive-timeout.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/listen.1.test.js#<file>",
+        "test_file": "test/listen.1.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/listen.1.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/listen.2.test.js#<file>",
+        "test_file": "test/listen.2.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/listen.2.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/listen.3.test.js#<file>",
+        "test_file": "test/listen.3.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/listen.3.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/listen.4.test.js#<file>",
+        "test_file": "test/listen.4.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/listen.4.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/listen.5.test.js#<file>",
+        "test_file": "test/listen.5.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/listen.5.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/logger/instantiation.test.js#<file>",
+        "test_file": "test/logger/instantiation.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/logger/instantiation.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/logger/logging.test.js#<file>",
+        "test_file": "test/logger/logging.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/logger/logging.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/logger/options.test.js#<file>",
+        "test_file": "test/logger/options.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/logger/options.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/logger/request.test.js#<file>",
+        "test_file": "test/logger/request.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/logger/request.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/logger/response.test.js#<file>",
+        "test_file": "test/logger/response.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/logger/response.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/max-requests-per-socket.test.js#<file>",
+        "test_file": "test/max-requests-per-socket.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/max-requests-per-socket.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/middleware.test.js#<file>",
+        "test_file": "test/middleware.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/middleware.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/nullable-validation.test.js#<file>",
+        "test_file": "test/nullable-validation.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/nullable-validation.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/plugin.1.test.js#<file>",
+        "test_file": "test/plugin.1.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/plugin.1.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/plugin.2.test.js#<file>",
+        "test_file": "test/plugin.2.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/plugin.2.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/plugin.3.test.js#<file>",
+        "test_file": "test/plugin.3.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/plugin.3.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/plugin.4.test.js#<file>",
+        "test_file": "test/plugin.4.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/plugin.4.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "test/post-empty-body.test.js#<file>",
+        "test_file": "test/post-empty-body.test.js",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "fastify.js#fastify",
+        "chain": [
+          {
+            "node": "test/post-empty-body.test.js#<file>",
+            "hop": "call",
+            "reason": "ts_js_default_import_function_call"
+          },
+          {
+            "node": "fastify.js#fastify",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      }
+    ],
+    "tests_total": 175,
+    "tests_truncated": true,
+    "test_import_bindings": [],
+    "test_import_bindings_total": 0,
+    "test_import_bindings_truncated": false,
+    "test_files": [
+      "test/404s.test.js",
+      "test/500s.test.js",
+      "test/allow-unsafe-regex.test.js",
+      "test/als.test.js",
+      "test/async-await.test.js",
+      "test/async-dispose.test.js",
+      "test/async_hooks.test.js",
+      "test/body-limit.test.js",
+      "test/buffer.test.js",
+      "test/case-insensitive.test.js",
+      "test/child-logger-factory.test.js",
+      "test/close-disposable.test.js",
+      "test/close-pipelining.test.js",
+      "test/close.test.js",
+      "test/connection-timeout.test.js",
+      "test/constrained-routes.test.js",
+      "test/content-length.test.js",
+      "test/content-parser.test.js",
+      "test/content-type-parser-async-context.test.js",
+      "test/content-type.test.js",
+      "test/context-config.test.js",
+      "test/custom-http-server.test.js",
+      "test/custom-parser-async.test.js",
+      "test/custom-parser.0.test.js",
+      "test/custom-parser.1.test.js",
+      "test/custom-parser.2.test.js",
+      "test/custom-parser.3.test.js",
+      "test/custom-parser.4.test.js",
+      "test/custom-parser.5.test.js",
+      "test/custom-querystring-parser.test.js",
+      "test/decorator-instance-properties.test.js",
+      "test/decorator.test.js",
+      "test/diagnostics-channel/404.test.js",
+      "test/diagnostics-channel/async-delay-request.test.js",
+      "test/diagnostics-channel/async-error-handler.test.js",
+      "test/diagnostics-channel/async-request.test.js",
+      "test/diagnostics-channel/error-request.test.js",
+      "test/diagnostics-channel/error-status.test.js",
+      "test/diagnostics-channel/sync-delay-request.test.js",
+      "test/diagnostics-channel/sync-request-reply.test.js",
+      "test/diagnostics-channel/sync-request.test.js",
+      "test/encapsulated-child-logger-factory.test.js",
+      "test/encapsulated-error-handler.test.js",
+      "test/esm/esm.test.mjs",
+      "test/esm/named-exports.mjs",
+      "test/fastify-instance.test.js",
+      "test/find-route.test.js",
+      "test/fix-6411.test.js",
+      "test/fix-root-primitive-coercion.test.js",
+      "test/fluent-schema.test.js",
+      "test/genReqId.test.js",
+      "test/handler-context.test.js",
+      "test/handler-timeout.test.js",
+      "test/has-route.test.js",
+      "test/header-overflow.test.js",
+      "test/hooks-async.test.js",
+      "test/hooks.on-listen.test.js",
+      "test/hooks.on-ready.test.js",
+      "test/hooks.test.js",
+      "test/http-methods/custom-http-methods.test.js",
+      "test/http2/closing.test.js",
+      "test/http2/constraint.test.js",
+      "test/http2/head.test.js",
+      "test/http2/plain.test.js",
+      "test/http2/secure-with-fallback.test.js",
+      "test/http2/secure.test.js",
+      "test/http2/unknown-http-method.test.js",
+      "test/https/custom-https-server.test.js",
+      "test/https/https.test.js",
+      "test/inject.test.js",
+      "test/internals/all.test.js",
+      "test/internals/context.test.js",
+      "test/internals/hooks.test.js",
+      "test/internals/initial-config.test.js",
+      "test/internals/logger.test.js",
+      "test/internals/reply-serialize.test.js",
+      "test/internals/reply.test.js",
+      "test/internals/request-validate.test.js",
+      "test/internals/schema-controller-perf.test.js",
+      "test/internals/server.test.js",
+      "test/issue-4959.test.js",
+      "test/keep-alive-timeout.test.js",
+      "test/listen.1.test.js",
+      "test/listen.2.test.js",
+      "test/listen.3.test.js",
+      "test/listen.4.test.js",
+      "test/listen.5.test.js",
+      "test/logger/instantiation.test.js",
+      "test/logger/logging.test.js",
+      "test/logger/options.test.js",
+      "test/logger/request.test.js",
+      "test/logger/response.test.js",
+      "test/max-requests-per-socket.test.js",
+      "test/middleware.test.js",
+      "test/nullable-validation.test.js",
+      "test/plugin.1.test.js",
+      "test/plugin.2.test.js",
+      "test/plugin.3.test.js",
+      "test/plugin.4.test.js",
+      "test/post-empty-body.test.js"
+    ],
+    "test_files_total": 168,
+    "test_files_truncated": true,
+    "file_level_test_importers": [
+      {
+        "test_file": "test/404s.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/500s.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/allow-unsafe-regex.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/als.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/async-await.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/async-dispose.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/async_hooks.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/body-limit.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/buffer.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/build/version.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/bundler/esbuild/src/fail-plugin-version.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/bundler/esbuild/src/index.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/bundler/webpack/src/fail-plugin-version.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/bundler/webpack/src/index.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/case-insensitive.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/chainable.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/child-logger-factory.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/client-timeout.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/close-disposable.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/close-pipelining.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/close.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/conditional-pino.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/connection-timeout.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/constrained-routes.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/content-length.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/content-parser.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/content-type-parser-async-context.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/content-type.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/context-config.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/custom-http-server.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/custom-parser-async.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/custom-parser.0.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/custom-parser.1.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/custom-parser.2.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/custom-parser.3.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/custom-parser.4.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/custom-parser.5.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/custom-querystring-parser.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/decorator-instance-properties.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/decorator.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/delete.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/diagnostics-channel/404.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/diagnostics-channel/async-delay-request.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/diagnostics-channel/async-error-handler.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/diagnostics-channel/async-request.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/diagnostics-channel/error-request.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/diagnostics-channel/error-status.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/diagnostics-channel/sync-delay-request.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/diagnostics-channel/sync-request-reply.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/diagnostics-channel/sync-request.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/encapsulated-child-logger-factory.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/encapsulated-error-handler.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/fastify-instance.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/find-route.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/fix-6411.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/fix-root-primitive-coercion.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/fluent-schema.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/genReqId.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/handler-context.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/handler-timeout.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/has-route.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/header-overflow.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/helper.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/hooks-async.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/hooks.on-listen.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/hooks.on-ready.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/hooks.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http-methods/copy.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http-methods/custom-http-methods.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http-methods/get.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http-methods/head.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http-methods/lock.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http-methods/mkcalendar.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http-methods/mkcol.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http-methods/move.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http-methods/propfind.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http-methods/proppatch.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http-methods/report.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http-methods/search.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http-methods/trace.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http-methods/unlock.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http2/closing.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http2/constraint.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http2/head.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http2/plain.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http2/secure-with-fallback.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http2/secure.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/http2/unknown-http-method.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/https/custom-https-server.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/https/https.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/imports.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/inject.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/input-validation.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/internals/all.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/internals/context.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/internals/handle-request.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/internals/hooks.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/internals/initial-config.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/internals/logger.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      },
+      {
+        "test_file": "test/internals/reply-serialize.test.js",
+        "imports_file": "fastify.js",
+        "basis": "file_import",
+        "seed": "fastify.js#fastify"
+      }
+    ],
+    "file_level_test_importers_total": 180,
+    "file_level_test_importers_truncated": true,
+    "tests_with_unproven_call_sites": {
+      "test/hooks.test.js": 367,
+      "test/internals/reply.test.js": 206,
+      "test/logger/options.test.js": 186,
+      "test/helper.js": 149,
+      "test/internals/request-validate.test.js": 149,
+      "test/content-parser.test.js": 146,
+      "test/404s.test.js": 114,
+      "test/hooks.on-listen.test.js": 109,
+      "test/schema-feature.test.js": 105,
+      "test/logger/instantiation.test.js": 99,
+      "test/logger/logging.test.js": 96,
+      "test/schema-validation.test.js": 93,
+      "test/input-validation.js": 90,
+      "test/plugin.4.test.js": 90,
+      "test/fluent-schema.test.js": 85,
+      "test/decorator.test.js": 81,
+      "test/schema-special-usage.test.js": 79,
+      "test/close.test.js": 74,
+      "test/http-methods/get.test.js": 69,
+      "test/logger/request.test.js": 67,
+      "test/skip-reply-send.test.js": 67,
+      "test/types/type-provider.tst.ts": 66,
+      "test/constrained-routes.test.js": 65,
+      "test/custom-parser.0.test.js": 61,
+      "test/route-prefix.test.js": 57,
+      "test/http2/plain.test.js": 51,
+      "test/request-error.test.js": 51,
+      "test/reply-trailers.test.js": 50,
+      "test/request-header-host.test.js": 50,
+      "test/validation-error-handling.test.js": 50,
+      "test/router-compile.test.js": 49,
+      "test/web-api.test.js": 49,
+      "test/scripts/validate-ecosystem-links.test.js": 45,
+      "test/logger/response.test.js": 41,
+      "test/plugin.1.test.js": 39,
+      "test/http-methods/head.test.js": 37,
+      "test/plugin.2.test.js": 37,
+      "test/schema-serialization.test.js": 35,
+      "test/internals/reply-serialize.test.js": 33,
+      "test/stream.3.test.js": 33,
+      "test/hooks-async.test.js": 32,
+      "test/http2/closing.test.js": 32,
+      "test/max-requests-per-socket.test.js": 32,
+      "test/schema-examples.test.js": 32,
+      "test/genReqId.test.js": 31,
+      "test/internals/handle-request.test.js": 31,
+      "test/custom-parser.4.test.js": 30,
+      "test/hooks.on-ready.test.js": 30,
+      "test/router-options.test.js": 29,
+      "test/types/register.tst.ts": 28,
+      "test/custom-parser.3.test.js": 27,
+      "test/plugin.3.test.js": 27,
+      "test/stream.5.test.js": 27,
+      "test/delete.test.js": 26,
+      "test/https/https.test.js": 25,
+      "test/stream.4.test.js": 24,
+      "test/versioned-routes.test.js": 24,
+      "test/inject.test.js": 23,
+      "test/internals/hook-runner.test.js": 23,
+      "test/async-await.test.js": 22,
+      "test/internals/req-id-gen-factory.test.js": 22,
+      "test/listen.4.test.js": 21,
+      "test/types/instance.tst.ts": 21,
+      "test/internals/server.test.js": 19,
+      "test/route-hooks.test.js": 19,
+      "test/reply-error.test.js": 18,
+      "test/route.7.test.js": 18,
+      "test/route.8.test.js": 18,
+      "test/server.test.js": 18,
+      "test/types/content-type-parser.tst.ts": 18,
+      "test/upgrade.test.js": 18,
+      "test/output-validation.test.js": 17,
+      "test/reply-code.test.js": 17,
+      "test/route.3.test.js": 17,
+      "test/types/hooks.tst.ts": 17,
+      "test/types/reply.tst.ts": 17,
+      "test/custom-http-server.test.js": 16,
+      "test/custom-parser.1.test.js": 16,
+      "test/handler-timeout.test.js": 16,
+      "test/http-methods/search.test.js": 16,
+      "test/route.5.test.js": 16,
+      "test/serialize-response.test.js": 16,
+      "test/stream.2.test.js": 16,
+      "test/http2/constraint.test.js": 15,
+      "test/http2/secure.test.js": 15,
+      "test/route-shorthand.test.js": 15,
+      "test/child-logger-factory.test.js": 14,
+      "test/content-type-parser-async-context.test.js": 14,
+      "test/encapsulated-error-handler.test.js": 14,
+      "test/listen.2.test.js": 14,
+      "test/promises.test.js": 14,
+      "test/reply-media-type.test.js": 14,
+      "test/route.6.test.js": 14,
+      "test/find-route.test.js": 13,
+      "test/listen.3.test.js": 13,
+      "test/fastify-instance.test.js": 12,
+      "test/internals/content-type-parser.test.js": 12,
+      "test/internals/initial-config.test.js": 12,
+      "test/listen.1.test.js": 12,
+      "test/close-pipelining.test.js": 11
+    },
+    "tests_with_unproven_call_sites_total": 200,
+    "tests_with_unproven_call_sites_truncated": true,
+    "reverse_reach_truncated": false,
+    "test_visibility": {
+      "js": {
+        "files": 264,
+        "test_files": 209
+      },
+      "mjs": {
+        "files": 6,
+        "test_files": 5
+      },
+      "ts": {
+        "files": 18,
+        "test_files": 17
+      }
+    },
+    "warnings": [],
+    "notes": [
+      "A test is a symbol whose file is a test path (directory markers, Go *_test.go, pytest test_*.py / *_test.py, __tests__/). basis call_graph: every hop is a resolved call; framework_relation: the chain crosses REGISTERS / CROSS_RUNTIME_CALL / EVENT_PUBLISHES / GENERATED_BINDING / ORM_ACCESS / MIDDLEWARE hops.",
+      "tests_with_unproven_call_sites counts UNRESOLVED/AMBIGUOUS call sites inside test files: those tests may also be affected but the bundle cannot prove it.",
+      "With include_candidates, chains may also cross candidate edges (call_graph.candidate_edges: the one method of the repository with the called name, receiver type unknown); such tests have basis candidate."
+    ]
+  }
+}

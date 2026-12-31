@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use PViz in your work, you can cite it as below."
+type: software
+title: "PViz Generator"
+authors:
+  - family-names: McClellan
+    given-names: "Michael B."
+license: AGPL-3.0-only
+repository-code: "https://github.com/mikebmac86/pviz_oss"
+url: "https://pvizgenerator.com"

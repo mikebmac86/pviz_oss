@@ -1,0 +1,153 @@
+# e2e/flows/compose.e2e.yml - a throwaway PViz stack for the end-to-end browser flows (e2e/flows/run.sh).
+#
+# The services of dev/docker-compose.local.yml (same settings, same throwaway local credentials), without the
+# host paths and persistent volumes of the development stack: project `pviz-e2e`, volumes removed after every
+# run, every application container on an internal network. The browser runs in the edge proxy's network
+# namespace, so it reaches the frontend at http://localhost:3000 and the API at http://localhost:8000, the
+# addresses the frontend image was built for, and the session cookie is shared as in development.
+# No analysis worker: a submitted analysis stays queued, which is what the flows check (an analysis needs the
+# sandbox launcher and network access, outside the scope of a browser test).
+#
+# Images: PVIZ_E2E_BACKEND (the backend image under test), PVIZ_E2E_FRONTEND (a frontend image built with
+# NEXT_PUBLIC_API_BASE_URL=http://localhost:8000).
+name: pviz-e2e
+
+x-backend-env: &backend-env
+  DATABASE_URL: postgresql+psycopg://pviz:pviz-e2e-db-password@db:5432/pvizdb
+  REDIS_URL: redis://:pviz-e2e-valkey-password@valkey:6379/0
+  VALKEY_URL: redis://:pviz-e2e-valkey-password@valkey:6379/0
+  PVIZ_APP_BASE_URL: http://localhost:8000
+  PVIZ_APP_FRONT_URL: http://localhost:3000
+  JWT_SECRET_KEY: pviz-e2e-only-jwt-secret-not-for-production
+  PVIZ_ACCESS_TOKEN_EXPIRE_MINUTES: "120"
+  PVIZ_COOKIE_DOMAIN: ""
+  GITHUB_CLIENT_ID: e2e-dummy-github-client-id
+  GITHUB_CLIENT_SECRET: e2e-dummy-github-client-secret
+  GOOGLE_CLIENT_ID: e2e-dummy-google-client-id
+  GOOGLE_CLIENT_SECRET: e2e-dummy-google-client-secret
+  PVIZ_S3_ENDPOINT_INTERNAL: http://minio:9000
+  PVIZ_S3_ENDPOINT_PUBLIC: http://localhost:9000
+  PVIZ_ARTIFACTS_BUCKET: pviz-artifacts-e2e
+  PVIZ_ARTIFACTS_PREFIX: artifacts
+  AWS_ACCESS_KEY_ID: pvize2eminio
+  AWS_SECRET_ACCESS_KEY: pviz-e2e-minio-secret
+  AWS_REGION: us-east-1
+  PVIZ_WORK_DIR: /tmp/pviz_jobs
+  PVIZ_ADMISSION_SLOTS_ANALYSIS: "1"
+  PVIZ_ADMISSION_SLOTS_SLICES: "2"
+  PVIZ_EMAIL_MODE: file
+  PVIZ_DEPLOYMENT_ENV: development
+  PVIZ_EMAIL_OUTPUT_DIR: /tmp/pviz_emails
+  PVIZ_FROM_EMAIL: noreply@pviz-e2e.invalid
+  PVIZ_SMTP_HOST: smtp.pviz-e2e.invalid
+  PVIZ_SMTP_PORT: "2525"
+  PVIZ_SMTP_USE_TLS: "false"
+  PVIZ_SMTP_USERNAME: ""
+  PVIZ_SMTP_PASSWORD: ""
+  HTTP_PROXY: ""
+  HTTPS_PROXY: ""
+  NO_PROXY: "*"
+
+x-backend: &backend
+  image: ${PVIZ_E2E_BACKEND:?set PVIZ_E2E_BACKEND to the backend image under test}
+  pull_policy: never
+  environment: *backend-env
+  networks: [e2e-internal]
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: pvizdb
+      POSTGRES_USER: pviz
+      POSTGRES_PASSWORD: pviz-e2e-db-password
+    networks: [e2e-internal]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pviz -d pvizdb || exit 1"]
+      interval: 3s
+      timeout: 5s
+      retries: 30
+
+  valkey:
+    image: valkey/valkey:8.1
+    command: [valkey-server, --requirepass, pviz-e2e-valkey-password]
+    networks: [e2e-internal]
+    healthcheck:
+      test: ["CMD-SHELL", "valkey-cli -a pviz-e2e-valkey-password --no-auth-warning ping | grep -q PONG"]
+      interval: 3s
+      timeout: 5s
+      retries: 30
+
+  minio:
+    image: docker.io/pgsty/silo:RELEASE.2026-10-18T00-00-00Z@sha256:2636fc4155d9a7e41ff58cdb65ddd13ba9304e67184e13c25bc5cb34016269d7
+    environment:
+      MINIO_ROOT_USER: pvize2eminio
+      MINIO_ROOT_PASSWORD: pviz-e2e-minio-secret
+    command: server /data
+    networks: [e2e-internal]
+    healthcheck:
+      test: ["CMD", "mc", "ready", "local"]
+      interval: 5s
+      timeout: 10s
+      retries: 30
+
+  migrate:
+    <<: *backend
+    restart: "no"
+    command: ["python", "-m", "s0.migrate"]
+    depends_on:
+      db: {condition: service_healthy}
+
+  api:
+    <<: *backend
+    command: ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
+    # the edge proxy's upstream name
+    networks:
+      e2e-internal:
+        aliases: [backend-api]
+    volumes:
+      - emails:/tmp/pviz_emails
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+      valkey: {condition: service_healthy}
+      minio: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/health/ready"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+
+  frontend:
+    image: ${PVIZ_E2E_FRONTEND:?set PVIZ_E2E_FRONTEND to a frontend image built for http://localhost:8000}
+    pull_policy: never
+    environment:
+      NEXT_PUBLIC_API_BASE_URL: http://localhost:8000
+      JWT_SECRET_KEY: pviz-e2e-only-jwt-secret-not-for-production
+      PVIZ_API_INTERNAL_URL: http://backend-api:8000
+      PVIZ_AUTH_MW_FALLBACK_ME: "true"
+      NEXT_TELEMETRY_DISABLED: "1"
+      HOSTNAME: 0.0.0.0
+    networks: [e2e-internal]
+    depends_on:
+      api: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:3000 >/dev/null 2>&1 || curl -fsS http://localhost:3000 >/dev/null || exit 1"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+
+  edge:
+    image: nginx:1.27-alpine
+    volumes:
+      - ../../dev/edge-proxy/nginx.conf:/etc/nginx/nginx.conf:ro
+    networks: [e2e-internal]
+    depends_on:
+      api: {condition: service_healthy}
+      frontend: {condition: service_healthy}
+
+networks:
+  e2e-internal:
+    internal: true
+
+volumes:
+  emails:

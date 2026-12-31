@@ -1,0 +1,2932 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "hub_summary",
+  "generated_at": "2026-12-12T13:16:28.021740+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "prometheus",
+    "node_count": 417,
+    "edge_count": 2414
+  },
+  "params": {
+    "command": "hub-summary",
+    "top_n": 15,
+    "top_reason_n": 5
+  },
+  "result": {
+    "schema": "pviz.slice.hub_summary.v1",
+    "totals": {
+      "nodes_seen": 417,
+      "nodes_with_edges": 397,
+      "nodes_with_language_facts": 296,
+      "edges_seen": 2414,
+      "edges_counted": 2414,
+      "edges_skipped_missing_endpoint": 0,
+      "directories_with_edges": 72,
+      "languages_with_edges": 8,
+      "rails_roles_with_edges": 0,
+      "language_role_groups_with_edges": 8,
+      "reasons": 10
+    },
+    "node_hubs": {
+      "by_outgoing_edges": [
+        {
+          "node": "github.com/prometheus/prometheus/storage/remote",
+          "directory": "github.com/prometheus/prometheus/storage",
+          "loc": 16256,
+          "incoming": 16,
+          "outgoing": 96,
+          "total": 112,
+          "reasons": {
+            "go_import_internal": 38,
+            "go_calls_resolved_heuristic": 35,
+            "go_type_ref_resolved": 22,
+            "go_constructs_resolved": 15,
+            "go_embeds_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 99,
+          "method_count": 386,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/web/api/v1",
+          "directory": "github.com/prometheus/prometheus/web/api",
+          "loc": 14272,
+          "incoming": 4,
+          "outgoing": 82,
+          "total": 86,
+          "reasons": {
+            "go_import_internal": 28,
+            "go_calls_resolved_heuristic": 19,
+            "go_constructs_resolved": 18,
+            "go_type_ref_resolved": 18,
+            "go_embeds_resolved": 3
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 118,
+          "method_count": 526,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/cmd/prometheus",
+          "directory": "github.com/prometheus/prometheus/cmd",
+          "loc": 4600,
+          "incoming": 0,
+          "outgoing": 80,
+          "total": 80,
+          "reasons": {
+            "go_import_internal": 30,
+            "go_calls_resolved_heuristic": 24,
+            "go_type_ref_resolved": 15,
+            "go_constructs_resolved": 10,
+            "go_embeds_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 20,
+          "method_count": 124,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/cmd/promtool",
+          "directory": "github.com/prometheus/prometheus/cmd",
+          "loc": 6439,
+          "incoming": 0,
+          "outgoing": 78,
+          "total": 78,
+          "reasons": {
+            "go_import_internal": 29,
+            "go_calls_resolved_heuristic": 20,
+            "go_constructs_resolved": 14,
+            "go_type_ref_resolved": 14,
+            "go_embeds_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 40,
+          "method_count": 175,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/tsdb",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 54566,
+          "incoming": 37,
+          "outgoing": 78,
+          "total": 115,
+          "reasons": {
+            "go_import_internal": 38,
+            "go_type_ref_resolved": 27,
+            "go_calls_resolved_heuristic": 24,
+            "go_constructs_resolved": 20,
+            "go_embeds_resolved": 6
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 172,
+          "method_count": 1168,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/config",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 2458,
+          "incoming": 40,
+          "outgoing": 72,
+          "total": 112,
+          "reasons": {
+            "go_import_internal": 47,
+            "go_constructs_resolved": 40,
+            "go_type_ref_resolved": 17,
+            "go_calls_resolved_heuristic": 8
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 25,
+          "method_count": 66,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/promql",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 19526,
+          "incoming": 33,
+          "outgoing": 71,
+          "total": 104,
+          "reasons": {
+            "go_import_internal": 34,
+            "go_calls_resolved_heuristic": 25,
+            "go_type_ref_resolved": 20,
+            "go_constructs_resolved": 19,
+            "go_embeds_resolved": 6
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 107,
+          "method_count": 493,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/scrape",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 10074,
+          "incoming": 18,
+          "outgoing": 65,
+          "total": 83,
+          "reasons": {
+            "go_import_internal": 29,
+            "go_calls_resolved_heuristic": 19,
+            "go_type_ref_resolved": 18,
+            "go_constructs_resolved": 15,
+            "go_embeds_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 52,
+          "method_count": 420,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/web",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 1916,
+          "incoming": 4,
+          "outgoing": 65,
+          "total": 69,
+          "reasons": {
+            "go_import_internal": 25,
+            "go_calls_resolved_heuristic": 16,
+            "go_type_ref_resolved": 14,
+            "go_constructs_resolved": 13,
+            "go_embeds_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 8,
+          "method_count": 50,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/rules",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 6109,
+          "incoming": 20,
+          "outgoing": 53,
+          "total": 73,
+          "reasons": {
+            "go_import_internal": 25,
+            "go_calls_resolved_heuristic": 20,
+            "go_type_ref_resolved": 15,
+            "go_constructs_resolved": 13
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 31,
+          "method_count": 184,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/tsdb/agent",
+          "directory": "github.com/prometheus/prometheus/tsdb",
+          "loc": 4869,
+          "incoming": 4,
+          "outgoing": 49,
+          "total": 53,
+          "reasons": {
+            "go_import_internal": 18,
+            "go_calls_resolved_heuristic": 13,
+            "go_type_ref_resolved": 13,
+            "go_constructs_resolved": 9
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 23,
+          "method_count": 118,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/promql/promqltest",
+          "directory": "github.com/prometheus/prometheus/promql",
+          "loc": 3373,
+          "incoming": 22,
+          "outgoing": 41,
+          "total": 63,
+          "reasons": {
+            "go_import_internal": 24,
+            "go_calls_resolved_heuristic": 19,
+            "go_type_ref_resolved": 11,
+            "go_constructs_resolved": 8,
+            "go_embeds_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 15,
+          "method_count": 94,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/web/api/testhelpers",
+          "directory": "github.com/prometheus/prometheus/web/api",
+          "loc": 1120,
+          "incoming": 5,
+          "outgoing": 40,
+          "total": 45,
+          "reasons": {
+            "go_import_internal": 16,
+            "go_type_ref_resolved": 14,
+            "go_constructs_resolved": 9,
+            "go_calls_resolved_heuristic": 5,
+            "go_embeds_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 31,
+          "method_count": 80,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/storage",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 8101,
+          "incoming": 70,
+          "outgoing": 32,
+          "total": 102,
+          "reasons": {
+            "go_import_internal": 29,
+            "go_type_ref_resolved": 25,
+            "go_calls_resolved_heuristic": 22,
+            "go_constructs_resolved": 20,
+            "go_embeds_resolved": 6
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 145,
+          "method_count": 231,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/storage/remote/otlptranslator/prometheusremotewrite",
+          "directory": "github.com/prometheus/prometheus/storage/remote/otlptranslator",
+          "loc": 6604,
+          "incoming": 3,
+          "outgoing": 31,
+          "total": 34,
+          "reasons": {
+            "go_import_internal": 13,
+            "go_constructs_resolved": 8,
+            "go_type_ref_resolved": 8,
+            "go_calls_resolved_heuristic": 5
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 16,
+          "method_count": 100,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        }
+      ],
+      "by_incoming_edges": [
+        {
+          "node": "github.com/prometheus/prometheus/discovery",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 2862,
+          "incoming": 124,
+          "outgoing": 7,
+          "total": 131,
+          "reasons": {
+            "go_import_internal": 39,
+            "go_calls_resolved_heuristic": 37,
+            "go_type_ref_resolved": 34,
+            "go_constructs_resolved": 21
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 35,
+          "method_count": 100,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/model/labels",
+          "directory": "github.com/prometheus/prometheus/model",
+          "loc": 5715,
+          "incoming": 116,
+          "outgoing": 0,
+          "total": 116,
+          "reasons": {
+            "go_import_internal": 36,
+            "go_calls_resolved_heuristic": 34,
+            "go_type_ref_resolved": 29,
+            "go_constructs_resolved": 15,
+            "go_embeds_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 26,
+          "method_count": 214,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/discovery/targetgroup",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "loc": 238,
+          "incoming": 105,
+          "outgoing": 0,
+          "total": 105,
+          "reasons": {
+            "go_import_internal": 36,
+            "go_constructs_resolved": 35,
+            "go_type_ref_resolved": 34
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 1,
+          "method_count": 10,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/discovery/refresh",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "loc": 195,
+          "incoming": 96,
+          "outgoing": 6,
+          "total": 102,
+          "reasons": {
+            "go_import_internal": 25,
+            "go_calls_resolved_heuristic": 24,
+            "go_constructs_resolved": 24,
+            "go_embeds_resolved": 20,
+            "go_type_ref_resolved": 9
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 2,
+          "method_count": 7,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/model/histogram",
+          "directory": "github.com/prometheus/prometheus/model",
+          "loc": 10177,
+          "incoming": 89,
+          "outgoing": 7,
+          "total": 96,
+          "reasons": {
+            "go_import_internal": 33,
+            "go_constructs_resolved": 26,
+            "go_type_ref_resolved": 26,
+            "go_calls_resolved_heuristic": 11
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 17,
+          "method_count": 137,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/storage",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 8101,
+          "incoming": 70,
+          "outgoing": 32,
+          "total": 102,
+          "reasons": {
+            "go_import_internal": 29,
+            "go_type_ref_resolved": 25,
+            "go_calls_resolved_heuristic": 22,
+            "go_constructs_resolved": 20,
+            "go_embeds_resolved": 6
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 145,
+          "method_count": 231,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/util/testutil",
+          "directory": "github.com/prometheus/prometheus/util",
+          "loc": 238,
+          "incoming": 57,
+          "outgoing": 1,
+          "total": 58,
+          "reasons": {
+            "go_import_internal": 27,
+            "go_calls_resolved_heuristic": 25,
+            "go_constructs_resolved": 3,
+            "go_type_ref_resolved": 3
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 9,
+          "method_count": 18,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/util/strutil",
+          "directory": "github.com/prometheus/prometheus/util",
+          "loc": 1461,
+          "incoming": 44,
+          "outgoing": 0,
+          "total": 44,
+          "reasons": {
+            "go_import_internal": 22,
+            "go_calls_resolved_heuristic": 21,
+            "go_type_ref_resolved": 1
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 4,
+          "method_count": 41,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/model/exemplar",
+          "directory": "github.com/prometheus/prometheus/model",
+          "loc": 35,
+          "incoming": 41,
+          "outgoing": 3,
+          "total": 44,
+          "reasons": {
+            "go_import_internal": 16,
+            "go_type_ref_resolved": 15,
+            "go_constructs_resolved": 12,
+            "go_calls_resolved_heuristic": 1
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 2,
+          "method_count": 2,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/promql/parser",
+          "directory": "github.com/prometheus/prometheus/promql",
+          "loc": 14938,
+          "incoming": 41,
+          "outgoing": 23,
+          "total": 64,
+          "reasons": {
+            "go_import_internal": 20,
+            "go_calls_resolved_heuristic": 16,
+            "go_type_ref_resolved": 14,
+            "go_constructs_resolved": 13,
+            "go_embeds_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 44,
+          "method_count": 180,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/config",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 2458,
+          "incoming": 40,
+          "outgoing": 72,
+          "total": 112,
+          "reasons": {
+            "go_import_internal": 47,
+            "go_constructs_resolved": 40,
+            "go_type_ref_resolved": 17,
+            "go_calls_resolved_heuristic": 8
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 25,
+          "method_count": 66,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/tsdb/chunks",
+          "directory": "github.com/prometheus/prometheus/tsdb",
+          "loc": 2599,
+          "incoming": 40,
+          "outgoing": 10,
+          "total": 50,
+          "reasons": {
+            "go_import_internal": 16,
+            "go_calls_resolved_heuristic": 13,
+            "go_type_ref_resolved": 12,
+            "go_constructs_resolved": 8,
+            "go_embeds_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 28,
+          "method_count": 123,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/tsdb",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 54566,
+          "incoming": 37,
+          "outgoing": 78,
+          "total": 115,
+          "reasons": {
+            "go_import_internal": 38,
+            "go_type_ref_resolved": 27,
+            "go_calls_resolved_heuristic": 24,
+            "go_constructs_resolved": 20,
+            "go_embeds_resolved": 6
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 172,
+          "method_count": 1168,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/tsdb/chunkenc",
+          "directory": "github.com/prometheus/prometheus/tsdb",
+          "loc": 11097,
+          "incoming": 36,
+          "outgoing": 10,
+          "total": 46,
+          "reasons": {
+            "go_import_internal": 18,
+            "go_calls_resolved_heuristic": 12,
+            "go_type_ref_resolved": 9,
+            "go_constructs_resolved": 4,
+            "go_embeds_resolved": 3
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 49,
+          "method_count": 238,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/prompb",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 6039,
+          "incoming": 34,
+          "outgoing": 9,
+          "total": 43,
+          "reasons": {
+            "go_import_internal": 14,
+            "go_type_ref_resolved": 12,
+            "go_constructs_resolved": 11,
+            "go_calls_resolved_heuristic": 5,
+            "go_embeds_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 29,
+          "method_count": 93,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations"
+          ]
+        }
+      ],
+      "by_total_edges": [
+        {
+          "node": "github.com/prometheus/prometheus/discovery",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 2862,
+          "incoming": 124,
+          "outgoing": 7,
+          "total": 131,
+          "reasons": {
+            "go_import_internal": 39,
+            "go_calls_resolved_heuristic": 37,
+            "go_type_ref_resolved": 34,
+            "go_constructs_resolved": 21
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 35,
+          "method_count": 100,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/model/labels",
+          "directory": "github.com/prometheus/prometheus/model",
+          "loc": 5715,
+          "incoming": 116,
+          "outgoing": 0,
+          "total": 116,
+          "reasons": {
+            "go_import_internal": 36,
+            "go_calls_resolved_heuristic": 34,
+            "go_type_ref_resolved": 29,
+            "go_constructs_resolved": 15,
+            "go_embeds_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 26,
+          "method_count": 214,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/tsdb",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 54566,
+          "incoming": 37,
+          "outgoing": 78,
+          "total": 115,
+          "reasons": {
+            "go_import_internal": 38,
+            "go_type_ref_resolved": 27,
+            "go_calls_resolved_heuristic": 24,
+            "go_constructs_resolved": 20,
+            "go_embeds_resolved": 6
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 172,
+          "method_count": 1168,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/config",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 2458,
+          "incoming": 40,
+          "outgoing": 72,
+          "total": 112,
+          "reasons": {
+            "go_import_internal": 47,
+            "go_constructs_resolved": 40,
+            "go_type_ref_resolved": 17,
+            "go_calls_resolved_heuristic": 8
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 25,
+          "method_count": 66,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/storage/remote",
+          "directory": "github.com/prometheus/prometheus/storage",
+          "loc": 16256,
+          "incoming": 16,
+          "outgoing": 96,
+          "total": 112,
+          "reasons": {
+            "go_import_internal": 38,
+            "go_calls_resolved_heuristic": 35,
+            "go_type_ref_resolved": 22,
+            "go_constructs_resolved": 15,
+            "go_embeds_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 99,
+          "method_count": 386,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/discovery/targetgroup",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "loc": 238,
+          "incoming": 105,
+          "outgoing": 0,
+          "total": 105,
+          "reasons": {
+            "go_import_internal": 36,
+            "go_constructs_resolved": 35,
+            "go_type_ref_resolved": 34
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 1,
+          "method_count": 10,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/promql",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 19526,
+          "incoming": 33,
+          "outgoing": 71,
+          "total": 104,
+          "reasons": {
+            "go_import_internal": 34,
+            "go_calls_resolved_heuristic": 25,
+            "go_type_ref_resolved": 20,
+            "go_constructs_resolved": 19,
+            "go_embeds_resolved": 6
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 107,
+          "method_count": 493,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/discovery/refresh",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "loc": 195,
+          "incoming": 96,
+          "outgoing": 6,
+          "total": 102,
+          "reasons": {
+            "go_import_internal": 25,
+            "go_calls_resolved_heuristic": 24,
+            "go_constructs_resolved": 24,
+            "go_embeds_resolved": 20,
+            "go_type_ref_resolved": 9
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 2,
+          "method_count": 7,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/storage",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 8101,
+          "incoming": 70,
+          "outgoing": 32,
+          "total": 102,
+          "reasons": {
+            "go_import_internal": 29,
+            "go_type_ref_resolved": 25,
+            "go_calls_resolved_heuristic": 22,
+            "go_constructs_resolved": 20,
+            "go_embeds_resolved": 6
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 145,
+          "method_count": 231,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/model/histogram",
+          "directory": "github.com/prometheus/prometheus/model",
+          "loc": 10177,
+          "incoming": 89,
+          "outgoing": 7,
+          "total": 96,
+          "reasons": {
+            "go_import_internal": 33,
+            "go_constructs_resolved": 26,
+            "go_type_ref_resolved": 26,
+            "go_calls_resolved_heuristic": 11
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 17,
+          "method_count": 137,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/web/api/v1",
+          "directory": "github.com/prometheus/prometheus/web/api",
+          "loc": 14272,
+          "incoming": 4,
+          "outgoing": 82,
+          "total": 86,
+          "reasons": {
+            "go_import_internal": 28,
+            "go_calls_resolved_heuristic": 19,
+            "go_constructs_resolved": 18,
+            "go_type_ref_resolved": 18,
+            "go_embeds_resolved": 3
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 118,
+          "method_count": 526,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/scrape",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 10074,
+          "incoming": 18,
+          "outgoing": 65,
+          "total": 83,
+          "reasons": {
+            "go_import_internal": 29,
+            "go_calls_resolved_heuristic": 19,
+            "go_type_ref_resolved": 18,
+            "go_constructs_resolved": 15,
+            "go_embeds_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 52,
+          "method_count": 420,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/cmd/prometheus",
+          "directory": "github.com/prometheus/prometheus/cmd",
+          "loc": 4600,
+          "incoming": 0,
+          "outgoing": 80,
+          "total": 80,
+          "reasons": {
+            "go_import_internal": 30,
+            "go_calls_resolved_heuristic": 24,
+            "go_type_ref_resolved": 15,
+            "go_constructs_resolved": 10,
+            "go_embeds_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 20,
+          "method_count": 124,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/cmd/promtool",
+          "directory": "github.com/prometheus/prometheus/cmd",
+          "loc": 6439,
+          "incoming": 0,
+          "outgoing": 78,
+          "total": 78,
+          "reasons": {
+            "go_import_internal": 29,
+            "go_calls_resolved_heuristic": 20,
+            "go_constructs_resolved": 14,
+            "go_type_ref_resolved": 14,
+            "go_embeds_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 40,
+          "method_count": 175,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        },
+        {
+          "node": "github.com/prometheus/prometheus/rules",
+          "directory": "github.com/prometheus/prometheus",
+          "loc": 6109,
+          "incoming": 20,
+          "outgoing": 53,
+          "total": 73,
+          "reasons": {
+            "go_import_internal": 25,
+            "go_calls_resolved_heuristic": 20,
+            "go_type_ref_resolved": 15,
+            "go_constructs_resolved": 13
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "go",
+          "declared_type_count": 31,
+          "method_count": 184,
+          "language_fact_keys": [
+            "classes",
+            "exports",
+            "function_symbols",
+            "functions",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "member_files",
+            "method_symbols",
+            "module_path",
+            "package_id",
+            "representative_file",
+            "scc_scope",
+            "symbol_locations",
+            "test_member_files"
+          ]
+        }
+      ]
+    },
+    "node_hubs_bounds": {
+      "by_outgoing_edges_total": 397,
+      "by_outgoing_edges_truncated": true,
+      "by_incoming_edges_total": 397,
+      "by_incoming_edges_truncated": true,
+      "by_total_edges_total": 397,
+      "by_total_edges_truncated": true
+    },
+    "directory_hubs": {
+      "by_outgoing_edges": [
+        {
+          "directory": "github.com/prometheus/prometheus",
+          "incoming": 413,
+          "outgoing": 519,
+          "total": 932,
+          "internal_edges": 101,
+          "external_edges": 730,
+          "reasons": {
+            "go_import_internal": 336,
+            "go_calls_resolved_heuristic": 193,
+            "go_type_ref_resolved": 193,
+            "go_constructs_resolved": 186,
+            "go_embeds_resolved": 24
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 14
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "incoming": 315,
+          "outgoing": 352,
+          "total": 667,
+          "internal_edges": 210,
+          "external_edges": 247,
+          "reasons": {
+            "go_import_internal": 275,
+            "go_constructs_resolved": 151,
+            "go_type_ref_resolved": 106,
+            "go_calls_resolved_heuristic": 95,
+            "go_embeds_resolved": 40
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 31
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/tsdb",
+          "incoming": 191,
+          "outgoing": 167,
+          "total": 358,
+          "internal_edges": 72,
+          "external_edges": 214,
+          "reasons": {
+            "go_import_internal": 128,
+            "go_calls_resolved_heuristic": 98,
+            "go_type_ref_resolved": 72,
+            "go_constructs_resolved": 54,
+            "go_embeds_resolved": 6
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 12
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/cmd",
+          "incoming": 0,
+          "outgoing": 158,
+          "total": 158,
+          "internal_edges": 0,
+          "external_edges": 158,
+          "reasons": {
+            "go_import_internal": 59,
+            "go_calls_resolved_heuristic": 44,
+            "go_type_ref_resolved": 29,
+            "go_constructs_resolved": 24,
+            "go_embeds_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 2
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/web/api",
+          "incoming": 9,
+          "outgoing": 122,
+          "total": 131,
+          "internal_edges": 5,
+          "external_edges": 121,
+          "reasons": {
+            "go_import_internal": 44,
+            "go_type_ref_resolved": 32,
+            "go_constructs_resolved": 27,
+            "go_calls_resolved_heuristic": 24,
+            "go_embeds_resolved": 4
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 2
+          }
+        },
+        {
+          "directory": "web/ui/mantine-ui/src/pages/query",
+          "incoming": 48,
+          "outgoing": 119,
+          "total": 167,
+          "internal_edges": 44,
+          "external_edges": 79,
+          "reasons": {
+            "import": 163,
+            "ts:constructs": 3,
+            "ts:implements": 1
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "languages": {
+            "tsx": 20,
+            "css": 7,
+            "ts": 7
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/storage",
+          "incoming": 16,
+          "outgoing": 96,
+          "total": 112,
+          "internal_edges": 0,
+          "external_edges": 112,
+          "reasons": {
+            "go_import_internal": 38,
+            "go_calls_resolved_heuristic": 35,
+            "go_type_ref_resolved": 22,
+            "go_constructs_resolved": 15,
+            "go_embeds_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 1
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/util",
+          "incoming": 286,
+          "outgoing": 84,
+          "total": 370,
+          "internal_edges": 4,
+          "external_edges": 362,
+          "reasons": {
+            "go_import_internal": 160,
+            "go_calls_resolved_heuristic": 114,
+            "go_type_ref_resolved": 64,
+            "go_constructs_resolved": 31,
+            "go_embeds_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 29
+          }
+        },
+        {
+          "directory": "web/ui/react-app/src/pages/graph",
+          "incoming": 53,
+          "outgoing": 83,
+          "total": 136,
+          "internal_edges": 49,
+          "external_edges": 38,
+          "reasons": {
+            "import": 127,
+            "require": 7,
+            "ts:constructs": 1,
+            "ts:implements": 1
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "tsx": 27,
+            "ts": 6
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/promql",
+          "incoming": 63,
+          "outgoing": 64,
+          "total": 127,
+          "internal_edges": 4,
+          "external_edges": 119,
+          "reasons": {
+            "go_import_internal": 44,
+            "go_calls_resolved_heuristic": 35,
+            "go_type_ref_resolved": 25,
+            "go_constructs_resolved": 21,
+            "go_embeds_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 2
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/model",
+          "incoming": 383,
+          "outgoing": 53,
+          "total": 436,
+          "internal_edges": 24,
+          "external_edges": 388,
+          "reasons": {
+            "go_import_internal": 158,
+            "go_calls_resolved_heuristic": 101,
+            "go_type_ref_resolved": 95,
+            "go_constructs_resolved": 79,
+            "go_embeds_resolved": 3
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 9
+          }
+        },
+        {
+          "directory": "web/ui/mantine-ui/src/pages",
+          "incoming": 11,
+          "outgoing": 48,
+          "total": 59,
+          "internal_edges": 3,
+          "external_edges": 53,
+          "reasons": {
+            "import": 59
+          },
+          "reasons_total": 1,
+          "reasons_truncated": false,
+          "languages": {
+            "tsx": 8,
+            "css": 3
+          }
+        },
+        {
+          "directory": "web/ui/mantine-ui/src/components",
+          "incoming": 47,
+          "outgoing": 39,
+          "total": 86,
+          "internal_edges": 8,
+          "external_edges": 70,
+          "reasons": {
+            "import": 85,
+            "ts:constructs": 1
+          },
+          "reasons_total": 2,
+          "reasons_truncated": false,
+          "languages": {
+            "tsx": 18,
+            "css": 1
+          }
+        },
+        {
+          "directory": "web/ui/react-app/src/pages/targets",
+          "incoming": 20,
+          "outgoing": 38,
+          "total": 58,
+          "internal_edges": 17,
+          "external_edges": 24,
+          "reasons": {
+            "import": 58
+          },
+          "reasons_total": 1,
+          "reasons_truncated": false,
+          "languages": {
+            "tsx": 13,
+            "ts": 2,
+            "css": 1
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/storage/remote/otlptranslator",
+          "incoming": 3,
+          "outgoing": 31,
+          "total": 34,
+          "internal_edges": 0,
+          "external_edges": 34,
+          "reasons": {
+            "go_import_internal": 13,
+            "go_constructs_resolved": 8,
+            "go_type_ref_resolved": 8,
+            "go_calls_resolved_heuristic": 5
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 1
+          }
+        }
+      ],
+      "by_incoming_edges": [
+        {
+          "directory": "github.com/prometheus/prometheus",
+          "incoming": 413,
+          "outgoing": 519,
+          "total": 932,
+          "internal_edges": 101,
+          "external_edges": 730,
+          "reasons": {
+            "go_import_internal": 336,
+            "go_calls_resolved_heuristic": 193,
+            "go_type_ref_resolved": 193,
+            "go_constructs_resolved": 186,
+            "go_embeds_resolved": 24
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 14
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/model",
+          "incoming": 383,
+          "outgoing": 53,
+          "total": 436,
+          "internal_edges": 24,
+          "external_edges": 388,
+          "reasons": {
+            "go_import_internal": 158,
+            "go_calls_resolved_heuristic": 101,
+            "go_type_ref_resolved": 95,
+            "go_constructs_resolved": 79,
+            "go_embeds_resolved": 3
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 9
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "incoming": 315,
+          "outgoing": 352,
+          "total": 667,
+          "internal_edges": 210,
+          "external_edges": 247,
+          "reasons": {
+            "go_import_internal": 275,
+            "go_constructs_resolved": 151,
+            "go_type_ref_resolved": 106,
+            "go_calls_resolved_heuristic": 95,
+            "go_embeds_resolved": 40
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 31
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/util",
+          "incoming": 286,
+          "outgoing": 84,
+          "total": 370,
+          "internal_edges": 4,
+          "external_edges": 362,
+          "reasons": {
+            "go_import_internal": 160,
+            "go_calls_resolved_heuristic": 114,
+            "go_type_ref_resolved": 64,
+            "go_constructs_resolved": 31,
+            "go_embeds_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 29
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/tsdb",
+          "incoming": 191,
+          "outgoing": 167,
+          "total": 358,
+          "internal_edges": 72,
+          "external_edges": 214,
+          "reasons": {
+            "go_import_internal": 128,
+            "go_calls_resolved_heuristic": 98,
+            "go_type_ref_resolved": 72,
+            "go_constructs_resolved": 54,
+            "go_embeds_resolved": 6
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 12
+          }
+        },
+        {
+          "directory": "web/ui/mantine-ui/src/state",
+          "incoming": 64,
+          "outgoing": 18,
+          "total": 82,
+          "internal_edges": 16,
+          "external_edges": 50,
+          "reasons": {
+            "import": 82
+          },
+          "reasons_total": 1,
+          "reasons_truncated": false,
+          "languages": {
+            "ts": 9
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/promql",
+          "incoming": 63,
+          "outgoing": 64,
+          "total": 127,
+          "internal_edges": 4,
+          "external_edges": 119,
+          "reasons": {
+            "go_import_internal": 44,
+            "go_calls_resolved_heuristic": 35,
+            "go_type_ref_resolved": 25,
+            "go_constructs_resolved": 21,
+            "go_embeds_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 2
+          }
+        },
+        {
+          "directory": "web/ui/mantine-ui/src/promql",
+          "incoming": 62,
+          "outgoing": 27,
+          "total": 89,
+          "internal_edges": 22,
+          "external_edges": 45,
+          "reasons": {
+            "import": 89
+          },
+          "reasons_total": 1,
+          "reasons_truncated": false,
+          "languages": {
+            "ts": 9,
+            "tsx": 4
+          }
+        },
+        {
+          "directory": "web/ui/react-app/src/pages/graph",
+          "incoming": 53,
+          "outgoing": 83,
+          "total": 136,
+          "internal_edges": 49,
+          "external_edges": 38,
+          "reasons": {
+            "import": 127,
+            "require": 7,
+            "ts:constructs": 1,
+            "ts:implements": 1
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "tsx": 27,
+            "ts": 6
+          }
+        },
+        {
+          "directory": "web/ui/mantine-ui/src/pages/query",
+          "incoming": 48,
+          "outgoing": 119,
+          "total": 167,
+          "internal_edges": 44,
+          "external_edges": 79,
+          "reasons": {
+            "import": 163,
+            "ts:constructs": 3,
+            "ts:implements": 1
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "languages": {
+            "tsx": 20,
+            "css": 7,
+            "ts": 7
+          }
+        },
+        {
+          "directory": "web/ui/mantine-ui/src/components",
+          "incoming": 47,
+          "outgoing": 39,
+          "total": 86,
+          "internal_edges": 8,
+          "external_edges": 70,
+          "reasons": {
+            "import": 85,
+            "ts:constructs": 1
+          },
+          "reasons_total": 2,
+          "reasons_truncated": false,
+          "languages": {
+            "tsx": 18,
+            "css": 1
+          }
+        },
+        {
+          "directory": "web/ui/mantine-ui/src/api/responseTypes",
+          "incoming": 41,
+          "outgoing": 2,
+          "total": 43,
+          "internal_edges": 2,
+          "external_edges": 39,
+          "reasons": {
+            "import": 43
+          },
+          "reasons_total": 1,
+          "reasons_truncated": false,
+          "languages": {
+            "ts": 15
+          }
+        },
+        {
+          "directory": "web/ui/mantine-ui/src",
+          "incoming": 31,
+          "outgoing": 27,
+          "total": 58,
+          "internal_edges": 6,
+          "external_edges": 46,
+          "reasons": {
+            "import": 58
+          },
+          "reasons_total": 1,
+          "reasons_truncated": false,
+          "languages": {
+            "css": 6,
+            "ts": 2,
+            "tsx": 2
+          }
+        },
+        {
+          "directory": "web/ui/mantine-ui/src/api",
+          "incoming": 28,
+          "outgoing": 2,
+          "total": 30,
+          "internal_edges": 1,
+          "external_edges": 28,
+          "reasons": {
+            "import": 30
+          },
+          "reasons_total": 1,
+          "reasons_truncated": false,
+          "languages": {
+            "ts": 1,
+            "tsx": 1
+          }
+        },
+        {
+          "directory": "web/ui/mantine-ui/src/lib",
+          "incoming": 28,
+          "outgoing": 3,
+          "total": 31,
+          "internal_edges": 2,
+          "external_edges": 27,
+          "reasons": {
+            "import": 31
+          },
+          "reasons_total": 1,
+          "reasons_truncated": false,
+          "languages": {
+            "ts": 5
+          }
+        }
+      ],
+      "by_total_edges": [
+        {
+          "directory": "github.com/prometheus/prometheus",
+          "incoming": 413,
+          "outgoing": 519,
+          "total": 932,
+          "internal_edges": 101,
+          "external_edges": 730,
+          "reasons": {
+            "go_import_internal": 336,
+            "go_calls_resolved_heuristic": 193,
+            "go_type_ref_resolved": 193,
+            "go_constructs_resolved": 186,
+            "go_embeds_resolved": 24
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 14
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "incoming": 315,
+          "outgoing": 352,
+          "total": 667,
+          "internal_edges": 210,
+          "external_edges": 247,
+          "reasons": {
+            "go_import_internal": 275,
+            "go_constructs_resolved": 151,
+            "go_type_ref_resolved": 106,
+            "go_calls_resolved_heuristic": 95,
+            "go_embeds_resolved": 40
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 31
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/model",
+          "incoming": 383,
+          "outgoing": 53,
+          "total": 436,
+          "internal_edges": 24,
+          "external_edges": 388,
+          "reasons": {
+            "go_import_internal": 158,
+            "go_calls_resolved_heuristic": 101,
+            "go_type_ref_resolved": 95,
+            "go_constructs_resolved": 79,
+            "go_embeds_resolved": 3
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 9
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/util",
+          "incoming": 286,
+          "outgoing": 84,
+          "total": 370,
+          "internal_edges": 4,
+          "external_edges": 362,
+          "reasons": {
+            "go_import_internal": 160,
+            "go_calls_resolved_heuristic": 114,
+            "go_type_ref_resolved": 64,
+            "go_constructs_resolved": 31,
+            "go_embeds_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 29
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/tsdb",
+          "incoming": 191,
+          "outgoing": 167,
+          "total": 358,
+          "internal_edges": 72,
+          "external_edges": 214,
+          "reasons": {
+            "go_import_internal": 128,
+            "go_calls_resolved_heuristic": 98,
+            "go_type_ref_resolved": 72,
+            "go_constructs_resolved": 54,
+            "go_embeds_resolved": 6
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 12
+          }
+        },
+        {
+          "directory": "web/ui/mantine-ui/src/pages/query",
+          "incoming": 48,
+          "outgoing": 119,
+          "total": 167,
+          "internal_edges": 44,
+          "external_edges": 79,
+          "reasons": {
+            "import": 163,
+            "ts:constructs": 3,
+            "ts:implements": 1
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "languages": {
+            "tsx": 20,
+            "css": 7,
+            "ts": 7
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/cmd",
+          "incoming": 0,
+          "outgoing": 158,
+          "total": 158,
+          "internal_edges": 0,
+          "external_edges": 158,
+          "reasons": {
+            "go_import_internal": 59,
+            "go_calls_resolved_heuristic": 44,
+            "go_type_ref_resolved": 29,
+            "go_constructs_resolved": 24,
+            "go_embeds_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 2
+          }
+        },
+        {
+          "directory": "web/ui/react-app/src/pages/graph",
+          "incoming": 53,
+          "outgoing": 83,
+          "total": 136,
+          "internal_edges": 49,
+          "external_edges": 38,
+          "reasons": {
+            "import": 127,
+            "require": 7,
+            "ts:constructs": 1,
+            "ts:implements": 1
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "tsx": 27,
+            "ts": 6
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/web/api",
+          "incoming": 9,
+          "outgoing": 122,
+          "total": 131,
+          "internal_edges": 5,
+          "external_edges": 121,
+          "reasons": {
+            "go_import_internal": 44,
+            "go_type_ref_resolved": 32,
+            "go_constructs_resolved": 27,
+            "go_calls_resolved_heuristic": 24,
+            "go_embeds_resolved": 4
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 2
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/promql",
+          "incoming": 63,
+          "outgoing": 64,
+          "total": 127,
+          "internal_edges": 4,
+          "external_edges": 119,
+          "reasons": {
+            "go_import_internal": 44,
+            "go_calls_resolved_heuristic": 35,
+            "go_type_ref_resolved": 25,
+            "go_constructs_resolved": 21,
+            "go_embeds_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 2
+          }
+        },
+        {
+          "directory": "github.com/prometheus/prometheus/storage",
+          "incoming": 16,
+          "outgoing": 96,
+          "total": 112,
+          "internal_edges": 0,
+          "external_edges": 112,
+          "reasons": {
+            "go_import_internal": 38,
+            "go_calls_resolved_heuristic": 35,
+            "go_type_ref_resolved": 22,
+            "go_constructs_resolved": 15,
+            "go_embeds_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "go": 1
+          }
+        },
+        {
+          "directory": "web/ui/mantine-ui/src/promql",
+          "incoming": 62,
+          "outgoing": 27,
+          "total": 89,
+          "internal_edges": 22,
+          "external_edges": 45,
+          "reasons": {
+            "import": 89
+          },
+          "reasons_total": 1,
+          "reasons_truncated": false,
+          "languages": {
+            "ts": 9,
+            "tsx": 4
+          }
+        },
+        {
+          "directory": "web/ui/mantine-ui/src/components",
+          "incoming": 47,
+          "outgoing": 39,
+          "total": 86,
+          "internal_edges": 8,
+          "external_edges": 70,
+          "reasons": {
+            "import": 85,
+            "ts:constructs": 1
+          },
+          "reasons_total": 2,
+          "reasons_truncated": false,
+          "languages": {
+            "tsx": 18,
+            "css": 1
+          }
+        },
+        {
+          "directory": "web/ui/mantine-ui/src/state",
+          "incoming": 64,
+          "outgoing": 18,
+          "total": 82,
+          "internal_edges": 16,
+          "external_edges": 50,
+          "reasons": {
+            "import": 82
+          },
+          "reasons_total": 1,
+          "reasons_truncated": false,
+          "languages": {
+            "ts": 9
+          }
+        },
+        {
+          "directory": "web/ui/mantine-ui/src/pages",
+          "incoming": 11,
+          "outgoing": 48,
+          "total": 59,
+          "internal_edges": 3,
+          "external_edges": 53,
+          "reasons": {
+            "import": 59
+          },
+          "reasons_total": 1,
+          "reasons_truncated": false,
+          "languages": {
+            "tsx": 8,
+            "css": 3
+          }
+        }
+      ]
+    },
+    "directory_hubs_bounds": {
+      "by_outgoing_edges_total": 72,
+      "by_outgoing_edges_truncated": true,
+      "by_incoming_edges_total": 72,
+      "by_incoming_edges_truncated": true,
+      "by_total_edges_total": 72,
+      "by_total_edges_truncated": true
+    },
+    "language_hubs": {
+      "by_language_nodes": [
+        {
+          "value": "tsx",
+          "count": 148
+        },
+        {
+          "value": "go",
+          "count": 123
+        },
+        {
+          "value": "ts",
+          "count": 97
+        },
+        {
+          "value": "css",
+          "count": 24
+        },
+        {
+          "value": "asset",
+          "count": 8
+        },
+        {
+          "value": "cjs",
+          "count": 6
+        },
+        {
+          "value": "js",
+          "count": 6
+        },
+        {
+          "value": "mjs",
+          "count": 3
+        },
+        {
+          "value": "svg",
+          "count": 2
+        }
+      ],
+      "by_language_outgoing_edges": [
+        {
+          "value": "go",
+          "count": 1727
+        },
+        {
+          "value": "tsx",
+          "count": 535
+        },
+        {
+          "value": "ts",
+          "count": 151
+        },
+        {
+          "value": "cjs",
+          "count": 1
+        }
+      ],
+      "by_language_incoming_edges": [
+        {
+          "value": "go",
+          "count": 1727
+        },
+        {
+          "value": "ts",
+          "count": 378
+        },
+        {
+          "value": "tsx",
+          "count": 263
+        },
+        {
+          "value": "css",
+          "count": 34
+        },
+        {
+          "value": "asset",
+          "count": 9
+        },
+        {
+          "value": "svg",
+          "count": 2
+        },
+        {
+          "value": "js",
+          "count": 1
+        }
+      ],
+      "by_rails_role_nodes": [],
+      "by_rails_role_outgoing_edges": [],
+      "by_rails_role_incoming_edges": [],
+      "by_language_role_nodes": [],
+      "by_language_role_outgoing_edges": [
+        {
+          "value": "go",
+          "count": 1727
+        },
+        {
+          "value": "tsx",
+          "count": 535
+        },
+        {
+          "value": "ts",
+          "count": 151
+        },
+        {
+          "value": "cjs",
+          "count": 1
+        }
+      ],
+      "by_language_role_incoming_edges": [
+        {
+          "value": "go",
+          "count": 1727
+        },
+        {
+          "value": "ts",
+          "count": 378
+        },
+        {
+          "value": "tsx",
+          "count": 263
+        },
+        {
+          "value": "css",
+          "count": 34
+        },
+        {
+          "value": "asset",
+          "count": 9
+        },
+        {
+          "value": "svg",
+          "count": 2
+        },
+        {
+          "value": "js",
+          "count": 1
+        }
+      ],
+      "language_reasons": {
+        "asset": {
+          "require": 7,
+          "import": 2
+        },
+        "cjs": {
+          "require": 1
+        },
+        "css": {
+          "import": 34
+        },
+        "go": {
+          "go_import_internal": 1304,
+          "go_calls_resolved_heuristic": 774,
+          "go_type_ref_resolved": 676,
+          "go_constructs_resolved": 616,
+          "go_embeds_resolved": 84
+        },
+        "js": {
+          "require": 1
+        },
+        "svg": {
+          "import": 2
+        },
+        "ts": {
+          "import": 477,
+          "ts:constructs": 23,
+          "reexport": 22,
+          "ts:implements": 6,
+          "require": 1
+        },
+        "tsx": {
+          "import": 785,
+          "require": 6,
+          "ts:constructs": 5,
+          "ts:implements": 2
+        }
+      },
+      "rails_role_reasons": {},
+      "language_role_reasons": {
+        "asset": {
+          "require": 7,
+          "import": 2
+        },
+        "cjs": {
+          "require": 1
+        },
+        "css": {
+          "import": 34
+        },
+        "go": {
+          "go_import_internal": 1304,
+          "go_calls_resolved_heuristic": 774,
+          "go_type_ref_resolved": 676,
+          "go_constructs_resolved": 616,
+          "go_embeds_resolved": 84
+        },
+        "js": {
+          "require": 1
+        },
+        "svg": {
+          "import": 2
+        },
+        "ts": {
+          "import": 477,
+          "ts:constructs": 23,
+          "reexport": 22,
+          "ts:implements": 6,
+          "require": 1
+        },
+        "tsx": {
+          "import": 785,
+          "require": 6,
+          "ts:constructs": 5,
+          "ts:implements": 2
+        }
+      }
+    },
+    "language_hubs_bounds": {
+      "by_language_nodes_total": 9,
+      "by_language_nodes_truncated": false,
+      "by_language_outgoing_edges_total": 4,
+      "by_language_outgoing_edges_truncated": false,
+      "by_language_incoming_edges_total": 7,
+      "by_language_incoming_edges_truncated": false,
+      "by_rails_role_nodes_total": 0,
+      "by_rails_role_nodes_truncated": false,
+      "by_rails_role_outgoing_edges_total": 0,
+      "by_rails_role_outgoing_edges_truncated": false,
+      "by_rails_role_incoming_edges_total": 0,
+      "by_rails_role_incoming_edges_truncated": false,
+      "by_language_role_nodes_total": 0,
+      "by_language_role_nodes_truncated": false,
+      "by_language_role_outgoing_edges_total": 4,
+      "by_language_role_outgoing_edges_truncated": false,
+      "by_language_role_incoming_edges_total": 7,
+      "by_language_role_incoming_edges_truncated": false,
+      "language_reasons_total": {
+        "asset": 2,
+        "cjs": 1,
+        "css": 1,
+        "go": 5,
+        "js": 1,
+        "svg": 1,
+        "ts": 5,
+        "tsx": 4
+      },
+      "language_reasons_truncated": {
+        "asset": false,
+        "cjs": false,
+        "css": false,
+        "go": false,
+        "js": false,
+        "svg": false,
+        "ts": false,
+        "tsx": false
+      },
+      "rails_role_reasons_total": {},
+      "rails_role_reasons_truncated": {},
+      "language_role_reasons_total": {
+        "asset": 2,
+        "cjs": 1,
+        "css": 1,
+        "go": 5,
+        "js": 1,
+        "svg": 1,
+        "ts": 5,
+        "tsx": 4
+      },
+      "language_role_reasons_truncated": {
+        "asset": false,
+        "cjs": false,
+        "css": false,
+        "go": false,
+        "js": false,
+        "svg": false,
+        "ts": false,
+        "tsx": false
+      }
+    },
+    "reason_hubs": {
+      "by_reason": [
+        {
+          "value": "go_import_internal",
+          "count": 652
+        },
+        {
+          "value": "import",
+          "count": 650
+        },
+        {
+          "value": "go_calls_resolved_heuristic",
+          "count": 387
+        },
+        {
+          "value": "go_type_ref_resolved",
+          "count": 338
+        },
+        {
+          "value": "go_constructs_resolved",
+          "count": 308
+        },
+        {
+          "value": "go_embeds_resolved",
+          "count": 42
+        },
+        {
+          "value": "ts:constructs",
+          "count": 14
+        },
+        {
+          "value": "reexport",
+          "count": 11
+        },
+        {
+          "value": "require",
+          "count": 8
+        },
+        {
+          "value": "ts:implements",
+          "count": 4
+        }
+      ]
+    },
+    "reason_hubs_bounds": {
+      "by_reason_total": 10,
+      "by_reason_truncated": false
+    }
+  }
+}

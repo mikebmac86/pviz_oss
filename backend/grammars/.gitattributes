@@ -1,0 +1,3 @@
+# Checksum lists are read by sha256sum during the image build: keep LF even
+# with core.autocrlf=true.
+* text eol=lf

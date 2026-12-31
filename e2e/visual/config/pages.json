@@ -1,0 +1,1374 @@
+{
+ "base_url": "http://pviz-fe:3000",
+ "mock_host": "api.mock.test",
+ "allow_hosts": [
+  "pviz-fe"
+ ],
+ "fixed_time": "2026-10-27T12:00:00Z",
+ "synthetic_cookie": "synthetic-session-not-a-real-token",
+ "mock_version": "p1-2026-10-27 (shapes from frontend/lib/api at 1cece2c)",
+ "mock_sets": {
+  "anonymous": {
+   "/auth/me": {
+    "status": 401,
+    "json": {
+     "detail": "Not authenticated"
+    }
+   },
+   "/auth/challenge": {
+    "status": 200,
+    "json": {
+     "provider": "turnstile",
+     "enforced": false,
+     "site_key": null,
+     "actions": {}
+    }
+   }
+  },
+  "verified": {
+   "/auth/me": {
+    "status": 200,
+    "json": {
+     "id": "00000000-0000-4000-8000-000000000001",
+     "email": "synthetic.user@example.test",
+     "plan": "free",
+     "is_verified": true,
+     "is_active": true,
+     "is_admin": false
+    }
+   },
+   "/tokens/overview": {
+    "status": 200,
+    "json": {
+     "current_balance": 3000,
+     "plan": "free",
+     "products": [
+      {
+       "id": "p1",
+       "sku": "tok-10k",
+       "name": "10k tokens",
+       "description": "Starter",
+       "tokens_granted": 10000,
+       "sloc_min": null,
+       "sloc_max": null,
+       "price_cents": 2000,
+       "currency": "usd",
+       "stripe_price_id": "price_x",
+       "active": true
+      },
+      {
+       "id": "p2",
+       "sku": "repo-small",
+       "name": "Small repo",
+       "description": "Up to 15k SLOC",
+       "tokens_granted": null,
+       "sloc_min": 0,
+       "sloc_max": 15000,
+       "price_cents": 100,
+       "currency": "usd",
+       "stripe_price_id": "price_y",
+       "active": true
+      }
+     ],
+     "trial": {
+      "active": true,
+      "ends_at": "2026-11-17T00:00:00Z",
+      "mid_repo_credits_available": 1,
+      "trial_tokens_available": 500,
+      "weekly_mid_repo_credits": 1,
+      "total_weeks": 4,
+      "weekly_trial_tokens": 500
+     }
+    }
+   },
+   "/jobs": {
+    "status": 200,
+    "json": [
+     {
+      "id": "job-completed-1",
+      "repo_url": "https://github.com/pallets/flask",
+      "branch": "main",
+      "status": "completed",
+      "created_at": "2026-10-20T10:00:00Z",
+      "completed_at": "2026-10-20T10:04:00Z",
+      "estimated_tokens": 1200,
+      "tokens_charged": 1200,
+      "error_code": null
+     },
+     {
+      "id": "job-running-1",
+      "repo_url": "https://github.com/tokio-rs/tokio",
+      "branch": "master",
+      "status": "running",
+      "created_at": "2026-10-27T11:50:00Z",
+      "completed_at": null,
+      "estimated_tokens": 1200,
+      "tokens_charged": 1200,
+      "error_code": null
+     },
+     {
+      "id": "job-queued_precheck-1",
+      "repo_url": "https://github.com/fastify/fastify",
+      "branch": "main",
+      "status": "queued_precheck",
+      "created_at": "2026-10-27T11:55:00Z",
+      "completed_at": null,
+      "estimated_tokens": 1200,
+      "tokens_charged": 1200,
+      "error_code": null
+     },
+     {
+      "id": "job-failed-1",
+      "repo_url": "https://github.com/example/huge-repo",
+      "branch": "main",
+      "status": "failed",
+      "created_at": "2026-10-20T10:00:00Z",
+      "completed_at": "2026-10-21T09:01:00Z",
+      "estimated_tokens": 1200,
+      "tokens_charged": 0,
+      "error_code": "CLONE_FAILED"
+     },
+     {
+      "id": "job-canceled-1",
+      "repo_url": "https://github.com/gin-gonic/gin",
+      "branch": "main",
+      "status": "canceled",
+      "created_at": "2026-10-20T10:00:00Z",
+      "completed_at": "2026-10-22T09:01:00Z",
+      "estimated_tokens": 1200,
+      "tokens_charged": 0,
+      "error_code": null
+     }
+    ]
+   },
+   "/jobs/*": {
+    "status": 200,
+    "json": {
+     "id": "job-completed-1",
+     "repo_url": "https://github.com/pallets/flask",
+     "branch": "main",
+     "status": "completed",
+     "created_at": "2026-10-20T10:00:00Z",
+     "completed_at": "2026-10-20T10:04:00Z",
+     "estimated_tokens": 1200,
+     "tokens_charged": 1200,
+     "error_code": null,
+     "error_message": null,
+     "pre_file_count": 83,
+     "pre_sloc": 9120,
+     "retry_count": 0,
+     "max_retries": 2,
+     "artifact_path": null,
+     "last_updated": "2026-10-20T10:00:00Z",
+     "paid_at": null,
+     "checkout_url": null,
+     "artifact_formats": {
+      "standard": {
+       "url": "http://api.mock.test/__mock_artifact.json",
+       "size": 9424954,
+       "size_display": "9.0 MB",
+       "format": "json",
+       "description": "Full PViz bundle (pviz-llm-bundle@v1.2)"
+      },
+      "compressed": {
+       "url": "http://api.mock.test/__mock_artifact.json",
+       "size": 4823571,
+       "size_display": "4.6 MB",
+       "format": "json",
+       "description": "Schema-compressed bundle",
+       "compression_ratio": "49%"
+      }
+     }
+    }
+   },
+   "/jobs/*/slices": {
+    "status": 200,
+    "json": {
+     "source_job_id": "job-completed-1",
+     "slices": [
+      {
+       "id": "slice-1",
+       "source_job_id": "job-completed-1",
+       "mode": "cycles",
+       "status": "completed",
+       "output_format": "compressed",
+       "created_at": "2026-10-20T10:10:00Z",
+       "completed_at": "2026-10-20T10:10:05Z",
+       "error_message": null,
+       "artifacts": [
+        {
+         "slice_id": "scc-summary",
+         "filename": "job-completed-1__cycles__scc-summary_compressed.json",
+         "format": "compressed",
+         "artifact_key": "k1",
+         "url": "http://api.mock.test/__mock_slice.json",
+         "size_bytes": 1169,
+         "size_display": "1.1 KB"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "/jobs/*/artifact-links": {
+    "status": 200,
+    "json": {
+     "job_id": "job-completed-1",
+     "expires_seconds": 86400,
+     "formats": {
+      "standard": {
+       "url": "http://api.mock.test/__mock_artifact.json",
+       "artifact_key": "k",
+       "size_bytes": 9424954,
+       "size_display": "9.0 MB",
+       "format": "standard"
+      }
+     }
+    }
+   },
+   "/billing/history": {
+    "status": 200,
+    "json": {
+     "items": [],
+     "total": 0
+    }
+   },
+   "/api/slices/capabilities": {
+    "status": 200,
+    "json": {
+     "availableSliceIds": [
+      "node-summary",
+      "node-list",
+      "edge-summary",
+      "edge-list",
+      "scc-summary",
+      "scc-list",
+      "scc-graph",
+      "directory-tree",
+      "directory-metrics",
+      "test-summary",
+      "test-list",
+      "blast-radius",
+      "hub-summary",
+      "entrypoint-candidates",
+      "language-facts",
+      "language-facts-summary",
+      "symbol-list",
+      "symbol-detail"
+     ],
+     "unavailableSliceIds": [
+      "affected-tests",
+      "call-diagnostics",
+      "framework-detail",
+      "framework-diagnostics",
+      "framework-inventory",
+      "framework-path",
+      "framework-summary"
+     ]
+    }
+   },
+   "/auth/challenge": {
+    "status": 200,
+    "json": {
+     "provider": "turnstile",
+     "enforced": false,
+     "site_key": null,
+     "actions": {}
+    }
+   },
+   "/usage": {
+    "status": 200,
+    "json": {
+     "analyses": {
+      "active": 0,
+      "concurrent_limit": 1,
+      "last_24h": {
+       "used": 0,
+       "limit": 1,
+       "resets_at": null
+      },
+      "last_30d": {
+       "used": 3,
+       "limit": 30,
+       "resets_at": "2026-11-20T10:00:00Z"
+      }
+     },
+     "slices": {
+      "active": 0,
+      "concurrent_limit": 2,
+      "last_24h": {
+       "used": 4,
+       "limit": 200,
+       "resets_at": "2026-10-28T09:00:00Z"
+      },
+      "last_30d": null
+     },
+     "rejected_analyses_24h": 0,
+     "rejected_analyses_limit": 5,
+     "limits": {
+      "max_sloc": 150000,
+      "max_files": 7000,
+      "max_repo_bytes": 262144000
+     },
+     "language_limits": null,
+     "overridden": [],
+     "service": {
+      "submissions_enabled": true,
+      "slicing_enabled": true
+     }
+    }
+   }
+  }
+ },
+ "pages": [
+  {
+   "slug": "home",
+   "path": "/",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "pricing",
+   "path": "/pricing",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "demos",
+   "path": "/demos",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "demo-flask",
+   "path": "/demos/flask",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "demo-lobsters",
+   "path": "/demos/lobsters",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "showcase-archive",
+   "path": "/showcase/archive",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "showcase-experiment",
+   "path": "/showcase/2026-07-repository-context-strategies-after-revision",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "showcase-evidence",
+   "path": "/showcase/2026-07-repository-context-strategies-after-revision/evidence",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "showcase-block",
+   "path": "/showcase/2026-04-scrapy-scc-refactor",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "showcase-addendum",
+   "path": "/showcase/2026-10-fastapi-progression-reference-addendum",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "blog",
+   "path": "/blog",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "blog-post",
+   "path": "/blog/circular-dependencies-guide",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "blog-post-long",
+   "path": "/blog/what-is-code-coupling-and-how-to-address-it",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "about",
+   "path": "/about",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "faq",
+   "path": "/faq",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "contact",
+   "path": "/contact",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "privacy",
+   "path": "/privacy",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "terms",
+   "path": "/terms",
+   "category": "public",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "notfound",
+   "path": "/no-such-page",
+   "category": "error",
+   "state": "not-found",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "demo-notfound",
+   "path": "/demos/no-such-demo",
+   "category": "error",
+   "state": "not-found",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "blog-notfound",
+   "path": "/blog/no-such-post",
+   "category": "error",
+   "state": "not-found",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "login",
+   "path": "/login",
+   "category": "auth",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "login-error",
+   "path": "/login",
+   "category": "auth",
+   "state": "error",
+   "mock_sets": [
+    "anonymous"
+   ],
+   "mocks": {
+    "POST /auth/login": {
+     "status": 401,
+     "json": {
+      "detail": "Incorrect email or password"
+     }
+    }
+   },
+   "actions": [
+    {
+     "fill": "#email",
+     "value": "synthetic.user@example.test"
+    },
+    {
+     "fill": "#password",
+     "value": "wrong-password"
+    },
+    {
+     "click": "button[type=submit]"
+    },
+    {
+     "wait": 800
+    }
+   ]
+  },
+  {
+   "slug": "signup",
+   "path": "/signup",
+   "category": "auth",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "signup-error",
+   "path": "/signup",
+   "category": "auth",
+   "state": "validation-error",
+   "mock_sets": [
+    "anonymous"
+   ],
+   "mocks": {
+    "POST /auth/signup": {
+     "status": 400,
+     "json": {
+      "detail": "Email already registered"
+     }
+    }
+   },
+   "actions": [
+    {
+     "fill": "#email",
+     "value": "synthetic.user@example.test"
+    },
+    {
+     "fill": "#password",
+     "value": "correct-horse-battery"
+    },
+    {
+     "click": "button[type=submit]"
+    },
+    {
+     "wait": 800
+    }
+   ]
+  },
+  {
+   "slug": "verify-pending",
+   "path": "/signup/verify-pending",
+   "category": "auth",
+   "auth": true,
+   "mocks": {
+    "/auth/me": {
+     "status": 200,
+     "json": {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "email": "synthetic.user@example.test",
+      "plan": "free",
+      "is_verified": false,
+      "is_active": true,
+      "is_admin": false
+     }
+    }
+   }
+  },
+  {
+   "slug": "verify-success",
+   "path": "/verify?token=synthetic-token",
+   "category": "auth",
+   "state": "success",
+   "mock_sets": [
+    "anonymous"
+   ],
+   "mocks": {
+    "POST /auth/verify": {
+     "status": 200,
+     "json": {
+      "success": true,
+      "message": "Email verified"
+     }
+    }
+   },
+   "wait_until": "load",
+   "settle_ms": 1500
+  },
+  {
+   "slug": "verify-failure",
+   "path": "/verify?token=synthetic-token",
+   "category": "auth",
+   "state": "error",
+   "mock_sets": [
+    "anonymous"
+   ],
+   "mocks": {
+    "POST /auth/verify": {
+     "status": 400,
+     "json": {
+      "detail": "Invalid or expired verification token"
+     }
+    }
+   },
+   "settle_ms": 1500
+  },
+  {
+   "slug": "forgot-password",
+   "path": "/forgot-password",
+   "category": "auth",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "forgot-password-sent",
+   "path": "/forgot-password",
+   "category": "auth",
+   "state": "submitted",
+   "mock_sets": [
+    "anonymous"
+   ],
+   "mocks": {
+    "POST /auth/forgot-password": {
+     "status": 200,
+     "json": {
+      "detail": "If the account exists, an email was sent"
+     }
+    }
+   },
+   "actions": [
+    {
+     "fill": "#email",
+     "value": "synthetic.user@example.test"
+    },
+    {
+     "click": "button[type=submit]"
+    },
+    {
+     "wait": 800
+    }
+   ]
+  },
+  {
+   "slug": "reset-password",
+   "path": "/reset-password?token=synthetic-token",
+   "category": "auth",
+   "mock_sets": [
+    "anonymous"
+   ]
+  },
+  {
+   "slug": "dashboard",
+   "path": "/dashboard",
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ]
+  },
+  {
+   "slug": "dashboard-empty",
+   "path": "/dashboard",
+   "state": "empty",
+   "mocks": {
+    "/jobs": {
+     "status": 200,
+     "json": []
+    }
+   },
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ]
+  },
+  {
+   "slug": "dashboard-loading",
+   "path": "/dashboard",
+   "state": "loading",
+   "mocks": {
+    "/jobs": {
+     "pending": true
+    },
+    "/tokens/overview": {
+     "pending": true
+    }
+   },
+   "wait_until": "load",
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ]
+  },
+  {
+   "slug": "dashboard-error",
+   "path": "/dashboard",
+   "state": "error",
+   "mocks": {
+    "/jobs": {
+     "status": 500,
+     "json": {
+      "detail": "Internal Server Error"
+     }
+    },
+    "/tokens/overview": {
+     "status": 500,
+     "json": {
+      "detail": "Internal Server Error"
+     }
+    }
+   },
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ]
+  },
+  {
+   "slug": "jobs",
+   "path": "/jobs",
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ]
+  },
+  {
+   "slug": "jobs-empty",
+   "path": "/jobs",
+   "state": "empty",
+   "mocks": {
+    "/jobs": {
+     "status": 200,
+     "json": []
+    }
+   },
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ]
+  },
+  {
+   "slug": "jobs-long",
+   "path": "/jobs",
+   "state": "long-content",
+   "mocks": {
+    "/jobs": {
+     "status": 200,
+     "json": [
+      {
+       "id": "job-failed-1",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-01",
+       "branch": "main",
+       "status": "failed",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-21T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-running-2",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-02",
+       "branch": "main",
+       "status": "running",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": null,
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-canceled-3",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-03",
+       "branch": "main",
+       "status": "canceled",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-23T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-completed-4",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-04",
+       "branch": "main",
+       "status": "completed",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-24T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-failed-5",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-05",
+       "branch": "main",
+       "status": "failed",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-25T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-running-6",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-06",
+       "branch": "main",
+       "status": "running",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": null,
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-canceled-7",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-07",
+       "branch": "main",
+       "status": "canceled",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-20T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-completed-8",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-08",
+       "branch": "main",
+       "status": "completed",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-21T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-failed-9",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-09",
+       "branch": "main",
+       "status": "failed",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-22T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-running-10",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-10",
+       "branch": "main",
+       "status": "running",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": null,
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-canceled-11",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-11",
+       "branch": "main",
+       "status": "canceled",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-24T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-completed-12",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-12",
+       "branch": "main",
+       "status": "completed",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-25T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-failed-13",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-13",
+       "branch": "main",
+       "status": "failed",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-26T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-running-14",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-14",
+       "branch": "main",
+       "status": "running",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": null,
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-canceled-15",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-15",
+       "branch": "main",
+       "status": "canceled",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-21T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-completed-16",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-16",
+       "branch": "main",
+       "status": "completed",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-22T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-failed-17",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-17",
+       "branch": "main",
+       "status": "failed",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-23T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-running-18",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-18",
+       "branch": "main",
+       "status": "running",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": null,
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-canceled-19",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-19",
+       "branch": "main",
+       "status": "canceled",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-25T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-completed-20",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-20",
+       "branch": "main",
+       "status": "completed",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-26T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-failed-21",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-21",
+       "branch": "main",
+       "status": "failed",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-20T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-running-22",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-22",
+       "branch": "main",
+       "status": "running",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": null,
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-canceled-23",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-23",
+       "branch": "main",
+       "status": "canceled",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-22T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-completed-24",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-24",
+       "branch": "main",
+       "status": "completed",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-23T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      },
+      {
+       "id": "job-failed-25",
+       "repo_url": "https://github.com/example-org/repository-with-a-fairly-long-name-25",
+       "branch": "main",
+       "status": "failed",
+       "created_at": "2026-10-20T10:00:00Z",
+       "completed_at": "2026-10-24T10:00:00Z",
+       "estimated_tokens": 1200,
+       "tokens_charged": 1200,
+       "error_code": null
+      }
+     ]
+    }
+   },
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ]
+  },
+  {
+   "slug": "jobs-loading",
+   "path": "/jobs",
+   "state": "loading",
+   "mocks": {
+    "/jobs": {
+     "pending": true
+    }
+   },
+   "wait_until": "load",
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ]
+  },
+  {
+   "slug": "jobs-error",
+   "path": "/jobs",
+   "state": "error",
+   "mocks": {
+    "/jobs": {
+     "status": 500,
+     "json": {
+      "detail": "Internal Server Error"
+     }
+    }
+   },
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ]
+  },
+  {
+   "slug": "jobs-new",
+   "path": "/jobs/new",
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ]
+  },
+  {
+   "slug": "job-completed",
+   "path": "/jobs/job-completed-1",
+   "state": "completed",
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ],
+   "mocks": {
+    "/jobs/*": {
+     "status": 200,
+     "json": {
+      "id": "job-completed-1",
+      "repo_url": "https://github.com/pallets/flask",
+      "branch": "main",
+      "status": "completed",
+      "created_at": "2026-10-20T10:00:00Z",
+      "completed_at": "2026-10-20T10:04:00Z",
+      "estimated_tokens": 1200,
+      "tokens_charged": 1200,
+      "error_code": null,
+      "error_message": null,
+      "pre_file_count": 83,
+      "pre_sloc": 9120,
+      "retry_count": 0,
+      "max_retries": 2,
+      "artifact_path": null,
+      "last_updated": "2026-10-20T10:00:00Z",
+      "paid_at": null,
+      "checkout_url": null,
+      "artifact_formats": {
+       "standard": {
+        "url": "http://api.mock.test/__mock_artifact.json",
+        "size": 9424954,
+        "size_display": "9.0 MB",
+        "format": "json",
+        "description": "Full PViz bundle (pviz-llm-bundle@v1.2)"
+       },
+       "compressed": {
+        "url": "http://api.mock.test/__mock_artifact.json",
+        "size": 4823571,
+        "size_display": "4.6 MB",
+        "format": "json",
+        "description": "Schema-compressed bundle",
+        "compression_ratio": "49%"
+       }
+      },
+      "file_count": 83,
+      "sloc": 10496,
+      "summary": {
+       "cycles": {
+        "groups": 2,
+        "largest": 20
+       },
+       "calls": {
+        "scope": "production",
+        "sites": 1427,
+        "resolved": 350,
+        "external": 668,
+        "ambiguous": 225,
+        "unresolved": 150,
+        "dynamic": 34,
+        "macro": 0,
+        "in_repo_pct": 48
+       }
+      }
+     }
+    },
+    "/jobs/*/slices": {
+     "status": 200,
+     "json": {
+      "source_job_id": "job-completed-1",
+      "slices": [
+       {
+        "id": "slice-1",
+        "source_job_id": "job-completed-1",
+        "mode": "cycles",
+        "status": "completed",
+        "output_format": "compressed",
+        "created_at": "2026-10-20T10:10:00Z",
+        "completed_at": "2026-10-20T10:10:05Z",
+        "error_message": null,
+        "artifacts": [
+         {
+          "slice_id": "scc-summary",
+          "filename": "job-completed-1__cycles__scc-summary_compressed.json",
+          "format": "compressed",
+          "artifact_key": "k1",
+          "url": "http://api.mock.test/__mock_slice.json",
+          "size_bytes": 1169,
+          "size_display": "1.1 KB"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "slug": "job-running",
+   "path": "/jobs/job-running-1",
+   "state": "running",
+   "mocks": {
+    "/jobs/*": {
+     "status": 200,
+     "json": {
+      "id": "job-running-1",
+      "repo_url": "https://github.com/tokio-rs/tokio",
+      "branch": "master",
+      "status": "running",
+      "created_at": "2026-10-27T11:50:00Z",
+      "completed_at": null,
+      "estimated_tokens": 1200,
+      "tokens_charged": 1200,
+      "error_code": null,
+      "error_message": null,
+      "pre_file_count": 83,
+      "pre_sloc": 9120,
+      "retry_count": 0,
+      "max_retries": 2,
+      "artifact_path": null,
+      "last_updated": "2026-10-27T11:50:00Z",
+      "paid_at": null,
+      "checkout_url": null,
+      "artifact_formats": null
+     }
+    },
+    "/jobs/*/slices": {
+     "status": 200,
+     "json": {
+      "source_job_id": "job-running-1",
+      "slices": []
+     }
+    }
+   },
+   "wait_until": "load",
+   "settle_ms": 2500,
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ]
+  },
+  {
+   "slug": "job-failed",
+   "path": "/jobs/job-failed-1",
+   "state": "error",
+   "mocks": {
+    "/jobs/*": {
+     "status": 200,
+     "json": {
+      "id": "job-failed-1",
+      "repo_url": "https://github.com/example/huge-repo",
+      "branch": "main",
+      "status": "failed",
+      "created_at": "2026-10-20T10:00:00Z",
+      "completed_at": "2026-10-21T09:01:00Z",
+      "estimated_tokens": 1200,
+      "tokens_charged": 0,
+      "error_code": "REPO_TOO_MANY_SLOC",
+      "error_message": "Repository exceeds the line limit",
+      "pre_file_count": 83,
+      "pre_sloc": 9120,
+      "retry_count": 0,
+      "max_retries": 2,
+      "artifact_path": null,
+      "last_updated": "2026-10-20T10:00:00Z",
+      "paid_at": null,
+      "checkout_url": null,
+      "artifact_formats": null,
+      "failure": {
+       "category": "limits",
+       "retryable": false,
+       "next_step": "see_limits",
+       "measured": {
+        "kind": "sloc",
+        "value": 592310,
+        "limit": 480000,
+        "unit": "lines",
+        "rule": "mixed",
+        "language_mix": {
+         "JavaScript / TypeScript": 61,
+         "Python": 24,
+         "Ruby": 13
+        }
+       }
+      }
+     }
+    },
+    "/jobs/*/slices": {
+     "status": 200,
+     "json": {
+      "source_job_id": "job-failed-1",
+      "slices": []
+     }
+    }
+   },
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ]
+  },
+  {
+   "slug": "job-detail-loading",
+   "path": "/jobs/job-completed-1",
+   "state": "loading",
+   "mocks": {
+    "/jobs/*": {
+     "pending": true
+    }
+   },
+   "wait_until": "load",
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ]
+  },
+  {
+   "slug": "slices",
+   "path": "/slices",
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ]
+  },
+  {
+   "slug": "usage",
+   "path": "/usage",
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ]
+  },
+  {
+   "slug": "account",
+   "path": "/account",
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ]
+  },
+  {
+   "slug": "account-user-menu",
+   "path": "/account",
+   "state": "navigation-menu-open",
+   "actions": [
+    {
+     "click": "header button:has-text('synthetic.user')"
+    },
+    {
+     "wait": 400
+    }
+   ],
+   "category": "app",
+   "auth": true,
+   "mock_sets": [
+    "verified"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+# Version and security updates. Every update is an ordinary pull request and goes through release-gates
+# (suites, dependency audit, image scan); nothing is merged automatically.
+#
+# cooldown: a new release is not proposed until it is 14 days old (security updates ignore the cooldown), the same
+# rule this project applies when it picks a version by hand.
+# ignore: deliberate pins. Each one has a reason; remove an entry only after doing what the reason says.
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: /backend
+    schedule: { interval: weekly }
+    open-pull-requests-limit: 5
+    cooldown: { default-days: 14 }
+    groups:
+      python-minor-and-patch:
+        update-types: [minor, patch]
+    ignore:
+      # Packages listed here get no pull requests from Dependabot. An advisory on any of them is still caught: the
+      # image's Python dependency audit (pip-audit, release-gates) runs on every pull request and every push to main
+      # over everything installed, ignored or not, and fails the build.
+      # The grammar bundle is verified against recorded checksums (backend/grammars/*.sha256); a new version needs
+      # the checksum files regenerated and the engine and accuracy suites re-run.
+      - dependency-name: tree-sitter
+      - dependency-name: tree-sitter-language-pack
+      # Must match the clang bundle the C/C++ analysis reads (libclang 18.1.1); change both together.
+      - dependency-name: libclang
+      # 0.2.0 removes the FastAPILimiter class that backend/main.py and backend/services/rate_limit.py import, so
+      # the API fails to start. Moving to the new interface is a code change to plan, then remove this entry.
+      - dependency-name: fastapi-limiter
+      # 3.x conflicts with boto3/botocore, which require python-dateutil 2.x (the resolver cannot install both).
+      # Remove this entry when the pinned boto3 accepts 3.x.
+      - dependency-name: python-dateutil
+        update-types: ["version-update:semver-major"]
+  - package-ecosystem: npm
+    directory: /frontend
+    schedule: { interval: weekly }
+    open-pull-requests-limit: 5
+    cooldown: { default-days: 14 }
+    groups:
+      npm-minor-and-patch:
+        update-types: [minor, patch]
+    ignore:
+      # Major versions are upgrades to plan, not to merge from a bot: each needs the frontend suites, the visual
+      # harness and a manual look.
+      - dependency-name: next
+        update-types: ["version-update:semver-major"]
+      - dependency-name: react
+        update-types: ["version-update:semver-major"]
+      - dependency-name: react-dom
+        update-types: ["version-update:semver-major"]
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
+      - dependency-name: eslint
+        update-types: ["version-update:semver-major"]
+      - dependency-name: tailwindcss
+        update-types: ["version-update:semver-major"]
+      # Types for the Node.js major the image runs (node:26).
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
+  - package-ecosystem: docker
+    directory: /backend
+    schedule: { interval: weekly }
+    cooldown: { default-days: 14 }
+    ignore:
+      # Base images are pinned by digest and by language version on purpose. Digest and patch updates of the same tag
+      # are welcome; a new language or SDK version changes what the analysis helpers build and what they parse.
+      - dependency-name: python
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+      - dependency-name: golang
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+      # The Rust helper builds against locked crates; a new toolchain needs a rebuild check and a new helper identity.
+      - dependency-name: rust
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+      - dependency-name: gradle
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+      - dependency-name: mcr.microsoft.com/dotnet/sdk
+        update-types: ["version-update:semver-major"]
+      - dependency-name: composer
+        update-types: ["version-update:semver-major"]
+  - package-ecosystem: docker
+    directory: /frontend
+    schedule: { interval: weekly }
+    cooldown: { default-days: 14 }
+    ignore:
+      # The image runs an even-numbered (LTS) Node major, currently 26 (supported to April 2029). Patch and minor
+      # updates are proposed; a new major is a planned change, made when the next even number reaches LTS. An
+      # odd-numbered release is never an LTS and must not be proposed.
+      - dependency-name: node
+        update-types: ["version-update:semver-major"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly }
+    cooldown: { default-days: 14 }

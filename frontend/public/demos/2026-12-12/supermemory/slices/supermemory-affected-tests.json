@@ -1,0 +1,187 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "affected_tests",
+  "generated_at": "2026-12-12T13:16:22.183434+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "supermemory",
+    "node_count": 403,
+    "edge_count": 651
+  },
+  "params": {
+    "command": "affected-tests",
+    "symbol": "packages/lib/utils.ts#cn",
+    "file": null,
+    "match": "exact",
+    "depth": 8,
+    "max_nodes": 5000,
+    "max_rows": 100,
+    "include_candidates": false
+  },
+  "result": {
+    "schema": "pviz.slice.affected_tests.v1",
+    "query": {
+      "symbol": "packages/lib/utils.ts#cn",
+      "file": null,
+      "match": "exact",
+      "resolved_as": "symbol",
+      "depth": 8,
+      "include_candidates": false
+    },
+    "framework": {
+      "rows_source": "sidecar",
+      "population": {
+        "state": "used",
+        "location": "bundle",
+        "rows_total": 317
+      },
+      "rows_complete": true
+    },
+    "call_graph_complete": true,
+    "call_diagnostics": {
+      "rows_source": "bundle_sample",
+      "population": {
+        "state": "not_published"
+      }
+    },
+    "seeds": [
+      "packages/lib/utils.ts#cn"
+    ],
+    "seeds_total": 1,
+    "seeds_truncated": false,
+    "reach_tests": [],
+    "reach_tests_total": 0,
+    "reach_tests_truncated": false,
+    "reach_test_files": [],
+    "reach_test_files_total": 0,
+    "reach_test_files_truncated": false,
+    "tests": [],
+    "tests_total": 0,
+    "tests_truncated": false,
+    "test_import_bindings": [],
+    "test_import_bindings_total": 0,
+    "test_import_bindings_truncated": false,
+    "test_files": [],
+    "test_files_total": 0,
+    "test_files_truncated": false,
+    "file_level_test_importers": [],
+    "file_level_test_importers_total": 0,
+    "file_level_test_importers_truncated": false,
+    "tests_with_unproven_call_sites": {
+      "packages/livekit-sdk-python/tests/test_memory.py": 159,
+      "packages/openai-sdk-python/tests/test_middleware.py": 84,
+      "packages/agent-framework-python/tests/test_v5_transport.py": 57,
+      "packages/openai-sdk-python/tests/test_client_isolation.py": 40,
+      "packages/tools/src/tool-operations.test.ts": 34,
+      "packages/docs-test/tests/typescript/quickstart-v2.ts": 31,
+      "packages/tools/test/claude-memory.test.ts": 30,
+      "packages/tools/test/with-supermemory/integration.test.ts": 27,
+      "packages/cartesia-sdk-python/tests/test_utils.py": 25,
+      "packages/validation/api.test.ts": 25,
+      "packages/openai-sdk-python/tests/test_tools.py": 19,
+      "packages/tools/src/claude-memory.test.ts": 19,
+      "packages/tools/test/with-supermemory/unit.test.ts": 19,
+      "packages/docs-test/tests/typescript/sdk.ts": 17,
+      "packages/pipecat-sdk-python/tests/test_empty_profile.py": 17,
+      "packages/tools/test/ai-sdk-compat/run.ts": 17,
+      "packages/tools/test/mastra/unit.test.ts": 17,
+      "packages/memory-graph/src/__tests__/popover-render.e2e.test.tsx": 15,
+      "packages/agent-framework-python/tests/test_context_provider.py": 14,
+      "packages/cartesia-sdk-python/tests/test_empty_profile.py": 14,
+      "packages/cartesia-sdk-python/tests/test_single_agent_run.py": 14,
+      "apps/mcp/e2e/discovery.test.ts": 13,
+      "packages/docs-test/tests/python/sdk.py": 13,
+      "packages/pipecat-sdk-python/tests/test_utils.py": 13,
+      "packages/tools/test/mastra/integration.test.ts": 12,
+      "packages/docs-test/tests/typescript/user-profiles.ts": 11,
+      "packages/docs-test/tests/typescript/search.ts": 10,
+      "apps/mcp/e2e/graph.test.ts": 8,
+      "packages/docs-test/tests/python/search.py": 8,
+      "apps/mcp/src/server/auth/index.test.ts": 7,
+      "apps/mcp/src/server/tools/compat.test.ts": 7,
+      "packages/tools/test/anthropic-example.ts": 7,
+      "packages/agent-framework-python/tests/test_utils.py": 6,
+      "packages/docs-test/tests/python/user_profiles.py": 6,
+      "packages/docs-test/tests/typescript/quickstart.ts": 6,
+      "packages/pipecat-sdk-python/tests/test_public_exports.py": 6,
+      "packages/tools/test/chatapp/app/page.tsx": 6,
+      "packages/tools/test/chatapp/app/stream/page.tsx": 6,
+      "packages/tools/test/claude-memory-commands.test.ts": 6,
+      "packages/tools/test/claude-memory-examples.ts": 6,
+      "apps/mcp/e2e/space-scope.test.ts": 5,
+      "packages/agent-framework-python/test_real.py": 5,
+      "packages/docs-test/tests/integrations/claude-memory.ts": 5,
+      "packages/memory-graph/src/__tests__/labels-layering.test.ts": 5,
+      "packages/tools/test/claude-memory-real-example.ts": 5,
+      "apps/mcp/e2e/list-memories.test.ts": 4,
+      "packages/docs-test/tests/integrations/openai-sdk.ts": 4,
+      "packages/memory-graph/src/__tests__/graph-data-utils.test.ts": 4,
+      "packages/tools/src/tools.test.ts": 4,
+      "packages/tools/test/chatapp/app/openai-chat/[chatId]/page.tsx": 4,
+      "packages/agent-framework-python/tests/test_middleware.py": 3,
+      "packages/docs-test/tests/integrations/openai-sdk.py": 3,
+      "packages/docs-test/tests/python/quickstart.py": 3,
+      "packages/memory-graph/src/__tests__/node-hover-popover.test.tsx": 3,
+      "packages/tools/test/v5-fetch.ts": 3,
+      "apps/mcp/e2e/memory.test.ts": 2,
+      "apps/mcp/e2e/oauth.test.ts": 2,
+      "apps/mcp/e2e/widgets.test.ts": 2,
+      "packages/agent-framework-python/tests/test_connection.py": 2,
+      "packages/agent-framework-python/tests/test_tools.py": 2,
+      "packages/docs-test/tests/integrations/ai-sdk.ts": 2,
+      "packages/openai-sdk-python/test_integration.py": 2,
+      "packages/pipecat-sdk-python/tests/conftest.py": 2,
+      "packages/tools/test/test-memory-tool.ts": 2,
+      "apps/mcp/src/server/auth/rbac.test.ts": 1,
+      "packages/memory-graph/src/__tests__/input-handler-touch.test.ts": 1,
+      "packages/tools/test/chatapp/app/api/openai-chat/route.ts": 1,
+      "packages/tools/test/chatapp/app/api/stream/route.ts": 1,
+      "packages/tools/test/openai-middleware.unit.test.ts": 1,
+      "packages/tools/test/openai-responses-test.ts": 1,
+      "packages/tools/test/voltagent.unit.test.ts": 1
+    },
+    "tests_with_unproven_call_sites_total": 71,
+    "tests_with_unproven_call_sites_truncated": false,
+    "reverse_reach_truncated": false,
+    "test_visibility": {
+      "css": {
+        "files": 5,
+        "test_files": 1
+      },
+      "js": {
+        "files": 1,
+        "test_files": 0
+      },
+      "jsx": {
+        "files": 3,
+        "test_files": 0
+      },
+      "mjs": {
+        "files": 4,
+        "test_files": 2
+      },
+      "python": {
+        "files": 60,
+        "test_files": 29
+      },
+      "ts": {
+        "files": 208,
+        "test_files": 58
+      },
+      "tsx": {
+        "files": 122,
+        "test_files": 7
+      }
+    },
+    "warnings": [
+      "no test-path files of language js are in the bundle: its tests cannot be mapped (see guide.framework_notes.test_sources)",
+      "no test-path files of language jsx are in the bundle: its tests cannot be mapped (see guide.framework_notes.test_sources)"
+    ],
+    "notes": [
+      "A test is a symbol whose file is a test path (directory markers, Go *_test.go, pytest test_*.py / *_test.py, __tests__/). basis call_graph: every hop is a resolved call; framework_relation: the chain crosses REGISTERS / CROSS_RUNTIME_CALL / EVENT_PUBLISHES / GENERATED_BINDING / ORM_ACCESS / MIDDLEWARE hops.",
+      "tests_with_unproven_call_sites counts UNRESOLVED/AMBIGUOUS call sites inside test files: those tests may also be affected but the bundle cannot prove it.",
+      "With include_candidates, chains may also cross candidate edges (call_graph.candidate_edges: the one method of the repository with the called name, receiver type unknown); such tests have basis candidate."
+    ]
+  }
+}

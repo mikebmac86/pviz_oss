@@ -1,0 +1,188 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "scc_summary",
+  "generated_at": "2026-12-12T13:17:27.432537+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "leveldb",
+    "node_count": 133,
+    "edge_count": 1187
+  },
+  "params": {
+    "command": "scc-summary"
+  },
+  "result": {
+    "summary": {
+      "total_nodes": 133,
+      "total_edges": 1187,
+      "total_sccs": 9,
+      "nontrivial_sccs": 9,
+      "cycle_nodes": 21,
+      "largest_scc_size": 4
+    },
+    "size_distribution": {
+      "2": 7,
+      "3-5": 2,
+      "6-10": 0,
+      "11-25": 0,
+      "26-50": 0,
+      "51+": 0
+    },
+    "largest_sccs": [
+      {
+        "scc_id": "include/leveldb/table_builder.h",
+        "size": 4,
+        "common_prefix": "",
+        "top_directories": {
+          "table": 3,
+          "include/leveldb": 1
+        },
+        "top_directories_total": 2,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "include/leveldb/table_builder.h",
+          "table/format.cc",
+          "table/format.h",
+          "table/table_builder.cc"
+        ],
+        "sample_nodes_total": 4,
+        "sample_nodes_truncated": false
+      },
+      {
+        "scc_id": "db/version_edit.cc",
+        "size": 3,
+        "common_prefix": "db",
+        "top_directories": {
+          "": 3
+        },
+        "top_directories_total": 1,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "db/version_edit.cc",
+          "db/version_edit.h",
+          "db/version_set.h"
+        ],
+        "sample_nodes_total": 3,
+        "sample_nodes_truncated": false
+      },
+      {
+        "scc_id": "db/db_impl.cc",
+        "size": 2,
+        "common_prefix": "db",
+        "top_directories": {
+          "": 2
+        },
+        "top_directories_total": 1,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "db/db_impl.cc",
+          "db/db_iter.cc"
+        ],
+        "sample_nodes_total": 2,
+        "sample_nodes_truncated": false
+      },
+      {
+        "scc_id": "db/dbformat.cc",
+        "size": 2,
+        "common_prefix": "db",
+        "top_directories": {
+          "": 2
+        },
+        "top_directories_total": 1,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "db/dbformat.cc",
+          "db/dbformat.h"
+        ],
+        "sample_nodes_total": 2,
+        "sample_nodes_truncated": false
+      },
+      {
+        "scc_id": "include/leveldb/env.h",
+        "size": 2,
+        "common_prefix": "",
+        "top_directories": {
+          "include/leveldb": 1,
+          "util": 1
+        },
+        "top_directories_total": 2,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "include/leveldb/env.h",
+          "util/env.cc"
+        ],
+        "sample_nodes_total": 2,
+        "sample_nodes_truncated": false
+      },
+      {
+        "scc_id": "include/leveldb/status.h",
+        "size": 2,
+        "common_prefix": "",
+        "top_directories": {
+          "include/leveldb": 1,
+          "util": 1
+        },
+        "top_directories_total": 2,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "include/leveldb/status.h",
+          "util/status.cc"
+        ],
+        "sample_nodes_total": 2,
+        "sample_nodes_truncated": false
+      },
+      {
+        "scc_id": "util/arena.cc",
+        "size": 2,
+        "common_prefix": "util",
+        "top_directories": {
+          "": 2
+        },
+        "top_directories_total": 1,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "util/arena.cc",
+          "util/arena.h"
+        ],
+        "sample_nodes_total": 2,
+        "sample_nodes_truncated": false
+      },
+      {
+        "scc_id": "util/coding.cc",
+        "size": 2,
+        "common_prefix": "util",
+        "top_directories": {
+          "": 2
+        },
+        "top_directories_total": 1,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "util/coding.cc",
+          "util/coding.h"
+        ],
+        "sample_nodes_total": 2,
+        "sample_nodes_truncated": false
+      },
+      {
+        "scc_id": "util/crc32c.cc",
+        "size": 2,
+        "common_prefix": "util",
+        "top_directories": {
+          "": 2
+        },
+        "top_directories_total": 1,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "util/crc32c.cc",
+          "util/crc32c.h"
+        ],
+        "sample_nodes_total": 2,
+        "sample_nodes_truncated": false
+      }
+    ],
+    "largest_sccs_total": 9,
+    "largest_sccs_truncated": false,
+    "warnings": []
+  }
+}

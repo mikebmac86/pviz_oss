@@ -1,0 +1,1254 @@
+{
+  "modes": [
+    "affected-tests",
+    "blast-radius",
+    "call-diagnostics",
+    "code-quality",
+    "cycles",
+    "dependency-path",
+    "directories",
+    "edges",
+    "entrypoints",
+    "external-deps",
+    "framework-target",
+    "frameworks",
+    "full",
+    "hubs",
+    "nodes",
+    "semantics",
+    "symbol",
+    "tests"
+  ],
+  "schema": "pviz.slice_params_contract/1",
+  "slice_ids": [
+    "affected-tests",
+    "blast-radius",
+    "call-diagnostics",
+    "dead-code",
+    "directory-metrics",
+    "directory-tree",
+    "duplicates",
+    "edge-list",
+    "edge-summary",
+    "entrypoint-candidates",
+    "external-deps",
+    "framework-detail",
+    "framework-diagnostics",
+    "framework-inventory",
+    "framework-path",
+    "framework-summary",
+    "hub-summary",
+    "language-facts",
+    "language-facts-summary",
+    "node-list",
+    "node-summary",
+    "scc-graph",
+    "scc-list",
+    "scc-summary",
+    "shortest-path",
+    "symbol-detail",
+    "symbol-list",
+    "test-list",
+    "test-summary"
+  ],
+  "slices": {
+    "affected-tests": {
+      "kind": "flag",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "depth": {
+            "default": 8,
+            "maximum": 50,
+            "minimum": 0,
+            "title": "Depth",
+            "type": "integer"
+          },
+          "file": {
+            "anyOf": [
+              {
+                "maxLength": 500,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "File"
+          },
+          "includeCandidates": {
+            "default": false,
+            "title": "Includecandidates",
+            "type": "boolean"
+          },
+          "match": {
+            "default": "exact",
+            "enum": [
+              "exact",
+              "suffix",
+              "contains"
+            ],
+            "title": "Match",
+            "type": "string"
+          },
+          "maxNodes": {
+            "default": 5000,
+            "maximum": 100000,
+            "minimum": 1,
+            "title": "Maxnodes",
+            "type": "integer"
+          },
+          "maxRows": {
+            "default": 100,
+            "maximum": 100000,
+            "minimum": 0,
+            "title": "Maxrows",
+            "type": "integer"
+          },
+          "symbol": {
+            "anyOf": [
+              {
+                "maxLength": 500,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Symbol"
+          }
+        },
+        "title": "AffectedTestsParams",
+        "type": "object"
+      }
+    },
+    "blast-radius": {
+      "kind": "core",
+      "schema": {
+        "properties": {
+          "depth": {
+            "default": 2,
+            "maximum": 25,
+            "minimum": 0,
+            "title": "Depth",
+            "type": "integer"
+          },
+          "direction": {
+            "default": "both",
+            "enum": [
+              "outgoing",
+              "incoming",
+              "both"
+            ],
+            "title": "Direction",
+            "type": "string"
+          },
+          "maxEdges": {
+            "default": 2000,
+            "maximum": 500000,
+            "minimum": 0,
+            "title": "Maxedges",
+            "type": "integer"
+          },
+          "maxNodes": {
+            "default": 500,
+            "maximum": 100000,
+            "minimum": 1,
+            "title": "Maxnodes",
+            "type": "integer"
+          },
+          "targetNodeId": {
+            "minLength": 1,
+            "title": "Targetnodeid",
+            "type": "string"
+          }
+        },
+        "required": [
+          "targetNodeId"
+        ],
+        "title": "BlastRadiusParams",
+        "type": "object"
+      }
+    },
+    "call-diagnostics": {
+      "kind": "flag",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "identityOnly": {
+            "default": false,
+            "title": "Identityonly",
+            "type": "boolean"
+          },
+          "language": {
+            "anyOf": [
+              {
+                "items": {
+                  "enum": [
+                    "cpp",
+                    "csharp",
+                    "go",
+                    "java",
+                    "kotlin",
+                    "php",
+                    "python",
+                    "ruby",
+                    "rust",
+                    "scala",
+                    "swift",
+                    "typescript_javascript"
+                  ],
+                  "type": "string"
+                },
+                "maxItems": 7,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Language"
+          },
+          "match": {
+            "default": "exact",
+            "enum": [
+              "exact",
+              "suffix",
+              "contains"
+            ],
+            "title": "Match",
+            "type": "string"
+          },
+          "maxRows": {
+            "default": 500,
+            "maximum": 100000,
+            "minimum": 0,
+            "title": "Maxrows",
+            "type": "integer"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 20,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Reason"
+          },
+          "status": {
+            "anyOf": [
+              {
+                "items": {
+                  "enum": [
+                    "RESOLVED_INTERNAL",
+                    "UNRESOLVED",
+                    "AMBIGUOUS",
+                    "EXTERNAL",
+                    "DYNAMIC",
+                    "MACRO",
+                    "all"
+                  ],
+                  "type": "string"
+                },
+                "maxItems": 6,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Status"
+          },
+          "symbol": {
+            "anyOf": [
+              {
+                "maxLength": 500,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Symbol"
+          }
+        },
+        "title": "CallDiagnosticsParams",
+        "type": "object"
+      }
+    },
+    "dead-code": {
+      "kind": "flag",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "findingType": {
+            "anyOf": [
+              {
+                "items": {
+                  "enum": [
+                    "unused_function",
+                    "unused_class",
+                    "unused_method",
+                    "unused_variable",
+                    "unused_import",
+                    "unused_export",
+                    "dead_module"
+                  ],
+                  "type": "string"
+                },
+                "maxItems": 7,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Findingtype"
+          },
+          "includeTests": {
+            "default": false,
+            "title": "Includetests",
+            "type": "boolean"
+          },
+          "maxRows": {
+            "default": 200,
+            "maximum": 100000,
+            "minimum": 1,
+            "title": "Maxrows",
+            "type": "integer"
+          },
+          "minConfidence": {
+            "default": 0.0,
+            "maximum": 1.0,
+            "minimum": 0.0,
+            "title": "Minconfidence",
+            "type": "number"
+          },
+          "pathPrefix": {
+            "anyOf": [
+              {
+                "maxLength": 500,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Pathprefix"
+          }
+        },
+        "title": "DeadCodeParams",
+        "type": "object"
+      }
+    },
+    "directory-metrics": {
+      "kind": "core",
+      "schema": {
+        "properties": {
+          "maxDepth": {
+            "anyOf": [
+              {
+                "maximum": 100,
+                "minimum": 0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Maxdepth"
+          },
+          "minNodes": {
+            "default": 1,
+            "maximum": 1000000,
+            "minimum": 1,
+            "title": "Minnodes",
+            "type": "integer"
+          }
+        },
+        "title": "DirectorySliceParams",
+        "type": "object"
+      }
+    },
+    "directory-tree": {
+      "kind": "core",
+      "schema": {
+        "properties": {
+          "maxDepth": {
+            "anyOf": [
+              {
+                "maximum": 100,
+                "minimum": 0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Maxdepth"
+          },
+          "minNodes": {
+            "default": 1,
+            "maximum": 1000000,
+            "minimum": 1,
+            "title": "Minnodes",
+            "type": "integer"
+          }
+        },
+        "title": "DirectorySliceParams",
+        "type": "object"
+      }
+    },
+    "duplicates": {
+      "kind": "flag",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "crossZoneOnly": {
+            "default": false,
+            "title": "Crosszoneonly",
+            "type": "boolean"
+          },
+          "match": {
+            "anyOf": [
+              {
+                "items": {
+                  "enum": [
+                    "exact_normalized",
+                    "near_miss"
+                  ],
+                  "type": "string"
+                },
+                "maxItems": 2,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Match"
+          },
+          "maxRows": {
+            "default": 100,
+            "maximum": 100000,
+            "minimum": 1,
+            "title": "Maxrows",
+            "type": "integer"
+          },
+          "minLines": {
+            "default": 0,
+            "maximum": 100000,
+            "minimum": 0,
+            "title": "Minlines",
+            "type": "integer"
+          },
+          "minSimilarity": {
+            "default": 0.0,
+            "maximum": 1.0,
+            "minimum": 0.0,
+            "title": "Minsimilarity",
+            "type": "number"
+          },
+          "pathPrefix": {
+            "anyOf": [
+              {
+                "maxLength": 500,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Pathprefix"
+          }
+        },
+        "title": "DuplicatesParams",
+        "type": "object"
+      }
+    },
+    "entrypoint-candidates": {
+      "kind": "core",
+      "schema": {
+        "properties": {
+          "highOutgoingMin": {
+            "default": 10,
+            "maximum": 10000,
+            "minimum": 0,
+            "title": "Highoutgoingmin",
+            "type": "integer"
+          },
+          "lowIncomingMax": {
+            "default": 1,
+            "maximum": 10000,
+            "minimum": 0,
+            "title": "Lowincomingmax",
+            "type": "integer"
+          },
+          "topN": {
+            "default": 100,
+            "maximum": 10000,
+            "minimum": 1,
+            "title": "Topn",
+            "type": "integer"
+          }
+        },
+        "title": "EntrypointCandidateParams",
+        "type": "object"
+      }
+    },
+    "external-deps": {
+      "kind": "flag",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "kind": {
+            "default": "third_party",
+            "enum": [
+              "third_party",
+              "stdlib",
+              "all"
+            ],
+            "title": "Kind",
+            "type": "string"
+          },
+          "language": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 20,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Language"
+          },
+          "package": {
+            "anyOf": [
+              {
+                "maxLength": 500,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Package"
+          },
+          "pathPrefix": {
+            "anyOf": [
+              {
+                "maxLength": 500,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Pathprefix"
+          },
+          "sampleFiles": {
+            "default": 5,
+            "maximum": 1000,
+            "minimum": 0,
+            "title": "Samplefiles",
+            "type": "integer"
+          },
+          "topN": {
+            "default": 100,
+            "maximum": 10000,
+            "minimum": 1,
+            "title": "Topn",
+            "type": "integer"
+          }
+        },
+        "title": "ExternalDepsParams",
+        "type": "object"
+      }
+    },
+    "framework-detail": {
+      "kind": "flag",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "match": {
+            "default": "exact",
+            "enum": [
+              "exact",
+              "suffix",
+              "contains"
+            ],
+            "title": "Match",
+            "type": "string"
+          },
+          "maxRows": {
+            "default": 50,
+            "maximum": 100000,
+            "minimum": 0,
+            "title": "Maxrows",
+            "type": "integer"
+          },
+          "target": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Target",
+            "type": "string"
+          }
+        },
+        "required": [
+          "target"
+        ],
+        "title": "FrameworkDetailParams",
+        "type": "object"
+      }
+    },
+    "framework-diagnostics": {
+      "kind": "flag",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "framework": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 20,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Framework"
+          },
+          "language": {
+            "anyOf": [
+              {
+                "items": {
+                  "enum": [
+                    "cpp",
+                    "csharp",
+                    "go",
+                    "java",
+                    "kotlin",
+                    "php",
+                    "python",
+                    "ruby",
+                    "rust",
+                    "scala",
+                    "swift",
+                    "typescript_javascript"
+                  ],
+                  "type": "string"
+                },
+                "maxItems": 7,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Language"
+          },
+          "maxRows": {
+            "default": 200,
+            "maximum": 100000,
+            "minimum": 0,
+            "title": "Maxrows",
+            "type": "integer"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 20,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Reason"
+          },
+          "status": {
+            "anyOf": [
+              {
+                "items": {
+                  "enum": [
+                    "AMBIGUOUS",
+                    "UNRESOLVED",
+                    "EXTERNAL"
+                  ],
+                  "type": "string"
+                },
+                "maxItems": 3,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Status"
+          }
+        },
+        "title": "FrameworkDiagnosticsParams",
+        "type": "object"
+      }
+    },
+    "framework-inventory": {
+      "kind": "flag",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "framework": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 20,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Framework"
+          },
+          "kind": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Kind"
+          },
+          "language": {
+            "anyOf": [
+              {
+                "items": {
+                  "enum": [
+                    "cpp",
+                    "csharp",
+                    "go",
+                    "java",
+                    "kotlin",
+                    "php",
+                    "python",
+                    "ruby",
+                    "rust",
+                    "scala",
+                    "swift",
+                    "typescript_javascript"
+                  ],
+                  "type": "string"
+                },
+                "maxItems": 7,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Language"
+          },
+          "match": {
+            "default": "exact",
+            "enum": [
+              "exact",
+              "suffix",
+              "contains"
+            ],
+            "title": "Match",
+            "type": "string"
+          },
+          "maxRows": {
+            "default": 200,
+            "maximum": 100000,
+            "minimum": 0,
+            "title": "Maxrows",
+            "type": "integer"
+          },
+          "status": {
+            "anyOf": [
+              {
+                "items": {
+                  "enum": [
+                    "EXACT",
+                    "AMBIGUOUS",
+                    "UNRESOLVED",
+                    "EXTERNAL"
+                  ],
+                  "type": "string"
+                },
+                "maxItems": 4,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Status"
+          },
+          "symbol": {
+            "anyOf": [
+              {
+                "maxLength": 500,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Symbol"
+          }
+        },
+        "title": "FrameworkInventoryParams",
+        "type": "object"
+      }
+    },
+    "framework-path": {
+      "kind": "flag",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "depth": {
+            "default": 6,
+            "maximum": 50,
+            "minimum": 0,
+            "title": "Depth",
+            "type": "integer"
+          },
+          "match": {
+            "default": "exact",
+            "enum": [
+              "exact",
+              "suffix",
+              "contains"
+            ],
+            "title": "Match",
+            "type": "string"
+          },
+          "maxNodes": {
+            "default": 500,
+            "maximum": 100000,
+            "minimum": 1,
+            "title": "Maxnodes",
+            "type": "integer"
+          },
+          "maxPaths": {
+            "default": 20,
+            "maximum": 1000,
+            "minimum": 1,
+            "title": "Maxpaths",
+            "type": "integer"
+          },
+          "maxRows": {
+            "default": 50,
+            "maximum": 100000,
+            "minimum": 0,
+            "title": "Maxrows",
+            "type": "integer"
+          },
+          "target": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Target",
+            "type": "string"
+          },
+          "testDepth": {
+            "default": 8,
+            "maximum": 50,
+            "minimum": 0,
+            "title": "Testdepth",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "target"
+        ],
+        "title": "FrameworkPathParams",
+        "type": "object"
+      }
+    },
+    "framework-summary": {
+      "kind": "flag",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "framework": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 20,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Framework"
+          },
+          "language": {
+            "anyOf": [
+              {
+                "items": {
+                  "enum": [
+                    "cpp",
+                    "csharp",
+                    "go",
+                    "java",
+                    "kotlin",
+                    "php",
+                    "python",
+                    "ruby",
+                    "rust",
+                    "scala",
+                    "swift",
+                    "typescript_javascript"
+                  ],
+                  "type": "string"
+                },
+                "maxItems": 7,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Language"
+          },
+          "maxRows": {
+            "default": 200,
+            "maximum": 100000,
+            "minimum": 0,
+            "title": "Maxrows",
+            "type": "integer"
+          }
+        },
+        "title": "FrameworkSummaryParams",
+        "type": "object"
+      }
+    },
+    "hub-summary": {
+      "kind": "core",
+      "schema": {
+        "properties": {
+          "topN": {
+            "default": 25,
+            "maximum": 10000,
+            "minimum": 1,
+            "title": "Topn",
+            "type": "integer"
+          },
+          "topReasonN": {
+            "default": 8,
+            "maximum": 1000,
+            "minimum": 1,
+            "title": "Topreasonn",
+            "type": "integer"
+          }
+        },
+        "title": "HubSummaryParams",
+        "type": "object"
+      }
+    },
+    "language-facts": {
+      "kind": "core",
+      "schema": {
+        "properties": {
+          "includeEmpty": {
+            "default": false,
+            "title": "Includeempty",
+            "type": "boolean"
+          }
+        },
+        "title": "LanguageFactsParams",
+        "type": "object"
+      }
+    },
+    "language-facts-summary": {
+      "kind": "core",
+      "schema": {
+        "properties": {
+          "topN": {
+            "default": 25,
+            "maximum": 10000,
+            "minimum": 1,
+            "title": "Topn",
+            "type": "integer"
+          }
+        },
+        "title": "LanguageFactsSummaryParams",
+        "type": "object"
+      }
+    },
+    "scc-graph": {
+      "kind": "core",
+      "schema": {
+        "properties": {
+          "topDirectoryN": {
+            "default": 8,
+            "maximum": 1000,
+            "minimum": 1,
+            "title": "Topdirectoryn",
+            "type": "integer"
+          },
+          "topN": {
+            "default": 25,
+            "maximum": 10000,
+            "minimum": 1,
+            "title": "Topn",
+            "type": "integer"
+          },
+          "topReasonN": {
+            "default": 8,
+            "maximum": 1000,
+            "minimum": 1,
+            "title": "Topreasonn",
+            "type": "integer"
+          }
+        },
+        "title": "SccGraphParams",
+        "type": "object"
+      }
+    },
+    "shortest-path": {
+      "kind": "flag",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "direction": {
+            "default": "forward",
+            "enum": [
+              "forward",
+              "reverse",
+              "undirected"
+            ],
+            "title": "Direction",
+            "type": "string"
+          },
+          "fromNode": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Fromnode",
+            "type": "string"
+          },
+          "maxPaths": {
+            "default": 5,
+            "maximum": 50,
+            "minimum": 1,
+            "title": "Maxpaths",
+            "type": "integer"
+          },
+          "toNode": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Tonode",
+            "type": "string"
+          }
+        },
+        "required": [
+          "fromNode",
+          "toNode"
+        ],
+        "title": "ShortestPathParams",
+        "type": "object"
+      }
+    },
+    "symbol-detail": {
+      "kind": "core",
+      "schema": {
+        "properties": {
+          "includeNeighbors": {
+            "default": true,
+            "title": "Includeneighbors",
+            "type": "boolean"
+          },
+          "match": {
+            "default": "exact",
+            "enum": [
+              "exact",
+              "suffix",
+              "contains"
+            ],
+            "title": "Match",
+            "type": "string"
+          },
+          "maxEdges": {
+            "default": 500,
+            "maximum": 500000,
+            "minimum": 0,
+            "title": "Maxedges",
+            "type": "integer"
+          },
+          "symbol": {
+            "minLength": 1,
+            "title": "Symbol",
+            "type": "string"
+          }
+        },
+        "required": [
+          "symbol"
+        ],
+        "title": "SymbolDetailParams",
+        "type": "object"
+      }
+    },
+    "symbol-list": {
+      "kind": "core",
+      "schema": {
+        "properties": {
+          "frameworkRole": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Frameworkrole"
+          },
+          "kind": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Kind"
+          },
+          "language": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Language"
+          },
+          "maxRows": {
+            "default": 0,
+            "maximum": 1000000,
+            "minimum": 0,
+            "title": "Maxrows",
+            "type": "integer"
+          }
+        },
+        "title": "SymbolListParams",
+        "type": "object"
+      }
+    },
+    "test-list": {
+      "kind": "core",
+      "schema": {
+        "properties": {
+          "includeFixturesAsTests": {
+            "default": true,
+            "title": "Includefixturesastests",
+            "type": "boolean"
+          },
+          "includeTestToTestEdges": {
+            "default": false,
+            "title": "Includetesttotestedges",
+            "type": "boolean"
+          },
+          "maxEdges": {
+            "default": 0,
+            "maximum": 500000,
+            "minimum": 0,
+            "title": "Maxedges",
+            "type": "integer"
+          }
+        },
+        "title": "TestListParams",
+        "type": "object"
+      }
+    },
+    "test-summary": {
+      "kind": "core",
+      "schema": {
+        "properties": {
+          "includeFixturesAsTests": {
+            "default": true,
+            "title": "Includefixturesastests",
+            "type": "boolean"
+          },
+          "includeTestToTestEdges": {
+            "default": false,
+            "title": "Includetesttotestedges",
+            "type": "boolean"
+          },
+          "topN": {
+            "default": 100,
+            "maximum": 10000,
+            "minimum": 1,
+            "title": "Topn",
+            "type": "integer"
+          },
+          "untouchedDirectoryTopN": {
+            "default": 50,
+            "maximum": 10000,
+            "minimum": 0,
+            "title": "Untoucheddirectorytopn",
+            "type": "integer"
+          }
+        },
+        "title": "TestSummaryParams",
+        "type": "object"
+      }
+    }
+  },
+  "source": "backend/schemas/slices.py (CORE_PARAM_MODELS, FLAG_PARAM_MODELS); generated by dev/ci/slice_params_contract.py, do not edit"
+}

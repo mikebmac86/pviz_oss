@@ -1,0 +1,70 @@
+# deploy/docker-compose.readonly.yml - read-only root filesystems (REMEDIATION Phase 2, item 2).
+#
+# An overlay on docker-compose.yml, off by default. Switch it on for a release with
+#     PVIZ_COMPOSE_FILES=docker-compose.yml:docker-compose.readonly.yml       (read by deploy.sh)
+# and off again by removing the second file: no image or data change is involved.
+#
+# What it does: every application container gets a read-only root filesystem, so nothing a
+# request or an analyzed repository does can change the code, the helpers or the interpreter
+# the container runs. Whatever a process must write goes to an explicit, size-capped place:
+#
+#   api, reconciler, migrate, frontend   /tmp is a small memory-backed tmpfs (it counts against
+#                                        the container's memory limit; these processes write
+#                                        kilobytes there: a heartbeat, a few temp files).
+#   worker, worker_slice                 /tmp is a NAMED VOLUME on the host's disk, not a tmpfs.
+#                                        A clone plus the analyzer's scratch directory
+#                                        ($PVIZ_WORK_DIR/<job>, default /tmp/pviz-jobs) can be
+#                                        hundreds of MiB; in a tmpfs that would come out of the
+#                                        worker's 1,792 MiB memory limit and turn a large
+#                                        repository into an out-of-memory kill.
+#                                        The volumes are scratch: the worker removes a job's
+#                                        directories when the job ends, and they can be deleted
+#                                        whenever the workers are stopped.
+#
+# BEFORE THE FIRST USE (owner):
+#   1. `grep -n 'PVIZ_WORK_DIR\|PVIZ_EMAIL_OUTPUT_DIR\|TMPDIR' ../env/prod.env`: every path a
+#      backend process writes must be under /tmp. If prod.env points PVIZ_WORK_DIR elsewhere,
+#      either move it under /tmp or add a volume for that path here.
+#   2. Free disk for the two scratch volumes (the largest clone admitted by PVIZ_QUOTA_MAX_REPO_BYTES,
+#      twice: the clone and the analyzer's working copy).
+#   3. Run dev/phase2/hardening_probe.sh against the release's backend image: it boots this file
+#      with throwaway dependencies and reports every service's health.
+#
+# Verified 2026-11-12 (engine fork-local-142): the engine suite (546 tests) and three corpus
+# analyses give identical results under a read-only root with a writable /tmp.
+
+x-readonly-small: &readonly-small
+  read_only: true
+  tmpfs:
+    - /tmp:rw,noexec,nosuid,nodev,size=${PVIZ_SMALL_TMPFS_SIZE:-64m},mode=1777
+
+services:
+  migrate:
+    <<: *readonly-small
+
+  api:
+    <<: *readonly-small
+
+  reconciler:
+    <<: *readonly-small
+
+  worker:
+    read_only: true
+    volumes:
+      - worker_scratch:/tmp
+
+  worker_slice:
+    read_only: true
+    volumes:
+      - worker_slice_scratch:/tmp
+
+  frontend:
+    read_only: true
+    tmpfs:
+      # Next.js standalone writes its image / fetch cache under .next/cache when it can; with a
+      # read-only root it serves without that cache. /tmp only.
+      - /tmp:rw,noexec,nosuid,nodev,size=${PVIZ_SMALL_TMPFS_SIZE:-64m},mode=1777
+
+volumes:
+  worker_scratch:
+  worker_slice_scratch:

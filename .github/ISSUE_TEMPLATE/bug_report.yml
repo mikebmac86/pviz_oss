@@ -1,0 +1,43 @@
+name: Bug report
+description: Something does not work as documented, or an analysis result looks wrong.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. **Security problems: do not use this form.** See SECURITY.md for the private route.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did you see it?
+      options:
+        - The hosted service (pvizgenerator.com)
+        - The local CLI (cli/pviz.py)
+        - A self-hosted deployment
+        - The tests or CI
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: For a wrong analysis result, the smallest repository (or a link to a public one, with the commit) that shows it, and the language involved.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The commit you built, or the release shown on the job page.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or error text
+      description: Remove tokens, passwords and private repository names first.
+      render: text

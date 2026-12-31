@@ -1,0 +1,39 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "scc_summary",
+  "generated_at": "2026-12-12T13:16:37.666474+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "fastify",
+    "node_count": 288,
+    "edge_count": 484
+  },
+  "params": {
+    "command": "scc-summary"
+  },
+  "result": {
+    "summary": {
+      "total_nodes": 288,
+      "total_edges": 484,
+      "total_sccs": 0,
+      "nontrivial_sccs": 0,
+      "cycle_nodes": 0,
+      "largest_scc_size": 0
+    },
+    "size_distribution": {
+      "2": 0,
+      "3-5": 0,
+      "6-10": 0,
+      "11-25": 0,
+      "26-50": 0,
+      "51+": 0
+    },
+    "largest_sccs": [],
+    "largest_sccs_total": 0,
+    "largest_sccs_truncated": false,
+    "warnings": [
+      "No precomputed nontrivial SCCs found in bundle node facts. Expected node.scc_id and node.scc_size fields."
+    ]
+  }
+}

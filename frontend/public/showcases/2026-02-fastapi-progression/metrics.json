@@ -1,0 +1,277 @@
+{
+  "meta": {
+    "schemaVersion": "showcase-metrics@v1",
+    "generatedAt": "2026-02-23",
+    "pvizSchema": "pviz-llm-bundle@v1.1",
+    "bundle": {
+      "nodeCount": 1079,
+      "edgeCount": 1203
+    }
+  },
+  "blocks": [
+    {
+      "id": "callout-what",
+      "type": "callout",
+      "tone": "info",
+      "title": "What this showcase is",
+      "text": "A monthly featured case study. The report is the narrative. The compressed bundle is the evidence. Snapshots were generated using PViz against nine tagged FastAPI releases spanning v0.20 through v0.129."
+    },
+    {
+      "id": "narrative-summary",
+      "type": "narrative",
+      "title": "Executive Summary",
+      "markdown": "This report traces the structural evolution of the FastAPI framework across nine dependency-graph snapshots spanning v0.20 through v0.129. The analysis covers scale growth, coupling patterns, cycle health, test investment, and the major architectural events that shaped the codebase over time.\n\nThe FastAPI story is one of disciplined early growth, a clean architectural event (cycle resolution) in mid-development, mounting complexity pressure from a dominant God Module (routing.py), a dramatic structural stress event (Pydantic v2 migration), and a confident resolution (v1 compatibility dropped). The codebase ends this arc structurally heavier but strategically cleaner.\n\nScale: 299 nodes / 13,696 LOC at v0.20 grew to 1,079 nodes / 88,232 LOC at v0.129 — a 3.6x file count increase and 6.4x LOC increase. The largest SCC never exceeded 3 nodes, and the one clean resolution at v0.61 remains the only time in the series it hit zero."
+    },
+    {
+      "id": "divider-progression",
+      "type": "divider",
+      "label": "Progression"
+    },
+    {
+      "id": "timeline-events",
+      "type": "timeline",
+      "title": "Architectural Events",
+      "caption": "Key structural inflection points across the nine-snapshot series.",
+      "events": [
+        {
+          "version": "v0.20",
+          "label": "Baseline",
+          "severity": "minor",
+          "detail": "299 nodes, 13,696 LOC. Clean DAG, 3-node SCC already present. Edges track nodes 1:1. Low fan-out across the board."
+        },
+        {
+          "version": "v0.41",
+          "label": "Test surge",
+          "severity": "minor",
+          "detail": "Test/source ratio jumped 0.444→0.593. 63% more test files vs 22% source growth. Healthiest growth cycle in the series — coupling ratio flat, no new architectural debt."
+        },
+        {
+          "version": "v0.61",
+          "label": "Cycle resolved",
+          "severity": "major",
+          "detail": "The original 3-node SCC was cleanly eliminated — cycle nodes hit zero for the first and only time in the series. Edge count jumped due to schema expansion (docs_src→tests linkage), not raw coupling growth."
+        },
+        {
+          "version": "v0.69",
+          "label": "Exhaustive testing era",
+          "severity": "minor",
+          "detail": "LOC spiked +42% driven almost entirely by a single 6,519 LOC exhaustive test file. Structural growth was minimal. routing.py crossed 1,000 LOC for the first time."
+        },
+        {
+          "version": "v0.85.2",
+          "label": "First stress signals",
+          "severity": "major",
+          "detail": "Cycle returned (routing→utils→dependencies/utils, SCC-3). applications.py broke its zero-dependency streak, absorbing 12 imports in one cycle. routing.py fan-out reached 12. Test ratio dipped for the first time."
+        },
+        {
+          "version": "v0.104.1",
+          "label": "Pydantic v2 migration",
+          "severity": "major",
+          "detail": "LOC nearly doubled (+84%). routing.py: 1,177→3,658 LOC (+211%). applications.py: 814→3,778 LOC (+364%). Complexity exploded within files, not between them — internal edges grew only 13%."
+        },
+        {
+          "version": "v0.115",
+          "label": "Post-migration stabilization",
+          "severity": "moderate",
+          "detail": "Growth returned to single digits. CLI added (fastapi/cli.py, fastapi/__main__.py). _compat.py held at 553 LOC — becoming a permanent abstraction, not a transitional shim."
+        },
+        {
+          "version": "v0.119",
+          "label": "v1/v2 dual runtime",
+          "severity": "major",
+          "detail": "_compat.py replaced by a 6-file _compat/ package (1,139 LOC) with explicit v1.py and v2.py branches. temp_pydantic_v1_params.py appeared (679 LOC, 8 classes) and joined the core cycle. Internal edges jumped +15."
+        },
+        {
+          "version": "v0.129",
+          "label": "Pydantic v1 dropped",
+          "severity": "moderate",
+          "detail": "temp_pydantic_v1_params.py removed as promised. _compat/ cut in half (1,139→564 LOC). PydanticV1NotSupportedError added to exceptions.py. Classes dropped 21% (784→619). Test/source ratio hit all-time high: 0.789."
+        }
+      ]
+    },
+    {
+      "id": "callout-canary",
+      "type": "callout",
+      "tone": "warning",
+      "title": "v0.85.2 was the canary",
+      "text": "The cycle, the applications.py fan-out break, and routing.py's growing mass all appeared in the same snapshot — a convergence of technical debt that foreshadowed the structural complexity of the Pydantic migration ahead."
+    },
+    {
+      "id": "divider-metrics",
+      "type": "divider",
+      "label": "Metrics"
+    },
+    {
+      "id": "table-master",
+      "type": "table",
+      "title": "Master Metrics — All Versions",
+      "caption": "* v0.61 edge count reflects addition of docs_src→test linkage edges in PViz schema, not an increase in import coupling. FastAPI internal edges (fastapi/→fastapi/) grew from ~30 to 54 that cycle. † v0.119 node/edge/LOC decreases are tutorial reorganization artifacts (docs_src variant files consolidated), not real production code deletions.",
+      "columns": ["Metric", "v0.20", "v0.41", "v0.61", "v0.69", "v0.85.2", "v0.104.1", "v0.115", "v0.119", "v0.129"],
+      "rows": [
+        ["Nodes (files)",      299,    403,    538,    588,    805,    1200,   1309,   1177,   1079],
+        ["Edges",              233,    313,    "641*", 723,    1040,   1764,   1834,   "1393†", 1203],
+        ["Total LOC",          13696,  19754,  26147,  37215,  50551,  93212,  97991,  "83253†", 88232],
+        ["Functions",          613,    977,    1372,   1591,   2185,   3699,   3973,   3477,   3896],
+        ["Classes",            188,    233,    307,    366,    500,    654,    721,    784,    619],
+        ["FA Internal Edges",  "~20",  "~30",  54,     62,     65,     74,     73,     88,     80],
+        ["Cycle nodes",        3,      3,      0,      0,      3,      3,      3,      3,      3],
+        ["Largest SCC",        3,      3,      0,      0,      3,      3,      3,      3,      3],
+        ["Test files",         92,     150,    205,    237,    306,    456,    485,    339,    476],
+        ["Source files",       207,    253,    333,    351,    499,    744,    824,    838,    603],
+        ["Test/Source Ratio",  0.444,  0.593,  0.616,  0.675,  0.613,  0.613,  0.589,  0.405,  0.789]
+      ]
+    },
+    {
+      "id": "callout-pydantic-insight",
+      "type": "callout",
+      "tone": "info",
+      "title": "Within-file complexity vs. between-file coupling",
+      "text": "The Pydantic v2 migration is the clearest example in this dataset of within-file complexity growth vs. between-file coupling growth. LOC nearly doubled; internal edges grew only 13%. PViz's edge-level analysis correctly identifies this as a migration event, not an architectural degradation — a distinction a naive LOC-only view would miss entirely."
+    },
+    {
+      "id": "table-coupling-evolution",
+      "type": "table",
+      "title": "Module Coupling Evolution",
+      "caption": "Key module trajectories across the full series. routing.py grew without interruption every single version. fastapi hub importer count reflects the total number of files importing from the fastapi/ package.",
+      "columns": ["Metric", "v0.20", "v0.41", "v0.61", "v0.69", "v0.85.2", "v0.104.1", "v0.115", "v0.119", "v0.129"],
+      "rows": [
+        ["fastapi hub (importers)",  157,    206,    151,    161,    270,    "533+",  "533+",  "533+",  "533+"],
+        ["routing.py LOC",           564,    820,    964,    1092,   1177,   3658,    3728,    3773,    3810],
+        ["routing.py fan-out",       4,      6,      7,      9,      12,     12,      12,      12,      13],
+        ["routing.py functions",     5,      5,      5,      5,      5,      5,       6,       8,       9],
+        ["routing.py classes",       3,      3,      3,      3,      3,      3,       3,       3,       5],
+        ["applications.py LOC",      "~434", "~571", "~675", "~733", 814,    3778,    3752,    3801,    3798],
+        ["applications.py fan-in",   "—",    "—",    9,      11,     12,     11,      11,      12,      11],
+        ["deps/utils.py LOC",        "—",    "—",    687,    687,    687,    734,     838,     912,     887],
+        ["_compat LOC",              "—",    "—",    "—",    "—",    "—",    530,     553,     1139,    564]
+      ]
+    },
+    {
+      "id": "table-routing-trajectory",
+      "type": "table",
+      "title": "routing.py: The Unbroken Growth Curve",
+      "caption": "Grew every single snapshot without exception. Function and class counts barely moved while LOC exploded — the existing functions became dramatically longer, not new ones added. By every structural metric, routing.py qualifies as a God Module. No refactor was initiated in the observed window.",
+      "columns": ["Version", "LOC", "Fan-out", "Functions", "Classes"],
+      "rows": [
+        ["v0.20",    564,  4,  5, 3],
+        ["v0.41",    820,  6,  5, 3],
+        ["v0.61",    964,  7,  5, 3],
+        ["v0.69",    1092, 9,  5, 3],
+        ["v0.85.2",  1177, 12, 5, 3],
+        ["v0.104.1", 3658, 12, 5, 3],
+        ["v0.115",   3728, 12, 6, 3],
+        ["v0.119",   3773, 12, 8, 3],
+        ["v0.129",   3810, 13, 9, 5]
+      ]
+    },
+    {
+      "id": "narrative-cycles",
+      "type": "narrative",
+      "title": "Circular Dependency Analysis",
+      "markdown": "Two distinct circular dependencies appeared across the progression.\n\nCycle 1 (v0.20–v0.41): The original SCC-3 was present from the earliest snapshot and resolved cleanly in v0.61 — cycle nodes hit zero for the only time in the series.\n\nCycle 2 (v0.85.2–present): The current cycle has been present for six consecutive snapshots and survived two major cleanup events. The import chain: fastapi/utils.py imports fastapi/routing.py for type inspection of APIRoute; fastapi/routing.py imports fastapi/dependencies/utils.py for dependency resolution; fastapi/dependencies/utils.py imports fastapi/utils.py for shared utilities. This creates a closed loop at the architectural core. The specific dependency — utils.py needing type information from routing.py for functions like create_model_field — could be broken by extracting a shared types module, but the team has not attempted this across the last six versions. Six consecutive snapshots with an unchanged SCC-3 at the architectural core constitutes accepted technical debt."
+    },
+    {
+      "id": "narrative-test-arc",
+      "type": "narrative",
+      "title": "Test Investment Arc",
+      "markdown": "The test/source ratio provides the most volatile signal in the dataset — but the volatility is structural (tutorial file organization) rather than behavioral (genuine changes in test investment).\n\nThe ratio rose from 0.444 at v0.20 to a peak of 0.675 at v0.69, reflecting aggressive and genuine test investment during early growth. It then dipped to 0.613 at v0.85.2 as Python version variant tutorial files began inflating source counts without proportional test addition — a documentation artifact, not a coverage change.\n\nThe most alarming-looking data point is 0.405 at v0.119 — the lowest in the series. This is entirely a tutorial reorganization artifact: docs_src edges dropped 69% as variant files were consolidated, making source file counts appear to shrink while test counts held. The fastapi/ core continued growing normally.\n\nThe recovery to 0.789 at v0.129 — the all-time high — reflects tutorial source files dropping 28% alongside genuine test rebound (+40%) and the addition of a systematic test_request_params/ directory and a scripts/tests/ suite. The true test investment trend is healthier than the ratio volatility suggests."
+    },
+    {
+      "id": "divider-findings",
+      "type": "divider",
+      "label": "Findings"
+    },
+    {
+      "id": "table-watchlist",
+      "type": "table",
+      "title": "Watch List — Status as of v0.129",
+      "caption": "Items were added to the watch list as signals emerged during the progression.",
+      "columns": ["Item", "Status", "Summary"],
+      "rows": [
+        ["routing.py God Module",          "⚠ Open",        "Grew every snapshot: 564→820→964→1,092→1,177→3,658→3,728→3,773→3,810 LOC. Fan-out 4→13. No refactor attempted."],
+        ["applications.py fan-out",        "✓ Stabilized",  "Broke zero-dep streak in v0.85.2 (sudden 12 deps), normalized to 11. Coordinator pattern, not a God Module."],
+        ["Core cycle (routing→utils→deps)", "⚠ Permanent",  "Introduced v0.85.2, present in six consecutive snapshots. Survived Pydantic v2 migration and v1 cleanup. SCC bounded at 3 nodes."],
+        ["_compat.py evolution",           "✓ Resolved",    "Transitional shim (530 LOC) → dual-runtime package (1,139 LOC) → clean Pydantic v2 abstraction (564 LOC)."],
+        ["temp_pydantic_v1_params.py",     "✓ Removed",     "Appeared v0.119 (679 LOC, 8 classes), joined the core cycle, marked temp_. Removed v0.129 as promised."],
+        ["dependencies/utils.py growth",   "⚠ Ongoing",     "Steady growth every version: —→687→687→687→734→838→912→887 LOC. 25+ functions, 9 importers."],
+        ["Test/source ratio",              "~ Volatile",    "Rose 0.444→0.675 (genuine investment), dipped to 0.405 (tutorial reorganization artifact), recovered to 0.789 (all-time high)."],
+        ["CLI surface",                    "◑ Emerging",    "fastapi/cli.py appeared v0.115 (10 LOC). Unchanged through v0.129. Zero importers — pure entry point, not yet grown."],
+        ["scripts/ ecosystem",             "◑ Expanding",   "Entered graph v0.129: 35 files including CI tools, Playwright scripts, docs tooling, translation fixer with its own test suite."]
+      ]
+    },
+    {
+      "id": "narrative-findings",
+      "type": "narrative",
+      "title": "Key Findings",
+      "markdown": "1. Modular discipline in early growth is a real, measurable signal. The v0.20→v0.41 edge:node ratio of 34%:35% — near-perfect 1:1 — is the structural signature of a team actively managing coupling. This discipline preceded the more complex challenges ahead and likely made them manageable.\n\n2. The Pydantic v2 migration is best described as within-file complexity growth, not between-file coupling growth. LOC nearly doubled; internal edges grew only 13%. This distinction — complexity vs. coupling — is exactly the kind of signal PViz dependency graphs are well positioned to surface. A naive LOC-only view would misread the migration as architectural degradation.\n\n3. routing.py is the primary structural liability. Nine consecutive snapshots of unbroken growth, from 564 to 3,810 LOC. No refactor. 13 outbound dependencies. 9 inbound importers. It is both the most-used and most complex module in the framework.\n\n4. Intentional technical debt management works. The temp_ prefix on temp_pydantic_v1_params.py successfully communicated intent. The module was removed in the very next snapshot. Name it clearly, document the intent structurally, remove it decisively.\n\n5. The core cycle is accepted, not ignored. The routing→utils→dependencies/utils SCC has survived six snapshots including two major cleanup events. The structural cost is bounded (SCC size held at exactly 3) and the alternatives have non-trivial refactoring cost. This is a reasonable engineering tradeoff."
+    },
+    {
+      "id": "divider-forward",
+      "type": "divider",
+      "label": "Forward"
+    },
+    {
+      "id": "table-forward-watchlist",
+      "type": "table",
+      "title": "Forward Watch List",
+      "caption": "Open questions as of v0.129.",
+      "columns": ["Module / Area", "Open Question"],
+      "rows": [
+        ["routing.py",              "At 3,810 LOC, does it approach 4,000 and trigger a refactor? Lifespan management classes added in v0.129 suggest scope is still expanding."],
+        ["_compat/v2.py",           "Now that v1 is dropped, does this shrink as Pydantic v2 patterns become idiomatic, or grow as the abstraction layer gains more surface area?"],
+        ["dependencies/utils.py",   "Eight consecutive snapshots of growth. At 887 LOC with 25 functions and 9 importers — approaching a second God Module threshold?"],
+        ["CLI expansion",           "fastapi/cli.py stable at 10 LOC since introduction. Does it gain significant functionality, or remain a thin Uvicorn wrapper?"],
+        ["Core cycle resolution",   "With the major cleanup opportunity of v1-removal having passed without cycle resolution, the next opportunity would be a routing.py refactor. Is there appetite?"],
+        ["scripts/ ecosystem",      "35 files entered the graph in v0.129. Does this grow into a significant tested tooling layer, or stabilize as-is?"],
+        ["dependencies/models.py",  "Jumped from 31→173 LOC in v0.129 with the Dependant class expanding. Is the dependency graph model itself becoming more complex?"]
+      ]
+    },
+    {
+      "id": "divider-hotspots",
+      "type": "divider",
+      "label": "Hotspots"
+    },
+    {
+      "id": "hotspots-main",
+      "type": "hotspots",
+      "title": "Coupling Hotspots — v0.129",
+      "caption": "Files with highest combined fan-in and fan-out at the final snapshot.",
+      "items": [
+        {
+          "path": "fastapi/routing.py",
+          "loc": 3810,
+          "fanIn": 9,
+          "fanOut": 13,
+          "note": "God Module. Grew every snapshot without exception. 9 functions, 5 classes. No refactor attempted."
+        },
+        {
+          "path": "fastapi/applications.py",
+          "loc": 3798,
+          "fanIn": 11,
+          "fanOut": 11,
+          "note": "Stabilized coordinator. Held 0 outbound deps through v0.69, absorbed 12 in v0.85.2, normalized to 11."
+        },
+        {
+          "path": "fastapi/dependencies/utils.py",
+          "loc": 887,
+          "fanIn": 9,
+          "fanOut": 8,
+          "note": "Quiet grower. Eight consecutive snapshots of LOC growth: —→687→687→687→734→838→912→887. Part of core SCC."
+        },
+        {
+          "path": "fastapi/utils.py",
+          "loc": 312,
+          "fanIn": 14,
+          "fanOut": 4,
+          "note": "High fan-in utility hub. Part of core SCC (routing→utils→deps/utils). Low LOC keeps it manageable."
+        }
+      ]
+    },
+    {
+      "id": "narrative-closing",
+      "type": "narrative",
+      "title": "Closing",
+      "markdown": "FastAPI demonstrates what disciplined growth looks like in a high-adoption open source library: modules stay focused, the SCC count stays low, and structural debt is deliberately managed rather than ignored.\n\nThe Pydantic v2 migration is the most instructive snapshot in the series. Rather than splitting complexity across new modules, the team absorbed it within-file, then cleaned it up in the subsequent release cycle. The routing.py God Module trajectory is the one architectural concern that was never addressed — at 3,810 LOC with fan-out 13, it remains the single highest-risk file in the codebase by PViz's coupling metrics across all nine snapshots."
+    }
+  ]
+}

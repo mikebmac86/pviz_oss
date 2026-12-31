@@ -1,0 +1,1756 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "hub_summary",
+  "generated_at": "2026-04-30T13:01:45.143850+00:00",
+  "bundle": {
+    "path": "C:\\Users\\user\\Desktop\\3rd showcase\\vscode_bundle.json",
+    "repo": "vscode-main",
+    "node_count": 10311,
+    "edge_count": 92011
+  },
+  "params": {
+    "command": "hub-summary",
+    "top_n": 25,
+    "top_reason_n": 8
+  },
+  "result": {
+    "schema": "pviz.slice.hub_summary.v1",
+    "totals": {
+      "nodes_seen": 10311,
+      "nodes_with_edges": 9665,
+      "edges_seen": 92011,
+      "edges_counted": 92011,
+      "edges_skipped_missing_endpoint": 0,
+      "directories_with_edges": 2238,
+      "reasons": 4
+    },
+    "node_hubs": {
+      "by_outgoing_edges": [
+        {
+          "node": "vscode-main/src/vs/sessions/sessions.common.main.ts",
+          "directory": "vscode-main/src/vs/sessions",
+          "loc": 273,
+          "incoming": 2,
+          "outgoing": 252,
+          "total": 254,
+          "reasons": {
+            "import": 254
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/workbench/workbench.common.main.ts",
+          "directory": "vscode-main/src/vs/workbench",
+          "loc": 261,
+          "incoming": 2,
+          "outgoing": 245,
+          "total": 247,
+          "reasons": {
+            "import": 247
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/workbench/test/browser/workbenchTestServices.ts",
+          "directory": "vscode-main/src/vs/workbench/test/browser",
+          "loc": 1823,
+          "incoming": 163,
+          "outgoing": 189,
+          "total": 352,
+          "reasons": {
+            "import": 352
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/workbench/contrib/chat/browser/chat.contribution.ts",
+          "directory": "vscode-main/src/vs/workbench/contrib/chat/browser",
+          "loc": 634,
+          "incoming": 2,
+          "outgoing": 182,
+          "total": 184,
+          "reasons": {
+            "import": 183,
+            "dynamic_import": 1
+          }
+        },
+        {
+          "node": "vscode-main/extensions/copilot/src/extension/extension/vscode-node/services.ts",
+          "directory": "vscode-main/extensions/copilot/src/extension/extension/vscode-node",
+          "loc": 302,
+          "incoming": 2,
+          "outgoing": 145,
+          "total": 147,
+          "reasons": {
+            "import": 145,
+            "dynamic_import": 1,
+            "require": 1
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/code/electron-main/app.ts",
+          "directory": "vscode-main/src/vs/code/electron-main",
+          "loc": 1234,
+          "incoming": 1,
+          "outgoing": 140,
+          "total": 141,
+          "reasons": {
+            "import": 141
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/code/electron-utility/sharedProcess/sharedProcessMain.ts",
+          "directory": "vscode-main/src/vs/code/electron-utility/sharedProcess",
+          "loc": 436,
+          "incoming": 0,
+          "outgoing": 140,
+          "total": 140,
+          "reasons": {
+            "import": 140
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/workbench/contrib/chat/browser/widget/input/chatInputPart.ts",
+          "directory": "vscode-main/src/vs/workbench/contrib/chat/browser/widget/input",
+          "loc": 2925,
+          "incoming": 4,
+          "outgoing": 129,
+          "total": 133,
+          "reasons": {
+            "import": 133
+          }
+        },
+        {
+          "node": "vscode-main/extensions/copilot/src/extension/test/vscode-node/services.ts",
+          "directory": "vscode-main/extensions/copilot/src/extension/test/vscode-node",
+          "loc": 228,
+          "incoming": 9,
+          "outgoing": 127,
+          "total": 136,
+          "reasons": {
+            "import": 136
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/workbench/contrib/notebook/browser/notebook.contribution.ts",
+          "directory": "vscode-main/src/vs/workbench/contrib/notebook/browser",
+          "loc": 1143,
+          "incoming": 2,
+          "outgoing": 123,
+          "total": 125,
+          "reasons": {
+            "import": 125
+          }
+        },
+        {
+          "node": "vscode-main/extensions/copilot/src/lib/node/chatLibMain.ts",
+          "directory": "vscode-main/extensions/copilot/src/lib/node",
+          "loc": 871,
+          "incoming": 3,
+          "outgoing": 119,
+          "total": 122,
+          "reasons": {
+            "import": 122
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/workbench/api/common/extHost.api.impl.ts",
+          "directory": "vscode-main/src/vs/workbench/api/common",
+          "loc": 2116,
+          "incoming": 3,
+          "outgoing": 118,
+          "total": 121,
+          "reasons": {
+            "import": 121
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/sessions/sessions.desktop.main.ts",
+          "directory": "vscode-main/src/vs/sessions",
+          "loc": 115,
+          "incoming": 0,
+          "outgoing": 112,
+          "total": 112,
+          "reasons": {
+            "import": 111,
+            "reexport": 1
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/workbench/contrib/chat/browser/widget/chatListRenderer.ts",
+          "directory": "vscode-main/src/vs/workbench/contrib/chat/browser/widget",
+          "loc": 2617,
+          "incoming": 4,
+          "outgoing": 106,
+          "total": 110,
+          "reasons": {
+            "import": 110
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/workbench/contrib/notebook/browser/notebookEditorWidget.ts",
+          "directory": "vscode-main/src/vs/workbench/contrib/notebook/browser",
+          "loc": 2662,
+          "incoming": 23,
+          "outgoing": 104,
+          "total": 127,
+          "reasons": {
+            "import": 127
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/sessions/sessions.web.main.ts",
+          "directory": "vscode-main/src/vs/sessions",
+          "loc": 123,
+          "incoming": 2,
+          "outgoing": 102,
+          "total": 104,
+          "reasons": {
+            "import": 104
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/workbench/workbench.desktop.main.ts",
+          "directory": "vscode-main/src/vs/workbench",
+          "loc": 102,
+          "incoming": 1,
+          "outgoing": 101,
+          "total": 102,
+          "reasons": {
+            "import": 101,
+            "reexport": 1
+          }
+        },
+        {
+          "node": "vscode-main/extensions/terminal-suggest/src/upstreamSpecs.ts",
+          "directory": "vscode-main/extensions/terminal-suggest/src",
+          "loc": 100,
+          "incoming": 1,
+          "outgoing": 100,
+          "total": 101,
+          "reasons": {
+            "reexport": 100,
+            "import": 1
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/editor/standalone/browser/standaloneServices.ts",
+          "directory": "vscode-main/src/vs/editor/standalone/browser",
+          "loc": 1055,
+          "incoming": 5,
+          "outgoing": 99,
+          "total": 104,
+          "reasons": {
+            "import": 104
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/server/node/serverServices.ts",
+          "directory": "vscode-main/src/vs/server/node",
+          "loc": 339,
+          "incoming": 1,
+          "outgoing": 97,
+          "total": 98,
+          "reasons": {
+            "import": 98
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/workbench/api/common/extHost.protocol.ts",
+          "directory": "vscode-main/src/vs/workbench/api/common",
+          "loc": 3328,
+          "incoming": 225,
+          "outgoing": 97,
+          "total": 322,
+          "reasons": {
+            "import": 322
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/workbench/browser/web.main.ts",
+          "directory": "vscode-main/src/vs/workbench/browser",
+          "loc": 484,
+          "incoming": 4,
+          "outgoing": 96,
+          "total": 100,
+          "reasons": {
+            "import": 100
+          }
+        },
+        {
+          "node": "vscode-main/extensions/copilot/src/extension/extension/vscode/services.ts",
+          "directory": "vscode-main/extensions/copilot/src/extension/extension/vscode",
+          "loc": 161,
+          "incoming": 2,
+          "outgoing": 95,
+          "total": 97,
+          "reasons": {
+            "import": 97
+          }
+        },
+        {
+          "node": "vscode-main/extensions/copilot/src/platform/test/node/services.ts",
+          "directory": "vscode-main/extensions/copilot/src/platform/test/node",
+          "loc": 255,
+          "incoming": 113,
+          "outgoing": 95,
+          "total": 208,
+          "reasons": {
+            "import": 208
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/workbench/api/browser/extensionHost.contribution.ts",
+          "directory": "vscode-main/src/vs/workbench/api/browser",
+          "loc": 110,
+          "incoming": 2,
+          "outgoing": 95,
+          "total": 97,
+          "reasons": {
+            "import": 97
+          }
+        }
+      ],
+      "by_incoming_edges": [
+        {
+          "node": "vscode-main/src/vs/base/common/lifecycle.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 637,
+          "incoming": 2653,
+          "outgoing": 7,
+          "total": 2660,
+          "reasons": {
+            "import": 2659,
+            "reexport": 1
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/uri.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 476,
+          "incoming": 1981,
+          "outgoing": 4,
+          "total": 1985,
+          "reasons": {
+            "import": 1984,
+            "dynamic_import": 1
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/event.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 1222,
+          "incoming": 1669,
+          "outgoing": 11,
+          "total": 1680,
+          "reasons": {
+            "import": 1679,
+            "reexport": 1
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/nls.ts",
+          "directory": "vscode-main/src/vs",
+          "loc": 101,
+          "incoming": 1657,
+          "outgoing": 0,
+          "total": 1657,
+          "reasons": {
+            "import": 1657
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/platform/instantiation/common/instantiation.ts",
+          "directory": "vscode-main/src/vs/platform/instantiation/common",
+          "loc": 64,
+          "incoming": 1569,
+          "outgoing": 3,
+          "total": 1572,
+          "reasons": {
+            "import": 1572
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/test/common/utils.ts",
+          "directory": "vscode-main/src/vs/base/test/common",
+          "loc": 79,
+          "incoming": 1003,
+          "outgoing": 4,
+          "total": 1007,
+          "reasons": {
+            "import": 1007
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/platform/configuration/common/configuration.ts",
+          "directory": "vscode-main/src/vs/platform/configuration/common",
+          "loc": 272,
+          "incoming": 969,
+          "outgoing": 7,
+          "total": 976,
+          "reasons": {
+            "import": 976
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/platform/log/common/log.ts",
+          "directory": "vscode-main/src/vs/platform/log/common",
+          "loc": 598,
+          "incoming": 967,
+          "outgoing": 14,
+          "total": 981,
+          "reasons": {
+            "import": 981
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/cancellation.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 138,
+          "incoming": 865,
+          "outgoing": 2,
+          "total": 867,
+          "reasons": {
+            "import": 866,
+            "reexport": 1
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/platform/contextkey/common/contextkey.ts",
+          "directory": "vscode-main/src/vs/platform/contextkey/common",
+          "loc": 1683,
+          "incoming": 862,
+          "outgoing": 9,
+          "total": 871,
+          "reasons": {
+            "import": 871
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/browser/dom.ts",
+          "directory": "vscode-main/src/vs/base/browser",
+          "loc": 1988,
+          "incoming": 800,
+          "outgoing": 16,
+          "total": 816,
+          "reasons": {
+            "import": 816
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/async.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 1813,
+          "incoming": 782,
+          "outgoing": 9,
+          "total": 791,
+          "reasons": {
+            "import": 791
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/platform.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 203,
+          "incoming": 686,
+          "outgoing": 1,
+          "total": 687,
+          "reasons": {
+            "import": 687
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/platform/files/common/files.ts",
+          "directory": "vscode-main/src/vs/platform/files/common",
+          "loc": 730,
+          "incoming": 618,
+          "outgoing": 17,
+          "total": 635,
+          "reasons": {
+            "import": 635
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/editor/common/core/range.ts",
+          "directory": "vscode-main/src/vs/editor/common/core",
+          "loc": 303,
+          "incoming": 600,
+          "outgoing": 1,
+          "total": 601,
+          "reasons": {
+            "import": 601
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/platform/actions/common/actions.ts",
+          "directory": "vscode-main/src/vs/platform/actions/common",
+          "loc": 588,
+          "incoming": 599,
+          "outgoing": 11,
+          "total": 610,
+          "reasons": {
+            "import": 610
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/resources.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 252,
+          "incoming": 558,
+          "outgoing": 7,
+          "total": 565,
+          "reasons": {
+            "import": 565
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/codicons.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 42,
+          "incoming": 547,
+          "outgoing": 3,
+          "total": 550,
+          "reasons": {
+            "import": 550
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/platform/storage/common/storage.ts",
+          "directory": "vscode-main/src/vs/platform/storage/common",
+          "loc": 509,
+          "incoming": 545,
+          "outgoing": 9,
+          "total": 554,
+          "reasons": {
+            "import": 554
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/network.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 241,
+          "incoming": 541,
+          "outgoing": 5,
+          "total": 546,
+          "reasons": {
+            "import": 546
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/types.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 175,
+          "incoming": 541,
+          "outgoing": 1,
+          "total": 542,
+          "reasons": {
+            "import": 542
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/observable.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 1,
+          "incoming": 527,
+          "outgoing": 1,
+          "total": 528,
+          "reasons": {
+            "import": 527,
+            "reexport": 1
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/editor/common/model.ts",
+          "directory": "vscode-main/src/vs/editor/common",
+          "loc": 479,
+          "incoming": 524,
+          "outgoing": 26,
+          "total": 550,
+          "reasons": {
+            "import": 549,
+            "dynamic_import": 1
+          }
+        },
+        {
+          "node": "vscode-main/extensions/copilot/src/util/vs/platform/instantiation/common/instantiation.ts",
+          "directory": "vscode-main/extensions/copilot/src/util/vs/platform/instantiation/common",
+          "loc": 64,
+          "incoming": 485,
+          "outgoing": 3,
+          "total": 488,
+          "reasons": {
+            "import": 488
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/themables.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 85,
+          "incoming": 457,
+          "outgoing": 1,
+          "total": 458,
+          "reasons": {
+            "import": 458
+          }
+        }
+      ],
+      "by_total_edges": [
+        {
+          "node": "vscode-main/src/vs/base/common/lifecycle.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 637,
+          "incoming": 2653,
+          "outgoing": 7,
+          "total": 2660,
+          "reasons": {
+            "import": 2659,
+            "reexport": 1
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/uri.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 476,
+          "incoming": 1981,
+          "outgoing": 4,
+          "total": 1985,
+          "reasons": {
+            "import": 1984,
+            "dynamic_import": 1
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/event.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 1222,
+          "incoming": 1669,
+          "outgoing": 11,
+          "total": 1680,
+          "reasons": {
+            "import": 1679,
+            "reexport": 1
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/nls.ts",
+          "directory": "vscode-main/src/vs",
+          "loc": 101,
+          "incoming": 1657,
+          "outgoing": 0,
+          "total": 1657,
+          "reasons": {
+            "import": 1657
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/platform/instantiation/common/instantiation.ts",
+          "directory": "vscode-main/src/vs/platform/instantiation/common",
+          "loc": 64,
+          "incoming": 1569,
+          "outgoing": 3,
+          "total": 1572,
+          "reasons": {
+            "import": 1572
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/test/common/utils.ts",
+          "directory": "vscode-main/src/vs/base/test/common",
+          "loc": 79,
+          "incoming": 1003,
+          "outgoing": 4,
+          "total": 1007,
+          "reasons": {
+            "import": 1007
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/platform/log/common/log.ts",
+          "directory": "vscode-main/src/vs/platform/log/common",
+          "loc": 598,
+          "incoming": 967,
+          "outgoing": 14,
+          "total": 981,
+          "reasons": {
+            "import": 981
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/platform/configuration/common/configuration.ts",
+          "directory": "vscode-main/src/vs/platform/configuration/common",
+          "loc": 272,
+          "incoming": 969,
+          "outgoing": 7,
+          "total": 976,
+          "reasons": {
+            "import": 976
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/platform/contextkey/common/contextkey.ts",
+          "directory": "vscode-main/src/vs/platform/contextkey/common",
+          "loc": 1683,
+          "incoming": 862,
+          "outgoing": 9,
+          "total": 871,
+          "reasons": {
+            "import": 871
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/cancellation.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 138,
+          "incoming": 865,
+          "outgoing": 2,
+          "total": 867,
+          "reasons": {
+            "import": 866,
+            "reexport": 1
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/browser/dom.ts",
+          "directory": "vscode-main/src/vs/base/browser",
+          "loc": 1988,
+          "incoming": 800,
+          "outgoing": 16,
+          "total": 816,
+          "reasons": {
+            "import": 816
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/async.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 1813,
+          "incoming": 782,
+          "outgoing": 9,
+          "total": 791,
+          "reasons": {
+            "import": 791
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/platform.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 203,
+          "incoming": 686,
+          "outgoing": 1,
+          "total": 687,
+          "reasons": {
+            "import": 687
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/platform/files/common/files.ts",
+          "directory": "vscode-main/src/vs/platform/files/common",
+          "loc": 730,
+          "incoming": 618,
+          "outgoing": 17,
+          "total": 635,
+          "reasons": {
+            "import": 635
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/platform/actions/common/actions.ts",
+          "directory": "vscode-main/src/vs/platform/actions/common",
+          "loc": 588,
+          "incoming": 599,
+          "outgoing": 11,
+          "total": 610,
+          "reasons": {
+            "import": 610
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/editor/common/core/range.ts",
+          "directory": "vscode-main/src/vs/editor/common/core",
+          "loc": 303,
+          "incoming": 600,
+          "outgoing": 1,
+          "total": 601,
+          "reasons": {
+            "import": 601
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/resources.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 252,
+          "incoming": 558,
+          "outgoing": 7,
+          "total": 565,
+          "reasons": {
+            "import": 565
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/platform/storage/common/storage.ts",
+          "directory": "vscode-main/src/vs/platform/storage/common",
+          "loc": 509,
+          "incoming": 545,
+          "outgoing": 9,
+          "total": 554,
+          "reasons": {
+            "import": 554
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/codicons.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 42,
+          "incoming": 547,
+          "outgoing": 3,
+          "total": 550,
+          "reasons": {
+            "import": 550
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/editor/common/model.ts",
+          "directory": "vscode-main/src/vs/editor/common",
+          "loc": 479,
+          "incoming": 524,
+          "outgoing": 26,
+          "total": 550,
+          "reasons": {
+            "import": 549,
+            "dynamic_import": 1
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/network.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 241,
+          "incoming": 541,
+          "outgoing": 5,
+          "total": 546,
+          "reasons": {
+            "import": 546
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/types.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 175,
+          "incoming": 541,
+          "outgoing": 1,
+          "total": 542,
+          "reasons": {
+            "import": 542
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/observable.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 1,
+          "incoming": 527,
+          "outgoing": 1,
+          "total": 528,
+          "reasons": {
+            "import": 527,
+            "reexport": 1
+          }
+        },
+        {
+          "node": "vscode-main/extensions/copilot/src/util/vs/platform/instantiation/common/instantiation.ts",
+          "directory": "vscode-main/extensions/copilot/src/util/vs/platform/instantiation/common",
+          "loc": 64,
+          "incoming": 485,
+          "outgoing": 3,
+          "total": 488,
+          "reasons": {
+            "import": 488
+          }
+        },
+        {
+          "node": "vscode-main/src/vs/base/common/themables.ts",
+          "directory": "vscode-main/src/vs/base/common",
+          "loc": 85,
+          "incoming": 457,
+          "outgoing": 1,
+          "total": 458,
+          "reasons": {
+            "import": 458
+          }
+        }
+      ]
+    },
+    "directory_hubs": {
+      "by_outgoing_edges": [
+        {
+          "directory": "vscode-main/src/vs/workbench/api/common",
+          "incoming": 890,
+          "outgoing": 1605,
+          "total": 2495,
+          "internal_edges": 524,
+          "external_edges": 1447,
+          "reasons": {
+            "import": 2482,
+            "reexport": 13
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/api/browser",
+          "incoming": 145,
+          "outgoing": 1377,
+          "total": 1522,
+          "internal_edges": 115,
+          "external_edges": 1292,
+          "reasons": {
+            "import": 1522
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/debug/browser",
+          "incoming": 149,
+          "outgoing": 1298,
+          "total": 1447,
+          "internal_edges": 107,
+          "external_edges": 1233,
+          "reasons": {
+            "import": 1447
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/browser/parts/editor",
+          "incoming": 198,
+          "outgoing": 971,
+          "total": 1169,
+          "internal_edges": 91,
+          "external_edges": 987,
+          "reasons": {
+            "import": 1169
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/chat/browser/widget/chatContentParts",
+          "incoming": 235,
+          "outgoing": 947,
+          "total": 1182,
+          "internal_edges": 101,
+          "external_edges": 980,
+          "reasons": {
+            "import": 1182
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/terminal/browser",
+          "incoming": 340,
+          "outgoing": 899,
+          "total": 1239,
+          "internal_edges": 126,
+          "external_edges": 987,
+          "reasons": {
+            "import": 1239
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/extensions/browser",
+          "incoming": 86,
+          "outgoing": 759,
+          "total": 845,
+          "internal_edges": 53,
+          "external_edges": 739,
+          "reasons": {
+            "import": 845
+          }
+        },
+        {
+          "directory": "vscode-main/extensions/copilot/src/extension/tools/node",
+          "incoming": 122,
+          "outgoing": 756,
+          "total": 878,
+          "internal_edges": 79,
+          "external_edges": 720,
+          "reasons": {
+            "import": 878
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/api/test/browser",
+          "incoming": 2,
+          "outgoing": 736,
+          "total": 738,
+          "internal_edges": 2,
+          "external_edges": 734,
+          "reasons": {
+            "import": 738
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/chat/browser/actions",
+          "incoming": 139,
+          "outgoing": 696,
+          "total": 835,
+          "internal_edges": 28,
+          "external_edges": 779,
+          "reasons": {
+            "import": 835
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/chat/browser",
+          "incoming": 268,
+          "outgoing": 622,
+          "total": 890,
+          "internal_edges": 39,
+          "external_edges": 812,
+          "reasons": {
+            "import": 884,
+            "reexport": 4,
+            "dynamic_import": 2
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/scm/browser",
+          "incoming": 49,
+          "outgoing": 585,
+          "total": 634,
+          "internal_edges": 34,
+          "external_edges": 566,
+          "reasons": {
+            "import": 634
+          }
+        },
+        {
+          "directory": "vscode-main/extensions/copilot/src/extension/prompts/node/panel",
+          "incoming": 283,
+          "outgoing": 563,
+          "total": 846,
+          "internal_edges": 100,
+          "external_edges": 646,
+          "reasons": {
+            "import": 845,
+            "reexport": 1
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/preferences/browser",
+          "incoming": 47,
+          "outgoing": 559,
+          "total": 606,
+          "internal_edges": 35,
+          "external_edges": 536,
+          "reasons": {
+            "import": 606
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/search/browser",
+          "incoming": 80,
+          "outgoing": 546,
+          "total": 626,
+          "internal_edges": 52,
+          "external_edges": 522,
+          "reasons": {
+            "import": 626
+          }
+        },
+        {
+          "directory": "vscode-main/extensions/copilot/src/extension/intents/node",
+          "incoming": 94,
+          "outgoing": 539,
+          "total": 633,
+          "internal_edges": 31,
+          "external_edges": 571,
+          "reasons": {
+            "import": 633
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/comments/browser",
+          "incoming": 82,
+          "outgoing": 532,
+          "total": 614,
+          "internal_edges": 70,
+          "external_edges": 474,
+          "reasons": {
+            "import": 614
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/mcp/browser",
+          "incoming": 34,
+          "outgoing": 523,
+          "total": 557,
+          "internal_edges": 27,
+          "external_edges": 503,
+          "reasons": {
+            "import": 557
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/chat/browser/chatEditing",
+          "incoming": 60,
+          "outgoing": 519,
+          "total": 579,
+          "internal_edges": 36,
+          "external_edges": 507,
+          "reasons": {
+            "import": 579
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/testing/browser",
+          "incoming": 41,
+          "outgoing": 519,
+          "total": 560,
+          "internal_edges": 34,
+          "external_edges": 492,
+          "reasons": {
+            "import": 560
+          }
+        },
+        {
+          "directory": "vscode-main/extensions/copilot/src/extension/prompt/node",
+          "incoming": 279,
+          "outgoing": 501,
+          "total": 780,
+          "internal_edges": 40,
+          "external_edges": 700,
+          "reasons": {
+            "import": 780
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/sessions",
+          "incoming": 4,
+          "outgoing": 472,
+          "total": 476,
+          "internal_edges": 3,
+          "external_edges": 470,
+          "reasons": {
+            "import": 475,
+            "reexport": 1
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/sessions/contrib/chat/browser",
+          "incoming": 40,
+          "outgoing": 462,
+          "total": 502,
+          "internal_edges": 28,
+          "external_edges": 446,
+          "reasons": {
+            "import": 502
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench",
+          "incoming": 5,
+          "outgoing": 442,
+          "total": 447,
+          "internal_edges": 3,
+          "external_edges": 441,
+          "reasons": {
+            "import": 446,
+            "reexport": 1
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/browser",
+          "incoming": 193,
+          "outgoing": 435,
+          "total": 628,
+          "internal_edges": 10,
+          "external_edges": 608,
+          "reasons": {
+            "import": 628
+          }
+        }
+      ],
+      "by_incoming_edges": [
+        {
+          "directory": "vscode-main/src/vs/base/common",
+          "incoming": 17723,
+          "outgoing": 214,
+          "total": 17937,
+          "internal_edges": 203,
+          "external_edges": 17531,
+          "reasons": {
+            "import": 17926,
+            "reexport": 10,
+            "dynamic_import": 1
+          }
+        },
+        {
+          "directory": "vscode-main/extensions/copilot/src/util/vs/base/common",
+          "incoming": 2438,
+          "outgoing": 118,
+          "total": 2556,
+          "internal_edges": 114,
+          "external_edges": 2328,
+          "reasons": {
+            "import": 2548,
+            "reexport": 8
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/platform/instantiation/common",
+          "incoming": 2183,
+          "outgoing": 16,
+          "total": 2199,
+          "internal_edges": 10,
+          "external_edges": 2179,
+          "reasons": {
+            "import": 2199
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/editor/common",
+          "incoming": 1702,
+          "outgoing": 178,
+          "total": 1880,
+          "internal_edges": 51,
+          "external_edges": 1778,
+          "reasons": {
+            "import": 1879,
+            "dynamic_import": 1
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs",
+          "incoming": 1692,
+          "outgoing": 5,
+          "total": 1697,
+          "internal_edges": 0,
+          "external_edges": 1697,
+          "reasons": {
+            "import": 1697
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/base/browser",
+          "incoming": 1623,
+          "outgoing": 103,
+          "total": 1726,
+          "internal_edges": 33,
+          "external_edges": 1660,
+          "reasons": {
+            "import": 1726
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/editor/common/core",
+          "incoming": 1333,
+          "outgoing": 25,
+          "total": 1358,
+          "internal_edges": 7,
+          "external_edges": 1344,
+          "reasons": {
+            "import": 1358
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/base/test/common",
+          "incoming": 1244,
+          "outgoing": 225,
+          "total": 1469,
+          "internal_edges": 69,
+          "external_edges": 1331,
+          "reasons": {
+            "import": 1467,
+            "dynamic_import": 2
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/common",
+          "incoming": 1214,
+          "outgoing": 131,
+          "total": 1345,
+          "internal_edges": 6,
+          "external_edges": 1333,
+          "reasons": {
+            "import": 1345
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/platform/configuration/common",
+          "incoming": 1153,
+          "outgoing": 69,
+          "total": 1222,
+          "internal_edges": 9,
+          "external_edges": 1204,
+          "reasons": {
+            "import": 1222
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/platform/log/common",
+          "incoming": 999,
+          "outgoing": 32,
+          "total": 1031,
+          "internal_edges": 5,
+          "external_edges": 1021,
+          "reasons": {
+            "import": 1031
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/platform/contextkey/common",
+          "incoming": 910,
+          "outgoing": 15,
+          "total": 925,
+          "internal_edges": 2,
+          "external_edges": 921,
+          "reasons": {
+            "import": 925
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/api/common",
+          "incoming": 890,
+          "outgoing": 1605,
+          "total": 2495,
+          "internal_edges": 524,
+          "external_edges": 1447,
+          "reasons": {
+            "import": 2482,
+            "reexport": 13
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/platform/files/common",
+          "incoming": 783,
+          "outgoing": 80,
+          "total": 863,
+          "internal_edges": 9,
+          "external_edges": 845,
+          "reasons": {
+            "import": 863
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/editor/common/services",
+          "incoming": 765,
+          "outgoing": 220,
+          "total": 985,
+          "internal_edges": 27,
+          "external_edges": 931,
+          "reasons": {
+            "import": 985
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/platform/theme/common",
+          "incoming": 743,
+          "outgoing": 61,
+          "total": 804,
+          "internal_edges": 8,
+          "external_edges": 788,
+          "reasons": {
+            "import": 789,
+            "reexport": 15
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/editor/browser",
+          "incoming": 726,
+          "outgoing": 170,
+          "total": 896,
+          "internal_edges": 8,
+          "external_edges": 880,
+          "reasons": {
+            "import": 896
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/services/editor/common",
+          "incoming": 687,
+          "outgoing": 66,
+          "total": 753,
+          "internal_edges": 7,
+          "external_edges": 739,
+          "reasons": {
+            "import": 753
+          }
+        },
+        {
+          "directory": "vscode-main/extensions/copilot/src/util/common",
+          "incoming": 632,
+          "outgoing": 45,
+          "total": 677,
+          "internal_edges": 2,
+          "external_edges": 673,
+          "reasons": {
+            "import": 677
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/services/extensions/common",
+          "incoming": 632,
+          "outgoing": 269,
+          "total": 901,
+          "internal_edges": 63,
+          "external_edges": 775,
+          "reasons": {
+            "import": 901
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/platform/actions/common",
+          "incoming": 609,
+          "outgoing": 32,
+          "total": 641,
+          "internal_edges": 5,
+          "external_edges": 631,
+          "reasons": {
+            "import": 641
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/chat/common",
+          "incoming": 597,
+          "outgoing": 178,
+          "total": 775,
+          "internal_edges": 9,
+          "external_edges": 757,
+          "reasons": {
+            "import": 771,
+            "reexport": 4
+          }
+        },
+        {
+          "directory": "vscode-main/extensions/copilot/src/util/vs/platform/instantiation/common",
+          "incoming": 566,
+          "outgoing": 14,
+          "total": 580,
+          "internal_edges": 8,
+          "external_edges": 564,
+          "reasons": {
+            "import": 580
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/platform/keybinding/common",
+          "incoming": 553,
+          "outgoing": 48,
+          "total": 601,
+          "internal_edges": 8,
+          "external_edges": 585,
+          "reasons": {
+            "import": 601
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/platform/storage/common",
+          "incoming": 553,
+          "outgoing": 27,
+          "total": 580,
+          "internal_edges": 2,
+          "external_edges": 576,
+          "reasons": {
+            "import": 580
+          }
+        }
+      ],
+      "by_total_edges": [
+        {
+          "directory": "vscode-main/src/vs/base/common",
+          "incoming": 17723,
+          "outgoing": 214,
+          "total": 17937,
+          "internal_edges": 203,
+          "external_edges": 17531,
+          "reasons": {
+            "import": 17926,
+            "reexport": 10,
+            "dynamic_import": 1
+          }
+        },
+        {
+          "directory": "vscode-main/extensions/copilot/src/util/vs/base/common",
+          "incoming": 2438,
+          "outgoing": 118,
+          "total": 2556,
+          "internal_edges": 114,
+          "external_edges": 2328,
+          "reasons": {
+            "import": 2548,
+            "reexport": 8
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/api/common",
+          "incoming": 890,
+          "outgoing": 1605,
+          "total": 2495,
+          "internal_edges": 524,
+          "external_edges": 1447,
+          "reasons": {
+            "import": 2482,
+            "reexport": 13
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/platform/instantiation/common",
+          "incoming": 2183,
+          "outgoing": 16,
+          "total": 2199,
+          "internal_edges": 10,
+          "external_edges": 2179,
+          "reasons": {
+            "import": 2199
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/editor/common",
+          "incoming": 1702,
+          "outgoing": 178,
+          "total": 1880,
+          "internal_edges": 51,
+          "external_edges": 1778,
+          "reasons": {
+            "import": 1879,
+            "dynamic_import": 1
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/base/browser",
+          "incoming": 1623,
+          "outgoing": 103,
+          "total": 1726,
+          "internal_edges": 33,
+          "external_edges": 1660,
+          "reasons": {
+            "import": 1726
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs",
+          "incoming": 1692,
+          "outgoing": 5,
+          "total": 1697,
+          "internal_edges": 0,
+          "external_edges": 1697,
+          "reasons": {
+            "import": 1697
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/api/browser",
+          "incoming": 145,
+          "outgoing": 1377,
+          "total": 1522,
+          "internal_edges": 115,
+          "external_edges": 1292,
+          "reasons": {
+            "import": 1522
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/base/test/common",
+          "incoming": 1244,
+          "outgoing": 225,
+          "total": 1469,
+          "internal_edges": 69,
+          "external_edges": 1331,
+          "reasons": {
+            "import": 1467,
+            "dynamic_import": 2
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/debug/browser",
+          "incoming": 149,
+          "outgoing": 1298,
+          "total": 1447,
+          "internal_edges": 107,
+          "external_edges": 1233,
+          "reasons": {
+            "import": 1447
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/editor/common/core",
+          "incoming": 1333,
+          "outgoing": 25,
+          "total": 1358,
+          "internal_edges": 7,
+          "external_edges": 1344,
+          "reasons": {
+            "import": 1358
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/common",
+          "incoming": 1214,
+          "outgoing": 131,
+          "total": 1345,
+          "internal_edges": 6,
+          "external_edges": 1333,
+          "reasons": {
+            "import": 1345
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/terminal/browser",
+          "incoming": 340,
+          "outgoing": 899,
+          "total": 1239,
+          "internal_edges": 126,
+          "external_edges": 987,
+          "reasons": {
+            "import": 1239
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/platform/configuration/common",
+          "incoming": 1153,
+          "outgoing": 69,
+          "total": 1222,
+          "internal_edges": 9,
+          "external_edges": 1204,
+          "reasons": {
+            "import": 1222
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/chat/browser/widget/chatContentParts",
+          "incoming": 235,
+          "outgoing": 947,
+          "total": 1182,
+          "internal_edges": 101,
+          "external_edges": 980,
+          "reasons": {
+            "import": 1182
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/browser/parts/editor",
+          "incoming": 198,
+          "outgoing": 971,
+          "total": 1169,
+          "internal_edges": 91,
+          "external_edges": 987,
+          "reasons": {
+            "import": 1169
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/platform/log/common",
+          "incoming": 999,
+          "outgoing": 32,
+          "total": 1031,
+          "internal_edges": 5,
+          "external_edges": 1021,
+          "reasons": {
+            "import": 1031
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/editor/common/services",
+          "incoming": 765,
+          "outgoing": 220,
+          "total": 985,
+          "internal_edges": 27,
+          "external_edges": 931,
+          "reasons": {
+            "import": 985
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/platform/contextkey/common",
+          "incoming": 910,
+          "outgoing": 15,
+          "total": 925,
+          "internal_edges": 2,
+          "external_edges": 921,
+          "reasons": {
+            "import": 925
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/services/extensions/common",
+          "incoming": 632,
+          "outgoing": 269,
+          "total": 901,
+          "internal_edges": 63,
+          "external_edges": 775,
+          "reasons": {
+            "import": 901
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/editor/browser",
+          "incoming": 726,
+          "outgoing": 170,
+          "total": 896,
+          "internal_edges": 8,
+          "external_edges": 880,
+          "reasons": {
+            "import": 896
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/workbench/contrib/chat/browser",
+          "incoming": 268,
+          "outgoing": 622,
+          "total": 890,
+          "internal_edges": 39,
+          "external_edges": 812,
+          "reasons": {
+            "import": 884,
+            "reexport": 4,
+            "dynamic_import": 2
+          }
+        },
+        {
+          "directory": "vscode-main/extensions/copilot/src/extension/tools/node",
+          "incoming": 122,
+          "outgoing": 756,
+          "total": 878,
+          "internal_edges": 79,
+          "external_edges": 720,
+          "reasons": {
+            "import": 878
+          }
+        },
+        {
+          "directory": "vscode-main/src/vs/platform/files/common",
+          "incoming": 783,
+          "outgoing": 80,
+          "total": 863,
+          "internal_edges": 9,
+          "external_edges": 845,
+          "reasons": {
+            "import": 863
+          }
+        },
+        {
+          "directory": "vscode-main/extensions/copilot/src/extension/prompts/node/panel",
+          "incoming": 283,
+          "outgoing": 563,
+          "total": 846,
+          "internal_edges": 100,
+          "external_edges": 646,
+          "reasons": {
+            "import": 845,
+            "reexport": 1
+          }
+        }
+      ]
+    },
+    "reason_hubs": {
+      "by_reason": [
+        {
+          "value": "import",
+          "count": 91550
+        },
+        {
+          "value": "reexport",
+          "count": 322
+        },
+        {
+          "value": "dynamic_import",
+          "count": 109
+        },
+        {
+          "value": "require",
+          "count": 30
+        }
+      ]
+    }
+  }
+}

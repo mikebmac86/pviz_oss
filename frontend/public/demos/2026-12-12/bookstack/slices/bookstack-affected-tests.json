@@ -1,0 +1,2197 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "affected_tests",
+  "generated_at": "2026-12-12T13:17:18.568316+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "bookstack",
+    "node_count": 2237,
+    "edge_count": 8479
+  },
+  "params": {
+    "command": "affected-tests",
+    "symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+    "file": null,
+    "match": "exact",
+    "depth": 8,
+    "max_nodes": 5000,
+    "max_rows": 100,
+    "include_candidates": false
+  },
+  "result": {
+    "schema": "pviz.slice.affected_tests.v1",
+    "query": {
+      "symbol": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+      "file": null,
+      "match": "exact",
+      "resolved_as": "symbol",
+      "depth": 8,
+      "include_candidates": false
+    },
+    "framework": {
+      "rows_source": "sidecar",
+      "population": {
+        "state": "used",
+        "location": "bundle",
+        "rows_total": 362
+      },
+      "rows_complete": true
+    },
+    "call_graph_complete": true,
+    "call_diagnostics": {
+      "rows_source": "bundle_sample",
+      "population": {
+        "state": "not_published"
+      }
+    },
+    "seeds": [
+      "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor"
+    ],
+    "seeds_total": 1,
+    "seeds_truncated": false,
+    "reach_tests": [],
+    "reach_tests_total": 0,
+    "reach_tests_truncated": false,
+    "reach_test_files": [],
+    "reach_test_files_total": 0,
+    "reach_test_files_truncated": false,
+    "tests": [
+      {
+        "test": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "test_file": "tests/Helpers/UserRoleProvider.php",
+        "basis": "seed_is_test",
+        "depth": 0,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/AuditLogApiTest.php#Tests\\Activity\\AuditLogApiTest::test_user_and_settings_manage_permissions_needed",
+        "test_file": "tests/Activity/AuditLogApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/AuditLogApiTest.php#Tests\\Activity\\AuditLogApiTest::test_user_and_settings_manage_permissions_needed",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/AuditLogTest.php#Tests\\Activity\\AuditLogTest::test_ip_address_is_searchable",
+        "test_file": "tests/Activity/AuditLogTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/AuditLogTest.php#Tests\\Activity\\AuditLogTest::test_ip_address_is_searchable",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/AuditLogTest.php#Tests\\Activity\\AuditLogTest::test_ip_address_logged_and_visible",
+        "test_file": "tests/Activity/AuditLogTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/AuditLogTest.php#Tests\\Activity\\AuditLogTest::test_ip_address_logged_and_visible",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/AuditLogTest.php#Tests\\Activity\\AuditLogTest::test_ip_address_not_logged_in_demo_mode",
+        "test_file": "tests/Activity/AuditLogTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/AuditLogTest.php#Tests\\Activity\\AuditLogTest::test_ip_address_not_logged_in_demo_mode",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/AuditLogTest.php#Tests\\Activity\\AuditLogTest::test_ip_address_respects_precision_setting",
+        "test_file": "tests/Activity/AuditLogTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/AuditLogTest.php#Tests\\Activity\\AuditLogTest::test_ip_address_respects_precision_setting",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/AuditLogTest.php#Tests\\Activity\\AuditLogTest::test_user_filter",
+        "test_file": "tests/Activity/AuditLogTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/AuditLogTest.php#Tests\\Activity\\AuditLogTest::test_user_filter",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/CommentDisplayTest.php#Tests\\Activity\\CommentDisplayTest::test_comment_editor_js_loaded_with_create_or_edit_permissions",
+        "test_file": "tests/Activity/CommentDisplayTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/CommentDisplayTest.php#Tests\\Activity\\CommentDisplayTest::test_comment_editor_js_loaded_with_create_or_edit_permissions",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/CommentMentionTest.php#Tests\\Activity\\CommentMentionTest::test_comment_updates_will_send_notifications_only_if_mention_is_new",
+        "test_file": "tests/Activity/CommentMentionTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/CommentMentionTest.php#Tests\\Activity\\CommentMentionTest::test_comment_updates_will_send_notifications_only_if_mention_is_new",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/CommentMentionTest.php#Tests\\Activity\\CommentMentionTest::test_mentions_are_logged_to_the_database_even_if_not_notified",
+        "test_file": "tests/Activity/CommentMentionTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/CommentMentionTest.php#Tests\\Activity\\CommentMentionTest::test_mentions_are_logged_to_the_database_even_if_not_notified",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/CommentMentionTest.php#Tests\\Activity\\CommentMentionTest::test_mentions_are_not_notified_if_mentioned_by_same_user",
+        "test_file": "tests/Activity/CommentMentionTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/CommentMentionTest.php#Tests\\Activity\\CommentMentionTest::test_mentions_are_not_notified_if_mentioned_by_same_user",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/CommentMentionTest.php#Tests\\Activity\\CommentMentionTest::test_mentions_are_notified",
+        "test_file": "tests/Activity/CommentMentionTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/CommentMentionTest.php#Tests\\Activity\\CommentMentionTest::test_mentions_are_notified",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/CommentStoreTest.php#Tests\\Activity\\CommentStoreTest::test_comment_delete_requires_view_permission_to_page",
+        "test_file": "tests/Activity/CommentStoreTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/CommentStoreTest.php#Tests\\Activity\\CommentStoreTest::test_comment_delete_requires_view_permission_to_page",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/CommentsApiTest.php#Tests\\Activity\\CommentsApiTest::test_destroy",
+        "test_file": "tests/Activity/CommentsApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/CommentsApiTest.php#Tests\\Activity\\CommentsApiTest::test_destroy",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/CommentsApiTest.php#Tests\\Activity\\CommentsApiTest::test_endpoint_permission_controls",
+        "test_file": "tests/Activity/CommentsApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/CommentsApiTest.php#Tests\\Activity\\CommentsApiTest::test_endpoint_permission_controls",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/CommentsApiTest.php#Tests\\Activity\\CommentsApiTest::test_update",
+        "test_file": "tests/Activity/CommentsApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/CommentsApiTest.php#Tests\\Activity\\CommentsApiTest::test_update",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/CommentsApiTest.php#Tests\\Activity\\CommentsApiTest::test_update_cannot_archive_replies",
+        "test_file": "tests/Activity/CommentsApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/CommentsApiTest.php#Tests\\Activity\\CommentsApiTest::test_update_cannot_archive_replies",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_failed_notifications_dont_block_and_log_errors",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_failed_notifications_dont_block_and_log_errors",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notifications_not_sent_if_lacking_view_permission_for_related_item",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notifications_not_sent_if_lacking_view_permission_for_related_item",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notifications_sent_in_right_language",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notifications_sent_in_right_language",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_comment_replies",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_comment_replies",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_own_page_changes",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_own_page_changes",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_own_page_comments",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_own_page_comments",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_watch_page_ignore_when_no_page_owner",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_watch_page_ignore_when_no_page_owner",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_watch_parent_book_comments",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_watch_parent_book_comments",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_watch_parent_book_ignore",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_watch_parent_book_ignore",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_watch_parent_book_new",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_watch_parent_book_new",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_watch_parent_book_updates",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_notify_watch_parent_book_updates",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_page_path_in_notifications_limited_by_permissions",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_page_path_in_notifications_limited_by_permissions",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_action_exists_on_entity_unless_active",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_action_exists_on_entity_unless_active",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_detail_display_reflects_state",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_detail_display_reflects_state",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_detail_ignore_indicator_cascades",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_detail_ignore_indicator_cascades",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_option_menu_limits_options_for_pages",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_option_menu_limits_options_for_pages",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_option_menu_shows_current_active_state",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_option_menu_shows_current_active_state",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_update",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watch_update",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watches_deleted_on_item_delete",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watches_deleted_on_item_delete",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watches_deleted_on_user_delete",
+        "test_file": "tests/Activity/WatchTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WatchTest.php#Tests\\Activity\\WatchTest::test_watches_deleted_on_user_delete",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WebhookCallTest.php#Tests\\Activity\\WebhookCallTest::runEvent",
+        "test_file": "tests/Activity/WebhookCallTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WebhookCallTest.php#Tests\\Activity\\WebhookCallTest::runEvent",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WebhookCallTest.php#Tests\\Activity\\WebhookCallTest::test_webhook_call_data_format",
+        "test_file": "tests/Activity/WebhookCallTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WebhookCallTest.php#Tests\\Activity\\WebhookCallTest::test_webhook_call_data_format",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WebhookCallTest.php#Tests\\Activity\\WebhookCallTest::test_webhook_runs_for_delete_actions",
+        "test_file": "tests/Activity/WebhookCallTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WebhookCallTest.php#Tests\\Activity\\WebhookCallTest::test_webhook_runs_for_delete_actions",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WebhookFormatTesting.php#Tests\\Activity\\WebhookFormatTesting::getWebhookData",
+        "test_file": "tests/Activity/WebhookFormatTesting.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WebhookFormatTesting.php#Tests\\Activity\\WebhookFormatTesting::getWebhookData",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Activity/WebhookManagementTest.php#Tests\\Activity\\WebhookManagementTest::test_settings_manage_permission_required_for_webhook_routes",
+        "test_file": "tests/Activity/WebhookManagementTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Activity/WebhookManagementTest.php#Tests\\Activity\\WebhookManagementTest::test_settings_manage_permission_required_for_webhook_routes",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/ApiAuthTest.php#Tests\\Api\\ApiAuthTest::test_api_access_permission_required_to_access_api",
+        "test_file": "tests/Api/ApiAuthTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/ApiAuthTest.php#Tests\\Api\\ApiAuthTest::test_api_access_permission_required_to_access_api",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/ApiAuthTest.php#Tests\\Api\\ApiAuthTest::test_api_access_permission_required_to_access_api_with_session_auth",
+        "test_file": "tests/Api/ApiAuthTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/ApiAuthTest.php#Tests\\Api\\ApiAuthTest::test_api_access_permission_required_to_access_api_with_session_auth",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/ApiAuthTest.php#Tests\\Api\\ApiAuthTest::test_email_confirmation_checked_using_api_auth",
+        "test_file": "tests/Api/ApiAuthTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/ApiAuthTest.php#Tests\\Api\\ApiAuthTest::test_email_confirmation_checked_using_api_auth",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/ApiAuthTest.php#Tests\\Api\\ApiAuthTest::test_token_expiry_checked",
+        "test_file": "tests/Api/ApiAuthTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/ApiAuthTest.php#Tests\\Api\\ApiAuthTest::test_token_expiry_checked",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/AttachmentsApiTest.php#Tests\\Api\\AttachmentsApiTest::test_attachment_not_visible_on_other_users_draft",
+        "test_file": "tests/Api/AttachmentsApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/AttachmentsApiTest.php#Tests\\Api\\AttachmentsApiTest::test_attachment_not_visible_on_other_users_draft",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/AttachmentsApiTest.php#Tests\\Api\\AttachmentsApiTest::test_update_uploaded_to_change_requires_edit_permission_to_old_page",
+        "test_file": "tests/Api/AttachmentsApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/AttachmentsApiTest.php#Tests\\Api\\AttachmentsApiTest::test_update_uploaded_to_change_requires_edit_permission_to_old_page",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/ChaptersApiTest.php#Tests\\Api\\ChaptersApiTest::test_update_with_new_book_id_requires_delete_permission",
+        "test_file": "tests/Api/ChaptersApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/ChaptersApiTest.php#Tests\\Api\\ChaptersApiTest::test_update_with_new_book_id_requires_delete_permission",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/ContentPermissionsApiTest.php#Tests\\Api\\ContentPermissionsApiTest::test_user_roles_manage_permission_needed_for_all_endpoints",
+        "test_file": "tests/Api/ContentPermissionsApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/ContentPermissionsApiTest.php#Tests\\Api\\ContentPermissionsApiTest::test_user_roles_manage_permission_needed_for_all_endpoints",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/ExportsApiTest.php#Tests\\Api\\ExportsApiTest::test_cant_export_when_not_have_permission",
+        "test_file": "tests/Api/ExportsApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/ExportsApiTest.php#Tests\\Api\\ExportsApiTest::test_cant_export_when_not_have_permission",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/ImageGalleryApiTest.php#Tests\\Api\\ImageGalleryApiTest::test_create_endpoint_requires_image_create_permissions",
+        "test_file": "tests/Api/ImageGalleryApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/ImageGalleryApiTest.php#Tests\\Api\\ImageGalleryApiTest::test_create_endpoint_requires_image_create_permissions",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/ImageGalleryApiTest.php#Tests\\Api\\ImageGalleryApiTest::test_create_requires_update_permission_for_the_target_page",
+        "test_file": "tests/Api/ImageGalleryApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/ImageGalleryApiTest.php#Tests\\Api\\ImageGalleryApiTest::test_create_requires_update_permission_for_the_target_page",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/ImageGalleryApiTest.php#Tests\\Api\\ImageGalleryApiTest::test_delete_endpoint_requires_image_delete_permission",
+        "test_file": "tests/Api/ImageGalleryApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/ImageGalleryApiTest.php#Tests\\Api\\ImageGalleryApiTest::test_delete_endpoint_requires_image_delete_permission",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/ImageGalleryApiTest.php#Tests\\Api\\ImageGalleryApiTest::test_update_endpoint_requires_image_update_permission",
+        "test_file": "tests/Api/ImageGalleryApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/ImageGalleryApiTest.php#Tests\\Api\\ImageGalleryApiTest::test_update_endpoint_requires_image_update_permission",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/ImportsApiTest.php#Tests\\Api\\ImportsApiTest::test_list_visibility_limited",
+        "test_file": "tests/Api/ImportsApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/ImportsApiTest.php#Tests\\Api\\ImportsApiTest::test_list_visibility_limited",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/PagesApiTest.php#Tests\\Api\\PagesApiTest::test_providing_move_via_update_requires_page_create_permission_on_new_parent",
+        "test_file": "tests/Api/PagesApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/PagesApiTest.php#Tests\\Api\\PagesApiTest::test_providing_move_via_update_requires_page_create_permission_on_new_parent",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/RecycleBinApiTest.php#Tests\\Api\\RecycleBinApiTest::test_restrictions_manage_all_permission_needed_for_all_endpoints",
+        "test_file": "tests/Api/RecycleBinApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/RecycleBinApiTest.php#Tests\\Api\\RecycleBinApiTest::test_restrictions_manage_all_permission_needed_for_all_endpoints",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/RecycleBinApiTest.php#Tests\\Api\\RecycleBinApiTest::test_settings_manage_permission_needed_for_all_endpoints",
+        "test_file": "tests/Api/RecycleBinApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/RecycleBinApiTest.php#Tests\\Api\\RecycleBinApiTest::test_settings_manage_permission_needed_for_all_endpoints",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/RolesApiTest.php#Tests\\Api\\RolesApiTest::test_delete_endpoint",
+        "test_file": "tests/Api/RolesApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/RolesApiTest.php#Tests\\Api\\RolesApiTest::test_delete_endpoint",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/RolesApiTest.php#Tests\\Api\\RolesApiTest::test_delete_endpoint_fails_deleting_default_registration_role",
+        "test_file": "tests/Api/RolesApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/RolesApiTest.php#Tests\\Api\\RolesApiTest::test_delete_endpoint_fails_deleting_default_registration_role",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/RolesApiTest.php#Tests\\Api\\RolesApiTest::test_read_endpoint",
+        "test_file": "tests/Api/RolesApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/RolesApiTest.php#Tests\\Api\\RolesApiTest::test_read_endpoint",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/RolesApiTest.php#Tests\\Api\\RolesApiTest::test_update_endpoint",
+        "test_file": "tests/Api/RolesApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/RolesApiTest.php#Tests\\Api\\RolesApiTest::test_update_endpoint",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/RolesApiTest.php#Tests\\Api\\RolesApiTest::test_update_endpoint_does_not_remove_info_if_not_provided",
+        "test_file": "tests/Api/RolesApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/RolesApiTest.php#Tests\\Api\\RolesApiTest::test_update_endpoint_does_not_remove_info_if_not_provided",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/SearchApiTest.php#Tests\\Api\\SearchApiTest::test_all_endpoint_includes_parent_details_where_visible",
+        "test_file": "tests/Api/SearchApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/SearchApiTest.php#Tests\\Api\\SearchApiTest::test_all_endpoint_includes_parent_details_where_visible",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Api/UsersApiTest.php#Tests\\Api\\UsersApiTest::test_index_endpoint_has_correct_created_and_last_activity_dates",
+        "test_file": "tests/Api/UsersApiTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Api/UsersApiTest.php#Tests\\Api\\UsersApiTest::test_index_endpoint_has_correct_created_and_last_activity_dates",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/AuthTest.php#Tests\\Auth\\AuthTest::test_failed_login_attempt_has_noise_added_and_have_similar_times_between_known_and_unknown_users",
+        "test_file": "tests/Auth/AuthTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/AuthTest.php#Tests\\Auth\\AuthTest::test_failed_login_attempt_has_noise_added_and_have_similar_times_between_known_and_unknown_users",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/AuthTest.php#Tests\\Auth\\AuthTest::test_logged_in_user_with_unconfirmed_email_is_logged_out",
+        "test_file": "tests/Auth/AuthTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/AuthTest.php#Tests\\Auth\\AuthTest::test_logged_in_user_with_unconfirmed_email_is_logged_out",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/AuthTest.php#Tests\\Auth\\AuthTest::test_login_authenticates_nonadmins_on_default_guard_only",
+        "test_file": "tests/Auth/AuthTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/AuthTest.php#Tests\\Auth\\AuthTest::test_login_authenticates_nonadmins_on_default_guard_only",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/AuthTest.php#Tests\\Auth\\AuthTest::test_mfa_session_cleared_on_logout",
+        "test_file": "tests/Auth/AuthTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/AuthTest.php#Tests\\Auth\\AuthTest::test_mfa_session_cleared_on_logout",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/LoginAutoInitiateTest.php#Tests\\Auth\\LoginAutoInitiateTest::test_logout_with_auto_init_leads_to_login_page_with_prevention_query",
+        "test_file": "tests/Auth/LoginAutoInitiateTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/LoginAutoInitiateTest.php#Tests\\Auth\\LoginAutoInitiateTest::test_logout_with_auto_init_leads_to_login_page_with_prevention_query",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/MfaConfigurationTest.php#Tests\\Auth\\MfaConfigurationTest::test_backup_codes_setup",
+        "test_file": "tests/Auth/MfaConfigurationTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/MfaConfigurationTest.php#Tests\\Auth\\MfaConfigurationTest::test_backup_codes_setup",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/MfaConfigurationTest.php#Tests\\Auth\\MfaConfigurationTest::test_mfa_method_count_is_visible_on_user_edit_page",
+        "test_file": "tests/Auth/MfaConfigurationTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/MfaConfigurationTest.php#Tests\\Auth\\MfaConfigurationTest::test_mfa_method_count_is_visible_on_user_edit_page",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/MfaConfigurationTest.php#Tests\\Auth\\MfaConfigurationTest::test_mfa_setup_link_only_shown_when_viewing_own_user_edit_page",
+        "test_file": "tests/Auth/MfaConfigurationTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/MfaConfigurationTest.php#Tests\\Auth\\MfaConfigurationTest::test_mfa_setup_link_only_shown_when_viewing_own_user_edit_page",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/MfaConfigurationTest.php#Tests\\Auth\\MfaConfigurationTest::test_totp_setup",
+        "test_file": "tests/Auth/MfaConfigurationTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/MfaConfigurationTest.php#Tests\\Auth\\MfaConfigurationTest::test_totp_setup",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/MfaVerificationTest.php#Tests\\Auth\\MfaVerificationTest::startBackupCodeLogin",
+        "test_file": "tests/Auth/MfaVerificationTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/MfaVerificationTest.php#Tests\\Auth\\MfaVerificationTest::startBackupCodeLogin",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/MfaVerificationTest.php#Tests\\Auth\\MfaVerificationTest::startTotpLogin",
+        "test_file": "tests/Auth/MfaVerificationTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/MfaVerificationTest.php#Tests\\Auth\\MfaVerificationTest::startTotpLogin",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/MfaVerificationTest.php#Tests\\Auth\\MfaVerificationTest::test_both_mfa_options_available_if_set_on_profile",
+        "test_file": "tests/Auth/MfaVerificationTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/MfaVerificationTest.php#Tests\\Auth\\MfaVerificationTest::test_both_mfa_options_available_if_set_on_profile",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/MfaVerificationTest.php#Tests\\Auth\\MfaVerificationTest::test_mfa_required_with_no_methods_leads_to_setup",
+        "test_file": "tests/Auth/MfaVerificationTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/MfaVerificationTest.php#Tests\\Auth\\MfaVerificationTest::test_mfa_required_with_no_methods_leads_to_setup",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/MfaVerificationTest.php#Tests\\Auth\\MfaVerificationTest::test_mfa_setup_route_access",
+        "test_file": "tests/Auth/MfaVerificationTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/MfaVerificationTest.php#Tests\\Auth\\MfaVerificationTest::test_mfa_setup_route_access",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/OidcTest.php#Tests\\Auth\\OidcTest::test_auth_login_as_existing_user",
+        "test_file": "tests/Auth/OidcTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/OidcTest.php#Tests\\Auth\\OidcTest::test_auth_login_as_existing_user",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/OidcTest.php#Tests\\Auth\\OidcTest::test_auth_login_as_existing_user_email_with_different_auth_id_fails",
+        "test_file": "tests/Auth/OidcTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/OidcTest.php#Tests\\Auth\\OidcTest::test_auth_login_as_existing_user_email_with_different_auth_id_fails",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/OidcTest.php#Tests\\Auth\\OidcTest::test_logout_route_functions",
+        "test_file": "tests/Auth/OidcTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/OidcTest.php#Tests\\Auth\\OidcTest::test_logout_route_functions",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/OidcTest.php#Tests\\Auth\\OidcTest::test_user_avatar_fetched_for_existing_user_when_no_avatar_already_assigned",
+        "test_file": "tests/Auth/OidcTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/OidcTest.php#Tests\\Auth\\OidcTest::test_user_avatar_fetched_for_existing_user_when_no_avatar_already_assigned",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/OidcTest.php#Tests\\Auth\\OidcTest::test_user_avatar_not_fetched_when_avatar_already_assigned",
+        "test_file": "tests/Auth/OidcTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/OidcTest.php#Tests\\Auth\\OidcTest::test_user_avatar_not_fetched_when_avatar_already_assigned",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/ResetPasswordTest.php#Tests\\Auth\\ResetPasswordTest::test_reset_request_is_throttled",
+        "test_file": "tests/Auth/ResetPasswordTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/ResetPasswordTest.php#Tests\\Auth\\ResetPasswordTest::test_reset_request_is_throttled",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/Saml2Test.php#Tests\\Auth\\Saml2Test::test_logout_link_directs_to_saml_path",
+        "test_file": "tests/Auth/Saml2Test.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/Saml2Test.php#Tests\\Auth\\Saml2Test::test_logout_link_directs_to_saml_path",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/SocialAuthTest.php#Tests\\Auth\\SocialAuthTest::test_registration_allows_creation_with_id_which_already_used_by_another_user_and_service",
+        "test_file": "tests/Auth/SocialAuthTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/SocialAuthTest.php#Tests\\Auth\\SocialAuthTest::test_registration_allows_creation_with_id_which_already_used_by_another_user_and_service",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/SocialAuthTest.php#Tests\\Auth\\SocialAuthTest::test_social_account_attach",
+        "test_file": "tests/Auth/SocialAuthTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/SocialAuthTest.php#Tests\\Auth\\SocialAuthTest::test_social_account_attach",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Auth/SocialAuthTest.php#Tests\\Auth\\SocialAuthTest::test_social_account_detach",
+        "test_file": "tests/Auth/SocialAuthTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Auth/SocialAuthTest.php#Tests\\Auth\\SocialAuthTest::test_social_account_detach",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Commands/ClearActivityCommandTest.php#Tests\\Commands\\ClearActivityCommandTest::test_clear_activity_command",
+        "test_file": "tests/Commands/ClearActivityCommandTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Commands/ClearActivityCommandTest.php#Tests\\Commands\\ClearActivityCommandTest::test_clear_activity_command",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Commands/ClearViewsCommandTest.php#Tests\\Commands\\ClearViewsCommandTest::test_clear_views_command",
+        "test_file": "tests/Commands/ClearViewsCommandTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Commands/ClearViewsCommandTest.php#Tests\\Commands\\ClearViewsCommandTest::test_clear_views_command",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Commands/CopyShelfPermissionsCommandTest.php#Tests\\Commands\\CopyShelfPermissionsCommandTest::test_copy_shelf_permissions_command_using_all",
+        "test_file": "tests/Commands/CopyShelfPermissionsCommandTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Commands/CopyShelfPermissionsCommandTest.php#Tests\\Commands\\CopyShelfPermissionsCommandTest::test_copy_shelf_permissions_command_using_all",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Commands/CopyShelfPermissionsCommandTest.php#Tests\\Commands\\CopyShelfPermissionsCommandTest::test_copy_shelf_permissions_command_using_slug",
+        "test_file": "tests/Commands/CopyShelfPermissionsCommandTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Commands/CopyShelfPermissionsCommandTest.php#Tests\\Commands\\CopyShelfPermissionsCommandTest::test_copy_shelf_permissions_command_using_slug",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Commands/CopyShelfPermissionsCommandTest.php#Tests\\Commands\\CopyShelfPermissionsCommandTest::test_copy_shelf_permissions_command_using_slug_without_interaction",
+        "test_file": "tests/Commands/CopyShelfPermissionsCommandTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Commands/CopyShelfPermissionsCommandTest.php#Tests\\Commands\\CopyShelfPermissionsCommandTest::test_copy_shelf_permissions_command_using_slug_without_interaction",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Commands/CreateAdminCommandTest.php#Tests\\Commands\\CreateAdminCommandTest::test_initial_option_creation_errors_if_email_already_exists",
+        "test_file": "tests/Commands/CreateAdminCommandTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Commands/CreateAdminCommandTest.php#Tests\\Commands\\CreateAdminCommandTest::test_initial_option_creation_errors_if_email_already_exists",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Commands/CreateAdminCommandTest.php#Tests\\Commands\\CreateAdminCommandTest::test_initial_option_updating_errors_if_email_already_exists",
+        "test_file": "tests/Commands/CreateAdminCommandTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Commands/CreateAdminCommandTest.php#Tests\\Commands\\CreateAdminCommandTest::test_initial_option_updating_errors_if_email_already_exists",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Commands/RegeneratePermissionsCommandTest.php#Tests\\Commands\\RegeneratePermissionsCommandTest::test_regen_permissions_command",
+        "test_file": "tests/Commands/RegeneratePermissionsCommandTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Commands/RegeneratePermissionsCommandTest.php#Tests\\Commands\\RegeneratePermissionsCommandTest::test_regen_permissions_command",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Entity/BookShelfTest.php#Tests\\Entity\\BookShelfTest::test_shelf_copy_permissions",
+        "test_file": "tests/Entity/BookShelfTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Entity/BookShelfTest.php#Tests\\Entity\\BookShelfTest::test_shelf_copy_permissions",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests/Entity/BookShelfTest.php#Tests\\Entity\\BookShelfTest::test_shelf_edit",
+        "test_file": "tests/Entity/BookShelfTest.php",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+        "chain": [
+          {
+            "node": "tests/Entity/BookShelfTest.php#Tests\\Entity\\BookShelfTest::test_shelf_edit",
+            "hop": "call",
+            "reason": "php_typed_chain_call"
+          },
+          {
+            "node": "tests/Helpers/UserRoleProvider.php#Tests\\Helpers\\UserRoleProvider::editor",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      }
+    ],
+    "tests_total": 601,
+    "tests_truncated": true,
+    "test_import_bindings": [],
+    "test_import_bindings_total": 0,
+    "test_import_bindings_truncated": false,
+    "test_files": [
+      "tests/Activity/AuditLogApiTest.php",
+      "tests/Activity/AuditLogTest.php",
+      "tests/Activity/CommentDisplayTest.php",
+      "tests/Activity/CommentMentionTest.php",
+      "tests/Activity/CommentStoreTest.php",
+      "tests/Activity/CommentsApiTest.php",
+      "tests/Activity/WatchTest.php",
+      "tests/Activity/WebhookCallTest.php",
+      "tests/Activity/WebhookFormatTesting.php",
+      "tests/Activity/WebhookManagementTest.php",
+      "tests/Api/ApiAuthTest.php",
+      "tests/Api/AttachmentsApiTest.php",
+      "tests/Api/ChaptersApiTest.php",
+      "tests/Api/ContentPermissionsApiTest.php",
+      "tests/Api/ExportsApiTest.php",
+      "tests/Api/ImageGalleryApiTest.php",
+      "tests/Api/ImportsApiTest.php",
+      "tests/Api/PagesApiTest.php",
+      "tests/Api/RecycleBinApiTest.php",
+      "tests/Api/RolesApiTest.php",
+      "tests/Api/SearchApiTest.php",
+      "tests/Api/UsersApiTest.php",
+      "tests/Auth/AuthTest.php",
+      "tests/Auth/LoginAutoInitiateTest.php",
+      "tests/Auth/MfaConfigurationTest.php",
+      "tests/Auth/MfaVerificationTest.php",
+      "tests/Auth/OidcTest.php",
+      "tests/Auth/ResetPasswordTest.php",
+      "tests/Auth/Saml2Test.php",
+      "tests/Auth/SocialAuthTest.php",
+      "tests/Commands/ClearActivityCommandTest.php",
+      "tests/Commands/ClearRevisionsCommandTest.php",
+      "tests/Commands/ClearViewsCommandTest.php",
+      "tests/Commands/CopyShelfPermissionsCommandTest.php",
+      "tests/Commands/CreateAdminCommandTest.php",
+      "tests/Commands/RegeneratePermissionsCommandTest.php",
+      "tests/Entity/BookShelfTest.php",
+      "tests/Entity/BookTest.php",
+      "tests/Entity/ChapterTest.php",
+      "tests/Entity/ConvertTest.php",
+      "tests/Entity/CopyTest.php",
+      "tests/Entity/DefaultTemplateTest.php",
+      "tests/Entity/EntityAccessTest.php",
+      "tests/Entity/PageContentFilteringTest.php",
+      "tests/Entity/PageContentTest.php",
+      "tests/Entity/PageDraftTest.php",
+      "tests/Entity/PageEditorTest.php",
+      "tests/Entity/PageRevisionTest.php",
+      "tests/Entity/PageTemplateTest.php",
+      "tests/Entity/PageTest.php",
+      "tests/Entity/SlugTest.php",
+      "tests/Entity/TagTest.php",
+      "tests/ErrorTest.php",
+      "tests/Exports/HtmlExportTest.php",
+      "tests/Exports/MarkdownExportTest.php",
+      "tests/Exports/PdfExportTest.php",
+      "tests/Exports/TextExportTest.php",
+      "tests/Exports/ZipExportTest.php",
+      "tests/Exports/ZipImportTest.php",
+      "tests/FavouriteTest.php",
+      "tests/Helpers/UserRoleProvider.php",
+      "tests/HomepageTest.php",
+      "tests/LanguageTest.php",
+      "tests/Meta/OpenGraphTest.php",
+      "tests/Meta/PwaManifestTest.php",
+      "tests/Permissions/EntityPermissionsTest.php",
+      "tests/Permissions/Scenarios/RoleContentPermissionsTest.php",
+      "tests/References/ReferencesTest.php",
+      "tests/Search/EntitySearchTest.php",
+      "tests/Search/SearchOptionsTest.php",
+      "tests/SecurityHeaderTest.php",
+      "tests/SessionTest.php",
+      "tests/Settings/FooterLinksTest.php",
+      "tests/Settings/RecycleBinTest.php",
+      "tests/Settings/RegenerateReferencesTest.php",
+      "tests/Sorting/BookSortTest.php",
+      "tests/Sorting/MoveTest.php",
+      "tests/TestCase.php",
+      "tests/Theme/LogicalThemeEventsTest.php",
+      "tests/Theme/VisualThemeTest.php",
+      "tests/Uploads/AttachmentTest.php",
+      "tests/Uploads/DrawioTest.php",
+      "tests/Uploads/ImageTest.php",
+      "tests/User/UserApiTokenTest.php",
+      "tests/User/UserManagementMfaTest.php",
+      "tests/User/UserManagementTest.php",
+      "tests/User/UserMyAccountTest.php",
+      "tests/User/UserPreferencesTest.php",
+      "tests/User/UserProfileTest.php",
+      "tests/User/UserSearchTest.php",
+      "tests/View/LayoutEditTest.php"
+    ],
+    "test_files_total": 91,
+    "test_files_truncated": false,
+    "file_level_test_importers": [],
+    "file_level_test_importers_total": 0,
+    "file_level_test_importers_truncated": false,
+    "tests_with_unproven_call_sites": {
+      "resources/js/wysiwyg/lexical/selection/__tests__/unit/LexicalSelectionHelpers.test.ts": 304,
+      "resources/js/wysiwyg/lexical/core/__tests__/unit/LexicalEditor.test.ts": 239,
+      "resources/js/wysiwyg/lexical/selection/__tests__/unit/LexicalSelection.test.ts": 175,
+      "resources/js/wysiwyg/lexical/core/__tests__/unit/LexicalNode.test.ts": 153,
+      "tests/Permissions/RolePermissionsTest.php": 103,
+      "tests/Permissions/EntityPermissionsTest.php": 75,
+      "tests/Entity/CopyTest.php": 61,
+      "tests/Entity/BookShelfTest.php": 57,
+      "tests/Commands/InstallModuleCommandTest.php": 54,
+      "resources/js/wysiwyg/lexical/core/nodes/__tests__/unit/LexicalTextNode.test.ts": 51,
+      "tests/Auth/OidcTest.php": 51,
+      "tests/Auth/LdapTest.php": 44,
+      "tests/Auth/Saml2Test.php": 44,
+      "tests/Search/SearchOptionsTest.php": 41,
+      "tests/Activity/WatchTest.php": 37,
+      "tests/Entity/PageRevisionTest.php": 37,
+      "tests/Settings/RecycleBinTest.php": 36,
+      "resources/js/wysiwyg/lexical/core/nodes/__tests__/unit/LexicalRootNode.test.ts": 35,
+      "tests/Entity/BookTest.php": 35,
+      "tests/Entity/TagTest.php": 32,
+      "tests/Exports/ZipImportRunnerTest.php": 31,
+      "resources/js/wysiwyg/lexical/link/__tests__/unit/LexicalAutoLinkNode.test.ts": 29,
+      "tests/Commands/RefreshAvatarCommandTest.php": 29,
+      "tests/Sorting/MoveTest.php": 29,
+      "resources/js/wysiwyg/lexical/selection/__tests__/utils/index.ts": 28,
+      "resources/js/wysiwyg/lexical/core/__tests__/unit/LexicalNormalization.test.ts": 25,
+      "resources/js/wysiwyg/lexical/core/__tests__/unit/LexicalUtils.test.ts": 25,
+      "tests/Api/ShelvesApiTest.php": 25,
+      "tests/Exports/PdfExportTest.php": 25,
+      "resources/js/wysiwyg/lexical/link/__tests__/unit/LexicalLinkNode.test.ts": 24,
+      "tests/Api/RolesApiTest.php": 24,
+      "tests/Api/ApiListingTest.php": 23,
+      "tests/Api/SearchApiTest.php": 23,
+      "tests/Commands/AssignSortRuleCommandTest.php": 22,
+      "tests/Entity/PageContentFilteringTest.php": 22,
+      "tests/Exports/HtmlExportTest.php": 22,
+      "tests/Exports/MarkdownExportTest.php": 22,
+      "tests/Theme/LogicalThemeEventsTest.php": 22,
+      "resources/js/wysiwyg/lexical/core/nodes/__tests__/unit/LexicalElementNode.test.ts": 21,
+      "tests/Auth/SocialAuthTest.php": 21,
+      "tests/Commands/ResetMfaCommandTest.php": 21,
+      "tests/Exports/ZipExportTest.php": 21,
+      "resources/js/wysiwyg/lexical/core/nodes/__tests__/unit/LexicalGC.test.ts": 20,
+      "tests/Entity/ConvertTest.php": 20,
+      "resources/js/wysiwyg/lexical/core/__tests__/unit/LexicalSelection.test.ts": 19,
+      "tests/Commands/CopyShelfPermissionsCommandTest.php": 19,
+      "tests/Entity/DefaultTemplateTest.php": 19,
+      "tests/Api/ExportsApiTest.php": 18,
+      "resources/js/wysiwyg/lexical/rich-text/__tests__/unit/LexicalHeadingNode.test.ts": 17,
+      "tests/SecurityHeaderTest.php": 17,
+      "tests/Entity/ChapterTest.php": 16,
+      "tests/Entity/PageTest.php": 16,
+      "tests/Uploads/ImageTest.php": 16,
+      "resources/js/wysiwyg/lexical/list/__tests__/unit/LexicalListNode.test.ts": 15,
+      "tests/Commands/CreateAdminCommandTest.php": 15,
+      "tests/Sorting/BookSortTest.php": 15,
+      "tests/Unit/ConfigTest.php": 15,
+      "resources/js/wysiwyg/lexical/core/__tests__/unit/LexicalEditorState.test.ts": 14,
+      "resources/js/wysiwyg/lexical/utils/__tests__/unit/LexicalRootHelpers.test.ts": 13,
+      "tests/Api/UsersApiTest.php": 13,
+      "tests/Entity/PageEditorTest.php": 13,
+      "tests/TestCase.php": 13,
+      "tests/Activity/AuditLogTest.php": 12,
+      "resources/js/wysiwyg/lexical/headless/__tests__/unit/LexicalHeadlessEditor.test.ts": 11,
+      "resources/js/wysiwyg/services/__tests__/keyboard-handling.test.ts": 11,
+      "tests/Api/ImageGalleryApiTest.php": 11,
+      "tests/Auth/GroupSyncServiceTest.php": 11,
+      "tests/Auth/MfaVerificationTest.php": 11,
+      "tests/Uploads/AttachmentTest.php": 11,
+      "resources/js/wysiwyg/lexical/core/__tests__/utils/index.ts": 10,
+      "resources/js/wysiwyg/lexical/core/nodes/__tests__/unit/LexicalParagraphNode.test.ts": 10,
+      "resources/js/wysiwyg/lexical/list/__tests__/unit/utils.test.ts": 10,
+      "tests/Api/PagesApiTest.php": 10,
+      "tests/PublicActionTest.php": 10,
+      "tests/References/ReferencesTest.php": 10,
+      "tests/User/RoleManagementTest.php": 10,
+      "tests/Commands/CleanupImagesCommandTest.php": 9,
+      "tests/Commands/UpdateUrlCommandTest.php": 9,
+      "tests/Search/EntitySearchTest.php": 9,
+      "tests/Uploads/DrawioTest.php": 9,
+      "tests/Auth/RegistrationTest.php": 8,
+      "tests/Entity/PageDraftTest.php": 8,
+      "tests/Sorting/SortRuleTest.php": 8,
+      "tests/Uploads/AvatarTest.php": 8,
+      "resources/js/wysiwyg/lexical/core/nodes/__tests__/unit/LexicalLineBreakNode.test.ts": 7,
+      "resources/js/wysiwyg/lexical/table/__tests__/unit/LexicalTableNode.test.ts": 7,
+      "resources/js/wysiwyg/lexical/utils/__tests__/unit/LexicalNodeHelpers.test.ts": 7,
+      "tests/Api/BooksApiTest.php": 7,
+      "tests/Exports/ExportUiTest.php": 7,
+      "tests/Exports/TextExportTest.php": 7,
+      "tests/User/UserManagementTest.php": 7,
+      "resources/js/wysiwyg/lexical/core/nodes/__tests__/unit/LexicalTabNode.test.ts": 6,
+      "resources/js/wysiwyg/lexical/list/__tests__/unit/LexicalListItemNode.test.ts": 6,
+      "resources/js/wysiwyg/lexical/rich-text/__tests__/unit/LexicalQuoteNode.test.ts": 6,
+      "tests/Auth/AuthTest.php": 6,
+      "tests/Auth/LoginAutoInitiateTest.php": 6,
+      "tests/Entity/PageContentTest.php": 6,
+      "tests/UrlTest.php": 6,
+      "resources/js/wysiwyg/lexical/table/__tests__/unit/LexicalTableSelection.test.ts": 5,
+      "resources/js/wysiwyg/lexical/utils/__tests__/unit/LexicalEventHelpers.test.ts": 5
+    },
+    "tests_with_unproven_call_sites_total": 168,
+    "tests_with_unproven_call_sites_truncated": true,
+    "reverse_reach_truncated": false,
+    "test_visibility": {
+      "js": {
+        "files": 84,
+        "test_files": 0
+      },
+      "mjs": {
+        "files": 4,
+        "test_files": 0
+      },
+      "php": {
+        "files": 1836,
+        "test_files": 167
+      },
+      "svg": {
+        "files": 56,
+        "test_files": 0
+      },
+      "ts": {
+        "files": 257,
+        "test_files": 53
+      }
+    },
+    "warnings": [
+      "no test-path files of language js are in the bundle: its tests cannot be mapped (see guide.framework_notes.test_sources)",
+      "no test-path files of language mjs are in the bundle: its tests cannot be mapped (see guide.framework_notes.test_sources)",
+      "no test-path files of language svg are in the bundle: its tests cannot be mapped (see guide.framework_notes.test_sources)"
+    ],
+    "notes": [
+      "A test is a symbol whose file is a test path (directory markers, Go *_test.go, pytest test_*.py / *_test.py, __tests__/). basis call_graph: every hop is a resolved call; framework_relation: the chain crosses REGISTERS / CROSS_RUNTIME_CALL / EVENT_PUBLISHES / GENERATED_BINDING / ORM_ACCESS / MIDDLEWARE hops.",
+      "tests_with_unproven_call_sites counts UNRESOLVED/AMBIGUOUS call sites inside test files: those tests may also be affected but the bundle cannot prove it.",
+      "With include_candidates, chains may also cross candidate edges (call_graph.candidate_edges: the one method of the repository with the called name, receiver type unknown); such tests have basis candidate."
+    ]
+  }
+}

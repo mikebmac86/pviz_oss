@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Fixture tests for the PViz C# extractor (backend/pviz_engine/tools/csharpextract).
+       The helper's Program.cs is compiled INTO this test assembly (not referenced as a project):
+       all build output stays under this directory and nothing is written into backend/.
+       See README.md for the exact command (sdk:8.0 image, locked restore). -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <!-- the helper's Program.Main is the assembly entry point; no SDK-generated one -->
+    <GenerateProgramFile>false</GenerateProgramFile>
+    <RootNamespace>PViz.CSharpExtract.Tests</RootNamespace>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../../backend/pviz_engine/tools/csharpextract/Program.cs" Link="Helper/Program.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- same Roslyn as the helper (csharpextract.csproj) -->
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="4.12.0" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+    <!-- line coverage on request, with the XPlat Code Coverage collector (README) -->
+    <PackageReference Include="coverlet.collector" Version="6.0.2" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,4 @@
+{
+ "note": "P6 technical gate: no accepted technical issues. All 13 P1 baseline entries (config/known_issues.json, kept unchanged as the P1 record) were fixed in P6 (H_OVERFLOW on blog, demo and showcase pages).",
+ "issues": []
+}

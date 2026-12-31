@@ -1,0 +1,25 @@
+# dev/ci/new_code.txt - Python files held to the stricter standard (REMEDIATION Phase 3, item 3):
+# ruff E + F (line length aside) and mypy, by dev/ci/python_quality.sh.
+# Add every NEW first-party Python module here in the commit that adds it. Tests are not listed
+# (the baseline in ruff.toml covers them). One path per line, relative to the repository root.
+backend/services/sandbox_launcher.py
+backend/services/analyzer_sandbox.py
+backend/services/sandbox_probe.py
+backend/services/process_health.py
+backend/services/job_outcomes.py
+backend/services/result_summary.py
+backend/pviz_engine/saas_analyzer/analyzer/helper_isolation.py
+backend/pviz_engine/saas_analyzer/analyzer/ignore_policy.py
+backend/pviz_engine/saas_analyzer/analyzer_store/candidate_edges.py
+dev/ci/compose_hardening_check.py
+dev/ci/image_scan.py
+tests/accuracy/accuracy.py
+tests/accuracy/analyze_repo.py
+tests/accuracy/bundle_digest.py
+tests/accuracy/candidates.py
+tests/accuracy/run_corpus.py
+backend/pviz_engine/slicer/pviz_slicer/tools/code_quality.py
+backend/pviz_engine/slicer/pviz_slicer/tools/external_deps.py
+backend/pviz_engine/slicer/pviz_slicer/tools/shortest_path.py
+backend/pviz_engine/saas_analyzer/analyzer/kotlin/kotlin_jvm_view.py
+dev/trace/trace_matrix.py

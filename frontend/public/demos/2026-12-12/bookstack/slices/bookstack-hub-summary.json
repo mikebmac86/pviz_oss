@@ -1,0 +1,2682 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "hub_summary",
+  "generated_at": "2026-12-12T13:17:16.132493+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "bookstack",
+    "node_count": 2237,
+    "edge_count": 8479
+  },
+  "params": {
+    "command": "hub-summary",
+    "top_n": 15,
+    "top_reason_n": 5
+  },
+  "result": {
+    "schema": "pviz.slice.hub_summary.v1",
+    "totals": {
+      "nodes_seen": 2237,
+      "nodes_with_edges": 1085,
+      "nodes_with_language_facts": 2122,
+      "edges_seen": 8479,
+      "edges_counted": 8479,
+      "edges_skipped_missing_endpoint": 0,
+      "directories_with_edges": 145,
+      "languages_with_edges": 5,
+      "rails_roles_with_edges": 0,
+      "language_role_groups_with_edges": 5,
+      "reasons": 12
+    },
+    "node_hubs": {
+      "by_outgoing_edges": [
+        {
+          "node": "resources/js/components/index.ts",
+          "directory": "resources/js/components",
+          "loc": 67,
+          "incoming": 7,
+          "outgoing": 67,
+          "total": 74,
+          "reasons": {
+            "reexport": 67,
+            "import": 7
+          },
+          "reasons_total": 2,
+          "reasons_truncated": false,
+          "language": "ts"
+        },
+        {
+          "node": "app/Entities/Models/Entity.php",
+          "directory": "app/Entities/Models",
+          "loc": 272,
+          "incoming": 204,
+          "outgoing": 66,
+          "total": 270,
+          "reasons": {
+            "php_type_ref_resolved": 87,
+            "php_call_resolved": 86,
+            "php_import_internal": 86,
+            "php_implements_resolved": 6,
+            "php_extends_resolved": 4
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 36,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "routes/web.php",
+          "directory": "routes",
+          "loc": 297,
+          "incoming": 0,
+          "outgoing": 64,
+          "total": 64,
+          "reasons": {
+            "php_type_ref_resolved": 54,
+            "php_import_internal": 10
+          },
+          "reasons_total": 2,
+          "reasons_truncated": false,
+          "language": "php",
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Entities/Controllers/PageController.php",
+          "directory": "app/Entities/Controllers",
+          "loc": 303,
+          "incoming": 1,
+          "outgoing": 60,
+          "total": 61,
+          "reasons": {
+            "php_type_ref_resolved": 21,
+            "php_import_internal": 20,
+            "php_call_resolved": 19,
+            "php_extends_resolved": 1
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 21,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Exports/ZipExports/ZipImportRunner.php",
+          "directory": "app/Exports/ZipExports",
+          "loc": 294,
+          "incoming": 7,
+          "outgoing": 59,
+          "total": 66,
+          "reasons": {
+            "php_type_ref_resolved": 26,
+            "php_import_internal": 25,
+            "php_call_resolved": 15
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 13,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Entities/Repos/PageRepo.php",
+          "directory": "app/Entities/Repos",
+          "loc": 219,
+          "incoming": 46,
+          "outgoing": 54,
+          "total": 100,
+          "reasons": {
+            "php_type_ref_resolved": 37,
+            "php_import_internal": 35,
+            "php_call_resolved": 28
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 11,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Entities/Controllers/BookController.php",
+          "directory": "app/Entities/Controllers",
+          "loc": 185,
+          "incoming": 1,
+          "outgoing": 51,
+          "total": 52,
+          "reasons": {
+            "php_call_resolved": 17,
+            "php_import_internal": 17,
+            "php_type_ref_resolved": 17,
+            "php_extends_resolved": 1
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 12,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "tests/User/UserManagementTest.php",
+          "directory": "tests/User",
+          "loc": 348,
+          "incoming": 0,
+          "outgoing": 50,
+          "total": 50,
+          "reasons": {
+            "php_import_internal": 19,
+            "php_type_ref_resolved": 19,
+            "php_call_resolved": 11,
+            "php_extends_resolved": 1
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 20,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Entities/Tools/PageContent.php",
+          "directory": "app/Entities/Tools",
+          "loc": 307,
+          "incoming": 38,
+          "outgoing": 47,
+          "total": 85,
+          "reasons": {
+            "php_type_ref_resolved": 31,
+            "php_import_internal": 28,
+            "php_call_resolved": 26
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 18,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Entities/Controllers/ChapterController.php",
+          "directory": "app/Entities/Controllers",
+          "loc": 178,
+          "incoming": 1,
+          "outgoing": 46,
+          "total": 47,
+          "reasons": {
+            "php_import_internal": 16,
+            "php_type_ref_resolved": 16,
+            "php_call_resolved": 14,
+            "php_extends_resolved": 1
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 13,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Entities/Tools/TrashCan.php",
+          "directory": "app/Entities/Tools",
+          "loc": 260,
+          "incoming": 35,
+          "outgoing": 45,
+          "total": 80,
+          "reasons": {
+            "php_type_ref_resolved": 28,
+            "php_import_internal": 27,
+            "php_call_resolved": 25
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 18,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Access/Oidc/OidcService.php",
+          "directory": "app/Access/Oidc",
+          "loc": 213,
+          "incoming": 3,
+          "outgoing": 44,
+          "total": 47,
+          "reasons": {
+            "php_type_ref_resolved": 20,
+            "php_call_resolved": 15,
+            "php_import_internal": 12
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 11,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Exports/ImportRepo.php",
+          "directory": "app/Exports",
+          "loc": 112,
+          "incoming": 6,
+          "outgoing": 43,
+          "total": 49,
+          "reasons": {
+            "php_import_internal": 20,
+            "php_type_ref_resolved": 19,
+            "php_call_resolved": 10
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 7,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "tests/Activity/WatchTest.php",
+          "directory": "tests/Activity",
+          "loc": 385,
+          "incoming": 0,
+          "outgoing": 41,
+          "total": 41,
+          "reasons": {
+            "php_call_resolved": 17,
+            "php_import_internal": 12,
+            "php_type_ref_resolved": 11,
+            "php_extends_resolved": 1
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 22,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Entities/Repos/BaseRepo.php",
+          "directory": "app/Entities/Repos",
+          "loc": 120,
+          "incoming": 18,
+          "outgoing": 40,
+          "total": 58,
+          "reasons": {
+            "php_type_ref_resolved": 22,
+            "php_import_internal": 19,
+            "php_call_resolved": 17
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 7,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        }
+      ],
+      "by_incoming_edges": [
+        {
+          "node": "tests/TestCase.php",
+          "directory": "tests",
+          "loc": 221,
+          "incoming": 560,
+          "outgoing": 24,
+          "total": 584,
+          "reasons": {
+            "php_type_ref_resolved": 164,
+            "php_extends_resolved": 153,
+            "php_import_internal": 153,
+            "php_call_resolved": 113,
+            "php_uses_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 20,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Users/Models/User.php",
+          "directory": "app/Users/Models",
+          "loc": 191,
+          "incoming": 322,
+          "outgoing": 33,
+          "total": 355,
+          "reasons": {
+            "php_import_internal": 133,
+            "php_type_ref_resolved": 133,
+            "php_call_resolved": 86,
+            "php_implements_resolved": 2,
+            "php_extends_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 26,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Entities/Models/Page.php",
+          "directory": "app/Entities/Models",
+          "loc": 89,
+          "incoming": 235,
+          "outgoing": 15,
+          "total": 250,
+          "reasons": {
+            "php_import_internal": 102,
+            "php_type_ref_resolved": 89,
+            "php_call_resolved": 58,
+            "php_extends_resolved": 1
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 11,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Http/Controller.php",
+          "directory": "app/Http",
+          "loc": 114,
+          "incoming": 223,
+          "outgoing": 17,
+          "total": 240,
+          "reasons": {
+            "php_call_resolved": 69,
+            "php_type_ref_resolved": 60,
+            "php_import_internal": 58,
+            "php_extends_resolved": 53
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 17,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Entities/Models/Entity.php",
+          "directory": "app/Entities/Models",
+          "loc": 272,
+          "incoming": 204,
+          "outgoing": 66,
+          "total": 270,
+          "reasons": {
+            "php_type_ref_resolved": 87,
+            "php_call_resolved": 86,
+            "php_import_internal": 86,
+            "php_implements_resolved": 6,
+            "php_extends_resolved": 4
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 36,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Entities/Models/Book.php",
+          "directory": "app/Entities/Models",
+          "loc": 61,
+          "incoming": 200,
+          "outgoing": 23,
+          "total": 223,
+          "reasons": {
+            "php_import_internal": 89,
+            "php_type_ref_resolved": 85,
+            "php_call_resolved": 44,
+            "php_implements_resolved": 3,
+            "php_extends_resolved": 1
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 10,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "resources/js/wysiwyg/lexical/core/index.ts",
+          "directory": "resources/js/wysiwyg/lexical/core",
+          "loc": 194,
+          "incoming": 170,
+          "outgoing": 18,
+          "total": 188,
+          "reasons": {
+            "import": 146,
+            "reexport": 20,
+            "ts:extends": 12,
+            "ts:constructs": 9,
+            "ts:implements": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "ts"
+        },
+        {
+          "node": "app/Permissions/Permission.php",
+          "directory": "app/Permissions",
+          "loc": 107,
+          "incoming": 150,
+          "outgoing": 0,
+          "total": 150,
+          "reasons": {
+            "php_type_ref_resolved": 75,
+            "php_import_internal": 72,
+            "php_call_resolved": 3
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 2,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/App/helpers.php",
+          "directory": "app/App",
+          "loc": 52,
+          "incoming": 144,
+          "outgoing": 20,
+          "total": 164,
+          "reasons": {
+            "php_call_resolved": 148,
+            "php_import_internal": 8,
+            "php_type_ref_resolved": 8
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "php",
+          "method_count": 6,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "resources/js/components/component.js",
+          "directory": "resources/js/components",
+          "loc": 18,
+          "incoming": 135,
+          "outgoing": 0,
+          "total": 135,
+          "reasons": {
+            "import": 68,
+            "ts:extends": 67
+          },
+          "reasons_total": 2,
+          "reasons_truncated": false,
+          "language": "js",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "method_symbols"
+          ]
+        },
+        {
+          "node": "app/Entities/Models/Chapter.php",
+          "directory": "app/Entities/Models",
+          "loc": 42,
+          "incoming": 134,
+          "outgoing": 13,
+          "total": 147,
+          "reasons": {
+            "php_import_internal": 57,
+            "php_type_ref_resolved": 57,
+            "php_call_resolved": 29,
+            "php_implements_resolved": 2,
+            "php_extends_resolved": 1
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 4,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Activity/ActivityType.php",
+          "directory": "app/Activity",
+          "loc": 64,
+          "incoming": 126,
+          "outgoing": 0,
+          "total": 126,
+          "reasons": {
+            "php_type_ref_resolved": 61,
+            "php_import_internal": 60,
+            "php_call_resolved": 5
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 1,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/App/Model.php",
+          "directory": "app/App",
+          "loc": 19,
+          "incoming": 98,
+          "outgoing": 0,
+          "total": 98,
+          "reasons": {
+            "php_import_internal": 37,
+            "php_type_ref_resolved": 36,
+            "php_extends_resolved": 20,
+            "php_call_resolved": 5
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 2,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "tests/Helpers/UserRoleProvider.php",
+          "directory": "tests/Helpers",
+          "loc": 61,
+          "incoming": 97,
+          "outgoing": 9,
+          "total": 106,
+          "reasons": {
+            "php_call_resolved": 97,
+            "php_type_ref_resolved": 5,
+            "php_import_internal": 4
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 8,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Users/Models/Role.php",
+          "directory": "app/Users/Models",
+          "loc": 72,
+          "incoming": 94,
+          "outgoing": 14,
+          "total": 108,
+          "reasons": {
+            "php_type_ref_resolved": 43,
+            "php_import_internal": 42,
+            "php_call_resolved": 21,
+            "php_extends_resolved": 1,
+            "php_implements_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 10,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        }
+      ],
+      "by_total_edges": [
+        {
+          "node": "tests/TestCase.php",
+          "directory": "tests",
+          "loc": 221,
+          "incoming": 560,
+          "outgoing": 24,
+          "total": 584,
+          "reasons": {
+            "php_type_ref_resolved": 164,
+            "php_extends_resolved": 153,
+            "php_import_internal": 153,
+            "php_call_resolved": 113,
+            "php_uses_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 20,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Users/Models/User.php",
+          "directory": "app/Users/Models",
+          "loc": 191,
+          "incoming": 322,
+          "outgoing": 33,
+          "total": 355,
+          "reasons": {
+            "php_import_internal": 133,
+            "php_type_ref_resolved": 133,
+            "php_call_resolved": 86,
+            "php_implements_resolved": 2,
+            "php_extends_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 26,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Entities/Models/Entity.php",
+          "directory": "app/Entities/Models",
+          "loc": 272,
+          "incoming": 204,
+          "outgoing": 66,
+          "total": 270,
+          "reasons": {
+            "php_type_ref_resolved": 87,
+            "php_call_resolved": 86,
+            "php_import_internal": 86,
+            "php_implements_resolved": 6,
+            "php_extends_resolved": 4
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 36,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Entities/Models/Page.php",
+          "directory": "app/Entities/Models",
+          "loc": 89,
+          "incoming": 235,
+          "outgoing": 15,
+          "total": 250,
+          "reasons": {
+            "php_import_internal": 102,
+            "php_type_ref_resolved": 89,
+            "php_call_resolved": 58,
+            "php_extends_resolved": 1
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 11,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Http/Controller.php",
+          "directory": "app/Http",
+          "loc": 114,
+          "incoming": 223,
+          "outgoing": 17,
+          "total": 240,
+          "reasons": {
+            "php_call_resolved": 69,
+            "php_type_ref_resolved": 60,
+            "php_import_internal": 58,
+            "php_extends_resolved": 53
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 17,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Entities/Models/Book.php",
+          "directory": "app/Entities/Models",
+          "loc": 61,
+          "incoming": 200,
+          "outgoing": 23,
+          "total": 223,
+          "reasons": {
+            "php_import_internal": 89,
+            "php_type_ref_resolved": 85,
+            "php_call_resolved": 44,
+            "php_implements_resolved": 3,
+            "php_extends_resolved": 1
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 10,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "resources/js/wysiwyg/lexical/core/index.ts",
+          "directory": "resources/js/wysiwyg/lexical/core",
+          "loc": 194,
+          "incoming": 170,
+          "outgoing": 18,
+          "total": 188,
+          "reasons": {
+            "import": 146,
+            "reexport": 20,
+            "ts:extends": 12,
+            "ts:constructs": 9,
+            "ts:implements": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "ts"
+        },
+        {
+          "node": "app/App/helpers.php",
+          "directory": "app/App",
+          "loc": 52,
+          "incoming": 144,
+          "outgoing": 20,
+          "total": 164,
+          "reasons": {
+            "php_call_resolved": 148,
+            "php_import_internal": 8,
+            "php_type_ref_resolved": 8
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "php",
+          "method_count": 6,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Permissions/Permission.php",
+          "directory": "app/Permissions",
+          "loc": 107,
+          "incoming": 150,
+          "outgoing": 0,
+          "total": 150,
+          "reasons": {
+            "php_type_ref_resolved": 75,
+            "php_import_internal": 72,
+            "php_call_resolved": 3
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 2,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Entities/Models/Chapter.php",
+          "directory": "app/Entities/Models",
+          "loc": 42,
+          "incoming": 134,
+          "outgoing": 13,
+          "total": 147,
+          "reasons": {
+            "php_import_internal": 57,
+            "php_type_ref_resolved": 57,
+            "php_call_resolved": 29,
+            "php_implements_resolved": 2,
+            "php_extends_resolved": 1
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 4,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "resources/js/components/component.js",
+          "directory": "resources/js/components",
+          "loc": 18,
+          "incoming": 135,
+          "outgoing": 0,
+          "total": 135,
+          "reasons": {
+            "import": 68,
+            "ts:extends": 67
+          },
+          "reasons_total": 2,
+          "reasons_truncated": false,
+          "language": "js",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "method_symbols"
+          ]
+        },
+        {
+          "node": "app/Activity/ActivityType.php",
+          "directory": "app/Activity",
+          "loc": 64,
+          "incoming": 126,
+          "outgoing": 0,
+          "total": 126,
+          "reasons": {
+            "php_type_ref_resolved": 61,
+            "php_import_internal": 60,
+            "php_call_resolved": 5
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 1,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "tests/Helpers/EntityProvider.php",
+          "directory": "tests/Helpers",
+          "loc": 169,
+          "incoming": 89,
+          "outgoing": 28,
+          "total": 117,
+          "reasons": {
+            "php_call_resolved": 93,
+            "php_import_internal": 12,
+            "php_type_ref_resolved": 12
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 21,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "app/Users/Models/Role.php",
+          "directory": "app/Users/Models",
+          "loc": 72,
+          "incoming": 94,
+          "outgoing": 14,
+          "total": 108,
+          "reasons": {
+            "php_type_ref_resolved": 43,
+            "php_import_internal": 42,
+            "php_call_resolved": 21,
+            "php_extends_resolved": 1,
+            "php_implements_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 10,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        },
+        {
+          "node": "tests/Helpers/UserRoleProvider.php",
+          "directory": "tests/Helpers",
+          "loc": 61,
+          "incoming": 97,
+          "outgoing": 9,
+          "total": 106,
+          "reasons": {
+            "php_call_resolved": 97,
+            "php_type_ref_resolved": 5,
+            "php_import_internal": 4
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "language": "php",
+          "declared_type_count": 1,
+          "method_count": 8,
+          "language_fact_keys": [
+            "attributes",
+            "classes",
+            "classes_fq",
+            "extends_fq",
+            "functions",
+            "implements_fq",
+            "imports",
+            "method_symbols",
+            "methods",
+            "namespace",
+            "parse_status",
+            "partial_types",
+            "type_kinds",
+            "uses_fq"
+          ]
+        }
+      ]
+    },
+    "node_hubs_bounds": {
+      "by_outgoing_edges_total": 1085,
+      "by_outgoing_edges_truncated": true,
+      "by_incoming_edges_total": 1085,
+      "by_incoming_edges_truncated": true,
+      "by_total_edges_total": 1085,
+      "by_total_edges_truncated": true
+    },
+    "directory_hubs": {
+      "by_outgoing_edges": [
+        {
+          "directory": "app/Entities/Controllers",
+          "incoming": 12,
+          "outgoing": 366,
+          "total": 378,
+          "internal_edges": 0,
+          "external_edges": 378,
+          "reasons": {
+            "php_type_ref_resolved": 132,
+            "php_import_internal": 127,
+            "php_call_resolved": 107,
+            "php_extends_resolved": 12
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 12
+          }
+        },
+        {
+          "directory": "app/Entities/Tools",
+          "incoming": 257,
+          "outgoing": 348,
+          "total": 605,
+          "internal_edges": 25,
+          "external_edges": 555,
+          "reasons": {
+            "php_type_ref_resolved": 219,
+            "php_import_internal": 205,
+            "php_call_resolved": 181
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 24
+          }
+        },
+        {
+          "directory": "tests/Api",
+          "incoming": 72,
+          "outgoing": 300,
+          "total": 372,
+          "internal_edges": 60,
+          "external_edges": 252,
+          "reasons": {
+            "php_call_resolved": 127,
+            "php_type_ref_resolved": 110,
+            "php_import_internal": 72,
+            "php_uses_resolved": 43,
+            "php_extends_resolved": 20
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 21
+          }
+        },
+        {
+          "directory": "resources/js/components",
+          "incoming": 223,
+          "outgoing": 286,
+          "total": 509,
+          "internal_edges": 215,
+          "external_edges": 79,
+          "reasons": {
+            "import": 234,
+            "reexport": 134,
+            "ts:extends": 134,
+            "ts:constructs": 4,
+            "dynamic_import": 3
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "js": 50,
+            "ts": 19
+          }
+        },
+        {
+          "directory": "tests/Entity",
+          "incoming": 0,
+          "outgoing": 260,
+          "total": 260,
+          "internal_edges": 0,
+          "external_edges": 260,
+          "reasons": {
+            "php_call_resolved": 117,
+            "php_import_internal": 69,
+            "php_type_ref_resolved": 56,
+            "php_extends_resolved": 18
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 18
+          }
+        },
+        {
+          "directory": "app/Exports/ZipExports",
+          "incoming": 98,
+          "outgoing": 221,
+          "total": 319,
+          "internal_edges": 28,
+          "external_edges": 263,
+          "reasons": {
+            "php_type_ref_resolved": 131,
+            "php_import_internal": 106,
+            "php_call_resolved": 82
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 11
+          }
+        },
+        {
+          "directory": "app/View/ViewBlocks",
+          "incoming": 35,
+          "outgoing": 213,
+          "total": 248,
+          "internal_edges": 0,
+          "external_edges": 248,
+          "reasons": {
+            "php_type_ref_resolved": 95,
+            "php_import_internal": 79,
+            "php_call_resolved": 39,
+            "php_extends_resolved": 35
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 35
+          }
+        },
+        {
+          "directory": "app/Access/Controllers",
+          "incoming": 24,
+          "outgoing": 205,
+          "total": 229,
+          "internal_edges": 12,
+          "external_edges": 205,
+          "reasons": {
+            "php_type_ref_resolved": 81,
+            "php_import_internal": 67,
+            "php_call_resolved": 61,
+            "php_extends_resolved": 12,
+            "php_uses_resolved": 8
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 14
+          }
+        },
+        {
+          "directory": "tests/Activity",
+          "incoming": 0,
+          "outgoing": 191,
+          "total": 191,
+          "internal_edges": 0,
+          "external_edges": 191,
+          "reasons": {
+            "php_call_resolved": 74,
+            "php_import_internal": 52,
+            "php_type_ref_resolved": 51,
+            "php_extends_resolved": 12,
+            "php_uses_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 12
+          }
+        },
+        {
+          "directory": "app/Entities/Repos",
+          "incoming": 131,
+          "outgoing": 185,
+          "total": 316,
+          "internal_edges": 10,
+          "external_edges": 296,
+          "reasons": {
+            "php_type_ref_resolved": 118,
+            "php_import_internal": 111,
+            "php_call_resolved": 87
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 7
+          }
+        },
+        {
+          "directory": "app/Entities/Models",
+          "incoming": 979,
+          "outgoing": 183,
+          "total": 1162,
+          "internal_edges": 57,
+          "external_edges": 1048,
+          "reasons": {
+            "php_type_ref_resolved": 440,
+            "php_import_internal": 429,
+            "php_call_resolved": 249,
+            "php_implements_resolved": 23,
+            "php_extends_resolved": 14
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "languages": {
+            "php": 19
+          }
+        },
+        {
+          "directory": "tests/Auth",
+          "incoming": 0,
+          "outgoing": 157,
+          "total": 157,
+          "internal_edges": 0,
+          "external_edges": 157,
+          "reasons": {
+            "php_import_internal": 52,
+            "php_type_ref_resolved": 49,
+            "php_call_resolved": 44,
+            "php_extends_resolved": 12
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 12
+          }
+        },
+        {
+          "directory": "tests/Exports",
+          "incoming": 17,
+          "outgoing": 157,
+          "total": 174,
+          "internal_edges": 11,
+          "external_edges": 152,
+          "reasons": {
+            "php_call_resolved": 73,
+            "php_type_ref_resolved": 47,
+            "php_import_internal": 45,
+            "php_extends_resolved": 9
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 11
+          }
+        },
+        {
+          "directory": "tests/User",
+          "incoming": 0,
+          "outgoing": 150,
+          "total": 150,
+          "internal_edges": 0,
+          "external_edges": 150,
+          "reasons": {
+            "php_call_resolved": 54,
+            "php_import_internal": 44,
+            "php_type_ref_resolved": 44,
+            "php_extends_resolved": 8
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 8
+          }
+        },
+        {
+          "directory": "app/Uploads/Controllers",
+          "incoming": 8,
+          "outgoing": 145,
+          "total": 153,
+          "internal_edges": 0,
+          "external_edges": 153,
+          "reasons": {
+            "php_type_ref_resolved": 54,
+            "php_import_internal": 52,
+            "php_call_resolved": 41,
+            "php_extends_resolved": 6
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 6
+          }
+        }
+      ],
+      "by_incoming_edges": [
+        {
+          "directory": "app/Entities/Models",
+          "incoming": 979,
+          "outgoing": 183,
+          "total": 1162,
+          "internal_edges": 57,
+          "external_edges": 1048,
+          "reasons": {
+            "php_type_ref_resolved": 440,
+            "php_import_internal": 429,
+            "php_call_resolved": 249,
+            "php_implements_resolved": 23,
+            "php_extends_resolved": 14
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "languages": {
+            "php": 19
+          }
+        },
+        {
+          "directory": "tests",
+          "incoming": 562,
+          "outgoing": 115,
+          "total": 677,
+          "internal_edges": 30,
+          "external_edges": 617,
+          "reasons": {
+            "php_type_ref_resolved": 188,
+            "php_import_internal": 166,
+            "php_extends_resolved": 163,
+            "php_call_resolved": 158,
+            "php_uses_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 12
+          }
+        },
+        {
+          "directory": "app/Users/Models",
+          "incoming": 446,
+          "outgoing": 48,
+          "total": 494,
+          "internal_edges": 3,
+          "external_edges": 488,
+          "reasons": {
+            "php_type_ref_resolved": 188,
+            "php_import_internal": 186,
+            "php_call_resolved": 107,
+            "php_implements_resolved": 7,
+            "php_uses_resolved": 4
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "languages": {
+            "php": 4
+          }
+        },
+        {
+          "directory": "app/Http",
+          "incoming": 345,
+          "outgoing": 49,
+          "total": 394,
+          "internal_edges": 8,
+          "external_edges": 378,
+          "reasons": {
+            "php_type_ref_resolved": 119,
+            "php_call_resolved": 110,
+            "php_import_internal": 91,
+            "php_extends_resolved": 74
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 8
+          }
+        },
+        {
+          "directory": "app/App",
+          "incoming": 310,
+          "outgoing": 61,
+          "total": 371,
+          "internal_edges": 14,
+          "external_edges": 343,
+          "reasons": {
+            "php_call_resolved": 188,
+            "php_type_ref_resolved": 78,
+            "php_import_internal": 75,
+            "php_extends_resolved": 28,
+            "php_implements_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 10
+          }
+        },
+        {
+          "directory": "app/Exceptions",
+          "incoming": 300,
+          "outgoing": 47,
+          "total": 347,
+          "internal_edges": 39,
+          "external_edges": 269,
+          "reasons": {
+            "php_type_ref_resolved": 145,
+            "php_import_internal": 130,
+            "php_call_resolved": 38,
+            "php_extends_resolved": 26,
+            "php_implements_resolved": 8
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 32
+          }
+        },
+        {
+          "directory": "resources/js/wysiwyg/lexical/core",
+          "incoming": 296,
+          "outgoing": 126,
+          "total": 422,
+          "internal_edges": 86,
+          "external_edges": 250,
+          "reasons": {
+            "import": 367,
+            "reexport": 30,
+            "ts:extends": 13,
+            "ts:constructs": 11,
+            "ts:implements": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "ts": 14
+          }
+        },
+        {
+          "directory": "tests/Helpers",
+          "incoming": 286,
+          "outgoing": 66,
+          "total": 352,
+          "internal_edges": 2,
+          "external_edges": 348,
+          "reasons": {
+            "php_call_resolved": 287,
+            "php_type_ref_resolved": 33,
+            "php_import_internal": 32
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 6
+          }
+        },
+        {
+          "directory": "app/Entities/Queries",
+          "incoming": 279,
+          "outgoing": 80,
+          "total": 359,
+          "internal_edges": 15,
+          "external_edges": 329,
+          "reasons": {
+            "php_type_ref_resolved": 124,
+            "php_call_resolved": 123,
+            "php_import_internal": 104,
+            "php_implements_resolved": 8
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 10
+          }
+        },
+        {
+          "directory": "app/Uploads",
+          "incoming": 271,
+          "outgoing": 117,
+          "total": 388,
+          "internal_edges": 29,
+          "external_edges": 330,
+          "reasons": {
+            "php_type_ref_resolved": 157,
+            "php_import_internal": 128,
+            "php_call_resolved": 97,
+            "php_extends_resolved": 2,
+            "php_implements_resolved": 2
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "languages": {
+            "php": 12
+          }
+        },
+        {
+          "directory": "app/Util",
+          "incoming": 267,
+          "outgoing": 24,
+          "total": 291,
+          "internal_edges": 12,
+          "external_edges": 267,
+          "reasons": {
+            "php_type_ref_resolved": 102,
+            "php_call_resolved": 99,
+            "php_import_internal": 90
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 17
+          }
+        },
+        {
+          "directory": "app/Entities/Tools",
+          "incoming": 257,
+          "outgoing": 348,
+          "total": 605,
+          "internal_edges": 25,
+          "external_edges": 555,
+          "reasons": {
+            "php_type_ref_resolved": 219,
+            "php_import_internal": 205,
+            "php_call_resolved": 181
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 24
+          }
+        },
+        {
+          "directory": "app/Permissions",
+          "incoming": 256,
+          "outgoing": 129,
+          "total": 385,
+          "internal_edges": 22,
+          "external_edges": 341,
+          "reasons": {
+            "php_type_ref_resolved": 166,
+            "php_import_internal": 142,
+            "php_call_resolved": 73,
+            "php_extends_resolved": 4
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 11
+          }
+        },
+        {
+          "directory": "app/Activity/Models",
+          "incoming": 227,
+          "outgoing": 64,
+          "total": 291,
+          "internal_edges": 7,
+          "external_edges": 277,
+          "reasons": {
+            "php_type_ref_resolved": 128,
+            "php_import_internal": 124,
+            "php_call_resolved": 17,
+            "php_implements_resolved": 16,
+            "php_extends_resolved": 5
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "languages": {
+            "php": 12
+          }
+        },
+        {
+          "directory": "resources/js/components",
+          "incoming": 223,
+          "outgoing": 286,
+          "total": 509,
+          "internal_edges": 215,
+          "external_edges": 79,
+          "reasons": {
+            "import": 234,
+            "reexport": 134,
+            "ts:extends": 134,
+            "ts:constructs": 4,
+            "dynamic_import": 3
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "js": 50,
+            "ts": 19
+          }
+        }
+      ],
+      "by_total_edges": [
+        {
+          "directory": "app/Entities/Models",
+          "incoming": 979,
+          "outgoing": 183,
+          "total": 1162,
+          "internal_edges": 57,
+          "external_edges": 1048,
+          "reasons": {
+            "php_type_ref_resolved": 440,
+            "php_import_internal": 429,
+            "php_call_resolved": 249,
+            "php_implements_resolved": 23,
+            "php_extends_resolved": 14
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "languages": {
+            "php": 19
+          }
+        },
+        {
+          "directory": "tests",
+          "incoming": 562,
+          "outgoing": 115,
+          "total": 677,
+          "internal_edges": 30,
+          "external_edges": 617,
+          "reasons": {
+            "php_type_ref_resolved": 188,
+            "php_import_internal": 166,
+            "php_extends_resolved": 163,
+            "php_call_resolved": 158,
+            "php_uses_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 12
+          }
+        },
+        {
+          "directory": "app/Entities/Tools",
+          "incoming": 257,
+          "outgoing": 348,
+          "total": 605,
+          "internal_edges": 25,
+          "external_edges": 555,
+          "reasons": {
+            "php_type_ref_resolved": 219,
+            "php_import_internal": 205,
+            "php_call_resolved": 181
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 24
+          }
+        },
+        {
+          "directory": "resources/js/components",
+          "incoming": 223,
+          "outgoing": 286,
+          "total": 509,
+          "internal_edges": 215,
+          "external_edges": 79,
+          "reasons": {
+            "import": 234,
+            "reexport": 134,
+            "ts:extends": 134,
+            "ts:constructs": 4,
+            "dynamic_import": 3
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "js": 50,
+            "ts": 19
+          }
+        },
+        {
+          "directory": "app/Users/Models",
+          "incoming": 446,
+          "outgoing": 48,
+          "total": 494,
+          "internal_edges": 3,
+          "external_edges": 488,
+          "reasons": {
+            "php_type_ref_resolved": 188,
+            "php_import_internal": 186,
+            "php_call_resolved": 107,
+            "php_implements_resolved": 7,
+            "php_uses_resolved": 4
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "languages": {
+            "php": 4
+          }
+        },
+        {
+          "directory": "resources/js/wysiwyg/lexical/core",
+          "incoming": 296,
+          "outgoing": 126,
+          "total": 422,
+          "internal_edges": 86,
+          "external_edges": 250,
+          "reasons": {
+            "import": 367,
+            "reexport": 30,
+            "ts:extends": 13,
+            "ts:constructs": 11,
+            "ts:implements": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "ts": 14
+          }
+        },
+        {
+          "directory": "app/Http",
+          "incoming": 345,
+          "outgoing": 49,
+          "total": 394,
+          "internal_edges": 8,
+          "external_edges": 378,
+          "reasons": {
+            "php_type_ref_resolved": 119,
+            "php_call_resolved": 110,
+            "php_import_internal": 91,
+            "php_extends_resolved": 74
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 8
+          }
+        },
+        {
+          "directory": "app/Uploads",
+          "incoming": 271,
+          "outgoing": 117,
+          "total": 388,
+          "internal_edges": 29,
+          "external_edges": 330,
+          "reasons": {
+            "php_type_ref_resolved": 157,
+            "php_import_internal": 128,
+            "php_call_resolved": 97,
+            "php_extends_resolved": 2,
+            "php_implements_resolved": 2
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "languages": {
+            "php": 12
+          }
+        },
+        {
+          "directory": "app/Permissions",
+          "incoming": 256,
+          "outgoing": 129,
+          "total": 385,
+          "internal_edges": 22,
+          "external_edges": 341,
+          "reasons": {
+            "php_type_ref_resolved": 166,
+            "php_import_internal": 142,
+            "php_call_resolved": 73,
+            "php_extends_resolved": 4
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 11
+          }
+        },
+        {
+          "directory": "app/Entities/Controllers",
+          "incoming": 12,
+          "outgoing": 366,
+          "total": 378,
+          "internal_edges": 0,
+          "external_edges": 378,
+          "reasons": {
+            "php_type_ref_resolved": 132,
+            "php_import_internal": 127,
+            "php_call_resolved": 107,
+            "php_extends_resolved": 12
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 12
+          }
+        },
+        {
+          "directory": "tests/Api",
+          "incoming": 72,
+          "outgoing": 300,
+          "total": 372,
+          "internal_edges": 60,
+          "external_edges": 252,
+          "reasons": {
+            "php_call_resolved": 127,
+            "php_type_ref_resolved": 110,
+            "php_import_internal": 72,
+            "php_uses_resolved": 43,
+            "php_extends_resolved": 20
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 21
+          }
+        },
+        {
+          "directory": "app/App",
+          "incoming": 310,
+          "outgoing": 61,
+          "total": 371,
+          "internal_edges": 14,
+          "external_edges": 343,
+          "reasons": {
+            "php_call_resolved": 188,
+            "php_type_ref_resolved": 78,
+            "php_import_internal": 75,
+            "php_extends_resolved": 28,
+            "php_implements_resolved": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 10
+          }
+        },
+        {
+          "directory": "app/Entities/Queries",
+          "incoming": 279,
+          "outgoing": 80,
+          "total": 359,
+          "internal_edges": 15,
+          "external_edges": 329,
+          "reasons": {
+            "php_type_ref_resolved": 124,
+            "php_call_resolved": 123,
+            "php_import_internal": 104,
+            "php_implements_resolved": 8
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 10
+          }
+        },
+        {
+          "directory": "tests/Helpers",
+          "incoming": 286,
+          "outgoing": 66,
+          "total": 352,
+          "internal_edges": 2,
+          "external_edges": 348,
+          "reasons": {
+            "php_call_resolved": 287,
+            "php_type_ref_resolved": 33,
+            "php_import_internal": 32
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 6
+          }
+        },
+        {
+          "directory": "app/Exceptions",
+          "incoming": 300,
+          "outgoing": 47,
+          "total": 347,
+          "internal_edges": 39,
+          "external_edges": 269,
+          "reasons": {
+            "php_type_ref_resolved": 145,
+            "php_import_internal": 130,
+            "php_call_resolved": 38,
+            "php_extends_resolved": 26,
+            "php_implements_resolved": 8
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "php": 32
+          }
+        }
+      ]
+    },
+    "directory_hubs_bounds": {
+      "by_outgoing_edges_total": 145,
+      "by_outgoing_edges_truncated": true,
+      "by_incoming_edges_total": 145,
+      "by_incoming_edges_truncated": true,
+      "by_total_edges_total": 145,
+      "by_total_edges_truncated": true
+    },
+    "language_hubs": {
+      "by_language_nodes": [
+        {
+          "value": "php",
+          "count": 1836
+        },
+        {
+          "value": "ts",
+          "count": 257
+        },
+        {
+          "value": "js",
+          "count": 84
+        },
+        {
+          "value": "svg",
+          "count": 56
+        },
+        {
+          "value": "mjs",
+          "count": 4
+        }
+      ],
+      "by_language_outgoing_edges": [
+        {
+          "value": "php",
+          "count": 6905
+        },
+        {
+          "value": "ts",
+          "count": 1404
+        },
+        {
+          "value": "js",
+          "count": 165
+        },
+        {
+          "value": "mjs",
+          "count": 5
+        }
+      ],
+      "by_language_incoming_edges": [
+        {
+          "value": "php",
+          "count": 6905
+        },
+        {
+          "value": "ts",
+          "count": 1300
+        },
+        {
+          "value": "js",
+          "count": 215
+        },
+        {
+          "value": "svg",
+          "count": 59
+        }
+      ],
+      "by_rails_role_nodes": [],
+      "by_rails_role_outgoing_edges": [],
+      "by_rails_role_incoming_edges": [],
+      "by_language_role_nodes": [],
+      "by_language_role_outgoing_edges": [
+        {
+          "value": "php",
+          "count": 6905
+        },
+        {
+          "value": "ts",
+          "count": 1404
+        },
+        {
+          "value": "js",
+          "count": 165
+        },
+        {
+          "value": "mjs",
+          "count": 5
+        }
+      ],
+      "by_language_role_incoming_edges": [
+        {
+          "value": "php",
+          "count": 6905
+        },
+        {
+          "value": "ts",
+          "count": 1300
+        },
+        {
+          "value": "js",
+          "count": 215
+        },
+        {
+          "value": "svg",
+          "count": 59
+        }
+      ],
+      "language_reasons": {
+        "js": {
+          "import": 209,
+          "ts:extends": 116,
+          "reexport": 49,
+          "ts:constructs": 6
+        },
+        "mjs": {
+          "import": 4,
+          "ts:constructs": 1
+        },
+        "php": {
+          "php_type_ref_resolved": 4940,
+          "php_import_internal": 4248,
+          "php_call_resolved": 3792,
+          "php_extends_resolved": 662,
+          "php_implements_resolved": 94
+        },
+        "svg": {
+          "import": 59
+        },
+        "ts": {
+          "import": 2274,
+          "ts:constructs": 161,
+          "reexport": 155,
+          "ts:extends": 100,
+          "ts:implements": 8
+        }
+      },
+      "rails_role_reasons": {},
+      "language_role_reasons": {
+        "js": {
+          "import": 209,
+          "ts:extends": 116,
+          "reexport": 49,
+          "ts:constructs": 6
+        },
+        "mjs": {
+          "import": 4,
+          "ts:constructs": 1
+        },
+        "php": {
+          "php_type_ref_resolved": 4940,
+          "php_import_internal": 4248,
+          "php_call_resolved": 3792,
+          "php_extends_resolved": 662,
+          "php_implements_resolved": 94
+        },
+        "svg": {
+          "import": 59
+        },
+        "ts": {
+          "import": 2274,
+          "ts:constructs": 161,
+          "reexport": 155,
+          "ts:extends": 100,
+          "ts:implements": 8
+        }
+      }
+    },
+    "language_hubs_bounds": {
+      "by_language_nodes_total": 5,
+      "by_language_nodes_truncated": false,
+      "by_language_outgoing_edges_total": 4,
+      "by_language_outgoing_edges_truncated": false,
+      "by_language_incoming_edges_total": 4,
+      "by_language_incoming_edges_truncated": false,
+      "by_rails_role_nodes_total": 0,
+      "by_rails_role_nodes_truncated": false,
+      "by_rails_role_outgoing_edges_total": 0,
+      "by_rails_role_outgoing_edges_truncated": false,
+      "by_rails_role_incoming_edges_total": 0,
+      "by_rails_role_incoming_edges_truncated": false,
+      "by_language_role_nodes_total": 0,
+      "by_language_role_nodes_truncated": false,
+      "by_language_role_outgoing_edges_total": 4,
+      "by_language_role_outgoing_edges_truncated": false,
+      "by_language_role_incoming_edges_total": 4,
+      "by_language_role_incoming_edges_truncated": false,
+      "language_reasons_total": {
+        "js": 4,
+        "mjs": 2,
+        "php": 6,
+        "svg": 1,
+        "ts": 6
+      },
+      "language_reasons_truncated": {
+        "js": false,
+        "mjs": false,
+        "php": true,
+        "svg": false,
+        "ts": true
+      },
+      "rails_role_reasons_total": {},
+      "rails_role_reasons_truncated": {},
+      "language_role_reasons_total": {
+        "js": 4,
+        "mjs": 2,
+        "php": 6,
+        "svg": 1,
+        "ts": 6
+      },
+      "language_role_reasons_truncated": {
+        "js": false,
+        "mjs": false,
+        "php": true,
+        "svg": false,
+        "ts": true
+      }
+    },
+    "reason_hubs": {
+      "by_reason": [
+        {
+          "value": "php_type_ref_resolved",
+          "count": 2470
+        },
+        {
+          "value": "php_import_internal",
+          "count": 2124
+        },
+        {
+          "value": "php_call_resolved",
+          "count": 1896
+        },
+        {
+          "value": "import",
+          "count": 1273
+        },
+        {
+          "value": "php_extends_resolved",
+          "count": 331
+        },
+        {
+          "value": "ts:extends",
+          "count": 108
+        },
+        {
+          "value": "reexport",
+          "count": 102
+        },
+        {
+          "value": "ts:constructs",
+          "count": 84
+        },
+        {
+          "value": "php_implements_resolved",
+          "count": 47
+        },
+        {
+          "value": "php_uses_resolved",
+          "count": 37
+        },
+        {
+          "value": "ts:implements",
+          "count": 4
+        },
+        {
+          "value": "dynamic_import",
+          "count": 3
+        }
+      ]
+    },
+    "reason_hubs_bounds": {
+      "by_reason_total": 12,
+      "by_reason_truncated": false
+    }
+  }
+}

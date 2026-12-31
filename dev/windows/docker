@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# Git Bash shim: with MSYS_NO_PATHCONV=1, turn host paths (/c/..., /tmp/...) at the start of an argument into
+# Windows form so docker.exe accepts them; container paths (/app, /tests/...) are left alone.
+args=()
+for a in "$@"; do
+  if [[ "$a" =~ ^/([a-zA-Z])/(.*)$ ]]; then
+    a="${BASH_REMATCH[1]}:/${BASH_REMATCH[2]}"
+  elif [[ "$a" =~ ^(/tmp/[^:]*)(.*)$ ]]; then
+    a="$(cygpath -m "${BASH_REMATCH[1]}")${BASH_REMATCH[2]}"
+  fi
+  args+=("$a")
+done
+exec "/c/Program Files/Docker/Docker/resources/bin/docker.exe" "${args[@]}"

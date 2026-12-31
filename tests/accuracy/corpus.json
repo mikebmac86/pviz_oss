@@ -1,0 +1,22 @@
+{
+  "schema": "pviz.accuracy_corpus/1",
+  "note": "One pinned mid-size repository per language. Commits resolved 2026-11-11. A sheet in sheets/ belongs to exactly one (repo, commit, engine_version).",
+  "repositories": [
+    {"name": "click", "language": "python", "url": "https://github.com/pallets/click.git", "commit": "8abb77a8432e03ed14a95f972b44f905279415a7"},
+    {"name": "express", "language": "javascript", "url": "https://github.com/expressjs/express.git", "commit": "43fca52d28a422c8be48fd489cbd4f2d6152bab6"},
+    {"name": "fastify", "language": "javascript", "url": "https://github.com/fastify/fastify.git", "commit": "5df959f3af698823dd582f1c3661f3e80df0b5da", "note": "The fastify demo's commit. Added 2026-12-08 as a second JavaScript repository: node:test tests, a package.json main without index.js, an object-literal instance factory (express covers none of these)."},
+    {"name": "zod", "language": "typescript", "url": "https://github.com/colinhacks/zod.git", "commit": "19c40d2072288b4cafec851e9d056a72a88e5973"},
+    {"name": "gson", "language": "java", "url": "https://github.com/google/gson.git", "commit": "a961b0fe088f8558d00cc1b56e506a3656907a91"},
+    {"name": "okio", "language": "kotlin", "url": "https://github.com/square/okio.git", "commit": "f0e3f479f83531332de076ed39bc001a5618d538"},
+    {"name": "cobra", "language": "go", "url": "https://github.com/spf13/cobra.git", "commit": "adbc8813901bba65827259daa8e22ff94ec1f30e"},
+    {"name": "ripgrep", "language": "rust", "url": "https://github.com/BurntSushi/ripgrep.git", "commit": "178cc027e283fd965cb72d0a7395b219eada170c"},
+    {"name": "sinatra", "language": "ruby", "url": "https://github.com/sinatra/sinatra.git", "commit": "cb22afd7902b566b6eaba6c4ea89739494a65d12"},
+    {"name": "serilog", "language": "csharp", "url": "https://github.com/serilog/serilog.git", "commit": "43105b35095337d77f022561a8f2d3db2f9a7937"},
+    {"name": "monolog", "language": "php", "url": "https://github.com/Seldaek/monolog.git", "commit": "3bed304b1905fed5c30d172872f4d890cbb03c6a"},
+    {"name": "libuv", "language": "c", "url": "https://github.com/libuv/libuv.git", "commit": "de4c8602d54255c4e7f3fa91dd6f44b682679724", "note": "Added 2026-12-11 with fmt, swiftargs and scalaparse: the structural-extractor languages (C, C++, Swift, Scala) had no corpus repository. Callback-heavy C (function pointers). Pins: the default branch's last commit at least two weeks old."},
+    {"name": "fmt", "language": "cpp", "url": "https://github.com/fmtlib/fmt.git", "commit": "22b7d55ac8d105edc8461e8b84ac66eefe4c802e", "note": "Added 2026-12-11 (see libuv): templates, overloads, header-heavy C++."},
+    {"name": "swiftargs", "language": "swift", "url": "https://github.com/apple/swift-argument-parser.git", "commit": "d225b6fe8aed45478d1e36e770bf269c5d48d3a9", "note": "Added 2026-12-11 (see libuv): SwiftPM package, protocols, property wrappers."},
+    {"name": "scalaparse", "language": "scala", "url": "https://github.com/scala/scala-parser-combinators.git", "commit": "ff7b25f68b7691064c4d36adf795d3fbcaf3379b", "note": "Added 2026-12-11 (see libuv): traits, implicits, operator methods."},
+    {"name": "boutique", "language": "polyglot", "url": "https://github.com/GoogleCloudPlatform/microservices-demo.git", "commit": "5b608cb1dfe317d05e4f1bb8c99b7618452fde87", "note": "Online Boutique v0.10.7: Go, C#, Python, Java and Node services calling each other over gRPC (protos/), plus a Python HTTP load generator. Added 2026-12-02 as the corpus's polyglot repository (REMEDIATION_PLAN Phase 7, step 8)."}
+  ]
+}

@@ -1,0 +1,4338 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "blast_radius",
+  "generated_at": "2026-12-12T13:16:29.302428+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "prometheus",
+    "node_count": 417,
+    "edge_count": 2414
+  },
+  "params": {
+    "command": "blast-radius",
+    "target": "github.com/prometheus/prometheus/discovery/targetgroup",
+    "direction": "incoming",
+    "depth": 2,
+    "max_nodes": 300,
+    "max_edges": 1500
+  },
+  "result": {
+    "schema": "pviz.slice.blast_radius.v1",
+    "target": {
+      "input": "github.com/prometheus/prometheus/discovery/targetgroup",
+      "resolved": "github.com/prometheus/prometheus/discovery/targetgroup",
+      "found": true,
+      "node": {
+        "id": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "directory": "github.com/prometheus/prometheus/discovery",
+        "file": "discovery/targetgroup/targetgroup.go",
+        "name": "targetgroup",
+        "language": "go",
+        "loc": 303,
+        "sloc": 238,
+        "scc_id": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "scc_size": 1,
+        "scc_id_runtime": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "scc_size_runtime": 1
+      }
+    },
+    "params": {
+      "direction": "incoming",
+      "depth": 2,
+      "max_nodes": 300,
+      "max_edges": 1500
+    },
+    "summary": {
+      "reachable_nodes": 50,
+      "reachable_edges": 512,
+      "max_depth_reached": 2,
+      "touched_directories": 9,
+      "touched_sccs": 50,
+      "touched_nontrivial_sccs": 0,
+      "touched_runtime_sccs": 50,
+      "touched_nontrivial_runtime_sccs": 0,
+      "truncated": false,
+      "cross_runtime_edges": 0,
+      "reachable_nodes_total": 50,
+      "reachable_nodes_truncated": false,
+      "reachable_edges_total": 512,
+      "reachable_edges_truncated": false
+    },
+    "layers": {
+      "0": [
+        {
+          "id": "github.com/prometheus/prometheus/discovery/targetgroup",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/targetgroup/targetgroup.go",
+          "name": "targetgroup",
+          "language": "go",
+          "loc": 303,
+          "sloc": 238,
+          "scc_id": "github.com/prometheus/prometheus/discovery/targetgroup",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/targetgroup",
+          "scc_size_runtime": 1
+        }
+      ],
+      "1": [
+        {
+          "id": "github.com/prometheus/prometheus/cmd/promtool",
+          "directory": "github.com/prometheus/prometheus/cmd",
+          "file": "cmd/promtool/analyze.go",
+          "name": "promtool",
+          "language": "go",
+          "loc": 7673,
+          "sloc": 6439,
+          "scc_id": "github.com/prometheus/prometheus/cmd/promtool",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/cmd/promtool",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/config",
+          "directory": "github.com/prometheus/prometheus",
+          "file": "config/config.go",
+          "name": "config",
+          "language": "go",
+          "loc": 6035,
+          "sloc": 2458,
+          "scc_id": "github.com/prometheus/prometheus/config",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/config",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery",
+          "directory": "github.com/prometheus/prometheus",
+          "file": "discovery/discoverer_metrics_noop.go",
+          "name": "discovery",
+          "language": "go",
+          "loc": 3592,
+          "sloc": 2862,
+          "scc_id": "github.com/prometheus/prometheus/discovery",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/aws",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/aws/aws.go",
+          "name": "aws",
+          "language": "go",
+          "loc": 12082,
+          "sloc": 10247,
+          "scc_id": "github.com/prometheus/prometheus/discovery/aws",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/aws",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/azure",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/azure/azure.go",
+          "name": "azure",
+          "language": "go",
+          "loc": 1874,
+          "sloc": 1584,
+          "scc_id": "github.com/prometheus/prometheus/discovery/azure",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/azure",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/consul",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/consul/consul.go",
+          "name": "consul",
+          "language": "go",
+          "loc": 1358,
+          "sloc": 1055,
+          "scc_id": "github.com/prometheus/prometheus/discovery/consul",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/consul",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/digitalocean",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/digitalocean/digitalocean.go",
+          "name": "digitalocean",
+          "language": "go",
+          "loc": 1447,
+          "sloc": 1233,
+          "scc_id": "github.com/prometheus/prometheus/discovery/digitalocean",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/digitalocean",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/dns",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/dns/dns.go",
+          "name": "dns",
+          "language": "go",
+          "loc": 823,
+          "sloc": 635,
+          "scc_id": "github.com/prometheus/prometheus/discovery/dns",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/dns",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/eureka",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/eureka/client.go",
+          "name": "eureka",
+          "language": "go",
+          "loc": 856,
+          "sloc": 695,
+          "scc_id": "github.com/prometheus/prometheus/discovery/eureka",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/eureka",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/file",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/file/file.go",
+          "name": "file",
+          "language": "go",
+          "loc": 1027,
+          "sloc": 758,
+          "scc_id": "github.com/prometheus/prometheus/discovery/file",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/file",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/gce",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/gce/gce.go",
+          "name": "gce",
+          "language": "go",
+          "loc": 284,
+          "sloc": 196,
+          "scc_id": "github.com/prometheus/prometheus/discovery/gce",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/gce",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/hetzner",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/hetzner/hcloud.go",
+          "name": "hetzner",
+          "language": "go",
+          "loc": 1234,
+          "sloc": 1006,
+          "scc_id": "github.com/prometheus/prometheus/discovery/hetzner",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/hetzner",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/http",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/http/http.go",
+          "name": "http",
+          "language": "go",
+          "loc": 761,
+          "sloc": 635,
+          "scc_id": "github.com/prometheus/prometheus/discovery/http",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/http",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/ionos",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/ionos/ionos.go",
+          "name": "ionos",
+          "language": "go",
+          "loc": 662,
+          "sloc": 498,
+          "scc_id": "github.com/prometheus/prometheus/discovery/ionos",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/ionos",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/kubernetes",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/kubernetes/client.go",
+          "name": "kubernetes",
+          "language": "go",
+          "loc": 9571,
+          "sloc": 8388,
+          "scc_id": "github.com/prometheus/prometheus/discovery/kubernetes",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/kubernetes",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/linode",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/linode/linode.go",
+          "name": "linode",
+          "language": "go",
+          "loc": 794,
+          "sloc": 624,
+          "scc_id": "github.com/prometheus/prometheus/discovery/linode",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/linode",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/marathon",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/marathon/marathon.go",
+          "name": "marathon",
+          "language": "go",
+          "loc": 1167,
+          "sloc": 909,
+          "scc_id": "github.com/prometheus/prometheus/discovery/marathon",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/marathon",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/moby",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/moby/docker.go",
+          "name": "moby",
+          "language": "go",
+          "loc": 3558,
+          "sloc": 3037,
+          "scc_id": "github.com/prometheus/prometheus/discovery/moby",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/moby",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/nomad",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/nomad/metrics.go",
+          "name": "nomad",
+          "language": "go",
+          "loc": 492,
+          "sloc": 369,
+          "scc_id": "github.com/prometheus/prometheus/discovery/nomad",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/nomad",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/oci",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/oci/metrics.go",
+          "name": "oci",
+          "language": "go",
+          "loc": 1886,
+          "sloc": 1459,
+          "scc_id": "github.com/prometheus/prometheus/discovery/oci",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/oci",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/openstack",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/openstack/hypervisor.go",
+          "name": "openstack",
+          "language": "go",
+          "loc": 2612,
+          "sloc": 2278,
+          "scc_id": "github.com/prometheus/prometheus/discovery/openstack",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/openstack",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/outscale",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/outscale/metrics.go",
+          "name": "outscale",
+          "language": "go",
+          "loc": 471,
+          "sloc": 349,
+          "scc_id": "github.com/prometheus/prometheus/discovery/outscale",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/outscale",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/ovhcloud",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/ovhcloud/dedicated_server.go",
+          "name": "ovhcloud",
+          "language": "go",
+          "loc": 941,
+          "sloc": 733,
+          "scc_id": "github.com/prometheus/prometheus/discovery/ovhcloud",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/ovhcloud",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/puppetdb",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/puppetdb/metrics.go",
+          "name": "puppetdb",
+          "language": "go",
+          "loc": 658,
+          "sloc": 505,
+          "scc_id": "github.com/prometheus/prometheus/discovery/puppetdb",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/puppetdb",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/refresh",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/refresh/refresh.go",
+          "name": "refresh",
+          "language": "go",
+          "loc": 256,
+          "sloc": 195,
+          "scc_id": "github.com/prometheus/prometheus/discovery/refresh",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/refresh",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/scaleway",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/scaleway/baremetal.go",
+          "name": "scaleway",
+          "language": "go",
+          "loc": 1089,
+          "sloc": 847,
+          "scc_id": "github.com/prometheus/prometheus/discovery/scaleway",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/scaleway",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/stackit",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/stackit/metrics.go",
+          "name": "stackit",
+          "language": "go",
+          "loc": 741,
+          "sloc": 528,
+          "scc_id": "github.com/prometheus/prometheus/discovery/stackit",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/stackit",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/triton",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/triton/metrics.go",
+          "name": "triton",
+          "language": "go",
+          "loc": 610,
+          "sloc": 473,
+          "scc_id": "github.com/prometheus/prometheus/discovery/triton",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/triton",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/uyuni",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/uyuni/metrics.go",
+          "name": "uyuni",
+          "language": "go",
+          "loc": 546,
+          "sloc": 414,
+          "scc_id": "github.com/prometheus/prometheus/discovery/uyuni",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/uyuni",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/vultr",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/vultr/metrics.go",
+          "name": "vultr",
+          "language": "go",
+          "loc": 572,
+          "sloc": 437,
+          "scc_id": "github.com/prometheus/prometheus/discovery/vultr",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/vultr",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/xds",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/xds/client.go",
+          "name": "xds",
+          "language": "go",
+          "loc": 1877,
+          "sloc": 1400,
+          "scc_id": "github.com/prometheus/prometheus/discovery/xds",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/xds",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/zookeeper",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/zookeeper/zookeeper.go",
+          "name": "zookeeper",
+          "language": "go",
+          "loc": 377,
+          "sloc": 283,
+          "scc_id": "github.com/prometheus/prometheus/discovery/zookeeper",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/zookeeper",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter",
+          "directory": "github.com/prometheus/prometheus/documentation/examples/custom-sd",
+          "file": "documentation/examples/custom-sd/adapter/adapter.go",
+          "name": "adapter",
+          "language": "go",
+          "loc": 419,
+          "sloc": 348,
+          "scc_id": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter-usage",
+          "directory": "github.com/prometheus/prometheus/documentation/examples/custom-sd",
+          "file": "documentation/examples/custom-sd/adapter-usage/main.go",
+          "name": "adapter-usage",
+          "language": "go",
+          "loc": 292,
+          "sloc": 215,
+          "scc_id": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter-usage",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter-usage",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/notifier",
+          "directory": "github.com/prometheus/prometheus",
+          "file": "notifier/alert.go",
+          "name": "notifier",
+          "language": "go",
+          "loc": 3247,
+          "sloc": 2351,
+          "scc_id": "github.com/prometheus/prometheus/notifier",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/notifier",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/scrape",
+          "directory": "github.com/prometheus/prometheus",
+          "file": "scrape/clientprotobuf.go",
+          "name": "scrape",
+          "language": "go",
+          "loc": 17583,
+          "sloc": 10074,
+          "scc_id": "github.com/prometheus/prometheus/scrape",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/scrape",
+          "scc_size_runtime": 1
+        }
+      ],
+      "2": [
+        {
+          "id": "github.com/prometheus/prometheus/cmd/prometheus",
+          "directory": "github.com/prometheus/prometheus/cmd",
+          "file": "cmd/prometheus/features_test.go",
+          "name": "prometheus",
+          "language": "go",
+          "loc": 5808,
+          "sloc": 4600,
+          "scc_id": "github.com/prometheus/prometheus/cmd/prometheus",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/cmd/prometheus",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/discovery/install",
+          "directory": "github.com/prometheus/prometheus/discovery",
+          "file": "discovery/install/install.go",
+          "name": "install",
+          "language": "go",
+          "loc": 47,
+          "sloc": 31,
+          "scc_id": "github.com/prometheus/prometheus/discovery/install",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/discovery/install",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/model/textparse",
+          "directory": "github.com/prometheus/prometheus/model",
+          "file": "model/textparse/benchmark_test.go",
+          "name": "textparse",
+          "language": "go",
+          "loc": 21243,
+          "sloc": 18938,
+          "scc_id": "github.com/prometheus/prometheus/model/textparse",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/model/textparse",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/plugins",
+          "directory": "github.com/prometheus/prometheus",
+          "file": "plugins/minimum.go",
+          "name": "plugins",
+          "language": "go",
+          "loc": 539,
+          "sloc": 109,
+          "scc_id": "github.com/prometheus/prometheus/plugins",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/plugins",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/rules",
+          "directory": "github.com/prometheus/prometheus",
+          "file": "rules/alerting.go",
+          "name": "rules",
+          "language": "go",
+          "loc": 7813,
+          "sloc": 6109,
+          "scc_id": "github.com/prometheus/prometheus/rules",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/rules",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/storage/remote",
+          "directory": "github.com/prometheus/prometheus/storage",
+          "file": "storage/remote/chunked.go",
+          "name": "remote",
+          "language": "go",
+          "loc": 19759,
+          "sloc": 16256,
+          "scc_id": "github.com/prometheus/prometheus/storage/remote",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/storage/remote",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/storage/remote/otlptranslator/prometheusremotewrite",
+          "directory": "github.com/prometheus/prometheus/storage/remote/otlptranslator",
+          "file": "storage/remote/otlptranslator/prometheusremotewrite/annotations.go",
+          "name": "prometheusremotewrite",
+          "language": "go",
+          "loc": 7761,
+          "sloc": 6604,
+          "scc_id": "github.com/prometheus/prometheus/storage/remote/otlptranslator/prometheusremotewrite",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/storage/remote/otlptranslator/prometheusremotewrite",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/tracing",
+          "directory": "github.com/prometheus/prometheus",
+          "file": "tracing/tracing.go",
+          "name": "tracing",
+          "language": "go",
+          "loc": 381,
+          "sloc": 275,
+          "scc_id": "github.com/prometheus/prometheus/tracing",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/tracing",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/tsdb",
+          "directory": "github.com/prometheus/prometheus",
+          "file": "tsdb/block.go",
+          "name": "tsdb",
+          "language": "go",
+          "loc": 70303,
+          "sloc": 54566,
+          "scc_id": "github.com/prometheus/prometheus/tsdb",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/tsdb",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/util/testwal",
+          "directory": "github.com/prometheus/prometheus/util",
+          "file": "util/testwal/records.go",
+          "name": "testwal",
+          "language": "go",
+          "loc": 252,
+          "sloc": 180,
+          "scc_id": "github.com/prometheus/prometheus/util/testwal",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/util/testwal",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/web",
+          "directory": "github.com/prometheus/prometheus",
+          "file": "web/federate.go",
+          "name": "web",
+          "language": "go",
+          "loc": 2827,
+          "sloc": 1916,
+          "scc_id": "github.com/prometheus/prometheus/web",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/web",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/web/api/testhelpers",
+          "directory": "github.com/prometheus/prometheus/web/api",
+          "file": "web/api/testhelpers/api.go",
+          "name": "testhelpers",
+          "language": "go",
+          "loc": 1569,
+          "sloc": 1120,
+          "scc_id": "github.com/prometheus/prometheus/web/api/testhelpers",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/web/api/testhelpers",
+          "scc_size_runtime": 1
+        },
+        {
+          "id": "github.com/prometheus/prometheus/web/api/v1",
+          "directory": "github.com/prometheus/prometheus/web/api",
+          "file": "web/api/v1/api.go",
+          "name": "v1",
+          "language": "go",
+          "loc": 20103,
+          "sloc": 14272,
+          "scc_id": "github.com/prometheus/prometheus/web/api/v1",
+          "scc_size": 1,
+          "scc_id_runtime": "github.com/prometheus/prometheus/web/api/v1",
+          "scc_size_runtime": 1
+        }
+      ]
+    },
+    "edges": [
+      {
+        "src": "github.com/prometheus/prometheus/cmd/promtool",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/aws",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/azure",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/consul",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/digitalocean",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/dns",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/eureka",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/file",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/gce",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/hetzner",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/http",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ionos",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/kubernetes",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/linode",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/marathon",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/moby",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/nomad",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/oci",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/openstack",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/outscale",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ovhcloud",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/puppetdb",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/refresh",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/scaleway",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/stackit",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/triton",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/uyuni",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/vultr",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/xds",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/zookeeper",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter-usage",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/notifier",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/scrape",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/promtool",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/aws",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/azure",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/consul",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/digitalocean",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/dns",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/eureka",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/file",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/gce",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/hetzner",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/http",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ionos",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/kubernetes",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/linode",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/marathon",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/moby",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/nomad",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/oci",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/openstack",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/outscale",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ovhcloud",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/puppetdb",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/refresh",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/scaleway",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/stackit",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/triton",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/uyuni",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/vultr",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/xds",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/zookeeper",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter-usage",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/notifier",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/scrape",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/promtool",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/aws",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/azure",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/consul",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/digitalocean",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/dns",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/eureka",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/file",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/gce",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/hetzner",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/http",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ionos",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/kubernetes",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/linode",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/marathon",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/moby",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/nomad",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/oci",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/openstack",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/outscale",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ovhcloud",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/puppetdb",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/refresh",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/scaleway",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/stackit",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/triton",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/uyuni",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/vultr",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/zookeeper",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter-usage",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/notifier",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/scrape",
+        "dst": "github.com/prometheus/prometheus/discovery/targetgroup",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 1
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/prometheus",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/promtool",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/aws",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/azure",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/consul",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/digitalocean",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/dns",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/eureka",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/file",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/gce",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/hetzner",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/http",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ionos",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/kubernetes",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/linode",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/marathon",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/moby",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/nomad",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/oci",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/openstack",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/outscale",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ovhcloud",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/puppetdb",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/refresh",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/scaleway",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/stackit",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/triton",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/uyuni",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/vultr",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/xds",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/zookeeper",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter-usage",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/notifier",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/scrape",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/promtool",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/azure",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/dns",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/eureka",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/http",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/linode",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/marathon",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/moby",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/nomad",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ovhcloud",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/puppetdb",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/triton",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/uyuni",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/vultr",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/zookeeper",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter-usage",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/notifier",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/scrape",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/prometheus",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/promtool",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/aws",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/azure",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/consul",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/digitalocean",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/dns",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/eureka",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/file",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/gce",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/hetzner",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/http",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ionos",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/kubernetes",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/linode",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/marathon",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/moby",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/nomad",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/oci",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/openstack",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/outscale",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ovhcloud",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/puppetdb",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/refresh",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/scaleway",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/stackit",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/triton",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/uyuni",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/vultr",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/xds",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/zookeeper",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter-usage",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/notifier",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/scrape",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/aws",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/azure",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/consul",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/digitalocean",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/dns",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/eureka",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/file",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/gce",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/hetzner",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/http",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ionos",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/kubernetes",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/linode",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/marathon",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/moby",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/nomad",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/oci",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/openstack",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/outscale",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ovhcloud",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/puppetdb",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/refresh",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/scaleway",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/stackit",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/triton",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/uyuni",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/vultr",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/xds",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/zookeeper",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/scrape",
+        "dst": "github.com/prometheus/prometheus/discovery",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/aws",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/aws",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/aws",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/aws",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/azure",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/azure",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/azure",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/azure",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/consul",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/consul",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/consul",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/consul",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/digitalocean",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/digitalocean",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/digitalocean",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/digitalocean",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/dns",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/dns",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/dns",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/dns",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/eureka",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/eureka",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/eureka",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/eureka",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/file",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/promtool",
+        "dst": "github.com/prometheus/prometheus/discovery/file",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/file",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/file",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/notifier",
+        "dst": "github.com/prometheus/prometheus/discovery/file",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/file",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/scrape",
+        "dst": "github.com/prometheus/prometheus/discovery/file",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/gce",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/gce",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/hetzner",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/hetzner",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/hetzner",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/hetzner",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/http",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/http",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/http",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/http",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/ionos",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/ionos",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/ionos",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/ionos",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/kubernetes",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/promtool",
+        "dst": "github.com/prometheus/prometheus/discovery/kubernetes",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/kubernetes",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/kubernetes",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/kubernetes",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/linode",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/linode",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/linode",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/linode",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/marathon",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/marathon",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/marathon",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/marathon",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/moby",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/moby",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/moby",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/moby",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/nomad",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/nomad",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/nomad",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/nomad",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/oci",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/oci",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/oci",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/oci",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/openstack",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/openstack",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/openstack",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/openstack",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/outscale",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/outscale",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/outscale",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/outscale",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/ovhcloud",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/ovhcloud",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/ovhcloud",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/ovhcloud",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/puppetdb",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/puppetdb",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/puppetdb",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/puppetdb",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/aws",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/azure",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/digitalocean",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/dns",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/eureka",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/gce",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/hetzner",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/http",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ionos",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/linode",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/marathon",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/moby",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/nomad",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/oci",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/openstack",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/outscale",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ovhcloud",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/puppetdb",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/scaleway",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/stackit",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/triton",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/uyuni",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/vultr",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/aws",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/azure",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/digitalocean",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/dns",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/eureka",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/gce",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/hetzner",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/http",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ionos",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/linode",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/marathon",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/moby",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/nomad",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/oci",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/openstack",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/outscale",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ovhcloud",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/puppetdb",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/scaleway",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/stackit",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/triton",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/uyuni",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/vultr",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/aws",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/azure",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/dns",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/eureka",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/gce",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/hetzner",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/http",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ionos",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/linode",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/marathon",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/moby",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/nomad",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/oci",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ovhcloud",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/puppetdb",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/scaleway",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/stackit",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/triton",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/uyuni",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/vultr",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_embeds_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/aws",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/azure",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/digitalocean",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/dns",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/eureka",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/gce",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/hetzner",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/http",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ionos",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/linode",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/marathon",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/moby",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/nomad",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/oci",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/openstack",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/outscale",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ovhcloud",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/puppetdb",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/scaleway",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/stackit",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/triton",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/uyuni",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/vultr",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/hetzner",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ionos",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/openstack",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/outscale",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/ovhcloud",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/scaleway",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/stackit",
+        "dst": "github.com/prometheus/prometheus/discovery/refresh",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/scaleway",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/scaleway",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/scaleway",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/scaleway",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/stackit",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/stackit",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/stackit",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/stackit",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/triton",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/triton",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/triton",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/triton",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/uyuni",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/uyuni",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/uyuni",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/uyuni",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/vultr",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/vultr",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/vultr",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/vultr",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/xds",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/xds",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/xds",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/xds",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/zookeeper",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/config",
+        "dst": "github.com/prometheus/prometheus/discovery/zookeeper",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/discovery/install",
+        "dst": "github.com/prometheus/prometheus/discovery/zookeeper",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/plugins",
+        "dst": "github.com/prometheus/prometheus/discovery/zookeeper",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter-usage",
+        "dst": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter-usage",
+        "dst": "github.com/prometheus/prometheus/documentation/examples/custom-sd/adapter",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/prometheus",
+        "dst": "github.com/prometheus/prometheus/notifier",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/promtool",
+        "dst": "github.com/prometheus/prometheus/notifier",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/rules",
+        "dst": "github.com/prometheus/prometheus/notifier",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/prometheus",
+        "dst": "github.com/prometheus/prometheus/notifier",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/rules",
+        "dst": "github.com/prometheus/prometheus/notifier",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web",
+        "dst": "github.com/prometheus/prometheus/notifier",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/prometheus",
+        "dst": "github.com/prometheus/prometheus/notifier",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/promtool",
+        "dst": "github.com/prometheus/prometheus/notifier",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/rules",
+        "dst": "github.com/prometheus/prometheus/notifier",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web",
+        "dst": "github.com/prometheus/prometheus/notifier",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/prometheus",
+        "dst": "github.com/prometheus/prometheus/notifier",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/rules",
+        "dst": "github.com/prometheus/prometheus/notifier",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web",
+        "dst": "github.com/prometheus/prometheus/notifier",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/prometheus",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/promtool",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web/api/v1",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/prometheus",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/storage/remote",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web/api/v1",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/prometheus",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/promtool",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/storage/remote",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web/api/testhelpers",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web/api/v1",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/prometheus",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/storage/remote",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web/api/testhelpers",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web/api/v1",
+        "dst": "github.com/prometheus/prometheus/scrape",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/prometheus",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/promtool",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/notifier",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/scrape",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_calls_resolved_heuristic",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/prometheus",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/promtool",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/notifier",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/scrape",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/storage/remote",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/storage/remote/otlptranslator/prometheusremotewrite",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/tracing",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/tsdb",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web/api/testhelpers",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web/api/v1",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_constructs_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/prometheus",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/promtool",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/model/textparse",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/notifier",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/scrape",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/storage/remote",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/storage/remote/otlptranslator/prometheusremotewrite",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/tracing",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/tsdb",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/util/testwal",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web/api/testhelpers",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web/api/v1",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_import_internal",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/prometheus",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/cmd/promtool",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/model/textparse",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/notifier",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/scrape",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/storage/remote",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/storage/remote/otlptranslator/prometheusremotewrite",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/tracing",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/tsdb",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web/api/testhelpers",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      },
+      {
+        "src": "github.com/prometheus/prometheus/web/api/v1",
+        "dst": "github.com/prometheus/prometheus/config",
+        "reason": "go_type_ref_resolved",
+        "traversal_direction": "incoming",
+        "depth": 2
+      }
+    ],
+    "aggregates": {
+      "directories": {
+        "github.com/prometheus/prometheus/discovery": 31,
+        "github.com/prometheus/prometheus": 9,
+        "github.com/prometheus/prometheus/cmd": 2,
+        "github.com/prometheus/prometheus/documentation/examples/custom-sd": 2,
+        "github.com/prometheus/prometheus/web/api": 2,
+        "github.com/prometheus/prometheus/model": 1,
+        "github.com/prometheus/prometheus/storage": 1,
+        "github.com/prometheus/prometheus/storage/remote/otlptranslator": 1,
+        "github.com/prometheus/prometheus/util": 1
+      },
+      "directories_total": 9,
+      "directories_truncated": false,
+      "languages": {
+        "go": 50
+      },
+      "languages_total": 1,
+      "languages_truncated": false,
+      "reasons": {
+        "go_import_internal": 206,
+        "go_constructs_resolved": 123,
+        "go_type_ref_resolved": 93,
+        "go_calls_resolved_heuristic": 70,
+        "go_embeds_resolved": 20
+      },
+      "reasons_total": 5,
+      "reasons_truncated": false,
+      "nontrivial_sccs_touched": {},
+      "nontrivial_runtime_sccs_touched": {}
+    }
+  }
+}

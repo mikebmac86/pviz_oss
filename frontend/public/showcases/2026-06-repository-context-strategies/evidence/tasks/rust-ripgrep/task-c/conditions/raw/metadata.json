@@ -1,0 +1,15 @@
+﻿{
+    "session_id":  "667fb5ec-d8e6-4755-a938-0b52807bc568",
+    "lang":  "rust",
+    "repo":  "ripgrep",
+    "condition":  "raw",
+    "task":  "C",
+    "run":  1,
+    "size_bytes":  353607,
+    "timestamp":  "2026-06-16T23:42:59",
+    "cost":  "$0.85",
+    "duration_api":  "3m 25s",
+    "duration_wall":  "4m 30s",
+    "has_subagents":  false,
+    "status":  "valid"
+}

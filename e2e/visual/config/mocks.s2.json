@@ -1,0 +1,1180 @@
+{
+ "mock_version": "s2-2026-10-28 (API contract v2, shapes from backend relaunch/p4b-s2-backend; validation/P4b/API_CONTRACT.md)",
+ "note": "v2 mocks for the converted frontend. The P1 (v1) mocks in pages.json are unchanged and still describe the current frontend.",
+ "mock_sets": {
+  "anonymous": {
+   "/auth/me": {
+    "status": 401,
+    "json": {
+     "detail": "Could not validate credentials.",
+     "error": "authentication_required"
+    },
+    "headers": {
+     "X-PViz-Error": "authentication_required"
+    }
+   }
+  },
+  "unverified": {
+   "/auth/me": {
+    "status": 200,
+    "json": {
+     "id": "00000000-0000-4000-8000-000000000001",
+     "email": "synthetic.user@example.test",
+     "is_verified": false,
+     "is_admin": false,
+     "created_at": "2026-10-01T09:00:00Z"
+    }
+   },
+   "/usage": {
+    "status": 403,
+    "json": {
+     "detail": "Please verify your email address to continue.",
+     "error": "email_unverified"
+    },
+    "headers": {
+     "X-PViz-Error": "email_unverified"
+    }
+   },
+   "/jobs": {
+    "status": 403,
+    "json": {
+     "detail": "Please verify your email address to continue.",
+     "error": "email_unverified"
+    },
+    "headers": {
+     "X-PViz-Error": "email_unverified"
+    }
+   }
+  },
+  "verified": {
+   "/auth/me": {
+    "status": 200,
+    "json": {
+     "id": "00000000-0000-4000-8000-000000000001",
+     "email": "synthetic.user@example.test",
+     "is_verified": true,
+     "is_admin": false,
+     "created_at": "2026-10-01T09:00:00Z"
+    }
+   },
+   "/usage": {
+    "status": 200,
+    "json": {
+     "analyses": {
+      "active": 0,
+      "concurrent_limit": 1,
+      "last_24h": {
+       "used": 1,
+       "limit": 3,
+       "resets_at": "2026-10-28T10:00:00Z"
+      },
+      "last_30d": {
+       "used": 4,
+       "limit": 30,
+       "resets_at": "2026-11-20T09:00:00Z"
+      }
+     },
+     "slices": {
+      "active": 0,
+      "concurrent_limit": 2,
+      "last_24h": {
+       "used": 1,
+       "limit": 200,
+       "resets_at": "2026-10-28T10:05:00Z"
+      }
+     },
+     "rejected_analyses_24h": 0,
+     "rejected_analyses_limit": 5,
+     "limits": {
+      "max_sloc": 150000,
+      "max_files": 7000,
+      "max_repo_bytes": 262144000
+     },
+     "overridden": [],
+     "service": {
+      "submissions_enabled": true,
+      "slicing_enabled": true
+     }
+    }
+   },
+   "/jobs": {
+    "status": 200,
+    "json": {
+     "total": 4,
+     "items": [
+      {
+       "id": "00000000-0000-4000-8000-0000000000a1",
+       "status": "completed",
+       "repo_url": "https://github.com/pallets/flask",
+       "branch": "main",
+       "created_at": "2026-10-27T10:00:00Z",
+       "started_at": "2026-10-27T10:00:05Z",
+       "completed_at": "2026-10-27T10:02:40Z",
+       "cancel_requested_at": null,
+       "canceled_at": null,
+       "error_code": null,
+       "error_message": null,
+       "file_count": 182,
+       "sloc": 24611,
+       "retry_count": 0,
+       "artifacts_available": true,
+       "artifacts_expire_at": "2026-11-26T10:02:40Z",
+       "usage_state": "consumed",
+       "slices": [
+        {
+         "id": "00000000-0000-4000-8000-0000000000b1",
+         "source_job_id": "00000000-0000-4000-8000-0000000000a1",
+         "mode": "full",
+         "status": "complete",
+         "output_format": "standard",
+         "created_at": "2026-10-27T10:05:00Z",
+         "completed_at": "2026-10-27T10:05:20Z",
+         "error_message": null
+        }
+       ]
+      },
+      {
+       "id": "00000000-0000-4000-8000-0000000000a2",
+       "status": "running",
+       "repo_url": "https://github.com/pallets/flask",
+       "branch": "main",
+       "created_at": "2026-10-27T10:00:00Z",
+       "started_at": "2026-10-27T10:00:05Z",
+       "completed_at": null,
+       "cancel_requested_at": null,
+       "canceled_at": null,
+       "error_code": null,
+       "error_message": null,
+       "file_count": null,
+       "sloc": null,
+       "retry_count": 0,
+       "artifacts_available": false,
+       "artifacts_expire_at": null,
+       "usage_state": "reserved",
+       "slices": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-0000000000a3",
+       "status": "queued",
+       "repo_url": "https://github.com/pallets/flask",
+       "branch": "main",
+       "created_at": "2026-10-27T10:00:00Z",
+       "started_at": null,
+       "completed_at": null,
+       "cancel_requested_at": null,
+       "canceled_at": null,
+       "error_code": null,
+       "error_message": null,
+       "file_count": null,
+       "sloc": null,
+       "retry_count": 0,
+       "artifacts_available": false,
+       "artifacts_expire_at": null,
+       "usage_state": "reserved",
+       "slices": []
+      },
+      {
+       "id": "00000000-0000-4000-8000-0000000000a4",
+       "status": "failed",
+       "repo_url": "https://github.com/pallets/flask",
+       "branch": "main",
+       "created_at": "2026-10-27T10:00:00Z",
+       "started_at": "2026-10-27T10:00:05Z",
+       "completed_at": "2026-10-27T10:02:40Z",
+       "cancel_requested_at": null,
+       "canceled_at": null,
+       "error_code": "REPO_TOO_MANY_SLOC",
+       "error_message": "The repository has 412,880 lines of code; the limit is 150,000.",
+       "file_count": null,
+       "sloc": null,
+       "retry_count": 0,
+       "artifacts_available": false,
+       "artifacts_expire_at": null,
+       "usage_state": "rejected",
+       "slices": []
+      }
+     ]
+    }
+   },
+   "/jobs/*": {
+    "status": 200,
+    "json": {
+     "id": "00000000-0000-4000-8000-0000000000a1",
+     "status": "completed",
+     "repo_url": "https://github.com/pallets/flask",
+     "branch": "main",
+     "created_at": "2026-10-27T10:00:00Z",
+     "started_at": "2026-10-27T10:00:05Z",
+     "completed_at": "2026-10-27T10:02:40Z",
+     "cancel_requested_at": null,
+     "canceled_at": null,
+     "error_code": null,
+     "error_message": null,
+     "file_count": 182,
+     "sloc": 24611,
+     "retry_count": 0,
+     "artifacts_available": true,
+     "artifacts_expire_at": "2026-11-26T10:02:40Z",
+     "usage_state": "consumed",
+     "slices": [
+      {
+       "id": "00000000-0000-4000-8000-0000000000b1",
+       "source_job_id": "00000000-0000-4000-8000-0000000000a1",
+       "mode": "full",
+       "status": "complete",
+       "output_format": "standard",
+       "created_at": "2026-10-27T10:05:00Z",
+       "completed_at": "2026-10-27T10:05:20Z",
+       "error_message": null
+      }
+     ]
+    }
+   },
+   "/jobs/*/slices": {
+    "status": 200,
+    "json": {
+     "source_job_id": "00000000-0000-4000-8000-0000000000a1",
+     "slices": [
+      {
+       "id": "00000000-0000-4000-8000-0000000000b1",
+       "source_job_id": "00000000-0000-4000-8000-0000000000a1",
+       "mode": "full",
+       "status": "complete",
+       "output_format": "standard",
+       "created_at": "2026-10-27T10:05:00Z",
+       "completed_at": "2026-10-27T10:05:20Z",
+       "error_message": null
+      }
+     ]
+    }
+   },
+   "/jobs/*/artifact-links": {
+    "status": 200,
+    "json": {
+     "job_id": "00000000-0000-4000-8000-0000000000a1",
+     "expires_seconds": 3600,
+     "artifacts_expire_at": "2026-11-26T10:02:40Z",
+     "formats": {
+      "standard": {
+       "url": "http://api.mock.test/__mock_artifact.json",
+       "artifact_key": "artifacts/x/llm_bundle.json",
+       "size_bytes": 812345,
+       "format": "pviz-llm-bundle@v1.1",
+       "content_type": "application/json"
+      }
+     },
+     "start_here": {
+      "url": "http://api.mock.test/__mock_artifact.json?s=1",
+      "artifact_key": "artifacts/x/START_HERE.md",
+      "size_bytes": 4096,
+      "format": "start-here",
+      "content_type": "text/markdown"
+     }
+    }
+   },
+   "/api/slices/capabilities": {
+    "status": 200,
+    "json": {
+     "availableSliceIds": [
+      "node-summary",
+      "node-list",
+      "edge-summary",
+      "edge-list",
+      "scc-summary",
+      "scc-list",
+      "scc-graph",
+      "directory-tree",
+      "directory-metrics",
+      "test-summary",
+      "test-list",
+      "blast-radius",
+      "hub-summary",
+      "entrypoint-candidates",
+      "language-facts",
+      "language-facts-summary",
+      "symbol-list",
+      "symbol-detail",
+      "affected-tests",
+      "call-diagnostics",
+      "framework-detail",
+      "framework-diagnostics",
+      "framework-inventory",
+      "framework-path",
+      "framework-summary",
+      "dead-code",
+      "duplicates",
+      "shortest-path",
+      "external-deps"
+     ],
+     "unavailableSliceIds": []
+    }
+   },
+   "/api/slices/*": {
+    "status": 200,
+    "json": {
+     "sliceJobId": "00000000-0000-4000-8000-0000000000b1",
+     "status": "complete",
+     "expiresAt": "2026-10-28T10:05:20Z",
+     "error": null,
+     "artifacts": [
+      {
+       "sliceId": "node-summary",
+       "format": "standard",
+       "filename": "node-summary.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=node-summary"
+      },
+      {
+       "sliceId": "node-list",
+       "format": "standard",
+       "filename": "node-list.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=node-list"
+      },
+      {
+       "sliceId": "edge-summary",
+       "format": "standard",
+       "filename": "edge-summary.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=edge-summary"
+      },
+      {
+       "sliceId": "edge-list",
+       "format": "standard",
+       "filename": "edge-list.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=edge-list"
+      },
+      {
+       "sliceId": "scc-summary",
+       "format": "standard",
+       "filename": "scc-summary.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=scc-summary"
+      },
+      {
+       "sliceId": "scc-list",
+       "format": "standard",
+       "filename": "scc-list.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=scc-list"
+      },
+      {
+       "sliceId": "scc-graph",
+       "format": "standard",
+       "filename": "scc-graph.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=scc-graph"
+      },
+      {
+       "sliceId": "directory-tree",
+       "format": "standard",
+       "filename": "directory-tree.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=directory-tree"
+      },
+      {
+       "sliceId": "directory-metrics",
+       "format": "standard",
+       "filename": "directory-metrics.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=directory-metrics"
+      },
+      {
+       "sliceId": "test-summary",
+       "format": "standard",
+       "filename": "test-summary.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=test-summary"
+      },
+      {
+       "sliceId": "test-list",
+       "format": "standard",
+       "filename": "test-list.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=test-list"
+      },
+      {
+       "sliceId": "blast-radius",
+       "format": "standard",
+       "filename": "blast-radius.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=blast-radius"
+      },
+      {
+       "sliceId": "hub-summary",
+       "format": "standard",
+       "filename": "hub-summary.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=hub-summary"
+      },
+      {
+       "sliceId": "entrypoint-candidates",
+       "format": "standard",
+       "filename": "entrypoint-candidates.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=entrypoint-candidates"
+      },
+      {
+       "sliceId": "language-facts",
+       "format": "standard",
+       "filename": "language-facts.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=language-facts"
+      },
+      {
+       "sliceId": "language-facts-summary",
+       "format": "standard",
+       "filename": "language-facts-summary.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=language-facts-summary"
+      },
+      {
+       "sliceId": "symbol-list",
+       "format": "standard",
+       "filename": "symbol-list.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=symbol-list"
+      },
+      {
+       "sliceId": "symbol-detail",
+       "format": "standard",
+       "filename": "symbol-detail.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=symbol-detail"
+      },
+      {
+       "sliceId": "affected-tests",
+       "format": "standard",
+       "filename": "affected-tests.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=affected-tests"
+      },
+      {
+       "sliceId": "call-diagnostics",
+       "format": "standard",
+       "filename": "call-diagnostics.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=call-diagnostics"
+      },
+      {
+       "sliceId": "framework-detail",
+       "format": "standard",
+       "filename": "framework-detail.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=framework-detail"
+      },
+      {
+       "sliceId": "framework-diagnostics",
+       "format": "standard",
+       "filename": "framework-diagnostics.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=framework-diagnostics"
+      },
+      {
+       "sliceId": "framework-inventory",
+       "format": "standard",
+       "filename": "framework-inventory.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=framework-inventory"
+      },
+      {
+       "sliceId": "framework-path",
+       "format": "standard",
+       "filename": "framework-path.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=framework-path"
+      },
+      {
+       "sliceId": "framework-summary",
+       "format": "standard",
+       "filename": "framework-summary.json",
+       "sizeBytes": 2048,
+       "downloadUrl": "http://api.mock.test/__mock_artifact.json?slice=framework-summary"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "states": {
+  "signup-success": {
+   "POST /auth/signup": {
+    "status": 201,
+    "json": {
+     "id": "00000000-0000-4000-8000-000000000001",
+     "email": "synthetic.user@example.test",
+     "is_verified": false,
+     "is_admin": false,
+     "created_at": "2026-10-01T09:00:00Z"
+    }
+   }
+  },
+  "signup-email-taken": {
+   "POST /auth/signup": {
+    "status": 409,
+    "json": {
+     "detail": "An account with this e-mail address already exists.",
+     "error": "email_taken"
+    },
+    "headers": {
+     "X-PViz-Error": "email_taken"
+    }
+   }
+  },
+  "login-success": {
+   "POST /auth/login": {
+    "status": 200,
+    "json": {
+     "access_token": "mock.jwt.token",
+     "token_type": "bearer"
+    }
+   }
+  },
+  "login-invalid": {
+   "POST /auth/login": {
+    "status": 401,
+    "json": {
+     "detail": "Incorrect email or password.",
+     "error": "invalid_credentials"
+    },
+    "headers": {
+     "X-PViz-Error": "invalid_credentials"
+    }
+   }
+  },
+  "login-rate-limited": {
+   "POST /auth/login": {
+    "status": 429,
+    "json": {
+     "detail": "Too Many Requests",
+     "error": "rate_limited",
+     "retry_after": 240
+    },
+    "headers": {
+     "X-PViz-Error": "rate_limited",
+     "Retry-After": "240"
+    }
+   }
+  },
+  "verify-success": {
+   "POST /auth/verify": {
+    "status": 200,
+    "json": {
+     "message": "Your email has been verified successfully."
+    }
+   }
+  },
+  "verify-expired": {
+   "POST /auth/verify": {
+    "status": 400,
+    "json": {
+     "detail": "This link has expired. Request a new one.",
+     "error": "verification_token_expired"
+    },
+    "headers": {
+     "X-PViz-Error": "verification_token_expired"
+    }
+   }
+  },
+  "verify-invalid": {
+   "POST /auth/verify": {
+    "status": 400,
+    "json": {
+     "detail": "This link is invalid or has already been used.",
+     "error": "verification_token_invalid"
+    },
+    "headers": {
+     "X-PViz-Error": "verification_token_invalid"
+    }
+   }
+  },
+  "oauth-conflict": {
+   "/auth/github/callback": {
+    "status": 409,
+    "json": {
+     "detail": "This account is already linked to a different identity of that provider.",
+     "error": "identity_conflict"
+    },
+    "headers": {
+     "X-PViz-Error": "identity_conflict"
+    }
+   }
+  },
+  "oauth-unavailable": {
+   "/auth/github/callback": {
+    "status": 502,
+    "json": {
+     "detail": "GitHub sign-in is temporarily unavailable.",
+     "error": "oauth_provider_unavailable"
+    },
+    "headers": {
+     "X-PViz-Error": "oauth_provider_unavailable"
+    }
+   }
+  },
+  "submit-success": {
+   "POST /jobs/github": {
+    "status": 201,
+    "json": {
+     "id": "00000000-0000-4000-8000-0000000000a1",
+     "status": "queued",
+     "repo_url": "https://github.com/pallets/flask",
+     "branch": "main",
+     "created_at": "2026-10-27T10:00:00Z",
+     "started_at": null,
+     "completed_at": null,
+     "cancel_requested_at": null,
+     "canceled_at": null,
+     "error_code": null,
+     "error_message": null,
+     "file_count": null,
+     "sloc": null,
+     "retry_count": 0,
+     "artifacts_available": false,
+     "artifacts_expire_at": null,
+     "usage_state": "reserved",
+     "slices": [],
+     "dispatch": "queued"
+    }
+   }
+  },
+  "submit-deferred": {
+   "POST /jobs/github": {
+    "status": 201,
+    "json": {
+     "id": "00000000-0000-4000-8000-0000000000a1",
+     "status": "queued",
+     "repo_url": "https://github.com/pallets/flask",
+     "branch": "main",
+     "created_at": "2026-10-27T10:00:00Z",
+     "started_at": null,
+     "completed_at": null,
+     "cancel_requested_at": null,
+     "canceled_at": null,
+     "error_code": null,
+     "error_message": null,
+     "file_count": null,
+     "sloc": null,
+     "retry_count": 0,
+     "artifacts_available": false,
+     "artifacts_expire_at": null,
+     "usage_state": "reserved",
+     "slices": [],
+     "dispatch": "deferred"
+    }
+   }
+  },
+  "submit-replayed": {
+   "POST /jobs/github": {
+    "status": 200,
+    "json": {
+     "id": "00000000-0000-4000-8000-0000000000a1",
+     "status": "running",
+     "repo_url": "https://github.com/pallets/flask",
+     "branch": "main",
+     "created_at": "2026-10-27T10:00:00Z",
+     "started_at": "2026-10-27T10:00:05Z",
+     "completed_at": null,
+     "cancel_requested_at": null,
+     "canceled_at": null,
+     "error_code": null,
+     "error_message": null,
+     "file_count": null,
+     "sloc": null,
+     "retry_count": 0,
+     "artifacts_available": false,
+     "artifacts_expire_at": null,
+     "usage_state": "reserved",
+     "slices": [],
+     "dispatch": "replayed"
+    },
+    "headers": {
+     "Idempotent-Replayed": "true"
+    }
+   }
+  },
+  "submit-unverified": {
+   "POST /jobs/github": {
+    "status": 403,
+    "json": {
+     "detail": "Please verify your email address to continue.",
+     "error": "email_unverified"
+    },
+    "headers": {
+     "X-PViz-Error": "email_unverified"
+    }
+   }
+  },
+  "submit-invalid-repository": {
+   "POST /jobs/github": {
+    "status": 422,
+    "json": {
+     "detail": "Only GitHub HTTPS repositories are supported at this time.",
+     "error": "invalid_repository"
+    },
+    "headers": {
+     "X-PViz-Error": "invalid_repository"
+    }
+   }
+  },
+  "submit-concurrency-limit": {
+   "POST /jobs/github": {
+    "status": 409,
+    "json": {
+     "detail": "You already have 1 analysis in progress (limit 1).",
+     "error": "concurrency_limit"
+    },
+    "headers": {
+     "X-PViz-Error": "concurrency_limit"
+    }
+   }
+  },
+  "submit-quota-exhausted": {
+   "POST /jobs/github": {
+    "status": 429,
+    "json": {
+     "detail": "Daily analysis quota reached (3 per 24 hours).",
+     "error": "quota_exhausted",
+     "retry_after": 41234,
+     "window": "24h",
+     "limit": 3,
+     "resets_at": "2026-10-28T10:00:00Z"
+    },
+    "headers": {
+     "X-PViz-Error": "quota_exhausted",
+     "Retry-After": "41234"
+    }
+   }
+  },
+  "submit-too-many-rejected": {
+   "POST /jobs/github": {
+    "status": 429,
+    "json": {
+     "detail": "Too many rejected submissions in 24 hours (5).",
+     "error": "too_many_rejected_submissions",
+     "retry_after": 3600
+    },
+    "headers": {
+     "X-PViz-Error": "too_many_rejected_submissions",
+     "Retry-After": "3600"
+    }
+   }
+  },
+  "submit-capacity-exhausted": {
+   "POST /jobs/github": {
+    "status": 503,
+    "json": {
+     "detail": "The service is at capacity. Try again in a few minutes.",
+     "error": "capacity_exhausted",
+     "retry_after": 60
+    },
+    "headers": {
+     "X-PViz-Error": "capacity_exhausted",
+     "Retry-After": "60"
+    }
+   }
+  },
+  "submit-daily-capacity-exhausted": {
+   "POST /jobs/github": {
+    "status": 503,
+    "json": {
+     "detail": "Today's analysis capacity is used up.",
+     "error": "daily_capacity_exhausted",
+     "retry_after": 50400
+    },
+    "headers": {
+     "X-PViz-Error": "daily_capacity_exhausted",
+     "Retry-After": "50400"
+    }
+   }
+  },
+  "submit-paused": {
+   "POST /jobs/github": {
+    "status": 503,
+    "json": {
+     "detail": "New analyses are paused. Try again later.",
+     "error": "submissions_paused"
+    },
+    "headers": {
+     "X-PViz-Error": "submissions_paused"
+    }
+   }
+  },
+  "job-queued": {
+   "/jobs/*": {
+    "status": 200,
+    "json": {
+     "id": "00000000-0000-4000-8000-0000000000a1",
+     "status": "queued",
+     "repo_url": "https://github.com/pallets/flask",
+     "branch": "main",
+     "created_at": "2026-10-27T10:00:00Z",
+     "started_at": null,
+     "completed_at": null,
+     "cancel_requested_at": null,
+     "canceled_at": null,
+     "error_code": null,
+     "error_message": null,
+     "file_count": null,
+     "sloc": null,
+     "retry_count": 0,
+     "artifacts_available": false,
+     "artifacts_expire_at": null,
+     "usage_state": "reserved",
+     "slices": []
+    }
+   }
+  },
+  "job-running": {
+   "/jobs/*": {
+    "status": 200,
+    "json": {
+     "id": "00000000-0000-4000-8000-0000000000a1",
+     "status": "running",
+     "repo_url": "https://github.com/pallets/flask",
+     "branch": "main",
+     "created_at": "2026-10-27T10:00:00Z",
+     "started_at": "2026-10-27T10:00:05Z",
+     "completed_at": null,
+     "cancel_requested_at": null,
+     "canceled_at": null,
+     "error_code": null,
+     "error_message": null,
+     "file_count": null,
+     "sloc": null,
+     "retry_count": 0,
+     "artifacts_available": false,
+     "artifacts_expire_at": null,
+     "usage_state": "reserved",
+     "slices": []
+    }
+   }
+  },
+  "job-cancel-requested": {
+   "/jobs/*": {
+    "status": 200,
+    "json": {
+     "id": "00000000-0000-4000-8000-0000000000a1",
+     "status": "cancel_requested",
+     "repo_url": "https://github.com/pallets/flask",
+     "branch": "main",
+     "created_at": "2026-10-27T10:00:00Z",
+     "started_at": "2026-10-27T10:00:05Z",
+     "completed_at": null,
+     "cancel_requested_at": "2026-10-27T10:01:00Z",
+     "canceled_at": null,
+     "error_code": null,
+     "error_message": null,
+     "file_count": null,
+     "sloc": null,
+     "retry_count": 0,
+     "artifacts_available": false,
+     "artifacts_expire_at": null,
+     "usage_state": "reserved",
+     "slices": []
+    }
+   }
+  },
+  "job-canceled": {
+   "/jobs/*": {
+    "status": 200,
+    "json": {
+     "id": "00000000-0000-4000-8000-0000000000a1",
+     "status": "canceled",
+     "repo_url": "https://github.com/pallets/flask",
+     "branch": "main",
+     "created_at": "2026-10-27T10:00:00Z",
+     "started_at": "2026-10-27T10:00:05Z",
+     "completed_at": "2026-10-27T10:02:40Z",
+     "cancel_requested_at": null,
+     "canceled_at": "2026-10-27T10:01:10Z",
+     "error_code": null,
+     "error_message": null,
+     "file_count": null,
+     "sloc": null,
+     "retry_count": 0,
+     "artifacts_available": false,
+     "artifacts_expire_at": null,
+     "usage_state": "released",
+     "slices": []
+    }
+   }
+  },
+  "job-failed-too-large": {
+   "/jobs/*": {
+    "status": 200,
+    "json": {
+     "id": "00000000-0000-4000-8000-0000000000a1",
+     "status": "failed",
+     "repo_url": "https://github.com/pallets/flask",
+     "branch": "main",
+     "created_at": "2026-10-27T10:00:00Z",
+     "started_at": "2026-10-27T10:00:05Z",
+     "completed_at": "2026-10-27T10:02:40Z",
+     "cancel_requested_at": null,
+     "canceled_at": null,
+     "error_code": "REPO_TOO_MANY_SLOC",
+     "error_message": "The repository has 412,880 lines of code; the limit is 150,000.",
+     "file_count": null,
+     "sloc": null,
+     "retry_count": 0,
+     "artifacts_available": false,
+     "artifacts_expire_at": null,
+     "usage_state": "rejected",
+     "slices": []
+    }
+   }
+  },
+  "job-failed-worker-lost": {
+   "/jobs/*": {
+    "status": 200,
+    "json": {
+     "id": "00000000-0000-4000-8000-0000000000a1",
+     "status": "failed",
+     "repo_url": "https://github.com/pallets/flask",
+     "branch": "main",
+     "created_at": "2026-10-27T10:00:00Z",
+     "started_at": "2026-10-27T10:00:05Z",
+     "completed_at": "2026-10-27T10:02:40Z",
+     "cancel_requested_at": null,
+     "canceled_at": null,
+     "error_code": "WORKER_LOST",
+     "error_message": "The analysis stopped unexpectedly. It was not counted against your quota.",
+     "file_count": null,
+     "sloc": null,
+     "retry_count": 0,
+     "artifacts_available": false,
+     "artifacts_expire_at": null,
+     "usage_state": "released",
+     "slices": []
+    }
+   }
+  },
+  "job-not-found": {
+   "/jobs/*": {
+    "status": 404,
+    "json": {
+     "detail": "Job not found.",
+     "error": "not_found"
+    },
+    "headers": {
+     "X-PViz-Error": "not_found"
+    }
+   }
+  },
+  "cancel-queued": {
+   "POST /jobs/*/cancel": {
+    "status": 200,
+    "json": {
+     "status": "canceled"
+    }
+   }
+  },
+  "cancel-running": {
+   "POST /jobs/*/cancel": {
+    "status": 200,
+    "json": {
+     "status": "cancel_requested"
+    }
+   }
+  },
+  "cancel-not-cancelable": {
+   "POST /jobs/*/cancel": {
+    "status": 409,
+    "json": {
+     "detail": "The job is completed and can no longer be canceled.",
+     "error": "job_not_cancelable"
+    },
+    "headers": {
+     "X-PViz-Error": "job_not_cancelable"
+    }
+   }
+  },
+  "artifacts-expired": {
+   "/jobs/*/artifact-links": {
+    "status": 410,
+    "json": {
+     "detail": "The artifacts of this job have expired and were deleted.",
+     "error": "artifact_expired"
+    },
+    "headers": {
+     "X-PViz-Error": "artifact_expired"
+    }
+   }
+  },
+  "artifacts-not-ready": {
+   "/jobs/*/artifact-links": {
+    "status": 409,
+    "json": {
+     "detail": "The job is running; artifacts exist only for completed jobs.",
+     "error": "job_not_completed"
+    },
+    "headers": {
+     "X-PViz-Error": "job_not_completed"
+    }
+   }
+  },
+  "slice-created": {
+   "POST /api/slices": {
+    "status": 200,
+    "json": {
+     "sliceJobId": "00000000-0000-4000-8000-0000000000b1",
+     "status": "queued",
+     "expiresAt": "2026-10-28T10:05:20Z",
+     "error": null,
+     "artifacts": []
+    }
+   }
+  },
+  "slice-running": {
+   "/api/slices/*": {
+    "status": 200,
+    "json": {
+     "sliceJobId": "00000000-0000-4000-8000-0000000000b1",
+     "status": "running",
+     "expiresAt": "2026-10-28T10:05:20Z",
+     "error": null,
+     "artifacts": []
+    }
+   }
+  },
+  "slice-failed": {
+   "/api/slices/*": {
+    "status": 200,
+    "json": {
+     "sliceJobId": "00000000-0000-4000-8000-0000000000b1",
+     "status": "failed",
+     "expiresAt": "2026-10-28T10:05:20Z",
+     "error": "The slicer failed.",
+     "artifacts": []
+    }
+   }
+  },
+  "slice-quota-exhausted": {
+   "POST /api/slices": {
+    "status": 429,
+    "json": {
+     "detail": "Daily slice quota reached (200 per 24 hours).",
+     "error": "quota_exhausted",
+     "retry_after": 3600,
+     "window": "24h",
+     "limit": 200,
+     "resets_at": "2026-10-28T10:05:00Z"
+    },
+    "headers": {
+     "X-PViz-Error": "quota_exhausted",
+     "Retry-After": "3600"
+    }
+   }
+  },
+  "slicing-paused": {
+   "POST /api/slices": {
+    "status": 503,
+    "json": {
+     "detail": "Slicing is paused. Try again later.",
+     "error": "slicing_paused"
+    },
+    "headers": {
+     "X-PViz-Error": "slicing_paused"
+    }
+   }
+  },
+  "usage-exhausted": {
+   "/usage": {
+    "status": 200,
+    "json": {
+     "analyses": {
+      "active": 0,
+      "concurrent_limit": 1,
+      "last_24h": {
+       "used": 3,
+       "limit": 3,
+       "resets_at": "2026-10-28T10:00:00Z"
+      },
+      "last_30d": {
+       "used": 4,
+       "limit": 30,
+       "resets_at": "2026-11-20T09:00:00Z"
+      }
+     },
+     "slices": {
+      "active": 0,
+      "concurrent_limit": 2,
+      "last_24h": {
+       "used": 1,
+       "limit": 200,
+       "resets_at": "2026-10-28T10:05:00Z"
+      }
+     },
+     "rejected_analyses_24h": 0,
+     "rejected_analyses_limit": 5,
+     "limits": {
+      "max_sloc": 150000,
+      "max_files": 7000,
+      "max_repo_bytes": 262144000
+     },
+     "overridden": [],
+     "service": {
+      "submissions_enabled": true,
+      "slicing_enabled": true
+     }
+    }
+   }
+  },
+  "usage-paused": {
+   "/usage": {
+    "status": 200,
+    "json": {
+     "analyses": {
+      "active": 0,
+      "concurrent_limit": 1,
+      "last_24h": {
+       "used": 1,
+       "limit": 3,
+       "resets_at": "2026-10-28T10:00:00Z"
+      },
+      "last_30d": {
+       "used": 4,
+       "limit": 30,
+       "resets_at": "2026-11-20T09:00:00Z"
+      }
+     },
+     "slices": {
+      "active": 0,
+      "concurrent_limit": 2,
+      "last_24h": {
+       "used": 1,
+       "limit": 200,
+       "resets_at": "2026-10-28T10:05:00Z"
+      }
+     },
+     "rejected_analyses_24h": 0,
+     "rejected_analyses_limit": 5,
+     "limits": {
+      "max_sloc": 150000,
+      "max_files": 7000,
+      "max_repo_bytes": 262144000
+     },
+     "overridden": [],
+     "service": {
+      "submissions_enabled": false,
+      "slicing_enabled": true
+     }
+    }
+   }
+  },
+  "suspended": {
+   "/auth/me": {
+    "status": 403,
+    "json": {
+     "detail": "This account is suspended.",
+     "error": "account_suspended"
+    },
+    "headers": {
+     "X-PViz-Error": "account_suspended"
+    }
+   }
+  }
+ }
+}

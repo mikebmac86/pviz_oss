@@ -1,0 +1,1219 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "framework_summary",
+  "generated_at": "2026-12-12T13:16:22.671500+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "supermemory",
+    "node_count": 403,
+    "edge_count": 651
+  },
+  "params": {
+    "command": "framework-summary",
+    "framework": null,
+    "language": null,
+    "max_rows": 200
+  },
+  "result": {
+    "schema": "pviz.slice.framework_summary.v1",
+    "available": true,
+    "filters": {
+      "framework": [],
+      "language": []
+    },
+    "rows_source": "bundle",
+    "rows_complete": true,
+    "population": {
+      "state": "used",
+      "location": "bundle",
+      "rows_total": 317
+    },
+    "detections": [
+      {
+        "framework": "drizzle",
+        "family": "ts.orm",
+        "language": "typescript_javascript",
+        "scope": "apps/docs",
+        "status": "AMBIGUOUS",
+        "version": "0.45.2",
+        "evidence": [
+          {
+            "file": "package.json",
+            "kind": "manifest",
+            "spec": "drizzle-orm",
+            "version_spec": "0.45.2"
+          }
+        ]
+      },
+      {
+        "framework": "drizzle",
+        "family": "ts.orm",
+        "language": "typescript_javascript",
+        "scope": "apps/mcp",
+        "status": "AMBIGUOUS",
+        "version": "0.45.2",
+        "evidence": [
+          {
+            "file": "package.json",
+            "kind": "manifest",
+            "spec": "drizzle-orm",
+            "version_spec": "0.45.2"
+          }
+        ]
+      },
+      {
+        "framework": "drizzle",
+        "family": "ts.orm",
+        "language": "typescript_javascript",
+        "scope": "apps/memory-graph-playground",
+        "status": "AMBIGUOUS",
+        "version": "0.45.2",
+        "evidence": [
+          {
+            "file": "package.json",
+            "kind": "manifest",
+            "spec": "drizzle-orm",
+            "version_spec": "0.45.2"
+          }
+        ]
+      },
+      {
+        "framework": "drizzle",
+        "family": "ts.orm",
+        "language": "typescript_javascript",
+        "scope": "apps/sdk-playground",
+        "status": "AMBIGUOUS",
+        "version": "0.45.2",
+        "evidence": [
+          {
+            "file": "package.json",
+            "kind": "manifest",
+            "spec": "drizzle-orm",
+            "version_spec": "0.45.2"
+          }
+        ]
+      },
+      {
+        "framework": "drizzle",
+        "family": "ts.orm",
+        "language": "typescript_javascript",
+        "scope": "apps/web",
+        "status": "AMBIGUOUS",
+        "version": "0.45.2",
+        "evidence": [
+          {
+            "file": "package.json",
+            "kind": "manifest",
+            "spec": "drizzle-orm",
+            "version_spec": "0.45.2"
+          }
+        ]
+      },
+      {
+        "framework": "drizzle",
+        "family": "ts.orm",
+        "language": "typescript_javascript",
+        "scope": "packages/docs-test",
+        "status": "AMBIGUOUS",
+        "version": "0.45.2",
+        "evidence": [
+          {
+            "file": "package.json",
+            "kind": "manifest",
+            "spec": "drizzle-orm",
+            "version_spec": "0.45.2"
+          }
+        ]
+      },
+      {
+        "framework": "drizzle",
+        "family": "ts.orm",
+        "language": "typescript_javascript",
+        "scope": "packages/hooks",
+        "status": "AMBIGUOUS",
+        "version": "0.45.2",
+        "evidence": [
+          {
+            "file": "package.json",
+            "kind": "manifest",
+            "spec": "drizzle-orm",
+            "version_spec": "0.45.2"
+          }
+        ]
+      },
+      {
+        "framework": "drizzle",
+        "family": "ts.orm",
+        "language": "typescript_javascript",
+        "scope": "packages/lib",
+        "status": "AMBIGUOUS",
+        "version": "0.45.2",
+        "evidence": [
+          {
+            "file": "package.json",
+            "kind": "manifest",
+            "spec": "drizzle-orm",
+            "version_spec": "0.45.2"
+          }
+        ]
+      },
+      {
+        "framework": "drizzle",
+        "family": "ts.orm",
+        "language": "typescript_javascript",
+        "scope": "packages/memory-graph",
+        "status": "AMBIGUOUS",
+        "version": "0.45.2",
+        "evidence": [
+          {
+            "file": "package.json",
+            "kind": "manifest",
+            "spec": "drizzle-orm",
+            "version_spec": "0.45.2"
+          }
+        ]
+      },
+      {
+        "framework": "drizzle",
+        "family": "ts.orm",
+        "language": "typescript_javascript",
+        "scope": "packages/tools",
+        "status": "AMBIGUOUS",
+        "version": "0.45.2",
+        "evidence": [
+          {
+            "file": "package.json",
+            "kind": "manifest",
+            "spec": "drizzle-orm",
+            "version_spec": "0.45.2"
+          }
+        ]
+      },
+      {
+        "framework": "drizzle",
+        "family": "ts.orm",
+        "language": "typescript_javascript",
+        "scope": "packages/tools/test/chatapp",
+        "status": "AMBIGUOUS",
+        "version": "0.45.2",
+        "evidence": [
+          {
+            "file": "package.json",
+            "kind": "manifest",
+            "spec": "drizzle-orm",
+            "version_spec": "0.45.2"
+          }
+        ]
+      },
+      {
+        "framework": "drizzle",
+        "family": "ts.orm",
+        "language": "typescript_javascript",
+        "scope": "packages/ui",
+        "status": "AMBIGUOUS",
+        "version": "0.45.2",
+        "evidence": [
+          {
+            "file": "package.json",
+            "kind": "manifest",
+            "spec": "drizzle-orm",
+            "version_spec": "0.45.2"
+          }
+        ]
+      },
+      {
+        "framework": "drizzle",
+        "family": "ts.orm",
+        "language": "typescript_javascript",
+        "scope": "packages/validation",
+        "status": "AMBIGUOUS",
+        "version": "0.45.2",
+        "evidence": [
+          {
+            "file": "package.json",
+            "kind": "manifest",
+            "spec": "drizzle-orm",
+            "version_spec": "0.45.2"
+          }
+        ]
+      },
+      {
+        "framework": "express",
+        "family": "ts.imperative_http",
+        "language": "typescript_javascript",
+        "scope": "packages/tools",
+        "status": "AMBIGUOUS",
+        "evidence": [
+          {
+            "file": "packages/tools/test/claude-memory-real-example.ts",
+            "kind": "import",
+            "spec": "express"
+          }
+        ]
+      },
+      {
+        "framework": "fastapi",
+        "family": "python.http",
+        "language": "python",
+        "scope": "apps/sdk-playground/python",
+        "status": "EXACT",
+        "version_spec": ">=0.115.0",
+        "evidence": [
+          {
+            "file": "apps/sdk-playground/python/pyproject.toml",
+            "kind": "manifest",
+            "spec": "fastapi",
+            "version_spec": ">=0.115.0"
+          },
+          {
+            "file": "apps/sdk-playground/python/server.py",
+            "kind": "import",
+            "spec": "fastapi"
+          }
+        ]
+      },
+      {
+        "framework": "hono",
+        "family": "ts.imperative_http",
+        "language": "typescript_javascript",
+        "scope": "apps/mcp",
+        "status": "EXACT",
+        "version_spec": "^4.11.1",
+        "evidence": [
+          {
+            "file": "apps/mcp/package.json",
+            "kind": "manifest",
+            "spec": "hono",
+            "version_spec": "^4.11.1"
+          },
+          {
+            "file": "apps/mcp/src/server/index.ts",
+            "kind": "import",
+            "spec": "hono"
+          }
+        ]
+      },
+      {
+        "framework": "nextjs",
+        "family": "ts.file_routing_meta",
+        "language": "typescript_javascript",
+        "scope": "apps/memory-graph-playground",
+        "status": "EXACT",
+        "version_spec": "^16.3.3",
+        "evidence": [
+          {
+            "file": "apps/memory-graph-playground/next.config.ts",
+            "kind": "import",
+            "spec": "next"
+          },
+          {
+            "file": "apps/memory-graph-playground/package.json",
+            "kind": "manifest",
+            "spec": "next",
+            "version_spec": "^16.3.3"
+          },
+          {
+            "file": "apps/memory-graph-playground/src/app/api/container-tags/route.ts",
+            "kind": "import",
+            "spec": "next/server"
+          },
+          {
+            "file": "apps/memory-graph-playground/src/app/api/graph/route.ts",
+            "kind": "import",
+            "spec": "next/server"
+          },
+          {
+            "file": "apps/memory-graph-playground/src/app/layout.tsx",
+            "kind": "import",
+            "spec": "next"
+          }
+        ]
+      },
+      {
+        "framework": "nextjs",
+        "family": "ts.file_routing_meta",
+        "language": "typescript_javascript",
+        "scope": "apps/sdk-playground",
+        "status": "EXACT",
+        "version_spec": "^16.3.3",
+        "evidence": [
+          {
+            "file": "apps/sdk-playground/next.config.ts",
+            "kind": "import",
+            "spec": "next"
+          },
+          {
+            "file": "apps/sdk-playground/package.json",
+            "kind": "manifest",
+            "spec": "next",
+            "version_spec": "^16.3.3"
+          },
+          {
+            "file": "apps/sdk-playground/src/app/api/chat/route.ts",
+            "kind": "import",
+            "spec": "next/server"
+          },
+          {
+            "file": "apps/sdk-playground/src/app/api/context/route.ts",
+            "kind": "import",
+            "spec": "next/server"
+          },
+          {
+            "file": "apps/sdk-playground/src/app/layout.tsx",
+            "kind": "import",
+            "spec": "next"
+          }
+        ]
+      },
+      {
+        "framework": "nextjs",
+        "family": "ts.file_routing_meta",
+        "language": "typescript_javascript",
+        "scope": "apps/web",
+        "status": "EXACT",
+        "version": "16.3.8",
+        "evidence": [
+          {
+            "file": "apps/web/app/layout.tsx",
+            "kind": "import",
+            "spec": "next"
+          },
+          {
+            "file": "apps/web/middleware.ts",
+            "kind": "import",
+            "spec": "next/server"
+          },
+          {
+            "file": "apps/web/next.config.ts",
+            "kind": "import",
+            "spec": "next"
+          },
+          {
+            "file": "apps/web/package.json",
+            "kind": "manifest",
+            "spec": "next",
+            "version_spec": "16.3.8"
+          }
+        ]
+      },
+      {
+        "framework": "nextjs",
+        "family": "ts.file_routing_meta",
+        "language": "typescript_javascript",
+        "scope": "packages/lib",
+        "status": "AMBIGUOUS",
+        "evidence": [
+          {
+            "file": "packages/lib/error-tracking.tsx",
+            "kind": "import",
+            "spec": "next/navigation"
+          },
+          {
+            "file": "packages/lib/posthog.tsx",
+            "kind": "import",
+            "spec": "next/navigation"
+          }
+        ]
+      },
+      {
+        "framework": "nextjs",
+        "family": "ts.file_routing_meta",
+        "language": "typescript_javascript",
+        "scope": "packages/tools/test/chatapp",
+        "status": "EXACT",
+        "version_spec": "^16.3.3",
+        "evidence": [
+          {
+            "file": "packages/tools/test/chatapp/app/layout.tsx",
+            "kind": "import",
+            "spec": "next"
+          },
+          {
+            "file": "packages/tools/test/chatapp/app/openai-chat/[chatId]/page.tsx",
+            "kind": "import",
+            "spec": "next/navigation"
+          },
+          {
+            "file": "packages/tools/test/chatapp/app/openai-chat/new/page.tsx",
+            "kind": "import",
+            "spec": "next/navigation"
+          },
+          {
+            "file": "packages/tools/test/chatapp/next.config.ts",
+            "kind": "import",
+            "spec": "next"
+          },
+          {
+            "file": "packages/tools/test/chatapp/package.json",
+            "kind": "manifest",
+            "spec": "next",
+            "version_spec": "^16.3.3"
+          }
+        ]
+      },
+      {
+        "framework": "pytest",
+        "family": "python.test",
+        "language": "python",
+        "scope": "packages/agent-framework-python",
+        "status": "EXACT",
+        "version_spec": ">=8.3.5",
+        "evidence": [
+          {
+            "file": "packages/agent-framework-python/pyproject.toml",
+            "kind": "manifest",
+            "spec": "pytest",
+            "version_spec": ">=8.3.5"
+          },
+          {
+            "file": "packages/agent-framework-python/tests/test_connection.py",
+            "kind": "import",
+            "spec": "pytest"
+          },
+          {
+            "file": "packages/agent-framework-python/tests/test_context_provider.py",
+            "kind": "import",
+            "spec": "pytest"
+          },
+          {
+            "file": "packages/agent-framework-python/tests/test_middleware.py",
+            "kind": "import",
+            "spec": "pytest"
+          },
+          {
+            "file": "packages/agent-framework-python/tests/test_utils.py",
+            "kind": "import",
+            "spec": "pytest"
+          },
+          {
+            "file": "packages/agent-framework-python/tests/test_v5_transport.py",
+            "kind": "import",
+            "spec": "pytest"
+          }
+        ]
+      },
+      {
+        "framework": "pytest",
+        "family": "python.test",
+        "language": "python",
+        "scope": "packages/cartesia-sdk-python",
+        "status": "AMBIGUOUS",
+        "version_spec": ">=8.3.5",
+        "evidence": [
+          {
+            "file": "packages/cartesia-sdk-python/pyproject.toml",
+            "kind": "manifest",
+            "spec": "pytest",
+            "version_spec": ">=8.3.5"
+          }
+        ]
+      },
+      {
+        "framework": "pytest",
+        "family": "python.test",
+        "language": "python",
+        "scope": "packages/livekit-sdk-python",
+        "status": "AMBIGUOUS",
+        "version_spec": ">=8.3.5",
+        "evidence": [
+          {
+            "file": "packages/livekit-sdk-python/pyproject.toml",
+            "kind": "manifest",
+            "spec": "pytest",
+            "version_spec": ">=8.3.5"
+          }
+        ]
+      },
+      {
+        "framework": "pytest",
+        "family": "python.test",
+        "language": "python",
+        "scope": "packages/openai-sdk-python",
+        "status": "EXACT",
+        "version_spec": ">=8.3.5",
+        "evidence": [
+          {
+            "file": "packages/openai-sdk-python/pyproject.toml",
+            "kind": "manifest",
+            "spec": "pytest",
+            "version_spec": ">=8.3.5"
+          },
+          {
+            "file": "packages/openai-sdk-python/tests/test_client_isolation.py",
+            "kind": "import",
+            "spec": "pytest"
+          },
+          {
+            "file": "packages/openai-sdk-python/tests/test_middleware.py",
+            "kind": "import",
+            "spec": "pytest"
+          },
+          {
+            "file": "packages/openai-sdk-python/tests/test_tools.py",
+            "kind": "import",
+            "spec": "pytest"
+          }
+        ]
+      },
+      {
+        "framework": "pytest",
+        "family": "python.test",
+        "language": "python",
+        "scope": "packages/pipecat-sdk-python",
+        "status": "AMBIGUOUS",
+        "version_spec": ">=8.3.5",
+        "evidence": [
+          {
+            "file": "packages/pipecat-sdk-python/pyproject.toml",
+            "kind": "manifest",
+            "spec": "pytest",
+            "version_spec": ">=8.3.5"
+          }
+        ]
+      },
+      {
+        "framework": "react",
+        "family": "ts.component_ui",
+        "language": "typescript_javascript",
+        "scope": "apps/mcp",
+        "status": "EXACT",
+        "version_spec": "^19.2.4",
+        "evidence": [
+          {
+            "count": 30,
+            "kind": "import_files_total"
+          },
+          {
+            "file": "apps/mcp/package.json",
+            "kind": "manifest",
+            "spec": "react",
+            "version_spec": "^19.2.4"
+          },
+          {
+            "file": "apps/mcp/package.json",
+            "kind": "manifest",
+            "spec": "react-dom",
+            "version_spec": "^19.2.4"
+          },
+          {
+            "file": "apps/mcp/src/widget/App.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "apps/mcp/src/widget/ErrorBoundary.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "apps/mcp/src/widget/McpAppProvider.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "apps/mcp/src/widget/design/ui/ActionGroup.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "apps/mcp/src/widget/design/ui/Badge.tsx",
+            "kind": "import",
+            "spec": "react"
+          }
+        ]
+      },
+      {
+        "framework": "react",
+        "family": "ts.component_ui",
+        "language": "typescript_javascript",
+        "scope": "apps/memory-graph-playground",
+        "status": "EXACT",
+        "version": "19.2.0",
+        "evidence": [
+          {
+            "file": "apps/memory-graph-playground/package.json",
+            "kind": "manifest",
+            "spec": "react",
+            "version_spec": "19.2.0"
+          },
+          {
+            "file": "apps/memory-graph-playground/package.json",
+            "kind": "manifest",
+            "spec": "react-dom",
+            "version_spec": "19.2.0"
+          },
+          {
+            "file": "apps/memory-graph-playground/src/app/page.tsx",
+            "kind": "import",
+            "spec": "react"
+          }
+        ]
+      },
+      {
+        "framework": "react",
+        "family": "ts.component_ui",
+        "language": "typescript_javascript",
+        "scope": "apps/sdk-playground",
+        "status": "EXACT",
+        "version": "19.2.0",
+        "evidence": [
+          {
+            "file": "apps/sdk-playground/package.json",
+            "kind": "manifest",
+            "spec": "react",
+            "version_spec": "19.2.0"
+          },
+          {
+            "file": "apps/sdk-playground/package.json",
+            "kind": "manifest",
+            "spec": "react-dom",
+            "version_spec": "19.2.0"
+          },
+          {
+            "file": "apps/sdk-playground/src/app/page.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "apps/sdk-playground/src/components/ApiKeysPanel.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "apps/sdk-playground/src/components/ContextPanel.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "apps/sdk-playground/src/components/ToolsReferencePanel.tsx",
+            "kind": "import",
+            "spec": "react"
+          }
+        ]
+      },
+      {
+        "framework": "react",
+        "family": "ts.component_ui",
+        "language": "typescript_javascript",
+        "scope": "apps/web",
+        "status": "EXACT",
+        "version_spec": "^19.2.4",
+        "evidence": [
+          {
+            "file": "apps/web/app/page.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "apps/web/package.json",
+            "kind": "manifest",
+            "spec": "react",
+            "version_spec": "^19.2.4"
+          },
+          {
+            "file": "apps/web/package.json",
+            "kind": "manifest",
+            "spec": "react-dom",
+            "version_spec": "^19.2.4"
+          }
+        ]
+      },
+      {
+        "framework": "react",
+        "family": "ts.component_ui",
+        "language": "typescript_javascript",
+        "scope": "packages/hooks",
+        "status": "AMBIGUOUS",
+        "evidence": [
+          {
+            "file": "packages/hooks/use-keypress.ts",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/hooks/use-local-storage-username.ts",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/hooks/use-mobile.ts",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/hooks/use-onboarding-storage.ts",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/hooks/use-org-onboarding.ts",
+            "kind": "import",
+            "spec": "react"
+          }
+        ]
+      },
+      {
+        "framework": "react",
+        "family": "ts.component_ui",
+        "language": "typescript_javascript",
+        "scope": "packages/lib",
+        "status": "AMBIGUOUS",
+        "evidence": [
+          {
+            "file": "packages/lib/auth-context.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/lib/error-tracking.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/lib/posthog.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/lib/query-client.tsx",
+            "kind": "import",
+            "spec": "react"
+          }
+        ]
+      },
+      {
+        "framework": "react",
+        "family": "ts.component_ui",
+        "language": "typescript_javascript",
+        "scope": "packages/memory-graph",
+        "status": "EXACT",
+        "version_spec": ">=18.0.0",
+        "evidence": [
+          {
+            "count": 10,
+            "kind": "import_files_total"
+          },
+          {
+            "file": "packages/memory-graph/package.json",
+            "kind": "manifest",
+            "spec": "react",
+            "version_spec": ">=18.0.0"
+          },
+          {
+            "file": "packages/memory-graph/package.json",
+            "kind": "manifest",
+            "spec": "react-dom",
+            "version_spec": ">=18.0.0"
+          },
+          {
+            "file": "packages/memory-graph/src/__tests__/setup.ts",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/memory-graph/src/components/graph-canvas.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/memory-graph/src/components/legend.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/memory-graph/src/components/loading-indicator.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/memory-graph/src/components/memory-graph.tsx",
+            "kind": "import",
+            "spec": "react"
+          }
+        ]
+      },
+      {
+        "framework": "react",
+        "family": "ts.component_ui",
+        "language": "typescript_javascript",
+        "scope": "packages/tools/test/chatapp",
+        "status": "EXACT",
+        "version": "19.2.0",
+        "evidence": [
+          {
+            "file": "packages/tools/test/chatapp/app/openai-chat/[chatId]/page.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/tools/test/chatapp/app/page.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/tools/test/chatapp/app/stream/page.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/tools/test/chatapp/package.json",
+            "kind": "manifest",
+            "spec": "react",
+            "version_spec": "19.2.0"
+          },
+          {
+            "file": "packages/tools/test/chatapp/package.json",
+            "kind": "manifest",
+            "spec": "react-dom",
+            "version_spec": "19.2.0"
+          }
+        ]
+      },
+      {
+        "framework": "react",
+        "family": "ts.component_ui",
+        "language": "typescript_javascript",
+        "scope": "packages/ui",
+        "status": "AMBIGUOUS",
+        "evidence": [
+          {
+            "count": 33,
+            "kind": "import_files_total"
+          },
+          {
+            "file": "packages/ui/components/accordion.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/ui/components/alert-dialog.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/ui/components/avatar.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/ui/components/badge.tsx",
+            "kind": "import",
+            "spec": "react"
+          },
+          {
+            "file": "packages/ui/components/breadcrumb.tsx",
+            "kind": "import",
+            "spec": "react"
+          }
+        ]
+      },
+      {
+        "framework": "starlette",
+        "family": "python.http",
+        "language": "python",
+        "scope": "apps/sdk-playground/python",
+        "status": "AMBIGUOUS",
+        "evidence": [
+          {
+            "file": "apps/sdk-playground/python/server.py",
+            "kind": "import",
+            "spec": "starlette.middleware.trustedhost"
+          }
+        ]
+      },
+      {
+        "framework": "tanstack_query",
+        "family": "ts.state_data",
+        "language": "typescript_javascript",
+        "scope": "packages/lib",
+        "status": "EXACT",
+        "version_spec": "^5.90.14",
+        "evidence": [
+          {
+            "file": "packages/lib/package.json",
+            "kind": "manifest",
+            "spec": "@tanstack/react-query",
+            "version_spec": "^5.90.14"
+          },
+          {
+            "file": "packages/lib/queries.ts",
+            "kind": "import",
+            "spec": "@tanstack/react-query"
+          },
+          {
+            "file": "packages/lib/query-client.tsx",
+            "kind": "import",
+            "spec": "@tanstack/react-query"
+          }
+        ]
+      },
+      {
+        "framework": "vite",
+        "family": "ts.build_cms",
+        "language": "typescript_javascript",
+        "scope": "apps/mcp",
+        "status": "EXACT",
+        "version_spec": "^6.0.0",
+        "evidence": [
+          {
+            "file": "apps/mcp/package.json",
+            "kind": "manifest",
+            "spec": "vite",
+            "version_spec": "^6.0.0"
+          },
+          {
+            "file": "apps/mcp/scripts/build-widget.ts",
+            "kind": "import",
+            "spec": "vite"
+          },
+          {
+            "file": "apps/mcp/vite.config.dev.ts",
+            "kind": "import",
+            "spec": "vite"
+          },
+          {
+            "file": "apps/mcp/vite.config.ts",
+            "kind": "import",
+            "spec": "vite"
+          }
+        ]
+      },
+      {
+        "framework": "vite",
+        "family": "ts.build_cms",
+        "language": "typescript_javascript",
+        "scope": "packages/memory-graph",
+        "status": "AMBIGUOUS",
+        "version": "7.3.5",
+        "evidence": [
+          {
+            "file": "packages/memory-graph/package.json",
+            "kind": "manifest",
+            "spec": "vite",
+            "version_spec": "7.3.5"
+          }
+        ]
+      }
+    ],
+    "detections_total": 39,
+    "detections_truncated": false,
+    "frameworks": {
+      "drizzle": {
+        "registrations_by_status": {
+          "EXACT": 0,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 0,
+          "EXTERNAL": 0
+        },
+        "support_level": "STRUCTURAL"
+      },
+      "express": {
+        "registrations_by_status": {
+          "EXACT": 0,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 0,
+          "EXTERNAL": 0
+        },
+        "support_level": "INTEGRATED"
+      },
+      "fastapi": {
+        "registrations_by_status": {
+          "EXACT": 4,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 0,
+          "EXTERNAL": 0
+        },
+        "support_level": "REGISTRATION_AWARE"
+      },
+      "hono": {
+        "registrations_by_status": {
+          "EXACT": 9,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 0,
+          "EXTERNAL": 1
+        },
+        "support_level": "RUNTIME_AWARE"
+      },
+      "nextjs": {
+        "registrations_by_status": {
+          "EXACT": 20,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 0,
+          "EXTERNAL": 0
+        },
+        "support_level": "INTEGRATED"
+      },
+      "node_runtime": {
+        "registrations_by_status": {
+          "EXACT": 1,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 1,
+          "EXTERNAL": 0
+        },
+        "support_level": "REGISTRATION_AWARE"
+      },
+      "pytest": {
+        "registrations_by_status": {
+          "EXACT": 9,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 0,
+          "EXTERNAL": 0
+        },
+        "support_level": "REGISTRATION_AWARE"
+      },
+      "react": {
+        "registrations_by_status": {
+          "EXACT": 43,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 0,
+          "EXTERNAL": 2
+        },
+        "support_level": "INTEGRATED"
+      },
+      "starlette": {
+        "registrations_by_status": {
+          "EXACT": 0,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 0,
+          "EXTERNAL": 0
+        },
+        "support_level": "REGISTRATION_AWARE"
+      },
+      "tanstack_query": {
+        "registrations_by_status": {
+          "EXACT": 1,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 0,
+          "EXTERNAL": 0
+        },
+        "support_level": "STRUCTURAL"
+      },
+      "vite": {
+        "registrations_by_status": {
+          "EXACT": 1,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 0,
+          "EXTERNAL": 0
+        },
+        "support_level": "STRUCTURAL"
+      }
+    },
+    "registrations_by_kind": {
+      "LIFECYCLE_HOOK": 43,
+      "FILE_ROUTE": 20,
+      "ROUTE_HANDLER": 13,
+      "DI_PROVIDER": 9,
+      "RUNTIME_ENTRY": 5,
+      "EVENT_SUBSCRIBER": 1,
+      "MIDDLEWARE": 1
+    },
+    "registrations_by_kind_total": 7,
+    "registrations_by_kind_truncated": false,
+    "registrations_by_status": {
+      "EXACT": 88,
+      "EXTERNAL": 3,
+      "UNRESOLVED": 1
+    },
+    "registrations_by_status_total": 3,
+    "registrations_by_status_truncated": false,
+    "summary": {
+      "detections_total": 39,
+      "detections_by_status": {
+        "EXACT": 16,
+        "AMBIGUOUS": 23
+      },
+      "frameworks_detected": [
+        "drizzle",
+        "express",
+        "fastapi",
+        "hono",
+        "nextjs",
+        "pytest",
+        "react",
+        "starlette",
+        "tanstack_query",
+        "vite"
+      ],
+      "registrations_total": 92,
+      "registrations_by_status": {
+        "EXACT": 88,
+        "AMBIGUOUS": 0,
+        "UNRESOLVED": 1,
+        "EXTERNAL": 3
+      },
+      "registrations_by_kind": {
+        "DI_PROVIDER": 9,
+        "EVENT_SUBSCRIBER": 1,
+        "FILE_ROUTE": 20,
+        "LIFECYCLE_HOOK": 43,
+        "MIDDLEWARE": 1,
+        "ROUTE_HANDLER": 13,
+        "RUNTIME_ENTRY": 5
+      },
+      "registrations_by_framework": {
+        "fastapi": {
+          "EXACT": 4,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 0,
+          "EXTERNAL": 0
+        },
+        "hono": {
+          "EXACT": 9,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 0,
+          "EXTERNAL": 1
+        },
+        "nextjs": {
+          "EXACT": 20,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 0,
+          "EXTERNAL": 0
+        },
+        "node_runtime": {
+          "EXACT": 1,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 1,
+          "EXTERNAL": 0
+        },
+        "pytest": {
+          "EXACT": 9,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 0,
+          "EXTERNAL": 0
+        },
+        "react": {
+          "EXACT": 43,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 0,
+          "EXTERNAL": 2
+        },
+        "tanstack_query": {
+          "EXACT": 1,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 0,
+          "EXTERNAL": 0
+        },
+        "vite": {
+          "EXACT": 1,
+          "AMBIGUOUS": 0,
+          "UNRESOLVED": 0,
+          "EXTERNAL": 0
+        }
+      },
+      "relations_total": 256,
+      "diagnostics_total": 229,
+      "registrar_unproven_total": 3,
+      "declarations_by_kind": {
+        "COMPONENT": 267
+      },
+      "cross_runtime_calls_by_status": {
+        "EXACT": 5,
+        "AMBIGUOUS": 2,
+        "UNRESOLVED": 24,
+        "EXTERNAL": 2
+      }
+    },
+    "warnings": []
+  }
+}

@@ -1,0 +1,15 @@
+﻿{
+    "session_id":  "c2ab231b-748f-45bd-a91a-dfab6c4e29a0",
+    "lang":  "python",
+    "repo":  "textual",
+    "condition":  "pviz",
+    "task":  "B",
+    "run":  1,
+    "size_bytes":  766439,
+    "timestamp":  "2026-07-22T20:40:44",
+    "cost":  "$1.87",
+    "duration_api":  "6m 52s",
+    "duration_wall":  "6m 58s",
+    "has_subagents":  false,
+    "status":  "valid"
+}

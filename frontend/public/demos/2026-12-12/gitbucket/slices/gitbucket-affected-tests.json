@@ -1,0 +1,127 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "affected_tests",
+  "generated_at": "2026-12-12T13:17:37.061471+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "gitbucket",
+    "node_count": 276,
+    "edge_count": 1584
+  },
+  "params": {
+    "command": "affected-tests",
+    "symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+    "file": null,
+    "match": "exact",
+    "depth": 8,
+    "max_nodes": 5000,
+    "max_rows": 100,
+    "include_candidates": false
+  },
+  "result": {
+    "schema": "pviz.slice.affected_tests.v1",
+    "query": {
+      "symbol": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply",
+      "file": null,
+      "match": "exact",
+      "resolved_as": "symbol",
+      "depth": 8,
+      "include_candidates": false
+    },
+    "framework": {
+      "rows_source": "sidecar",
+      "population": {
+        "state": "used",
+        "location": "bundle",
+        "rows_total": 1
+      },
+      "rows_complete": true
+    },
+    "call_graph_complete": true,
+    "call_diagnostics": {
+      "rows_source": "bundle_sample",
+      "population": {
+        "state": "not_published"
+      }
+    },
+    "seeds": [
+      "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply"
+    ],
+    "seeds_total": 1,
+    "seeds_truncated": false,
+    "reach_tests": [],
+    "reach_tests_total": 0,
+    "reach_tests_truncated": false,
+    "reach_test_files": [],
+    "reach_test_files_total": 0,
+    "reach_test_files_truncated": false,
+    "tests": [],
+    "tests_total": 0,
+    "tests_truncated": false,
+    "test_import_bindings": [],
+    "test_import_bindings_total": 0,
+    "test_import_bindings_truncated": false,
+    "test_files": [],
+    "test_files_total": 0,
+    "test_files_truncated": false,
+    "file_level_test_importers": [
+      {
+        "test_file": "src/test/scala/gitbucket/core/api/ApiSpecModels.scala",
+        "imports_file": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala",
+        "basis": "file_import",
+        "seed": "src/main/scala/gitbucket/core/plugin/PluginRegistry.scala#gitbucket.core.plugin.PluginRegistry.apply"
+      }
+    ],
+    "file_level_test_importers_total": 1,
+    "file_level_test_importers_truncated": false,
+    "tests_with_unproven_call_sites": {
+      "src/test/scala/gitbucket/core/TestingGitBucketServer.scala": 53,
+      "src/test/scala/gitbucket/core/GitBucketCoreModuleSpec.scala": 45,
+      "src/test/scala/gitbucket/core/service/ServiceSpecBase.scala": 17,
+      "src/test/scala/gitbucket/core/util/GitSpecUtil.scala": 11,
+      "src/test/scala/gitbucket/core/controller/StateChangingRoutesControllerSpec.scala": 10,
+      "src/test/scala/gitbucket/core/api/ApiPermissionSpec.scala": 9,
+      "src/test/scala/gitbucket/core/controller/AccountHooksControllerSpec.scala": 8,
+      "src/test/scala/gitbucket/core/controller/CsrfControllerSpec.scala": 8,
+      "src/test/scala/gitbucket/core/controller/SigninSessionControllerSpec.scala": 7,
+      "src/test/scala/gitbucket/core/view/AvatarImageProviderSpec.scala": 7,
+      "src/test/scala/gitbucket/core/controller/WikiControllerSpec.scala": 5,
+      "src/test/scala/gitbucket/core/service/MergeServiceSpec.scala": 5,
+      "src/test/scala/gitbucket/core/controller/FileUploadControllerSpec.scala": 4,
+      "src/test/scala/gitbucket/core/service/PullRequestServiceSpec.scala": 4,
+      "src/test/scala/gitbucket/core/controller/AccountDangerZoneControllerSpec.scala": 3,
+      "src/test/scala/gitbucket/core/api/JsonFormatSpec.scala": 1,
+      "src/test/scala/gitbucket/core/scalatra/CsrfTokenSupportSpec.scala": 1,
+      "src/test/scala/gitbucket/core/service/CommitStatusServiceSpec.scala": 1,
+      "src/test/scala/gitbucket/core/servlet/RequestPathSpec.scala": 1,
+      "src/test/scala/gitbucket/core/util/OutboundRequestsSpec.scala": 1
+    },
+    "tests_with_unproven_call_sites_total": 20,
+    "tests_with_unproven_call_sites_truncated": false,
+    "reverse_reach_truncated": false,
+    "test_visibility": {
+      "java": {
+        "files": 3,
+        "test_files": 0
+      },
+      "js": {
+        "files": 4,
+        "test_files": 0
+      },
+      "scala": {
+        "files": 269,
+        "test_files": 51
+      }
+    },
+    "warnings": [
+      "no test-path files of language java are in the bundle: its tests cannot be mapped (see guide.framework_notes.test_sources)",
+      "no test-path files of language js are in the bundle: its tests cannot be mapped (see guide.framework_notes.test_sources)"
+    ],
+    "notes": [
+      "A test is a symbol whose file is a test path (directory markers, Go *_test.go, pytest test_*.py / *_test.py, __tests__/). basis call_graph: every hop is a resolved call; framework_relation: the chain crosses REGISTERS / CROSS_RUNTIME_CALL / EVENT_PUBLISHES / GENERATED_BINDING / ORM_ACCESS / MIDDLEWARE hops.",
+      "tests_with_unproven_call_sites counts UNRESOLVED/AMBIGUOUS call sites inside test files: those tests may also be affected but the bundle cannot prove it.",
+      "With include_candidates, chains may also cross candidate edges (call_graph.candidate_edges: the one method of the repository with the called name, receiver type unknown); such tests have basis candidate."
+    ]
+  }
+}

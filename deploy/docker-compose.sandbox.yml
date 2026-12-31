@@ -1,0 +1,102 @@
+# deploy/docker-compose.sandbox.yml - one container per analysis (REMEDIATION Phase 2, item 1).
+#
+# An overlay on docker-compose.yml, ON by default since 2026-12-09: deploy.sh's PVIZ_COMPOSE_FILES default is
+#     docker-compose.yml:docker-compose.sandbox.yml
+# (add docker-compose.readonly.yml as well for read-only roots; the three combine). Turn it off, for a release, with
+# PVIZ_COMPOSE_FILES=docker-compose.yml: the worker then runs the analyzer as its own child process again.
+#
+# What changes. Today the analyzer runs as a child process of the analysis worker: same container,
+# same user, same network. Its environment is scrubbed, but it can read the worker's
+# (/proc/<pid>/environ: database URL, storage keys, signing keys) and open connections to the
+# database, the queue, storage and the internet. With this overlay:
+#
+#   worker             takes the job, clones, validates, uploads, exactly as before, but asks the
+#                      launcher to run the analysis and waits for the result files.
+#   analyzer_launcher  the only container with the Docker socket. No network, no credentials, a
+#                      read-only root. It builds every sandbox itself from fixed settings; a request
+#                      names a job and its scratch directories, nothing else
+#                      (backend/services/sandbox_launcher.py).
+#   sandbox            one per analysis, created and removed by the launcher: the backend image, no
+#                      network, a read-only root, no capability, its own pid namespace, its own
+#                      memory and pid limits, only that job's scratch directories mounted. Not a
+#                      compose service: it appears in `docker ps` as pviz-sandbox-<job>-<attempt>.
+#
+# The worker refuses to start (exit 78) unless the launcher answers and the in-sandbox self-test
+# passes: a probe that tries to read other processes' environments and to reach the database, the
+# queue and storage, and must fail at all of it (backend/services/sandbox_probe.py).
+#
+# The Docker socket is root on the host. That is why the launcher is a separate service that
+# accepts no image, command, mount or flag from anyone, and why the worker (which clones untrusted
+# repositories) never gets the socket. Keep it that way: mount the socket nowhere else.
+#
+# BEFORE THE FIRST USE (owner):
+#   1. `grep -n 'PVIZ_WORK_DIR' ../env/prod.env`: the work directory must be under /tmp (the scratch
+#      volume is mounted there in the worker and, per job, in the sandbox). Unset is fine.
+#   2. The sandbox's memory limit is its own (PVIZ_SANDBOX_MEM_LIMIT, default 1792m): the host now
+#      needs room for the worker (it no longer runs the engine: PVIZ_WORKER_MEM_LIMIT can come
+#      down to about 512m) PLUS one sandbox per analysis slot. See deploy/ops/HOST_MEMORY.md.
+#   3. Docker Engine 26 or newer mounts only the job's two directories into the sandbox (volume
+#      sub-paths). On an older engine the whole scratch volume is mounted, which is equivalent
+#      while PVIZ_ADMISSION_SLOTS_ANALYSIS=1. `docker version --format '{{.Server.APIVersion}}'`
+#      must print 1.45 or more for per-job mounts.
+#   4. Run dev/phase2/sandbox_probe.sh against the release's backend image.
+
+services:
+  worker:
+    environment:
+      PVIZ_ANALYZER_ISOLATION: container
+      PVIZ_SANDBOX_CONTROL_SOCKET: /run/pviz-launcher/control.sock
+    volumes:
+      - worker_scratch:/tmp
+      - launcher_control:/run/pviz-launcher
+    depends_on:
+      - api
+      - analyzer_launcher
+
+  analyzer_launcher:
+    image: ${PVIZ_BACKEND_IMAGE:?release manifest required}
+    restart: unless-stopped
+    command: ["python", "-m", "services.sandbox_launcher"]
+    # root INSIDE this container only so that it may open the Docker socket (owned by root); it has
+    # no capability, no network and no writable filesystem besides its control socket's volume.
+    user: "0:0"
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 128
+    mem_limit: 128m
+    init: true
+    stop_grace_period: 15s
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "5"
+    # No env_file: nothing from env/prod.env reaches this container. The launcher refuses to start
+    # if its environment holds anything that looks like a credential or a service address.
+    environment:
+      PVIZ_SANDBOX_IMAGE: ${PVIZ_BACKEND_IMAGE:?release manifest required}
+      PVIZ_SANDBOX_SCRATCH_VOLUME: ${PVIZ_SANDBOX_SCRATCH_VOLUME:-pviz_worker_scratch}
+      PVIZ_SANDBOX_SCRATCH_MOUNT: /tmp
+      PVIZ_SANDBOX_MEM_LIMIT: ${PVIZ_SANDBOX_MEM_LIMIT:-1792m}
+      PVIZ_SANDBOX_PIDS_LIMIT: ${PVIZ_SANDBOX_PIDS_LIMIT:-1024}
+      PVIZ_SANDBOX_CPUS: ${PVIZ_SANDBOX_CPUS:-0}
+      PVIZ_SANDBOX_RUNTIME: ${PVIZ_SANDBOX_RUNTIME:-}      # empty: Docker's default (runc); runsc: gVisor
+      PVIZ_SANDBOX_KILL_GRACE_S: ${PVIZ_SANDBOX_KILL_GRACE_S:-30}
+      PVIZ_SANDBOX_CONTROL_SOCKET: /run/pviz-launcher/control.sock
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - launcher_control:/run/pviz-launcher
+    healthcheck:
+      test: ["CMD", "python", "-m", "services.sandbox_launcher", "--ping"]
+      interval: 60s
+      timeout: 20s
+      retries: 3
+      start_period: 20s
+
+volumes:
+  # A fixed name: the launcher mounts this volume into the sandboxes by name.
+  worker_scratch:
+    name: ${PVIZ_SANDBOX_SCRATCH_VOLUME:-pviz_worker_scratch}
+  launcher_control:

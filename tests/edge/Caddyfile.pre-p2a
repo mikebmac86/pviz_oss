@@ -1,0 +1,15 @@
+# tests/edge/Caddyfile.pre-p2a - the API site as the model described it BEFORE P2a: only the
+# LIVE blocks, no trusted_proxies, no X-Forwarded-For rule, no body limits (the PROPOSED blocks
+# were not applied). Used only to record how such an edge forwards client headers.
+{
+	admin off
+	auto_https off
+}
+
+:8080 {
+	@internal path /internal /internal/*
+	respond @internal 404
+	@health path /health /health/*
+	respond @health 404
+	reverse_proxy {$PVIZ_EDGE_UPSTREAM}
+}

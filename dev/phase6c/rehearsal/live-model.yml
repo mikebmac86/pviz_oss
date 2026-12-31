@@ -1,0 +1,92 @@
+# dev/phase6c/rehearsal/live-model.yml - MODEL of today's live compose file, used only to
+# stand up a "current production" (project pviz-rehearsal) that deploy/deploy.sh then
+# upgrades. Never used in production.
+#
+# From the Phase 6 observations (§2): 8 services; api and workers on the mutable
+# pviz-api / pviz-worker :main tags (one image), frontend and MCP on :main, caddy:2; every
+# service with env/prod.env; a single-file Caddyfile bind mount plus the obsolete
+# Caddyfile.mcp directory mount; no limits, no health checks except the MCP image's own.
+# Images come from the rehearsal registry by TAG, as the live deploy.sh pulled them.
+# Networks as in dev/phase6b/rehearsal/rehearsal.override.yml (no egress; dev-stack
+# Postgres / Valkey / MinIO with rehearsal names).
+
+x-live: &live
+  restart: unless-stopped
+  env_file:
+    - ../env/prod.env
+  networks: [default, pviz-dev]
+
+services:
+  caddy:
+    image: ${REG}/caddy:2
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:18080:80"
+    volumes:
+      - ./caddy-live/Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./Caddyfile.mcp:/etc/caddy/Caddyfile.mcp
+      - ../logs/caddy:/var/log/caddy
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on: [api, frontend, pviz-mcp-server]
+    networks: [default, edge]
+
+  api:
+    <<: *live
+    image: ${REG}/pviz-api:main
+    command: ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
+    expose: ["8000"]
+
+  worker:
+    <<: *live
+    image: ${REG}/pviz-worker:main
+    command: ["python", "worker_analysis.py"]
+    depends_on: [api]
+
+  worker_slice:
+    <<: *live
+    image: ${REG}/pviz-worker:main
+    command: ["python", "worker_slice.py"]
+    depends_on: [api]
+
+  worker_llm:
+    <<: *live
+    image: ${REG}/pviz-worker:main
+    command: ["python", "-m", "ai_wrapper.llm_worker", "--provider", "gemini", "--deployment-phase", "phase1"]
+    depends_on: [api]
+
+  worker_llm_export:
+    <<: *live
+    image: ${REG}/pviz-worker:main
+    command: ["python", "-m", "ai_wrapper.llm_export_worker", "--exporter", "http", "--export-url", "http://api:8000/internal/llm-report"]
+    depends_on: [api]
+
+  frontend:
+    <<: *live
+    image: ${REG}/pviz-frontend:main
+    expose: ["3000"]
+    networks: [default]
+    depends_on: [api]
+
+  pviz-mcp-server:
+    image: ${REG}/pviz-mcp-server:main
+    restart: unless-stopped
+    expose: ["8080"]
+    environment:
+      PVIZ_API_URL: http://api:8000
+      ALLOWED_HOSTS: mcp.localhost,localhost,127.0.0.1,pviz-mcp-server
+      MCP_ALLOWED_HOSTS: mcp.localhost,localhost,127.0.0.1,pviz-mcp-server
+    networks: [default]
+    depends_on: [api]
+
+networks:
+  default:
+    internal: true
+  edge: {}
+  pviz-dev:
+    external: true
+    name: pviz-local_pviz-internal
+
+volumes:
+  caddy_data:
+  caddy_config:

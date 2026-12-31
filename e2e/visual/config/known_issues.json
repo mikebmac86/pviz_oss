@@ -1,0 +1,18 @@
+{
+ "note": "Technical issues accepted as the P1 baseline (existing defects, not approvals). Remove entries as they are fixed.",
+ "issues": [
+  "blog-post-long@mobile:H_OVERFLOW",
+  "blog-post-long@small-mobile:H_OVERFLOW",
+  "demo-flask@mobile:H_OVERFLOW",
+  "demo-flask@small-mobile:H_OVERFLOW",
+  "showcase-addendum@desktop:H_OVERFLOW",
+  "showcase-addendum@medium-desktop:H_OVERFLOW",
+  "showcase-addendum@mobile:H_OVERFLOW",
+  "showcase-addendum@small-mobile:H_OVERFLOW",
+  "showcase-addendum@tablet:H_OVERFLOW",
+  "showcase-block@medium-desktop:H_OVERFLOW",
+  "showcase-block@mobile:H_OVERFLOW",
+  "showcase-block@small-mobile:H_OVERFLOW",
+  "showcase-block@tablet:H_OVERFLOW"
+ ]
+}

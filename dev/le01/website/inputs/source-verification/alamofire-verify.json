@@ -1,0 +1,90 @@
+{
+ "mode": "swift",
+ "files": 102,
+ "include_path": null,
+ "files_on_disk": 102,
+ "files_on_disk_only": 0,
+ "files_on_disk_only_examples": [],
+ "types": {
+  "files_identical": 93,
+  "files_different": 9,
+  "source_total": 414,
+  "analyzer_total": 401,
+  "only_in_source": 13,
+  "only_in_analyzer": 0,
+  "differences": [
+   [
+    "Tests/DataStreamTests.swift",
+    [
+     "GoodRetry",
+     "LocalError",
+     "Monitor"
+    ],
+    []
+   ],
+   [
+    "Tests/DownloadTests.swift",
+    [
+     "TransformError"
+    ],
+    []
+   ],
+   [
+    "Tests/ParameterEncoderTests.swift",
+    [
+     "DataEncodingError",
+     "DateEncodingError"
+    ],
+    []
+   ],
+   [
+    "Tests/ParameterEncodingTests.swift",
+    [
+     "Value"
+    ],
+    []
+   ],
+   [
+    "Tests/ResponseSerializationTests.swift",
+    [
+     "UselessResponseSerializer"
+    ],
+    []
+   ],
+   [
+    "Tests/ResponseTests.swift",
+    [
+     "TransformError"
+    ],
+    []
+   ],
+   [
+    "Tests/SessionTests.swift",
+    [
+     "InvalidAdapter",
+     "OnceRetrier"
+    ],
+    []
+   ],
+   [
+    "Tests/TestLifetimes.swift",
+    [
+     "LocalError"
+    ],
+    []
+   ],
+   [
+    "Tests/UploadTests.swift",
+    [
+     "MultipartFormDataRequest"
+    ],
+    []
+   ]
+  ],
+  "differences_truncated": false
+ },
+ "parse_status": {
+  "ok": 94,
+  "recovered": 8
+ }
+}

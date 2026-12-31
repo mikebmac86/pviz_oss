@@ -1,0 +1,715 @@
+Windows
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\<user>/scrapy-master-pre
+
+repo>pytest /tests
+=========================== test session starts ===========================
+platform win32 -- Python 3.12.10, pytest-9.0.2, pluggy-1.6.0
+rootdir: <workspace>/scrapy-master-pre
+configfile: pyproject.toml
+plugins: anyio-4.12.1
+collected 0 items
+
+========================== no tests ran in 0.01s ==========================
+ERROR: file or directory not found: /tests
+
+
+repo>pytest tests/
+=========================== test session starts ===========================
+platform win32 -- Python 3.12.10, pytest-9.0.2, pluggy-1.6.0
+rootdir: <workspace>/scrapy-master-pre
+configfile: pyproject.toml
+plugins: anyio-4.12.1
+collected 2807 items / 33 errors / 1 skipped
+
+================================= ERRORS ==================================
+____________ ERROR collecting tests/test_command_runspider.py _____________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_command_runspider.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_command_runspider.py:11: in <module>
+    from tests.test_crawler import ExceptionSpider, NoRequestsSpider
+tests\test_crawler.py:16: in <module>
+    from pexpect.popen_spawn import PopenSpawn
+E   ModuleNotFoundError: No module named 'pexpect'
+______________ ERROR collecting tests/test_command_shell.py _______________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_command_shell.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_command_shell.py:10: in <module>
+    from pexpect.popen_spawn import PopenSpawn
+E   ModuleNotFoundError: No module named 'pexpect'
+_____________ ERROR collecting tests/test_core_downloader.py ______________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_core_downloader.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_core_downloader.py:8: in <module>
+    from pytest_twisted import async_yield_fixture
+E   ModuleNotFoundError: No module named 'pytest_twisted'
+__________________ ERROR collecting tests/test_crawl.py ___________________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_crawl.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_crawl.py:11: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+_________________ ERROR collecting tests/test_crawler.py __________________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_crawler.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_crawler.py:16: in <module>
+    from pexpect.popen_spawn import PopenSpawn
+E   ModuleNotFoundError: No module named 'pexpect'
+______ ERROR collecting tests/test_downloader_handler_twisted_ftp.py ______
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_downloader_handler_twisted_ftp.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_downloader_handler_twisted_ftp.py:11: in <module>
+    from pytest_twisted import async_yield_fixture
+E   ModuleNotFoundError: No module named 'pytest_twisted'
+_____ ERROR collecting tests/test_downloader_handler_twisted_http2.py _____
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_downloader_handler_twisted_http2.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_downloader_handler_twisted_http2.py:9: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+_______ ERROR collecting tests/test_downloadermiddleware_cookies.py _______
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_downloadermiddleware_cookies.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_downloadermiddleware_cookies.py:4: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+___ ERROR collecting tests/test_downloadermiddleware_httpcompression.py ___
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_downloadermiddleware_httpcompression.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_downloadermiddleware_httpcompression.py:7: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+________ ERROR collecting tests/test_downloadermiddleware_retry.py ________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_downloadermiddleware_retry.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_downloadermiddleware_retry.py:4: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+_______________ ERROR collecting tests/test_dupefilters.py ________________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_dupefilters.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_dupefilters.py:8: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+__________________ ERROR collecting tests/test_engine.py __________________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_engine.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_engine.py:18: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+________ ERROR collecting tests/test_engine_stop_download_bytes.py ________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_engine_stop_download_bytes.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_engine_stop_download_bytes.py:6: in <module>
+    from tests.test_engine import (
+tests\test_engine.py:18: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+_______ ERROR collecting tests/test_engine_stop_download_headers.py _______
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_engine_stop_download_headers.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_engine_stop_download_headers.py:6: in <module>
+    from tests.test_engine import (
+tests\test_engine.py:18: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+________________ ERROR collecting tests/test_feedexport.py ________________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_feedexport.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_feedexport.py:31: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+__________ ERROR collecting tests/test_http2_client_protocol.py ___________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_http2_client_protocol.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_http2_client_protocol.py:14: in <module>
+    from pytest_twisted import async_yield_fixture
+E   ModuleNotFoundError: No module named 'pytest_twisted'
+_______________ ERROR collecting tests/test_logformatter.py _______________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_logformatter.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_logformatter.py:4: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+______________ ERROR collecting tests/test_pipeline_crawl.py ______________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_pipeline_crawl.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_pipeline_crawl.py:9: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+______________ ERROR collecting tests/test_pipeline_files.py ______________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_pipeline_files.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_pipeline_files.py:36: in <module>
+    from tests.mockserver.ftp import MockFTPServer
+tests\mockserver\ftp.py:10: in <module>
+    from pyftpdlib.authorizers import DummyAuthorizer
+E   ModuleNotFoundError: No module named 'pyftpdlib'
+______________ ERROR collecting tests/test_pipeline_media.py ______________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_pipeline_media.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_pipeline_media.py:7: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+______________ ERROR collecting tests/test_proxy_connect.py _______________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_proxy_connect.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_proxy_connect.py:10: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+________ ERROR collecting tests/test_request_attribute_binding.py _________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_request_attribute_binding.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_request_attribute_binding.py:1: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+____________ ERROR collecting tests/test_request_cb_kwargs.py _____________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_request_cb_kwargs.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_request_cb_kwargs.py:1: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+______________ ERROR collecting tests/test_scheduler_base.py ______________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_scheduler_base.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_scheduler_base.py:6: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+__________________ ERROR collecting tests/test_spider.py __________________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_spider.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_spider.py:14: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+_______________ ERROR collecting tests/test_spider_start.py _______________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_spider_start.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_spider_start.py:9: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+_____________ ERROR collecting tests/test_spidermiddleware.py _____________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_spidermiddleware.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_spidermiddleware.py:9: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+________ ERROR collecting tests/test_spidermiddleware_httperror.py ________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_spidermiddleware_httperror.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_spidermiddleware_httperror.py:6: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+______ ERROR collecting tests/test_spidermiddleware_output_chain.py _______
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_spidermiddleware_output_chain.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_spidermiddleware_output_chain.py:1: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+______ ERROR collecting tests/test_spidermiddleware_process_start.py ______
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_spidermiddleware_process_start.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_spidermiddleware_process_start.py:10: in <module>
+    from tests.test_spider_start import SLEEP_SECONDS
+tests\test_spider_start.py:9: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+________________ ERROR collecting tests/test_utils_log.py _________________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_utils_log.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_utils_log.py:11: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+_______________ ERROR collecting tests/test_utils_signal.py _______________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_utils_signal.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_utils_signal.py:5: in <module>
+    from testfixtures import LogCapture
+E   ModuleNotFoundError: No module named 'testfixtures'
+________________ ERROR collecting tests/test_webclient.py _________________
+ImportError while importing test module '<workspace>/scrapy-master-pre\tests\test_webclient.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_webclient.py:11: in <module>
+    from pytest_twisted import async_yield_fixture
+E   ModuleNotFoundError: No module named 'pytest_twisted'
+============================ warnings summary =============================
+tests\utils\decorators.py:33
+tests\utils\decorators.py:33
+tests\utils\decorators.py:33
+tests\utils\decorators.py:33
+tests\utils\decorators.py:33
+tests\utils\decorators.py:33
+tests\utils\decorators.py:33
+tests\utils\decorators.py:33
+  <workspace>/scrapy-master-pre\tests\utils\decorators.py:33: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+tests\utils\decorators.py:61: 10 warnings
+  <workspace>/scrapy-master-pre\tests\utils\decorators.py:61: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    return pytest.mark.asyncio(coro_f)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+========================= short test summary info =========================
+ERROR tests/test_command_runspider.py
+ERROR tests/test_command_shell.py
+ERROR tests/test_core_downloader.py
+ERROR tests/test_crawl.py
+ERROR tests/test_crawler.py
+ERROR tests/test_downloader_handler_twisted_ftp.py
+ERROR tests/test_downloader_handler_twisted_http2.py
+ERROR tests/test_downloadermiddleware_cookies.py
+ERROR tests/test_downloadermiddleware_httpcompression.py
+ERROR tests/test_downloadermiddleware_retry.py
+ERROR tests/test_dupefilters.py
+ERROR tests/test_engine.py
+ERROR tests/test_engine_stop_download_bytes.py
+ERROR tests/test_engine_stop_download_headers.py
+ERROR tests/test_feedexport.py
+ERROR tests/test_http2_client_protocol.py
+ERROR tests/test_logformatter.py
+ERROR tests/test_pipeline_crawl.py
+ERROR tests/test_pipeline_files.py
+ERROR tests/test_pipeline_media.py
+ERROR tests/test_proxy_connect.py
+ERROR tests/test_request_attribute_binding.py
+ERROR tests/test_request_cb_kwargs.py
+ERROR tests/test_scheduler_base.py
+ERROR tests/test_spider.py
+ERROR tests/test_spider_start.py
+ERROR tests/test_spidermiddleware.py
+ERROR tests/test_spidermiddleware_httperror.py
+ERROR tests/test_spidermiddleware_output_chain.py
+ERROR tests/test_spidermiddleware_process_start.py
+ERROR tests/test_utils_log.py
+ERROR tests/test_utils_signal.py
+ERROR tests/test_webclient.py
+!!!!!!!!!!!!!!!! Interrupted: 33 errors during collection !!!!!!!!!!!!!!!!!
+=============== 1 skipped, 18 warnings, 33 errors in 8.44s ================
+
+repo>pip install testfixtures pexpect pyftpdlib pytest-twisted pytest-asyncio
+Collecting testfixtures
+  Downloading testfixtures-11.0.0-py3-none-any.whl.metadata (3.2 kB)
+Collecting pexpect
+  Downloading pexpect-4.9.0-py2.py3-none-any.whl.metadata (2.5 kB)
+Collecting pyftpdlib
+  Downloading pyftpdlib-2.2.0.tar.gz (189 kB)
+  Installing build dependencies ... done
+  Getting requirements to build wheel ... done
+  Preparing metadata (pyproject.toml) ... done
+Collecting pytest-twisted
+  Downloading pytest_twisted-1.14.3-py2.py3-none-any.whl.metadata (9.9 kB)
+Collecting pytest-asyncio
+  Downloading pytest_asyncio-1.3.0-py3-none-any.whl.metadata (4.1 kB)
+Collecting ptyprocess>=0.5 (from pexpect)
+  Downloading ptyprocess-0.7.0-py2.py3-none-any.whl.metadata (1.3 kB)
+Collecting pyasynchat (from pyftpdlib)
+  Downloading pyasynchat-1.0.5-py3-none-any.whl.metadata (4.0 kB)
+Collecting pyasyncore (from pyftpdlib)
+  Downloading pyasyncore-1.0.5-py3-none-any.whl.metadata (4.3 kB)
+Collecting greenlet (from pytest-twisted)
+  Downloading greenlet-3.3.2-cp312-cp312-win_amd64.whl.metadata (3.8 kB)
+Requirement already satisfied: pytest>=2.3 in C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pytest-twisted) (9.0.2)
+Collecting decorator (from pytest-twisted)
+  Downloading decorator-5.2.1-py3-none-any.whl.metadata (3.9 kB)
+Requirement already satisfied: typing-extensions>=4.12 in C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pytest-asyncio) (4.15.0)
+Requirement already satisfied: colorama>=0.4 in C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pytest>=2.3->pytest-twisted) (0.4.6)
+Requirement already satisfied: iniconfig>=1.0.1 in C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pytest>=2.3->pytest-twisted) (2.3.0)
+Requirement already satisfied: packaging>=22 in C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pytest>=2.3->pytest-twisted) (26.0)
+Requirement already satisfied: pluggy<2,>=1.5 in C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pytest>=2.3->pytest-twisted) (1.6.0)
+Requirement already satisfied: pygments>=2.7.2 in C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pytest>=2.3->pytest-twisted) (2.20.0)
+Downloading testfixtures-11.0.0-py3-none-any.whl (51 kB)
+Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+Downloading pytest_twisted-1.14.3-py2.py3-none-any.whl (11 kB)
+Downloading pytest_asyncio-1.3.0-py3-none-any.whl (15 kB)
+Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+Downloading decorator-5.2.1-py3-none-any.whl (9.2 kB)
+Downloading greenlet-3.3.2-cp312-cp312-win_amd64.whl (231 kB)
+Downloading pyasynchat-1.0.5-py3-none-any.whl (7.9 kB)
+Downloading pyasyncore-1.0.5-py3-none-any.whl (10 kB)
+Building wheels for collected packages: pyftpdlib
+  Building wheel for pyftpdlib (pyproject.toml) ... done
+  Created wheel for pyftpdlib: filename=pyftpdlib-2.2.0-py3-none-any.whl size=89535 sha256=b20c0b1772325004118fcd7f78326405ebd60be9193ddb59f3e3a331ebb33120
+  Stored in directory: c:\users\<user>\appdata\local\pip\cache\wheels\59\e3\e7\c05b910f1d94f6bc00586a000cd4fc83c4f07e9b34d2404b3d
+Successfully built pyftpdlib
+Installing collected packages: pyasyncore, ptyprocess, testfixtures, pyasynchat, pexpect, greenlet, decorator, pytest-twisted, pytest-asyncio, pyftpdlib
+Successfully installed decorator-5.2.1 greenlet-3.3.2 pexpect-4.9.0 ptyprocess-0.7.0 pyasynchat-1.0.5 pyasyncore-1.0.5 pyftpdlib-2.2.0 pytest-asyncio-1.3.0 pytest-twisted-1.14.3 testfixtures-11.0.0
+
+repo>pytest tests/
+=========================== test session starts ===========================
+platform win32 -- Python 3.12.10, pytest-9.0.2, pluggy-1.6.0
+rootdir: <workspace>/scrapy-master-pre
+configfile: pyproject.toml
+plugins: anyio-4.12.1, asyncio-1.3.0, twisted-1.14.3
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collected 3867 items / 1 skipped
+
+tests\test_addons.py .........                                       [  0%]
+tests\test_closespider.py .......                                    [  0%]
+tests\test_cmdline\__init__.py .....                                 [  0%]
+tests\test_cmdline_crawl_with_pipeline\__init__.py F.                [  0%]
+tests\test_command_check.py ............                             [  0%]
+tests\test_command_crawl.py .....                                    [  1%]
+tests\test_command_fetch.py ....                                     [  1%]
+tests\test_command_genspider.py ..............................       [  1%]
+tests\test_command_parse.py .....................                    [  2%]
+tests\test_command_runspider.py ...............s.................... [  3%]
+.s.........s                                                         [  3%]
+tests\test_command_shell.py ..................                       [  4%]
+tests\test_command_startproject.py ........                          [  4%]
+tests\test_command_version.py ..                                     [  4%]
+tests\test_commands.py ......................                        [  4%]
+tests\test_contracts.py ..............                               [  5%]
+tests\test_core_downloader.py ..........                             [  5%]
+tests\test_core_scraper.py .                                         [  5%]
+tests\test_crawl.py .....................................s....x.x... [  6%]
+..............                                                       [  7%]
+tests\test_crawler.py ............................................s. [  8%]
+....s.....ssss.........s.......s.....ss.....ss..........ss.......ss. [ 10%]
+.......                                                              [ 10%]
+tests\test_dependencies.py s                                         [ 10%]
+tests\test_downloader_handler_httpx.py ............................. [ 11%]
+.......................ss........................................... [ 12%]
+............................................ss...................... [ 14%]
+..........s....s............sssssssss                                [ 15%]
+tests\test_downloader_handler_twisted_ftp.py ......s......           [ 15%]
+tests\test_downloader_handler_twisted_http10.py .................... [ 16%]
+...............................ss...........s....................... [ 18%]
+.............................ss...........s...ss                     [ 19%]
+tests\test_downloader_handler_twisted_http11.py .................... [ 19%]
+................................ss.................................. [ 21%]
+...................................................ss............... [ 23%]
+.................s........s.................                         [ 24%]
+tests\test_downloader_handler_twisted_http2.py sssssssssssssssssssss [ 25%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 26%]
+sssssssssssssssss                                                    [ 27%]
+tests\test_downloader_handlers.py .......sssssss........             [ 27%]
+tests\test_downloadermiddleware.py .............                     [ 28%]
+tests\test_downloadermiddleware_ajaxcrawlable.py .....               [ 28%]
+tests\test_downloadermiddleware_cookies.py ............xx.x......... [ 29%]
+...............                                                      [ 29%]
+tests\test_downloadermiddleware_defaultheaders.py ..                 [ 29%]
+tests\test_downloadermiddleware_downloadtimeout.py ....              [ 29%]
+tests\test_downloadermiddleware_httpauth.py .......                  [ 29%]
+tests\test_downloadermiddleware_httpcache.py ....................... [ 30%]
+..................................                                   [ 31%]
+tests\test_downloadermiddleware_httpcompression.py .....s.s......... [ 31%]
+..........s..ss..ss..ss..ss..ss..ss..s                               [ 32%]
+tests\test_downloadermiddleware_httpproxy.py ....................... [ 33%]
+....                                                                 [ 33%]
+tests\test_downloadermiddleware_offsite.py ......................... [ 34%]
+.....................                                                [ 34%]
+tests\test_downloadermiddleware_redirect.py ........................ [ 35%]
+.................................................................... [ 36%]
+......................................................               [ 38%]
+tests\test_downloadermiddleware_retry.py ........................... [ 39%]
+.....                                                                [ 39%]
+tests\test_downloadermiddleware_robotstxt.py .............ssssssssss [ 39%]
+sss                                                                  [ 39%]
+tests\test_downloadermiddleware_stats.py ...                         [ 39%]
+tests\test_downloadermiddleware_useragent.py ...                     [ 40%]
+tests\test_downloaderslotssettings.py .....                          [ 40%]
+tests\test_dupefilters.py ..........                                 [ 40%]
+tests\test_engine.py .............................                   [ 41%]
+tests\test_engine_loop.py ......                                     [ 41%]
+tests\test_engine_stop_download_bytes.py .                           [ 41%]
+tests\test_engine_stop_download_headers.py .                         [ 41%]
+tests\test_exporters.py ............................................ [ 42%]
+.................................................................... [ 44%]
+........................................                             [ 45%]
+tests\test_extension_periodic_log.py ...                             [ 45%]
+tests\test_extension_statsmailer.py ....                             [ 45%]
+tests\test_extension_telnet.py ...                                   [ 45%]
+tests\test_extension_throttle.py ................................... [ 46%]
+........                                                             [ 46%]
+tests\test_feedexport.py ................sssssssssssssssssss........ [ 47%]
+......................................................s............. [ 49%]
+...                                                                  [ 49%]
+tests\test_http2_client_protocol.py ssssssssssssssssssssssssss       [ 50%]
+tests\test_http_cookies.py ............                              [ 50%]
+tests\test_http_headers.py ..................                        [ 51%]
+tests\test_http_request.py ......................................... [ 52%]
+.................................................................... [ 53%]
+.................................................................... [ 55%]
+........                                                             [ 55%]
+tests\test_http_response.py ........................................ [ 56%]
+.................................................................... [ 58%]
+.................................................................... [ 60%]
+..............................................................       [ 61%]
+tests\test_item.py ...................                               [ 62%]
+tests\test_link.py ...                                               [ 62%]
+tests\test_linkextractors.py ....................................    [ 63%]
+tests\test_loader.py ............................................... [ 64%]
+........................                                             [ 65%]
+tests\test_logformatter.py ........................                  [ 65%]
+tests\test_logstats.py ...                                           [ 66%]
+tests\test_mail.py .......                                           [ 66%]
+tests\test_middleware.py .....                                       [ 66%]
+tests\test_pipeline_crawl.py .....sssss                              [ 66%]
+tests\test_pipeline_files.py .............................ssss.....  [ 67%]
+tests\test_pipeline_media.py ...........................             [ 68%]
+tests\test_pipelines.py ...s................                         [ 68%]
+tests\test_poet.py .                                                 [ 68%]
+tests\test_pqueues.py .s...s.......                                  [ 69%]
+tests\test_proxy_connect.py sss                                      [ 69%]
+tests\test_request_attribute_binding.py .......                      [ 69%]
+tests\test_request_cb_kwargs.py .                                    [ 69%]
+tests\test_request_dict.py ...............                           [ 69%]
+tests\test_request_left.py ....                                      [ 69%]
+tests\test_responsetypes.py .......                                  [ 70%]
+tests\test_robotstxt_interface.py .........sssssssss......s          [ 70%]
+tests\test_scheduler.py .................                            [ 71%]
+tests\test_scheduler_base.py ..........                              [ 71%]
+tests\test_scrapy__getattr__.py .                                    [ 71%]
+tests\test_selector.py ..........s                                   [ 71%]
+tests\test_settings\__init__.py ..................xx................ [ 72%]
+.................................................................... [ 74%]
+..                                                                   [ 74%]
+tests\test_signals.py ..                                             [ 74%]
+tests\test_spider.py ............................................... [ 75%]
+...............................................                      [ 76%]
+tests\test_spider_start.py ...........                               [ 77%]
+tests\test_spiderloader\__init__.py .................                [ 77%]
+tests\test_spidermiddleware.py ..................................... [ 78%]
+.................                                                    [ 79%]
+tests\test_spidermiddleware_base.py ....                             [ 79%]
+tests\test_spidermiddleware_depth.py .                               [ 79%]
+tests\test_spidermiddleware_httperror.py ............                [ 79%]
+tests\test_spidermiddleware_output_chain.py ...........              [ 79%]
+tests\test_spidermiddleware_process_start.py ....................... [ 80%]
+                                                                     [ 80%]
+tests\test_spidermiddleware_referer.py ............................. [ 81%]
+..........                                                           [ 81%]
+tests\test_spidermiddleware_start.py ..                              [ 81%]
+tests\test_spidermiddleware_urllength.py ..                          [ 81%]
+tests\test_spiderstate.py ...                                        [ 81%]
+tests\test_squeues.py ......xx...............xx...............xx.... [ 82%]
+...........xx...............xx...............xx...................xx [ 84%]
+...................xx...................xx...................xx..... [ 86%]
+..............xx..............xx...........                          [ 87%]
+tests\test_squeues_request.py .s.s.s.s.s.s.s.s.s.s.s.s               [ 87%]
+tests\test_stats.py .......                                          [ 87%]
+tests\test_toplevel.py ......                                        [ 88%]
+tests\test_utils_asyncgen.py ..                                      [ 88%]
+tests\test_utils_asyncio.py ........                                 [ 88%]
+tests\test_utils_conf.py .............                               [ 88%]
+tests\test_utils_console.py .ss                                      [ 88%]
+tests\test_utils_curl.py ..............                              [ 89%]
+tests\test_utils_datatypes.py ...................................... [ 90%]
+....                                                                 [ 90%]
+tests\test_utils_defer.py ........x................s                 [ 90%]
+tests\test_utils_deprecate.py .................                      [ 91%]
+tests\test_utils_display.py ........                                 [ 91%]
+tests\test_utils_gz.py ......                                        [ 91%]
+tests\test_utils_httpobj.py .                                        [ 91%]
+tests\test_utils_iterators.py ....................................   [ 92%]
+tests\test_utils_log.py ........................                     [ 93%]
+tests\test_utils_misc\__init__.py .........                          [ 93%]
+tests\test_utils_misc\test_return_with_argument_inside_generator.py . [ 93%]
+.....                                                                [ 93%]
+tests\test_utils_project.py .....                                    [ 93%]
+tests\test_utils_python.py ......................                    [ 94%]
+tests\test_utils_reactor.py ...                                      [ 94%]
+tests\test_utils_request.py .........................                [ 95%]
+tests\test_utils_response.py ..............                          [ 95%]
+tests\test_utils_serialize.py ......                                 [ 95%]
+tests\test_utils_signal.py ..........                                [ 95%]
+tests\test_utils_sitemap.py ..........                               [ 96%]
+tests\test_utils_spider.py ..                                        [ 96%]
+tests\test_utils_template.py .                                       [ 96%]
+tests\test_utils_trackref.py .....                                   [ 96%]
+tests\test_utils_url.py ............................................ [ 97%]
+............s....................................................... [ 99%]
+............                                                         [ 99%]
+tests\test_webclient.py ...............                              [ 99%]
+tests\test_zz_resources.py ....                                      [100%]
+
+================================ FAILURES =================================
+_____ TestCmdlineCrawlPipeline.test_open_spider_normally_in_pipeline ______
+
+self = <tests.test_cmdline_crawl_with_pipeline.TestCmdlineCrawlPipeline object at 0x000001B01014DBB0>
+
+    def test_open_spider_normally_in_pipeline(self):
+        returncode, _ = self._execute("normal")
+>       assert returncode == 0
+E       assert 1 == 0
+
+tests\test_cmdline_crawl_with_pipeline\__init__.py:16: AssertionError
+============================ warnings summary =============================
+scrapy\core\downloader\webclient.py:12
+  <workspace>/scrapy-master-pre\scrapy\core\downloader\webclient.py:12: DeprecationWarning: twisted.web.http.HTTPClient was deprecated in Twisted 24.7.0: Use twisted.web.client.Agent instead.
+    from twisted.web.http import HTTPClient
+
+tests/test_contracts.py::TestContractsManager::test_returns_async
+  <workspace>/scrapy-master-pre\scrapy\contracts\__init__.py:187: RuntimeWarning: coroutine 'DemoSpider.returns_request_async' was never awaited
+    results.addError(case, sys.exc_info())
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_core_downloader.py: 5 warnings
+tests/test_crawl.py: 2 warnings
+tests/test_downloader_handler_twisted_http10.py: 128 warnings
+tests/test_downloader_handler_twisted_http11.py: 101 warnings
+tests/test_webclient.py: 4 warnings
+  <workspace>/scrapy-master-pre\scrapy\core\downloader\contextfactory.py:97: DeprecationWarning: Passing method to twisted.internet.ssl.CertificateOptions was deprecated in Twisted 17.1.0. Please use a combination of insecurelyLowerMinimumTo, raiseMinimumTo, and lowerMaximumSecurityTo instead, as Twisted will correctly configure the method.
+    return CertificateOptions(
+
+tests/test_core_downloader.py::TestContextFactory::testPayload
+tests/test_core_downloader.py::TestContextFactoryTLSMethod::test_setting_default
+tests/test_core_downloader.py::TestContextFactoryTLSMethod::test_setting_explicit
+tests/test_core_downloader.py::TestContextFactoryTLSMethod::test_direct_from_crawler
+tests/test_core_downloader.py::TestContextFactoryTLSMethod::test_direct_init
+tests/test_webclient.py::TestWebClientSSL::testPayload
+tests/test_webclient.py::TestWebClientCustomCiphersSSL::testPayload
+tests/test_webclient.py::TestWebClientCustomCiphersSSL::testPayloadDisabledCipher
+  C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\twisted\internet\_sslverify.py:2019: DeprecationWarning: Attempting to mutate a Context after a Connection was created. In the future, this will raise an exception
+    context.set_alpn_select_callback(protoSelectCallback)
+
+tests/test_core_downloader.py::TestContextFactory::testPayload
+tests/test_core_downloader.py::TestContextFactoryTLSMethod::test_setting_default
+tests/test_core_downloader.py::TestContextFactoryTLSMethod::test_setting_explicit
+tests/test_core_downloader.py::TestContextFactoryTLSMethod::test_direct_from_crawler
+tests/test_core_downloader.py::TestContextFactoryTLSMethod::test_direct_init
+tests/test_webclient.py::TestWebClientSSL::testPayload
+tests/test_webclient.py::TestWebClientCustomCiphersSSL::testPayload
+tests/test_webclient.py::TestWebClientCustomCiphersSSL::testPayloadDisabledCipher
+  C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\twisted\internet\_sslverify.py:2020: DeprecationWarning: Attempting to mutate a Context after a Connection was created. In the future, this will raise an exception
+    context.set_alpn_protos(acceptableProtocols)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+========================= short test summary info =========================
+FAILED tests/test_cmdline_crawl_with_pipeline/__init__.py::TestCmdlineCrawlPipeline::test_open_spider_normally_in_pipeline - assert 1 == 0
+= 1 failed, 3565 passed, 282 skipped, 32 xfailed, 258 warnings in 653.37s (0:10:53) =
+
+repo>

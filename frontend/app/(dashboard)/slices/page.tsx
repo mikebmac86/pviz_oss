@@ -1,0 +1,32 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// app/(dashboard)/slices/page.tsx — the slicer: focused views of a completed analysis.
+"use client";
+
+import { useSearchParams } from "next/navigation";
+import { Suspense } from "react";
+import { SliceDropzone } from "@/components/slicing/SliceDropzone";
+
+export default function SlicesPage() {
+  return (
+    <Suspense fallback={null}>
+      <SlicesInner />
+    </Suspense>
+  );
+}
+
+function SlicesInner() {
+  const job = useSearchParams().get("job") ?? undefined;
+  return (
+    <div className="mx-auto max-w-5xl">
+      <div className="mb-6">
+        <h2 className="text-2xl font-semibold tracking-tight text-slate-50">Generate focused outputs from a completed analysis</h2>
+        <p className="mt-2 max-w-3xl text-slate-300">
+          Choose one of your completed analyses, pick a slice family, and generate smaller artifacts: nodes, edges,
+          cycles, directories, tests, hubs, entrypoints, blast radius, language facts, symbols, frameworks, call
+          diagnostics or affected tests.
+        </p>
+      </div>
+      <SliceDropzone initialJobId={job} />
+    </div>
+  );
+}

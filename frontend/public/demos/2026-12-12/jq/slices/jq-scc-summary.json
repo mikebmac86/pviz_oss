@@ -1,0 +1,110 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "scc_summary",
+  "generated_at": "2026-12-12T13:17:23.754525+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "jq",
+    "node_count": 57,
+    "edge_count": 233
+  },
+  "params": {
+    "command": "scc-summary"
+  },
+  "result": {
+    "summary": {
+      "total_nodes": 57,
+      "total_edges": 233,
+      "total_sccs": 4,
+      "nontrivial_sccs": 4,
+      "cycle_nodes": 16,
+      "largest_scc_size": 6
+    },
+    "size_distribution": {
+      "2": 2,
+      "3-5": 0,
+      "6-10": 2,
+      "11-25": 0,
+      "26-50": 0,
+      "51+": 0
+    },
+    "largest_sccs": [
+      {
+        "scc_id": "src/builtin.c",
+        "size": 6,
+        "common_prefix": "src",
+        "top_directories": {
+          "": 6
+        },
+        "top_directories_total": 1,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "src/builtin.c",
+          "src/compile.c",
+          "src/execute.c",
+          "src/linker.c",
+          "src/locfile.c",
+          "src/parser.c"
+        ],
+        "sample_nodes_total": 6,
+        "sample_nodes_truncated": false
+      },
+      {
+        "scc_id": "src/jv.c",
+        "size": 6,
+        "common_prefix": "src",
+        "top_directories": {
+          "": 6
+        },
+        "top_directories_total": 1,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "src/jv.c",
+          "src/jv.h",
+          "src/jv_alloc.c",
+          "src/jv_dtoa.c",
+          "src/jv_dtoa_tsd.c",
+          "src/util.h"
+        ],
+        "sample_nodes_total": 6,
+        "sample_nodes_truncated": false
+      },
+      {
+        "scc_id": "src/jv_aux.c",
+        "size": 2,
+        "common_prefix": "src",
+        "top_directories": {
+          "": 2
+        },
+        "top_directories_total": 1,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "src/jv_aux.c",
+          "src/jv_print.c"
+        ],
+        "sample_nodes_total": 2,
+        "sample_nodes_truncated": false
+      },
+      {
+        "scc_id": "src/jv_unicode.c",
+        "size": 2,
+        "common_prefix": "src",
+        "top_directories": {
+          "": 2
+        },
+        "top_directories_total": 1,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "src/jv_unicode.c",
+          "src/jv_unicode.h"
+        ],
+        "sample_nodes_total": 2,
+        "sample_nodes_truncated": false
+      }
+    ],
+    "largest_sccs_total": 4,
+    "largest_sccs_truncated": false,
+    "warnings": []
+  }
+}

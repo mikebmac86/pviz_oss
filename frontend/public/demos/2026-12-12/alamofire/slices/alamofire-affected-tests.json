@@ -1,0 +1,2066 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "affected_tests",
+  "generated_at": "2026-12-12T13:17:32.914765+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "alamofire",
+    "node_count": 109,
+    "edge_count": 406
+  },
+  "params": {
+    "command": "affected-tests",
+    "symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+    "file": null,
+    "match": "exact",
+    "depth": 8,
+    "max_nodes": 5000,
+    "max_rows": 100,
+    "include_candidates": false
+  },
+  "result": {
+    "schema": "pviz.slice.affected_tests.v1",
+    "query": {
+      "symbol": "Tests/Session+AlamofireTests.swift#Session.independent",
+      "file": null,
+      "match": "exact",
+      "resolved_as": "symbol",
+      "depth": 8,
+      "include_candidates": false
+    },
+    "framework": {
+      "rows_source": "sidecar",
+      "population": {
+        "state": "used",
+        "location": "bundle",
+        "rows_total": 0
+      },
+      "rows_complete": true
+    },
+    "call_graph_complete": true,
+    "call_diagnostics": {
+      "rows_source": "bundle_sample",
+      "population": {
+        "state": "not_published"
+      }
+    },
+    "seeds": [
+      "Tests/Session+AlamofireTests.swift#Session.independent"
+    ],
+    "seeds_total": 1,
+    "seeds_truncated": false,
+    "reach_tests": [],
+    "reach_tests_total": 0,
+    "reach_tests_truncated": false,
+    "reach_test_files": [],
+    "reach_test_files_total": 0,
+    "reach_test_files_truncated": false,
+    "tests": [
+      {
+        "test": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "test_file": "Tests/Session+AlamofireTests.swift",
+        "basis": "seed_is_test",
+        "depth": 0,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.excessiveRefreshTimestampsArePreservedAfterFailedStateIsClearedByAdapt",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.excessiveRefreshTimestampsArePreservedAfterFailedStateIsClearedByAdapt",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorAdaptsDirectlyAfterExternalCredentialUpdateFollowingProactiveRefreshFailure",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorAdaptsDirectlyAfterExternalCredentialUpdateFollowingProactiveRefreshFailure",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorAdaptsNewRequestWithoutDeferringWhileRetryPathRefreshIsInProgress",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorAdaptsNewRequestWithoutDeferringWhileRetryPathRefreshIsInProgress",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorAllowsNewRefreshAfterExternalCredentialUpdateFollowingRetryPathFailure",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorAllowsNewRefreshAfterExternalCredentialUpdateFollowingRetryPathFailure",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorAllowsNewRequestsToTriggerRefreshAfterPreviousRefreshFailure",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorAllowsNewRequestsToTriggerRefreshAfterPreviousRefreshFailure",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorAllowsProactiveRefreshFromFailedStateUnlikeRetryPath",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorAllowsProactiveRefreshFromFailedStateUnlikeRetryPath",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorCanAdaptURLRequest",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorCanAdaptURLRequest",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorDoesNotDeadlockWhenAuthenticatorCallsRefreshCompletionSynchronouslyOnCallingQueue",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorDoesNotDeadlockWhenAuthenticatorCallsRefreshCompletionSynchronouslyOnCallingQueue",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorDoesNotDeadlockWhenAuthenticatorCallsRefreshCompletionSynchronouslyOnRetryPath",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorDoesNotDeadlockWhenAuthenticatorCallsRefreshCompletionSynchronouslyOnRetryPath",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorDoesNotRetryWhenRequestDoesNotFailDueToAuthError",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorDoesNotRetryWhenRequestDoesNotFailDueToAuthError",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorDoesNotRetryWithoutResponse",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorDoesNotRetryWithoutResponse",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorHandlesMultipleSuccessiveRefreshCyclesCorrectly",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorHandlesMultipleSuccessiveRefreshCyclesCorrectly",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorIgnoresExcessiveRefreshWhenRefreshWindowIsNil",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorIgnoresExcessiveRefreshWhenRefreshWindowIsNil",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorQueuesAdaptOperationWhenRefreshing",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorQueuesAdaptOperationWhenRefreshing",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorQueuesMultipleAdaptOperationsWhenRefreshing",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorQueuesMultipleAdaptOperationsWhenRefreshing",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRethrowsRefreshErrorFromAdapt",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRethrowsRefreshErrorFromAdapt",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRethrowsRefreshErrorFromRetry",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRethrowsRefreshErrorFromRetry",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRethrowsRefreshErrorToAllDeferredAdaptOperations",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRethrowsRefreshErrorToAllDeferredAdaptOperations",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRethrowsRefreshErrorToAllPendingRetryRequests",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRethrowsRefreshErrorToAllPendingRetryRequests",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRetriesRequestAfterRefresh",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRetriesRequestAfterRefresh",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRetriesRequestThatFailedWithOutdatedCredential",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorRetriesRequestThatFailedWithOutdatedCredential",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsExcessiveRefreshErrorFromAdaptPath",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsExcessiveRefreshErrorFromAdaptPath",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsExcessiveRefreshErrorImmediatelyWhenMaximumAttemptsIsZero",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsExcessiveRefreshErrorImmediatelyWhenMaximumAttemptsIsZero",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsExcessiveRefreshErrorToAllDeferredAdaptOperationsOnReplay",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsExcessiveRefreshErrorToAllDeferredAdaptOperationsOnReplay",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsExcessiveRefreshErrorToAllParallelRequestsAfterExceedingRefreshWindow",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsExcessiveRefreshErrorToAllParallelRequestsAfterExceedingRefreshWindow",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsExcessiveRefreshErrorWhenExcessiveRefreshOccurs",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsExcessiveRefreshErrorWhenExcessiveRefreshOccurs",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsMissingCredentialErrorWhenCredentialIsNil",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsMissingCredentialErrorWhenCredentialIsNil",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsMissingCredentialErrorWhenCredentialIsNilAndRequestShouldBeRetried",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsMissingCredentialErrorWhenCredentialIsNilAndRequestShouldBeRetried",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsMissingCredentialErrorWhenCredentialIsSetToNilAfterBeingValid",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorThrowsMissingCredentialErrorWhenCredentialIsSetToNilAfterBeingValid",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorTriggersRefreshWithMultipleParallelRequestsReturning401Responses",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorTriggersRefreshWithMultipleParallelRequestsReturning401Responses",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorTriggersRetryRefreshAfterProactiveRefreshUsesStaleURL",
+        "test_file": "Tests/AuthenticationInterceptorTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationInterceptorTests.swift#AuthenticationInterceptorTestCase.interceptorTriggersRetryRefreshAfterProactiveRefreshUsesStaleURL",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationTests.swift#BasicAuthenticationTestCase.hiddenHTTPBasicAuthentication",
+        "test_file": "Tests/AuthenticationTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationTests.swift#BasicAuthenticationTestCase.hiddenHTTPBasicAuthentication",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationTests.swift#BasicAuthenticationTestCase.httpBasicAuthenticationFailsWithInvalidCredentials",
+        "test_file": "Tests/AuthenticationTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationTests.swift#BasicAuthenticationTestCase.httpBasicAuthenticationFailsWithInvalidCredentials",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationTests.swift#BasicAuthenticationTestCase.httpBasicAuthenticationWithStoredCredentials",
+        "test_file": "Tests/AuthenticationTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationTests.swift#BasicAuthenticationTestCase.httpBasicAuthenticationWithStoredCredentials",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationTests.swift#BasicAuthenticationTestCase.httpBasicAuthenticationWithValidCredentials",
+        "test_file": "Tests/AuthenticationTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationTests.swift#BasicAuthenticationTestCase.httpBasicAuthenticationWithValidCredentials",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationTests.swift#HTTPDigestAuthenticationTestCase.httpDigestAuthenticationWithInvalidCredentials",
+        "test_file": "Tests/AuthenticationTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationTests.swift#HTTPDigestAuthenticationTestCase.httpDigestAuthenticationWithInvalidCredentials",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/AuthenticationTests.swift#HTTPDigestAuthenticationTestCase.httpDigestAuthenticationWithValidCredentials",
+        "test_file": "Tests/AuthenticationTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/AuthenticationTests.swift#HTTPDigestAuthenticationTestCase.httpDigestAuthenticationWithValidCredentials",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CacheTests.swift#CacheTestCase.init",
+        "test_file": "Tests/CacheTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CacheTests.swift#CacheTestCase.init",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CachedResponseHandlerTests.swift#CachedResponseHandlerTestCase.session",
+        "test_file": "Tests/CachedResponseHandlerTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CachedResponseHandlerTests.swift#CachedResponseHandlerTestCase.session",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanBePublished",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanBePublished",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanBePublishedUnserialized",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanBePublishedUnserialized",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanBePublishedWithMultipleHandlers",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanBePublishedWithMultipleHandlers",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanPublishData",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanPublishData",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanPublishResult",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanPublishResult",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanPublishString",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanPublishString",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanPublishValue",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanPublishValue",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanPublishValueWithFailure",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanPublishValueWithFailure",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanSubscribedFromNonMainQueueButPublishedOnMainQueue",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestCanSubscribedFromNonMainQueueButPublishedOnMainQueue",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestPublishedOnSeparateQueueCanBeReceivedOntoMainQueue",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestPublishedOnSeparateQueueCanBeReceivedOntoMainQueue",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestPublishedOnSeparateQueueIsReceivedOnThatQueue",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataRequestCombineTests.dataRequestPublishedOnSeparateQueueIsReceivedOnThatQueue",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataRequestCombineTests.multipleDataRequestPublishersCanBeChained",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataRequestCombineTests.multipleDataRequestPublishersCanBeChained",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataRequestCombineTests.multipleDataRequestPublishersCanBeCombined",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataRequestCombineTests.multipleDataRequestPublishersCanBeCombined",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataRequestCombineTests.nonAutomaticDataRequestCanBePublished",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataRequestCombineTests.nonAutomaticDataRequestCanBePublished",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataRequestCombineTests.publishedDataRequestCanBeCancelledAutomatically",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataRequestCombineTests.publishedDataRequestCanBeCancelledAutomatically",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataRequestCombineTests.publishedDataRequestCanBeCancelledManually",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataRequestCombineTests.publishedDataRequestCanBeCancelledManually",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataRequestCombineTests.publishedDataRequestIsNotResumedUnlessSubscribed",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataRequestCombineTests.publishedDataRequestIsNotResumedUnlessSubscribed",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanBePublished",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanBePublished",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanBePublishedWithMultipleHandlers",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanBePublishedWithMultipleHandlers",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishData",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishData",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishResult",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishResult",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishResultWithResponseFailure",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishResultWithResponseFailure",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishString",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishString",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishValue",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishValue",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishValueWithFailure",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanPublishValueWithFailure",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanSubscribedFromNonMainQueueButPublishedOnMainQueue",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestCanSubscribedFromNonMainQueueButPublishedOnMainQueue",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestPublishedOnSeparateQueueCanBeReceivedOntoMainQueue",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestPublishedOnSeparateQueueCanBeReceivedOntoMainQueue",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestPublishedOnSeparateQueueIsReceivedOnThatQueue",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataStreamRequestCombineTests.dataStreamRequestPublishedOnSeparateQueueIsReceivedOnThatQueue",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataStreamRequestCombineTests.multipleDataStreamPublishersCanBeCombined",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataStreamRequestCombineTests.multipleDataStreamPublishersCanBeCombined",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataStreamRequestCombineTests.multipleDataStreamRequestPublishersCanBeChained",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataStreamRequestCombineTests.multipleDataStreamRequestPublishersCanBeChained",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataStreamRequestCombineTests.nonAutomaticDataStreamRequestCanBePublished",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataStreamRequestCombineTests.nonAutomaticDataStreamRequestCanBePublished",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataStreamRequestCombineTests.publishedDataStreamRequestCanBeCancelledAutomatically",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataStreamRequestCombineTests.publishedDataStreamRequestCanBeCancelledAutomatically",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataStreamRequestCombineTests.publishedDataStreamRequestCanBeCancelledManually",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataStreamRequestCombineTests.publishedDataStreamRequestCanBeCancelledManually",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DataStreamRequestCombineTests.publishedDataStreamRequestIsNotResumedUnlessSubscribed",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DataStreamRequestCombineTests.publishedDataStreamRequestIsNotResumedUnlessSubscribed",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanBePublished",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanBePublished",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishData",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishData",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishResult",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishResult",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishString",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishString",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishURL",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishURL",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishUnserialized",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishUnserialized",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishValueWithFailure",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishValueWithFailure",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishWithMultipleHandlers",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanPublishWithMultipleHandlers",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanSubscribedFromNonMainQueueButPublishedOnMainQueue",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestCanSubscribedFromNonMainQueueButPublishedOnMainQueue",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestPublishedOnSeparateQueueCanBeReceivedOntoMainQueue",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestPublishedOnSeparateQueueCanBeReceivedOntoMainQueue",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestPublishedOnSeparateQueueIsReceivedOnThatQueue",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DownloadRequestCombineTests.downloadRequestPublishedOnSeparateQueueIsReceivedOnThatQueue",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DownloadRequestCombineTests.multipleDownloadRequestPublishersCanBeChained",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DownloadRequestCombineTests.multipleDownloadRequestPublishersCanBeChained",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DownloadRequestCombineTests.multipleDownloadRequestPublishersCanBeCombined",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DownloadRequestCombineTests.multipleDownloadRequestPublishersCanBeCombined",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DownloadRequestCombineTests.nonAutomaticDownloadRequestCanBePublished",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DownloadRequestCombineTests.nonAutomaticDownloadRequestCanBePublished",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DownloadRequestCombineTests.publishedDownloadRequestCanBeCancelledAutomatically",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DownloadRequestCombineTests.publishedDownloadRequestCanBeCancelledAutomatically",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DownloadRequestCombineTests.publishedDownloadRequestCanBeCancelledManually",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DownloadRequestCombineTests.publishedDownloadRequestCanBeCancelledManually",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/CombineTests.swift#DownloadRequestCombineTests.publishedDownloadRequestIsNotResumedUnlessSubscribed",
+        "test_file": "Tests/CombineTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/CombineTests.swift#DownloadRequestCombineTests.publishedDownloadRequestIsNotResumedUnlessSubscribed",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/ConcurrencyTests.swift#ClosureAPIConcurrencyTests.downloadProgressStreamReturnsProgress",
+        "test_file": "Tests/ConcurrencyTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/ConcurrencyTests.swift#ClosureAPIConcurrencyTests.downloadProgressStreamReturnsProgress",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskCanBeCancelledConcurrently",
+        "test_file": "Tests/ConcurrencyTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskCanBeCancelledConcurrently",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskCancellationCancelsRequest",
+        "test_file": "Tests/ConcurrencyTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskCancellationCancelsRequest",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskIsAutomaticallyCancelledInTask",
+        "test_file": "Tests/ConcurrencyTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskIsAutomaticallyCancelledInTask",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskIsAutomaticallyCancelledInTaskGroup",
+        "test_file": "Tests/ConcurrencyTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskIsAutomaticallyCancelledInTaskGroup",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskIsNotAutomaticallyCancelledInTaskGroupWhenDisabled",
+        "test_file": "Tests/ConcurrencyTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskIsNotAutomaticallyCancelledInTaskGroupWhenDisabled",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskIsNotAutomaticallyCancelledInTaskWhenDisabled",
+        "test_file": "Tests/ConcurrencyTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskIsNotAutomaticallyCancelledInTaskWhenDisabled",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskProducesResult",
+        "test_file": "Tests/ConcurrencyTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskProducesResult",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskProducesValue",
+        "test_file": "Tests/ConcurrencyTests.swift",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "Tests/Session+AlamofireTests.swift#Session.independent",
+        "chain": [
+          {
+            "node": "Tests/ConcurrencyTests.swift#DataRequestConcurrencyTests.dataTaskProducesValue",
+            "hop": "call",
+            "reason": "swift_class_qualified_call"
+          },
+          {
+            "node": "Tests/Session+AlamofireTests.swift#Session.independent",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      }
+    ],
+    "tests_total": 458,
+    "tests_truncated": true,
+    "test_import_bindings": [],
+    "test_import_bindings_total": 0,
+    "test_import_bindings_truncated": false,
+    "test_files": [
+      "Tests/AuthenticationInterceptorTests.swift",
+      "Tests/AuthenticationTests.swift",
+      "Tests/CacheTests.swift",
+      "Tests/CachedResponseHandlerTests.swift",
+      "Tests/CombineTests.swift",
+      "Tests/ConcurrencyTests.swift",
+      "Tests/DataStreamTests.swift",
+      "Tests/DownloadTests.swift",
+      "Tests/InternalRequestTests.swift",
+      "Tests/OfflineRetrierTests.swift",
+      "Tests/RedirectHandlerTests.swift",
+      "Tests/RequestInterceptorTests.swift",
+      "Tests/RequestModifierTests.swift",
+      "Tests/RequestTests.swift",
+      "Tests/ResponseSerializationTests.swift",
+      "Tests/ResponseTests.swift",
+      "Tests/RetryPolicyTests.swift",
+      "Tests/Session+AlamofireTests.swift",
+      "Tests/SessionDelegateTests.swift",
+      "Tests/SessionTests.swift",
+      "Tests/TLSEvaluationTests.swift",
+      "Tests/URLProtocolTests.swift",
+      "Tests/UploadTests.swift",
+      "Tests/ValidationTests.swift",
+      "Tests/WebSocketTests.swift"
+    ],
+    "test_files_total": 25,
+    "test_files_truncated": false,
+    "file_level_test_importers": [],
+    "file_level_test_importers_total": 0,
+    "file_level_test_importers_truncated": false,
+    "tests_with_unproven_call_sites": {
+      "Tests/RequestTests.swift": 180,
+      "Tests/AuthenticationInterceptorTests.swift": 149,
+      "Tests/SessionTests.swift": 142,
+      "Tests/ResponseSerializationTests.swift": 128,
+      "Tests/RequestInterceptorTests.swift": 102,
+      "Tests/ConcurrencyTests.swift": 79,
+      "Tests/OfflineRetrierTests.swift": 72,
+      "Tests/ServerTrustEvaluatorTests.swift": 67,
+      "Tests/ParameterEncoderTests.swift": 56,
+      "Tests/ValidationTests.swift": 55,
+      "Tests/DownloadTests.swift": 54,
+      "Tests/ParameterEncodingTests.swift": 51,
+      "Tests/UploadTests.swift": 48,
+      "Tests/RetryPolicyTests.swift": 42,
+      "Tests/CombineTests.swift": 41,
+      "Tests/ResponseTests.swift": 36,
+      "Tests/TLSEvaluationTests.swift": 28,
+      "Tests/ProtectedTests.swift": 27,
+      "Tests/SessionDelegateTests.swift": 26,
+      "Tests/TestHelpers.swift": 25,
+      "Tests/CachedResponseHandlerTests.swift": 24,
+      "Tests/DataStreamTests.swift": 23,
+      "Tests/TestLifetimes.swift": 21,
+      "Tests/Completion.swift": 15,
+      "Tests/WebSocketTests.swift": 15,
+      "Tests/CacheTests.swift": 14,
+      "Tests/HTTPHeadersTests.swift": 12,
+      "Tests/AuthenticationTests.swift": 11,
+      "Tests/RedirectHandlerTests.swift": 11,
+      "Tests/MIMETypeTests.swift": 10,
+      "Tests/MultipartFormDataTests.swift": 9,
+      "Tests/Capture.swift": 6,
+      "Tests/Session+AlamofireTests.swift": 4,
+      "Tests/DispatchQueue+AlamofireTests.swift": 3,
+      "Tests/FileManager+AlamofireTests.swift": 3,
+      "Tests/InspectorEventMonitor.swift": 3,
+      "Tests/LeaksTests.swift": 3,
+      "Tests/URLProtocolTests.swift": 3,
+      "Tests/InternalRequestTests.swift": 2,
+      "Tests/RequestModifierTests.swift": 2,
+      "Tests/Bundle+AlamofireTests.swift": 1,
+      "Tests/InstantTests.swift": 1,
+      "Tests/NetworkReachabilityManagerTests.swift": 1,
+      "Tests/Request+AlamofireTests.swift": 1
+    },
+    "tests_with_unproven_call_sites_total": 44,
+    "tests_with_unproven_call_sites_truncated": false,
+    "reverse_reach_truncated": false,
+    "test_visibility": {
+      "js": {
+        "files": 6,
+        "test_files": 0
+      },
+      "ruby": {
+        "files": 1,
+        "test_files": 0
+      },
+      "swift": {
+        "files": 102,
+        "test_files": 48
+      }
+    },
+    "warnings": [
+      "no test-path files of language js are in the bundle: its tests cannot be mapped (see guide.framework_notes.test_sources)",
+      "no test-path files of language ruby are in the bundle: its tests cannot be mapped (see guide.framework_notes.test_sources)"
+    ],
+    "notes": [
+      "A test is a symbol whose file is a test path (directory markers, Go *_test.go, pytest test_*.py / *_test.py, __tests__/). basis call_graph: every hop is a resolved call; framework_relation: the chain crosses REGISTERS / CROSS_RUNTIME_CALL / EVENT_PUBLISHES / GENERATED_BINDING / ORM_ACCESS / MIDDLEWARE hops.",
+      "tests_with_unproven_call_sites counts UNRESOLVED/AMBIGUOUS call sites inside test files: those tests may also be affected but the bundle cannot prove it.",
+      "With include_candidates, chains may also cross candidate edges (call_graph.candidate_edges: the one method of the repository with the called name, receiver type unknown); such tests have basis candidate."
+    ]
+  }
+}

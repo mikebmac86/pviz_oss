@@ -1,0 +1,5136 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "call_diagnostics",
+  "generated_at": "2026-12-12T13:16:39.871982+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "fastify",
+    "node_count": 288,
+    "edge_count": 484
+  },
+  "params": {
+    "command": "call-diagnostics",
+    "language": null,
+    "status": [
+      "RESOLVED_INTERNAL"
+    ],
+    "reason": null,
+    "symbol": "fastify.js#fastify",
+    "match": "exact",
+    "identity_only": false,
+    "max_rows": 200,
+    "diagnostics_source": "auto"
+  },
+  "result": {
+    "schema": "pviz.slice.call_diagnostics.v1",
+    "format": {
+      "encoding": "call-diagnostics",
+      "notes": [
+        "UNRESOLVED/AMBIGUOUS/EXTERNAL rows are call_graph.diagnostics samples; RESOLVED_INTERNAL rows are aggregated caller->callee call_graph.edges (summary.count_units; opt-in: --status all).",
+        "dispatch_owner names the interface/owner of a dynamic-dispatch site; possible_callee_symbols are POSSIBLE targets, never resolved edges; external_symbol/external_source give a proven external callee identity.",
+        "Symbol matching (shared with symbol-detail): identity fields match on the full id, the qualified name after '<file>#', or -- for unqualified queries only -- the trailing member leaf; callee_name matches only as 'spelling'. rows[].match_basis names each matching field and its basis.",
+        "PVIZ-236: Go package-level initializers call as '<file>#<pkgvar:NAME>'; query the exact qualified '<pkgvar:NAME>' (query_suggestions offers it for a bare name).",
+        "bundle_coverage.*.bundle_sampled / bundle_truncated: the bundle itself is bounded; summary.rows_truncated: this output is bounded by --max-rows.",
+        "PVIZ-231: with the bundle's full-population sidecar present (diagnostics_population.state 'used'), UNRESOLVED/AMBIGUOUS/EXTERNAL rows are EVERY call site (bundle_coverage.*.rows_source 'sidecar', rows_complete); otherwise they are the bundle samples (rows_source 'bundle_sample')."
+      ]
+    },
+    "filters": {
+      "language": [],
+      "status": [
+        "RESOLVED_INTERNAL"
+      ],
+      "reason": [],
+      "symbol": "fastify.js#fastify",
+      "match": "exact",
+      "identity_only": false,
+      "diagnostics_source": "auto"
+    },
+    "summary": {
+      "rows_source": "bundle",
+      "rows_in_bundle_scope": 1378,
+      "rows_in_source_scope": 1378,
+      "rows_matched": 190,
+      "rows_emitted": 190,
+      "rows_total": 190,
+      "rows_truncated": false,
+      "max_rows": 200,
+      "resolved_internal_rows": 190,
+      "resolved_internal_call_sites_total": 1783,
+      "resolved_internal_incoming_rows": 176,
+      "resolved_internal_incoming_call_sites_total": 1767,
+      "count_units": "*_rows: aggregated caller->callee rows; *_call_sites_total: concrete call sites = sum(call_site_count), not len(lines)",
+      "rows_with_external_symbol": 0,
+      "rows_with_dispatch_owner": 0,
+      "rows_with_possible_callees": 0
+    },
+    "bundle_coverage": {
+      "RESOLVED_INTERNAL": {
+        "call_sites_total": 8427,
+        "edge_rows_in_bundle": 1378,
+        "bundle_truncated": false
+      }
+    },
+    "diagnostics_population": {
+      "state": "not_published"
+    },
+    "by_status": {
+      "RESOLVED_INTERNAL": 190
+    },
+    "by_status_total": 1,
+    "by_status_truncated": false,
+    "by_language": {
+      "typescript_javascript": 190
+    },
+    "by_language_total": 1,
+    "by_language_truncated": false,
+    "by_reason": {
+      "ts_js_default_import_function_call": 174,
+      "ts_js_imported_named_function_call": 6,
+      "ts_js_commonjs_export_call": 2,
+      "ts_js_object_factory_member_call": 2,
+      "ts_js_same_file_function_call": 2,
+      "ts_js_type_checker_call": 2,
+      "ts_js_lexical_scope_function_call": 1,
+      "ts_js_reexported_function_call": 1
+    },
+    "by_reason_total": 8,
+    "by_reason_truncated": false,
+    "rows": [
+      {
+        "language": "typescript_javascript",
+        "caller_file": "examples/simple.mjs",
+        "caller_symbol": "examples/simple.mjs#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          4
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "examples/typescript-server.ts",
+        "caller_symbol": "examples/typescript-server.ts#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          23
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "fastify.js",
+        "caller_symbol": "fastify.js#fastify",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#processOptions",
+        "confidence": 0.8,
+        "reason": "ts_js_same_file_function_call",
+        "call_site_count": 1,
+        "lines": [
+          113
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "fastify.js",
+        "caller_symbol": "fastify.js#fastify",
+        "callee_file": "lib/route.js",
+        "callee_symbol": "lib/route.js#buildRouting",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 3,
+        "lines": [
+          116,
+          404,
+          410
+        ],
+        "container_key": null,
+        "reasons": [
+          "ts_js_imported_named_function_call",
+          "ts_js_type_checker_call"
+        ],
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "fastify.js",
+        "caller_symbol": "fastify.js#fastify",
+        "callee_file": "lib/four-oh-four.js",
+        "callee_symbol": "lib/four-oh-four.js#fourOhFour",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          119
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "fastify.js",
+        "caller_symbol": "fastify.js#fastify",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify.wrapRouting",
+        "confidence": 0.8,
+        "reason": "ts_js_lexical_scope_function_call",
+        "call_site_count": 1,
+        "lines": [
+          122
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "fastify.js",
+        "caller_symbol": "fastify.js#fastify",
+        "callee_file": "lib/server.js",
+        "callee_symbol": "lib/server.js#createServer",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          131
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "fastify.js",
+        "caller_symbol": "fastify.js#fastify",
+        "callee_file": "lib/schema-controller.js",
+        "callee_symbol": "lib/schema-controller.js#buildSchemaController",
+        "confidence": 0.75,
+        "reason": "ts_js_type_checker_call",
+        "call_site_count": 1,
+        "lines": [
+          134
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "fastify.js",
+        "caller_symbol": "fastify.js#fastify",
+        "callee_file": "lib/error-handler.js",
+        "callee_symbol": "lib/error-handler.js#buildErrorHandler",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          178
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "fastify.js",
+        "caller_symbol": "fastify.js#fastify",
+        "callee_file": "lib/reply.js",
+        "callee_symbol": "lib/reply.js#buildReply",
+        "confidence": 0.75,
+        "reason": "ts_js_commonjs_export_call",
+        "call_site_count": 1,
+        "lines": [
+          187
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "fastify.js",
+        "caller_symbol": "fastify.js#fastify",
+        "callee_file": "lib/request.js",
+        "callee_symbol": "lib/request.js#buildRequest",
+        "confidence": 0.75,
+        "reason": "ts_js_commonjs_export_call",
+        "call_site_count": 1,
+        "lines": [
+          188
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "fastify.js",
+        "caller_symbol": "fastify.js#fastify",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#validateSchemaErrorFormatter",
+        "confidence": 0.8,
+        "reason": "ts_js_same_file_function_call",
+        "call_site_count": 1,
+        "lines": [
+          372
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "fastify.js",
+        "caller_symbol": "fastify.js#fastify",
+        "callee_file": "lib/hooks.js",
+        "callee_symbol": "lib/hooks.js#hookRunnerApplication",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          412
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "fastify.js",
+        "caller_symbol": "fastify.js#fastify",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify.setNotFoundHandler",
+        "confidence": 0.75,
+        "reason": "ts_js_type_checker_call",
+        "call_site_count": 1,
+        "lines": [
+          463
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "fastify.js",
+        "caller_symbol": "fastify.js#fastify",
+        "callee_file": "lib/four-oh-four.js",
+        "callee_symbol": "lib/four-oh-four.js#fourOhFour.arrange404",
+        "confidence": 0.7,
+        "reason": "ts_js_object_factory_member_call",
+        "call_site_count": 1,
+        "lines": [
+          464
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "fastify.js",
+        "caller_symbol": "fastify.js#fastify",
+        "callee_file": "lib/route.js",
+        "callee_symbol": "lib/route.js#buildRouting.setup",
+        "confidence": 0.7,
+        "reason": "ts_js_object_factory_member_call",
+        "call_site_count": 1,
+        "lines": [
+          466
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "integration/server.js",
+        "caller_symbol": "integration/server.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          5
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/404s.test.js",
+        "caller_symbol": "test/404s.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 56,
+        "lines": [
+          13,
+          73,
+          163,
+          190,
+          206,
+          232,
+          257,
+          288,
+          323,
+          502,
+          573,
+          621,
+          664,
+          708,
+          757,
+          824,
+          891,
+          933,
+          964,
+          1000,
+          1034,
+          1065,
+          1090,
+          1119,
+          1156,
+          1175,
+          1205,
+          1233,
+          1259,
+          1289,
+          1321,
+          1356,
+          1386,
+          1430,
+          1459,
+          1489,
+          1520,
+          1569,
+          1600,
+          1628,
+          1664,
+          1691,
+          1718,
+          1753,
+          1790,
+          1810,
+          1830,
+          1849,
+          1868,
+          1889,
+          1949,
+          1971,
+          2002,
+          2022,
+          2041,
+          2062
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/500s.test.js",
+        "caller_symbol": "test/500s.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 13,
+        "lines": [
+          11,
+          37,
+          59,
+          81,
+          103,
+          125,
+          156,
+          210,
+          252,
+          272,
+          292,
+          325,
+          356
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/allow-unsafe-regex.test.js",
+        "caller_symbol": "test/allow-unsafe-regex.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 5,
+        "lines": [
+          9,
+          30,
+          50,
+          68,
+          82
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/als.test.js",
+        "caller_symbol": "test/als.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/async-await.test.js",
+        "caller_symbol": "test/async-await.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 23,
+        "lines": [
+          47,
+          109,
+          130,
+          160,
+          183,
+          204,
+          232,
+          267,
+          294,
+          323,
+          340,
+          366,
+          387,
+          412,
+          442,
+          469,
+          504,
+          534,
+          570,
+          602,
+          631,
+          666,
+          703
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/async-dispose.test.js",
+        "caller_symbol": "test/async-dispose.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/async_hooks.test.js",
+        "caller_symbol": "test/async_hooks.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          20
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/body-limit.test.js",
+        "caller_symbol": "test/body-limit.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 8,
+        "lines": [
+          11,
+          18,
+          24,
+          50,
+          113,
+          134,
+          156,
+          184
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/buffer.test.js",
+        "caller_symbol": "test/buffer.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          7
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/case-insensitive.test.js",
+        "caller_symbol": "test/case-insensitive.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 4,
+        "lines": [
+          9,
+          34,
+          61,
+          89
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/child-logger-factory.test.js",
+        "caller_symbol": "test/child-logger-factory.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 5,
+        "lines": [
+          9,
+          39,
+          70,
+          99,
+          133
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/close-disposable.test.js",
+        "caller_symbol": "test/close-disposable.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 8,
+        "lines": [
+          7,
+          25,
+          43,
+          65,
+          83,
+          98,
+          116,
+          141
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/close-pipelining.test.js",
+        "caller_symbol": "test/close-pipelining.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 2,
+        "lines": [
+          8,
+          45
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/close.test.js",
+        "caller_symbol": "test/close.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 26,
+        "lines": [
+          13,
+          36,
+          61,
+          91,
+          114,
+          129,
+          154,
+          185,
+          218,
+          258,
+          282,
+          316,
+          331,
+          353,
+          392,
+          431,
+          464,
+          520,
+          575,
+          622,
+          650,
+          670,
+          686,
+          704,
+          743,
+          763
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/connection-timeout.test.js",
+        "caller_symbol": "test/connection-timeout.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 6,
+        "lines": [
+          11,
+          18,
+          24,
+          27,
+          30,
+          40
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/constrained-routes.test.js",
+        "caller_symbol": "test/constrained-routes.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 25,
+        "lines": [
+          8,
+          54,
+          129,
+          203,
+          279,
+          322,
+          366,
+          407,
+          434,
+          458,
+          478,
+          526,
+          535,
+          582,
+          611,
+          650,
+          688,
+          720,
+          777,
+          831,
+          876,
+          929,
+          1003,
+          1046,
+          1100
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/content-length.test.js",
+        "caller_symbol": "test/content-length.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 6,
+        "lines": [
+          9,
+          37,
+          66,
+          101,
+          135,
+          153
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/content-parser.test.js",
+        "caller_symbol": "test/content-parser.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 45,
+        "lines": [
+          19,
+          33,
+          56,
+          75,
+          91,
+          109,
+          124,
+          136,
+          148,
+          162,
+          178,
+          193,
+          213,
+          233,
+          242,
+          257,
+          274,
+          307,
+          329,
+          343,
+          356,
+          364,
+          372,
+          384,
+          403,
+          426,
+          447,
+          468,
+          499,
+          515,
+          531,
+          559,
+          583,
+          615,
+          641,
+          667,
+          694,
+          736,
+          760,
+          775,
+          797,
+          818,
+          834,
+          846,
+          858
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/content-type-parser-async-context.test.js",
+        "caller_symbol": "test/content-type-parser-async-context.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          21
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/content-type.test.js",
+        "caller_symbol": "test/content-type.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          11
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/context-config.test.js",
+        "caller_symbol": "test/context-config.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 3,
+        "lines": [
+          22,
+          71,
+          120
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/custom-http-server.test.js",
+        "caller_symbol": "test/custom-http-server.test.js#setup",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 6,
+        "lines": [
+          15,
+          50,
+          67,
+          85,
+          107,
+          121
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/custom-parser-async.test.js",
+        "caller_symbol": "test/custom-parser-async.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/custom-parser.0.test.js",
+        "caller_symbol": "test/custom-parser.0.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 23,
+        "lines": [
+          13,
+          19,
+          73,
+          123,
+          171,
+          197,
+          223,
+          257,
+          285,
+          298,
+          311,
+          324,
+          368,
+          420,
+          455,
+          478,
+          509,
+          540,
+          575,
+          598,
+          621,
+          657,
+          681
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/custom-parser.1.test.js",
+        "caller_symbol": "test/custom-parser.1.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 8,
+        "lines": [
+          11,
+          35,
+          59,
+          94,
+          129,
+          164,
+          210,
+          239
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/custom-parser.2.test.js",
+        "caller_symbol": "test/custom-parser.2.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 3,
+        "lines": [
+          10,
+          23,
+          60
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/custom-parser.3.test.js",
+        "caller_symbol": "test/custom-parser.3.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 4,
+        "lines": [
+          11,
+          35,
+          89,
+          159
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/custom-parser.4.test.js",
+        "caller_symbol": "test/custom-parser.4.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 5,
+        "lines": [
+          10,
+          51,
+          101,
+          164,
+          217
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/custom-parser.5.test.js",
+        "caller_symbol": "test/custom-parser.5.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 5,
+        "lines": [
+          13,
+          24,
+          34,
+          68,
+          102
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/custom-querystring-parser.test.js",
+        "caller_symbol": "test/custom-querystring-parser.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 4,
+        "lines": [
+          10,
+          42,
+          71,
+          101
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/decorator-instance-properties.test.js",
+        "caller_symbol": "test/decorator-instance-properties.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 11,
+        "lines": [
+          8,
+          19,
+          27,
+          38,
+          49,
+          55,
+          67,
+          75,
+          83,
+          96,
+          103
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/decorator.test.js",
+        "caller_symbol": "test/decorator.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 54,
+        "lines": [
+          10,
+          17,
+          27,
+          43,
+          59,
+          80,
+          102,
+          138,
+          164,
+          192,
+          220,
+          246,
+          274,
+          303,
+          304,
+          323,
+          328,
+          336,
+          344,
+          360,
+          377,
+          382,
+          390,
+          398,
+          414,
+          429,
+          450,
+          496,
+          541,
+          557,
+          586,
+          620,
+          665,
+          701,
+          714,
+          724,
+          735,
+          751,
+          784,
+          815,
+          896,
+          904,
+          928,
+          952,
+          976,
+          996,
+          1015,
+          1088,
+          1162,
+          1207,
+          1269,
+          1297,
+          1333,
+          1347
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/diagnostics-channel/404.test.js",
+        "caller_symbol": "test/diagnostics-channel/404.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          32
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/diagnostics-channel/async-delay-request.test.js",
+        "caller_symbol": "test/diagnostics-channel/async-delay-request.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          47
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/diagnostics-channel/async-error-handler.test.js",
+        "caller_symbol": "test/diagnostics-channel/async-error-handler.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          16
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/diagnostics-channel/async-request.test.js",
+        "caller_symbol": "test/diagnostics-channel/async-request.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          46
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/diagnostics-channel/error-request.test.js",
+        "caller_symbol": "test/diagnostics-channel/error-request.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          36
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/diagnostics-channel/error-status.test.js",
+        "caller_symbol": "test/diagnostics-channel/error-status.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 5,
+        "lines": [
+          10,
+          37,
+          62,
+          94,
+          130
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/diagnostics-channel/sync-delay-request.test.js",
+        "caller_symbol": "test/diagnostics-channel/sync-delay-request.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          32
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/diagnostics-channel/sync-request-reply.test.js",
+        "caller_symbol": "test/diagnostics-channel/sync-request-reply.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          32
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/diagnostics-channel/sync-request.test.js",
+        "caller_symbol": "test/diagnostics-channel/sync-request.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          35
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/encapsulated-child-logger-factory.test.js",
+        "caller_symbol": "test/encapsulated-child-logger-factory.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 2,
+        "lines": [
+          10,
+          45
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/encapsulated-error-handler.test.js",
+        "caller_symbol": "test/encapsulated-error-handler.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 6,
+        "lines": [
+          12,
+          42,
+          71,
+          106,
+          176,
+          230
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/esm/esm.test.mjs",
+        "caller_symbol": "test/esm/esm.test.mjs#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          5
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/esm/named-exports.mjs",
+        "caller_symbol": "test/esm/named-exports.mjs#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_imported_named_function_call",
+        "call_site_count": 1,
+        "lines": [
+          6
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/fastify-instance.test.js",
+        "caller_symbol": "test/fastify-instance.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 21,
+        "lines": [
+          18,
+          23,
+          40,
+          58,
+          67,
+          77,
+          85,
+          108,
+          116,
+          138,
+          151,
+          168,
+          186,
+          198,
+          216,
+          240,
+          261,
+          271,
+          278,
+          289,
+          297
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/find-route.test.js",
+        "caller_symbol": "test/find-route.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 9,
+        "lines": [
+          9,
+          26,
+          55,
+          71,
+          87,
+          104,
+          124,
+          143,
+          173
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/fix-6411.test.js",
+        "caller_symbol": "test/fix-6411.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          7
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/fix-root-primitive-coercion.test.js",
+        "caller_symbol": "test/fix-root-primitive-coercion.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          7
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/fluent-schema.test.js",
+        "caller_symbol": "test/fluent-schema.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 3,
+        "lines": [
+          9,
+          83,
+          113
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/genReqId.test.js",
+        "caller_symbol": "test/genReqId.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 12,
+        "lines": [
+          11,
+          42,
+          82,
+          83,
+          84,
+          85,
+          91,
+          115,
+          192,
+          297,
+          350,
+          404
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/handler-context.test.js",
+        "caller_symbol": "test/handler-context.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 2,
+        "lines": [
+          16,
+          34
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/handler-timeout.test.js",
+        "caller_symbol": "test/handler-timeout.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 19,
+        "lines": [
+          13,
+          19,
+          24,
+          47,
+          63,
+          97,
+          111,
+          126,
+          150,
+          163,
+          184,
+          209,
+          230,
+          252,
+          271,
+          284,
+          300,
+          335,
+          355
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/has-route.test.js",
+        "caller_symbol": "test/has-route.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          6
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/header-overflow.test.js",
+        "caller_symbol": "test/header-overflow.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 2,
+        "lines": [
+          11,
+          38
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/hooks-async.test.js",
+        "caller_symbol": "test/hooks-async.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 34,
+        "lines": [
+          13,
+          92,
+          132,
+          171,
+          201,
+          242,
+          282,
+          322,
+          361,
+          386,
+          421,
+          456,
+          503,
+          526,
+          549,
+          581,
+          603,
+          638,
+          669,
+          714,
+          761,
+          774,
+          787,
+          817,
+          834,
+          861,
+          885,
+          910,
+          957,
+          981,
+          1005,
+          1029,
+          1053,
+          1077
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/hooks.on-listen.test.js",
+        "caller_symbol": "test/hooks.on-listen.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 36,
+        "lines": [
+          20,
+          36,
+          58,
+          81,
+          124,
+          168,
+          204,
+          238,
+          283,
+          323,
+          343,
+          371,
+          417,
+          439,
+          460,
+          500,
+          540,
+          574,
+          619,
+          652,
+          698,
+          721,
+          743,
+          785,
+          824,
+          858,
+          891,
+          914,
+          937,
+          982,
+          1023,
+          1057,
+          1090,
+          1109,
+          1131,
+          1151
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/hooks.on-ready.test.js",
+        "caller_symbol": "test/hooks.on-ready.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 18,
+        "lines": [
+          9,
+          42,
+          59,
+          91,
+          109,
+          148,
+          185,
+          214,
+          243,
+          272,
+          297,
+          323,
+          335,
+          354,
+          368,
+          379,
+          388,
+          411
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/hooks.test.js",
+        "caller_symbol": "test/hooks.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 94,
+        "lines": [
+          20,
+          171,
+          204,
+          225,
+          282,
+          335,
+          357,
+          386,
+          419,
+          447,
+          475,
+          493,
+          519,
+          548,
+          579,
+          608,
+          630,
+          655,
+          677,
+          722,
+          748,
+          773,
+          802,
+          828,
+          860,
+          894,
+          915,
+          964,
+          985,
+          1034,
+          1184,
+          1226,
+          1335,
+          1366,
+          1399,
+          1423,
+          1444,
+          1486,
+          1528,
+          1576,
+          1618,
+          1656,
+          1694,
+          1728,
+          1754,
+          1797,
+          1848,
+          1890,
+          1937,
+          1981,
+          2042,
+          2103,
+          2162,
+          2221,
+          2247,
+          2270,
+          2293,
+          2369,
+          2401,
+          2422,
+          2480,
+          2510,
+          2545,
+          2579,
+          2614,
+          2654,
+          2712,
+          2744,
+          2765,
+          2822,
+          2869,
+          2916,
+          2941,
+          2972,
+          3018,
+          3040,
+          3066,
+          3098,
+          3120,
+          3143,
+          3171,
+          3199,
+          3227,
+          3254,
+          3287,
+          3310,
+          3358,
+          3420,
+          3471,
+          3505,
+          3539,
+          3573,
+          3610,
+          3638
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/http-methods/custom-http-methods.test.js",
+        "caller_symbol": "test/http-methods/custom-http-methods.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 8,
+        "lines": [
+          19,
+          41,
+          66,
+          94,
+          112,
+          117,
+          133,
+          144
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/http2/closing.test.js",
+        "caller_symbol": "test/http2/closing.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 11,
+        "lines": [
+          18,
+          55,
+          82,
+          119,
+          134,
+          156,
+          187,
+          205,
+          230,
+          246,
+          260
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/http2/constraint.test.js",
+        "caller_symbol": "test/http2/constraint.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          18
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/http2/head.test.js",
+        "caller_symbol": "test/http2/head.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          11
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/http2/plain.test.js",
+        "caller_symbol": "test/http2/plain.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 4,
+        "lines": [
+          12,
+          72,
+          121,
+          164
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/http2/secure-with-fallback.test.js",
+        "caller_symbol": "test/http2/secure-with-fallback.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          17
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/http2/secure.test.js",
+        "caller_symbol": "test/http2/secure.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          16
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/http2/unknown-http-method.test.js",
+        "caller_symbol": "test/http2/unknown-http-method.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          9
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/https/custom-https-server.test.js",
+        "caller_symbol": "test/https/custom-https-server.test.js#setup",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          18
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/https/https.test.js",
+        "caller_symbol": "test/https/https.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 2,
+        "lines": [
+          15,
+          84
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/inject.test.js",
+        "caller_symbol": "test/inject.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 23,
+        "lines": [
+          11,
+          18,
+          42,
+          63,
+          84,
+          104,
+          124,
+          144,
+          164,
+          185,
+          207,
+          229,
+          248,
+          269,
+          294,
+          323,
+          342,
+          390,
+          412,
+          431,
+          447,
+          462,
+          478
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/internals/all.test.js",
+        "caller_symbol": "test/internals/all.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          7
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/internals/context.test.js",
+        "caller_symbol": "test/internals/context.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/internals/hooks.test.js",
+        "caller_symbol": "test/internals/hooks.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          83
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/internals/initial-config.test.js",
+        "caller_symbol": "test/internals/initial-config.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 13,
+        "lines": [
+          26,
+          57,
+          121,
+          154,
+          178,
+          202,
+          210,
+          234,
+          255,
+          283,
+          388,
+          390,
+          398
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/internals/logger.test.js",
+        "caller_symbol": "test/internals/logger.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 4,
+        "lines": [
+          18,
+          51,
+          78,
+          133
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/internals/reply-serialize.test.js",
+        "caller_symbol": "test/internals/reply-serialize.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 14,
+        "lines": [
+          69,
+          97,
+          142,
+          206,
+          233,
+          346,
+          414,
+          440,
+          466,
+          508,
+          604,
+          651,
+          696,
+          719
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/internals/reply.test.js",
+        "caller_symbol": "test/internals/reply.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 41,
+        "lines": [
+          147,
+          203,
+          236,
+          425,
+          443,
+          467,
+          498,
+          530,
+          549,
+          571,
+          592,
+          623,
+          641,
+          659,
+          680,
+          698,
+          748,
+          766,
+          784,
+          829,
+          863,
+          888,
+          939,
+          1400,
+          1415,
+          1460,
+          1487,
+          1505,
+          1531,
+          1549,
+          1578,
+          1638,
+          1691,
+          1723,
+          1742,
+          1850,
+          1903,
+          1936,
+          1965,
+          2032,
+          2060
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/internals/request-validate.test.js",
+        "caller_symbol": "test/internals/request-validate.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 34,
+        "lines": [
+          51,
+          72,
+          93,
+          117,
+          164,
+          199,
+          238,
+          264,
+          284,
+          306,
+          329,
+          349,
+          427,
+          452,
+          476,
+          518,
+          580,
+          629,
+          679,
+          730,
+          759,
+          786,
+          825,
+          864,
+          909,
+          952,
+          973,
+          995,
+          1086,
+          1122,
+          1163,
+          1226,
+          1254,
+          1312
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/internals/schema-controller-perf.test.js",
+        "caller_symbol": "test/internals/schema-controller-perf.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 4,
+        "lines": [
+          7,
+          27,
+          43,
+          59
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/internals/server.test.js",
+        "caller_symbol": "test/internals/server.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 5,
+        "lines": [
+          18,
+          33,
+          47,
+          65,
+          87
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/issue-4959.test.js",
+        "caller_symbol": "test/issue-4959.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          62
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/keep-alive-timeout.test.js",
+        "caller_symbol": "test/keep-alive-timeout.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 6,
+        "lines": [
+          11,
+          18,
+          24,
+          27,
+          30,
+          40
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/listen.1.test.js",
+        "caller_symbol": "test/listen.1.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 7,
+        "lines": [
+          19,
+          31,
+          55,
+          68,
+          85,
+          101,
+          112
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/listen.2.test.js",
+        "caller_symbol": "test/listen.2.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 8,
+        "lines": [
+          18,
+          38,
+          52,
+          67,
+          82,
+          87,
+          99,
+          105
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/listen.3.test.js",
+        "caller_symbol": "test/listen.3.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 5,
+        "lines": [
+          20,
+          35,
+          48,
+          56,
+          71
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/listen.4.test.js",
+        "caller_symbol": "test/listen.4.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 9,
+        "lines": [
+          26,
+          31,
+          46,
+          50,
+          66,
+          77,
+          93,
+          119,
+          141
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/listen.5.test.js",
+        "caller_symbol": "test/listen.5.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 3,
+        "lines": [
+          25,
+          65,
+          107
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/logger/instantiation.test.js",
+        "caller_symbol": "test/logger/instantiation.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 11,
+        "lines": [
+          36,
+          61,
+          77,
+          104,
+          124,
+          146,
+          210,
+          227,
+          254,
+          281,
+          331
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/logger/logging.test.js",
+        "caller_symbol": "test/logger/logging.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 11,
+        "lines": [
+          34,
+          54,
+          86,
+          124,
+          157,
+          194,
+          226,
+          271,
+          299,
+          329,
+          364
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/logger/options.test.js",
+        "caller_symbol": "test/logger/options.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 18,
+        "lines": [
+          17,
+          51,
+          97,
+          133,
+          195,
+          254,
+          292,
+          336,
+          372,
+          407,
+          447,
+          485,
+          506,
+          521,
+          543,
+          553,
+          566,
+          583
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/logger/request.test.js",
+        "caller_symbol": "test/logger/request.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 6,
+        "lines": [
+          28,
+          57,
+          92,
+          144,
+          185,
+          250
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/logger/response.test.js",
+        "caller_symbol": "test/logger/response.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 4,
+        "lines": [
+          27,
+          79,
+          124,
+          164
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/max-requests-per-socket.test.js",
+        "caller_symbol": "test/max-requests-per-socket.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 6,
+        "lines": [
+          10,
+          51,
+          94,
+          101,
+          108,
+          111
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/middleware.test.js",
+        "caller_symbol": "test/middleware.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 3,
+        "lines": [
+          11,
+          18,
+          28
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/nullable-validation.test.js",
+        "caller_symbol": "test/nullable-validation.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 4,
+        "lines": [
+          8,
+          57,
+          105,
+          154
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/plugin.1.test.js",
+        "caller_symbol": "test/plugin.1.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 6,
+        "lines": [
+          10,
+          20,
+          44,
+          62,
+          103,
+          177
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/plugin.2.test.js",
+        "caller_symbol": "test/plugin.2.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 9,
+        "lines": [
+          9,
+          56,
+          103,
+          134,
+          167,
+          180,
+          209,
+          237,
+          265
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/plugin.3.test.js",
+        "caller_symbol": "test/plugin.3.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 9,
+        "lines": [
+          9,
+          24,
+          70,
+          106,
+          137,
+          167,
+          195,
+          224,
+          255
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/plugin.4.test.js",
+        "caller_symbol": "test/plugin.4.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 20,
+        "lines": [
+          10,
+          29,
+          52,
+          73,
+          95,
+          117,
+          140,
+          166,
+          189,
+          216,
+          249,
+          267,
+          284,
+          291,
+          317,
+          324,
+          383,
+          442,
+          468,
+          488
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/post-empty-body.test.js",
+        "caller_symbol": "test/post-empty-body.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          13
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/pretty-print.test.js",
+        "caller_symbol": "test/pretty-print.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 11,
+        "lines": [
+          9,
+          33,
+          69,
+          95,
+          134,
+          160,
+          186,
+          225,
+          237,
+          255,
+          285
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/proto-poisoning.test.js",
+        "caller_symbol": "test/proto-poisoning.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 6,
+        "lines": [
+          9,
+          32,
+          56,
+          80,
+          103,
+          126
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/register.test.js",
+        "caller_symbol": "test/register.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 7,
+        "lines": [
+          9,
+          55,
+          74,
+          96,
+          127,
+          149,
+          173
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/reply-code.test.js",
+        "caller_symbol": "test/reply-code.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 3,
+        "lines": [
+          10,
+          65,
+          123
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/reply-early-hints.test.js",
+        "caller_symbol": "test/reply-early-hints.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 2,
+        "lines": [
+          13,
+          57
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/reply-error.test.js",
+        "caller_symbol": "test/reply-error.test.js#helper",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          19
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/reply-error.test.js",
+        "caller_symbol": "test/reply-error.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 29,
+        "lines": [
+          51,
+          82,
+          114,
+          157,
+          192,
+          221,
+          250,
+          279,
+          323,
+          355,
+          388,
+          417,
+          454,
+          479,
+          507,
+          539,
+          579,
+          623,
+          647,
+          675,
+          691,
+          710,
+          732,
+          746,
+          768,
+          798,
+          823,
+          849,
+          866
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/reply-media-type.test.js",
+        "caller_symbol": "test/reply-media-type.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 9,
+        "lines": [
+          9,
+          28,
+          47,
+          66,
+          84,
+          116,
+          136,
+          155,
+          173
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/reply-trailers.test.js",
+        "caller_symbol": "test/reply-trailers.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 24,
+        "lines": [
+          33,
+          58,
+          83,
+          108,
+          141,
+          170,
+          192,
+          218,
+          253,
+          270,
+          306,
+          337,
+          362,
+          386,
+          432,
+          467,
+          501,
+          533,
+          565,
+          598,
+          628,
+          655,
+          704,
+          740
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/reply-web-stream-locked.test.js",
+        "caller_symbol": "test/reply-web-stream-locked.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          10
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/request-error.test.js",
+        "caller_symbol": "test/request-error.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 18,
+        "lines": [
+          14,
+          45,
+          88,
+          139,
+          161,
+          185,
+          208,
+          247,
+          293,
+          333,
+          371,
+          395,
+          421,
+          447,
+          473,
+          517,
+          560,
+          601
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/request-header-host.test.js",
+        "caller_symbol": "test/request-header-host.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 10,
+        "lines": [
+          12,
+          39,
+          68,
+          99,
+          133,
+          167,
+          202,
+          233,
+          265,
+          304
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/request-id.test.js",
+        "caller_symbol": "test/request-id.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 5,
+        "lines": [
+          10,
+          28,
+          46,
+          72,
+          98
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/request-media-type.test.js",
+        "caller_symbol": "test/request-media-type.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 4,
+        "lines": [
+          9,
+          31,
+          53,
+          75
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/request-timeout.test.js",
+        "caller_symbol": "test/request-timeout.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 7,
+        "lines": [
+          11,
+          18,
+          24,
+          27,
+          37,
+          44,
+          51
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/rfc-10008.test.js",
+        "caller_symbol": "test/rfc-10008.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 6,
+        "lines": [
+          10,
+          34,
+          61,
+          85,
+          107,
+          128
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/route-hooks.test.js",
+        "caller_symbol": "test/route-hooks.test.js#testExecutionHook",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 5,
+        "lines": [
+          20,
+          45,
+          76,
+          108,
+          138
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/route-hooks.test.js",
+        "caller_symbol": "test/route-hooks.test.js#testBeforeHandlerHook",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 7,
+        "lines": [
+          185,
+          224,
+          253,
+          283,
+          307,
+          337,
+          365
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/route-hooks.test.js",
+        "caller_symbol": "test/route-hooks.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 8,
+        "lines": [
+          406,
+          436,
+          459,
+          489,
+          517,
+          556,
+          586,
+          611
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/route-prefix.test.js",
+        "caller_symbol": "test/route-prefix.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 28,
+        "lines": [
+          9,
+          62,
+          98,
+          133,
+          154,
+          175,
+          196,
+          246,
+          280,
+          310,
+          358,
+          397,
+          429,
+          461,
+          497,
+          533,
+          575,
+          606,
+          647,
+          684,
+          721,
+          755,
+          785,
+          816,
+          847,
+          888,
+          929,
+          970
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/route.1.test.js",
+        "caller_symbol": "test/route.1.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 11,
+        "lines": [
+          17,
+          52,
+          75,
+          82,
+          109,
+          136,
+          163,
+          177,
+          191,
+          222,
+          240
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/route.2.test.js",
+        "caller_symbol": "test/route.2.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 4,
+        "lines": [
+          15,
+          35,
+          60,
+          84
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/route.3.test.js",
+        "caller_symbol": "test/route.3.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 5,
+        "lines": [
+          10,
+          54,
+          93,
+          132,
+          179
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/route.4.test.js",
+        "caller_symbol": "test/route.4.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 5,
+        "lines": [
+          9,
+          51,
+          68,
+          82,
+          101
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/route.5.test.js",
+        "caller_symbol": "test/route.5.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 5,
+        "lines": [
+          9,
+          53,
+          106,
+          144,
+          178
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/route.6.test.js",
+        "caller_symbol": "test/route.6.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 6,
+        "lines": [
+          12,
+          41,
+          97,
+          213,
+          245,
+          287
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/route.7.test.js",
+        "caller_symbol": "test/route.7.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 13,
+        "lines": [
+          16,
+          56,
+          104,
+          144,
+          183,
+          223,
+          264,
+          290,
+          318,
+          337,
+          356,
+          375,
+          393
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/route.8.test.js",
+        "caller_symbol": "test/route.8.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 9,
+        "lines": [
+          12,
+          38,
+          68,
+          86,
+          98,
+          127,
+          141,
+          168,
+          199
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/router-compile.test.js",
+        "caller_symbol": "test/router-compile.test.js#buildApp",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          11
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/router-compile.test.js",
+        "caller_symbol": "test/router-compile.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 7,
+        "lines": [
+          97,
+          121,
+          134,
+          168,
+          186,
+          224,
+          238
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/router-options.test.js",
+        "caller_symbol": "test/router-options.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 30,
+        "lines": [
+          15,
+          36,
+          57,
+          78,
+          99,
+          134,
+          153,
+          187,
+          230,
+          267,
+          329,
+          384,
+          433,
+          450,
+          474,
+          498,
+          523,
+          544,
+          565,
+          588,
+          612,
+          637,
+          668,
+          693,
+          722,
+          761,
+          789,
+          816,
+          817,
+          836
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/same-shape.test.js",
+        "caller_symbol": "test/same-shape.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 4,
+        "lines": [
+          9,
+          39,
+          69,
+          99
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/schema-examples.test.js",
+        "caller_symbol": "test/schema-examples.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 15,
+        "lines": [
+          9,
+          36,
+          61,
+          77,
+          108,
+          187,
+          249,
+          272,
+          314,
+          338,
+          366,
+          397,
+          497,
+          557,
+          624
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/schema-feature.test.js",
+        "caller_symbol": "test/schema-feature.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 61,
+        "lines": [
+          19,
+          27,
+          44,
+          52,
+          66,
+          94,
+          107,
+          120,
+          154,
+          165,
+          178,
+          207,
+          231,
+          252,
+          286,
+          327,
+          353,
+          379,
+          405,
+          431,
+          476,
+          497,
+          546,
+          568,
+          591,
+          607,
+          624,
+          634,
+          668,
+          813,
+          871,
+          908,
+          929,
+          969,
+          1013,
+          1063,
+          1103,
+          1143,
+          1183,
+          1209,
+          1242,
+          1272,
+          1301,
+          1334,
+          1401,
+          1455,
+          1494,
+          1535,
+          1601,
+          1633,
+          1666,
+          1670,
+          1705,
+          1745,
+          1801,
+          1927,
+          2044,
+          2157,
+          2226,
+          2281,
+          2307
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/schema-serialization.test.js",
+        "caller_symbol": "test/schema-serialization.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 25,
+        "lines": [
+          13,
+          41,
+          67,
+          101,
+          399,
+          439,
+          475,
+          554,
+          666,
+          709,
+          750,
+          791,
+          843,
+          883,
+          922,
+          958,
+          999,
+          1045,
+          1073,
+          1110,
+          1150,
+          1177,
+          1209,
+          1245,
+          1281
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/schema-special-usage.test.js",
+        "caller_symbol": "test/schema-special-usage.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 22,
+        "lines": [
+          16,
+          64,
+          116,
+          177,
+          229,
+          312,
+          374,
+          448,
+          473,
+          497,
+          545,
+          623,
+          667,
+          693,
+          770,
+          826,
+          944,
+          971,
+          997,
+          1024,
+          1138,
+          1318
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/schema-validation.test.js",
+        "caller_symbol": "test/schema-validation.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 47,
+        "lines": [
+          79,
+          118,
+          198,
+          229,
+          257,
+          306,
+          430,
+          482,
+          552,
+          610,
+          664,
+          713,
+          772,
+          804,
+          878,
+          922,
+          1001,
+          1033,
+          1069,
+          1108,
+          1148,
+          1222,
+          1247,
+          1293,
+          1359,
+          1398,
+          1600,
+          1622,
+          1674,
+          1721,
+          1758,
+          1801,
+          1853,
+          1867,
+          1891,
+          1928,
+          1951,
+          1971,
+          1996,
+          2019,
+          2044,
+          2078,
+          2109,
+          2132,
+          2168,
+          2191,
+          2239
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/serialize-response.test.js",
+        "caller_symbol": "test/serialize-response.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 4,
+        "lines": [
+          111,
+          130,
+          151,
+          172
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/server.test.js",
+        "caller_symbol": "test/server.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 16,
+        "lines": [
+          13,
+          22,
+          31,
+          40,
+          56,
+          74,
+          89,
+          116,
+          138,
+          160,
+          215,
+          237,
+          253,
+          272,
+          282,
+          298
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/set-error-handler.test.js",
+        "caller_symbol": "test/set-error-handler.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 5,
+        "lines": [
+          9,
+          17,
+          30,
+          49,
+          58
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/skip-reply-send.test.js",
+        "caller_symbol": "test/skip-reply-send.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 3,
+        "lines": [
+          24,
+          53,
+          82
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/skip-reply-send.test.js",
+        "caller_symbol": "test/skip-reply-send.test.js#testHandlerOrBeforeHandlerHook",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 4,
+        "lines": [
+          123,
+          168,
+          222,
+          271
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/stream-serializers.test.js",
+        "caller_symbol": "test/stream-serializers.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          11
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/stream.1.test.js",
+        "caller_symbol": "test/stream.1.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 4,
+        "lines": [
+          9,
+          31,
+          48,
+          70
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/stream.2.test.js",
+        "caller_symbol": "test/stream.2.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/stream.3.test.js",
+        "caller_symbol": "test/stream.3.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 3,
+        "lines": [
+          13,
+          76,
+          141
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/stream.4.test.js",
+        "caller_symbol": "test/stream.4.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 4,
+        "lines": [
+          17,
+          80,
+          130,
+          153
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/stream.5.test.js",
+        "caller_symbol": "test/stream.5.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 3,
+        "lines": [
+          12,
+          83,
+          131
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/sync-routes.test.js",
+        "caller_symbol": "test/sync-routes.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 3,
+        "lines": [
+          7,
+          16,
+          25
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/throw.test.js",
+        "caller_symbol": "test/throw.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 19,
+        "lines": [
+          9,
+          19,
+          33,
+          56,
+          77,
+          91,
+          107,
+          121,
+          137,
+          152,
+          166,
+          184,
+          199,
+          213,
+          227,
+          240,
+          281,
+          322,
+          363
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/trust-proxy.test.js",
+        "caller_symbol": "test/trust-proxy.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 9,
+        "lines": [
+          55,
+          79,
+          95,
+          111,
+          140,
+          156,
+          183,
+          203,
+          235
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/type-provider.test.js",
+        "caller_symbol": "test/type-provider.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 2,
+        "lines": [
+          9,
+          19
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/types/content-type-parser.tst.ts",
+        "caller_symbol": "test/types/content-type-parser.tst.ts#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 17,
+        "lines": [
+          6,
+          14,
+          22,
+          30,
+          36,
+          42,
+          48,
+          54,
+          60,
+          61,
+          62,
+          64,
+          65,
+          67,
+          68,
+          69,
+          70
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/types/decorate-request-reply.tst.ts",
+        "caller_symbol": "test/types/decorate-request-reply.tst.ts#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/types/fastify.tst.ts",
+        "caller_symbol": "test/types/fastify.tst.ts#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 70,
+        "lines": [
+          28,
+          32,
+          36,
+          40,
+          44,
+          49,
+          53,
+          58,
+          62,
+          66,
+          67,
+          72,
+          77,
+          83,
+          94,
+          96,
+          97,
+          106,
+          115,
+          118,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          134,
+          136,
+          137,
+          138,
+          141,
+          144,
+          185,
+          188,
+          191,
+          192,
+          193,
+          194,
+          195,
+          201,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          247,
+          248,
+          256,
+          261,
+          272,
+          280,
+          281,
+          287,
+          299,
+          306,
+          324,
+          325,
+          360,
+          361,
+          364,
+          365,
+          368,
+          369
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/types/hooks.tst.ts",
+        "caller_symbol": "test/types/hooks.tst.ts#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          23
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/types/instance.tst.ts",
+        "caller_symbol": "test/types/instance.tst.ts#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 5,
+        "lines": [
+          23,
+          258,
+          269,
+          327,
+          334
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/types/logger.tst.ts",
+        "caller_symbol": "test/types/logger.tst.ts#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 20,
+        "lines": [
+          15,
+          21,
+          24,
+          27,
+          30,
+          33,
+          36,
+          65,
+          74,
+          102,
+          114,
+          127,
+          135,
+          144,
+          183,
+          192,
+          208,
+          244,
+          252,
+          263
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/types/plugin.tst.ts",
+        "caller_symbol": "test/types/plugin.tst.ts#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 16,
+        "lines": [
+          34,
+          35,
+          37,
+          38,
+          40,
+          41,
+          42,
+          44,
+          45,
+          48,
+          51,
+          54,
+          56,
+          57,
+          59,
+          61
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/types/register.tst.ts",
+        "caller_symbol": "test/types/register.tst.ts#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 10,
+        "lines": [
+          33,
+          34,
+          35,
+          36,
+          39,
+          45,
+          51,
+          57,
+          101,
+          169
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/types/reply.tst.ts",
+        "caller_symbol": "test/types/reply.tst.ts#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          141
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/types/request.tst.ts",
+        "caller_symbol": "test/types/request.tst.ts#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 2,
+        "lines": [
+          158,
+          176
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/types/route.tst.ts",
+        "caller_symbol": "test/types/route.tst.ts#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 40,
+        "lines": [
+          59,
+          61,
+          70,
+          78,
+          86,
+          92,
+          110,
+          119,
+          120,
+          121,
+          123,
+          148,
+          165,
+          302,
+          440,
+          446,
+          452,
+          458,
+          464,
+          470,
+          477,
+          484,
+          491,
+          498,
+          505,
+          512,
+          518,
+          523,
+          529,
+          535,
+          541,
+          547,
+          553,
+          567,
+          573,
+          580,
+          585,
+          591,
+          597,
+          606
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/types/schema.tst.ts",
+        "caller_symbol": "test/types/schema.tst.ts#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 3,
+        "lines": [
+          7,
+          113,
+          128
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/types/serverFactory.tst.ts",
+        "caller_symbol": "test/types/serverFactory.tst.ts#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          27
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/types/type-provider.tst.ts",
+        "caller_symbol": "test/types/type-provider.tst.ts#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/types/using.tst.ts",
+        "caller_symbol": "test/types/using.tst.ts#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 4,
+        "lines": [
+          5,
+          11,
+          17,
+          27
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/upgrade.test.js",
+        "caller_symbol": "test/upgrade.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 1,
+        "lines": [
+          16
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/url-rewriting.test.js",
+        "caller_symbol": "test/url-rewriting.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 4,
+        "lines": [
+          8,
+          37,
+          65,
+          95
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/use-semicolon-delimiter.test.js",
+        "caller_symbol": "test/use-semicolon-delimiter.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 5,
+        "lines": [
+          9,
+          29,
+          46,
+          70,
+          92
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/validation-error-handling.test.js",
+        "caller_symbol": "test/validation-error-handling.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 29,
+        "lines": [
+          25,
+          44,
+          68,
+          100,
+          131,
+          163,
+          197,
+          224,
+          258,
+          278,
+          305,
+          344,
+          378,
+          406,
+          430,
+          460,
+          488,
+          517,
+          546,
+          582,
+          610,
+          620,
+          628,
+          638,
+          667,
+          741,
+          769,
+          910,
+          935
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/versioned-routes.test.js",
+        "caller_symbol": "test/versioned-routes.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 13,
+        "lines": [
+          19,
+          81,
+          120,
+          179,
+          214,
+          237,
+          273,
+          306,
+          362,
+          399,
+          433,
+          489,
+          552
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "typescript_javascript",
+        "caller_file": "test/web-api.test.js",
+        "caller_symbol": "test/web-api.test.js#<file>",
+        "callee_file": "fastify.js",
+        "callee_symbol": "fastify.js#fastify",
+        "confidence": 0.75,
+        "reason": "ts_js_default_import_function_call",
+        "call_site_count": 18,
+        "lines": [
+          14,
+          35,
+          63,
+          88,
+          113,
+          138,
+          171,
+          209,
+          235,
+          260,
+          281,
+          311,
+          339,
+          359,
+          396,
+          434,
+          506,
+          597
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      }
+    ],
+    "warnings": [],
+    "match_resolution": {
+      "query_qualified": true,
+      "identities_matched": 1,
+      "leaf_only_identities_matched": 0,
+      "name_level_union": false,
+      "identities": [
+        "fastify.js#fastify"
+      ],
+      "identities_total": 1,
+      "identities_truncated": false,
+      "leaf_only_identities": [],
+      "leaf_only_identities_total": 0,
+      "leaf_only_identities_truncated": false,
+      "rows_matched_by_callee_spelling_only": 0
+    },
+    "query_suggestions": []
+  }
+}

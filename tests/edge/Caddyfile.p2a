@@ -1,0 +1,18 @@
+# tests/edge/Caddyfile.p2a - the P2a API edge for the isolated edge test. The site imports the
+# SAME snippet production uses (deploy/caddy/api_edge.caddy, mounted at /etc/caddy). Only the
+# global options differ: no TLS/admin, port 8080, and a test "Cloudflare" range in
+# cloudflare-trusted.caddy (written by run_edge_tests.sh).
+{
+	admin off
+	auto_https off
+	servers {
+		import /etc/caddy/cloudflare-trusted.caddy
+		client_ip_headers CF-Connecting-IP
+	}
+}
+
+import /etc/caddy/api_edge.caddy
+
+:8080 {
+	import api_edge {$PVIZ_EDGE_UPSTREAM}
+}

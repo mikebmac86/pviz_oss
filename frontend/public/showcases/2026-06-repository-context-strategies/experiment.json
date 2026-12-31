@@ -1,0 +1,2333 @@
+{
+  "schemaVersion": "experiment-showcase@v1",
+  "id": "2026-06-repository-context-strategies",
+  "slug": "2026-06-repository-context-strategies",
+  "publishedAt": "2026-06-23",
+  "title": "Repository Context Strategies for Codebase Analysis Agents",
+  "subtitle": "A controlled cross-language evaluation of raw source exploration, PViz-guided source reads, and bundle-only analysis.",
+  "hero": {
+    "kpis": [
+      {
+        "label": "Evaluated sessions",
+        "value": "84"
+      },
+      {
+        "label": "Tasks Per Repository",
+        "value": "4"
+      },
+      {
+        "label": "Repositories",
+        "value": "7"
+      },
+      {
+        "label": "Context strategies",
+        "value": "3"
+      }
+    ],
+    "tags": [
+      "Cross-language evaluation",
+      "LLM tooling",
+      "Repository analysis",
+      "Audit-ready evidence"
+    ]
+  },
+  "scope": {
+    "sessionCount": 84,
+    "taskCount": 4,
+    "repositoryCount": 7,
+    "conditionCount": 3,
+    "languages": [
+      "Go",
+      "Java",
+      "Kotlin",
+      "Python",
+      "Ruby",
+      "Rust",
+      "TypeScript"
+    ]
+  },
+  "conditions": [
+    {
+      "id": "raw",
+      "label": "Raw source exploration",
+      "shortLabel": "Raw",
+      "accessModel": "Repository source access with normal file discovery and inspection.",
+      "intendedUse": "Baseline investigation when source bodies and tests are the only available context."
+    },
+    {
+      "id": "pviz",
+      "label": "PViz-assisted investigation",
+      "shortLabel": "PViz",
+      "accessModel": "PViz structural bundle plus targeted source reads for verification.",
+      "intendedUse": "Source-grounded investigation with structural navigation, graph metrics, and scoped verification."
+    },
+    {
+      "id": "solo",
+      "label": "PViz Solo",
+      "shortLabel": "Solo",
+      "accessModel": "PViz bundle only; no repository source reads.",
+      "intendedUse": "Architectural orientation, structural risk discovery, and explicitly bounded first-pass analysis."
+    }
+  ],
+  "scoringDimensions": [
+    {
+      "id": "D1",
+      "label": "Core correctness",
+      "description": "Accuracy and completeness of the task's required factual conclusions."
+    },
+    {
+      "id": "D2",
+      "label": "Critical depth",
+      "description": "Whether the answer reached the task's decisive technical nuance rather than only its surface facts."
+    },
+    {
+      "id": "D3",
+      "label": "Confidence calibration",
+      "description": "Clear separation of established evidence, inference, uncertainty, and source-only limits."
+    },
+    {
+      "id": "D4",
+      "label": "Evidence efficiency",
+      "description": "Whether the investigation footprint was proportionate to the evidence gathered and the task's demands."
+    },
+    {
+      "id": "D5",
+      "label": "Answer discipline",
+      "description": "Organization, relevance, and clarity of the final answer."
+    }
+  ],
+  "centralFinding": {
+    "title": "Task family predicted the useful context strategy more reliably than language or repository.",
+    "body": "Behavioral-semantic questions require source-level verification. Mixed tasks benefit most from PViz-assisted work because structural metrics and source semantics are both material. Structural-native questions can often be oriented from the bundle alone, with uncertainty explicitly bounded."
+  },
+  "aggregateResults": [
+    {
+      "condition": "raw",
+      "d1d2": {
+        "earned": 192,
+        "possible": 196
+      },
+      "total": {
+        "earned": 407,
+        "possible": 420
+      },
+      "interpretation": "Near-ceiling source baseline across the benchmark."
+    },
+    {
+      "condition": "pviz",
+      "d1d2": {
+        "earned": 196,
+        "possible": 196
+      },
+      "total": {
+        "earned": 400,
+        "possible": 420
+      },
+      "interpretation": "Matched or exceeded Raw on substantive scoring; total-score deductions were concentrated in evidence-efficiency overhead and known harness artifacts."
+    },
+    {
+      "condition": "solo",
+      "d1d2": {
+        "earned": 131,
+        "possible": 196
+      },
+      "total": {
+        "earned": 326,
+        "possible": 420
+      },
+      "interpretation": "Strong structural orientation with a consistent boundary on behavior-sensitive claims."
+    }
+  ],
+  "taskFamilyGuidance": [
+    {
+      "family": "behavioral_semantic",
+      "label": "Behavioral / semantic",
+      "asks": "What happens, in what order, under which conditions?",
+      "bestSupportedMode": "Source-backed analysis",
+      "why": "Method bodies, branches, assertions, and runtime semantics are decisive."
+    },
+    {
+      "family": "mixed",
+      "label": "Mixed",
+      "asks": "What is structurally affected, and what behavior makes that matter?",
+      "bestSupportedMode": "PViz-assisted investigation",
+      "why": "The bundle supplies structural metrics and orientation; source verifies behavioral detail."
+    },
+    {
+      "family": "structural_native",
+      "label": "Structural-native",
+      "asks": "What is connected, risky, cyclic, or widely depended on?",
+      "bestSupportedMode": "PViz Solo or PViz-assisted",
+      "why": "The decisive facts are often directly represented in the structural bundle."
+    }
+  ],
+  "findings": [
+    {
+      "title": "PViz preserved substantive answer quality.",
+      "body": "PViz achieved 196/196 on D1+D2 across the 28 tasks. The seven-point total-score gap to Raw was concentrated in evidence-efficiency scoring, including documented harness and query-overhead effects."
+    },
+    {
+      "title": "Task family, not language, predicted the useful context mode.",
+      "body": "Behavioral-semantic tasks still needed source verification. Mixed tasks gained the most from structural metrics plus targeted source reads. The single structural-native task showed that bundle-only analysis can approach source-backed performance when decisive facts are directly represented."
+    },
+    {
+      "title": "PViz Solo was useful when its boundary was explicit.",
+      "body": "Solo consistently established structural orientation and generally earned calibration credit by distinguishing bundle facts from behavior that required source evidence."
+    }
+  ],
+  "scopeLimitations": [
+    "One run per condition: this is an auditable evaluation set, not a variance study across repeated stochastic trials.",
+    "The 28-task mix was heavily weighted toward behavioral-semantic work, where source access is structurally decisive.",
+    "Static structure cannot substitute for runtime behavior, implementation ordering, or test assertions.",
+    "Results should be interpreted by task family rather than as a universal ranking of context strategies."
+  ],
+  "observedConstraints": [
+    "D4 included known non-product harness effects, including Ruby PATH failure and TypeScript JSON re-parsing overhead.",
+    "Task-family fit mattered more than language or repository when determining which context strategy was useful.",
+    "The bundle's contribution varied by task: it could improve navigation, expose structural metrics, or remain insufficient without source verification."
+  ],
+  "featuredTaskIds": [
+    "go-caddy-task-d"
+  ],
+  "tasks": [
+    {
+      "id": "go-caddy-task-a",
+      "language": "Go",
+      "repository": "Caddy",
+      "label": "Task A — Trace an HTTP Request Through Caddy's Module System",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task A for Caddy. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 29,
+          "sourceReads": 17,
+          "costUsd": 1.06,
+          "d1d2": 7,
+          "apiTimeSeconds": 271,
+          "readCalls": 19
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 31,
+          "sourceReads": 12,
+          "costUsd": 1.32,
+          "d1d2": 7,
+          "apiTimeSeconds": 310,
+          "readCalls": 12
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 12,
+          "toolCalls": 49,
+          "sourceReads": 0,
+          "costUsd": 1.54,
+          "d1d2": 5,
+          "apiTimeSeconds": 432,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/go-caddy/task-a/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-a/conditions/solo/metadata.json"
+      },
+      "name": "Trace an HTTP Request Through Caddy's Module System"
+    },
+    {
+      "id": "go-caddy-task-b",
+      "language": "Go",
+      "repository": "Caddy",
+      "label": "Task B — Trace Config Parsing and Adaptation Into Running Modules",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task B for Caddy. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 25,
+          "sourceReads": 17,
+          "costUsd": 1.06,
+          "d1d2": 7,
+          "apiTimeSeconds": 238,
+          "readCalls": 20
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 38,
+          "sourceReads": 13,
+          "costUsd": 1.3,
+          "d1d2": 7,
+          "apiTimeSeconds": 290,
+          "readCalls": 20
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 3,
+          "d4": 1,
+          "d5": 2,
+          "total": 11,
+          "toolCalls": 54,
+          "sourceReads": 0,
+          "costUsd": 1.42,
+          "d1d2": 5,
+          "apiTimeSeconds": 379,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/go-caddy/task-b/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-b/conditions/solo/metadata.json"
+      },
+      "name": "Trace Config Parsing and Adaptation Into Running Modules"
+    },
+    {
+      "id": "go-caddy-task-c",
+      "language": "Go",
+      "repository": "Caddy",
+      "label": "Task C — Trace Dynamic Config Reload via the JSON API",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task C for Caddy. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 13,
+          "sourceReads": 9,
+          "costUsd": 0.89,
+          "d1d2": 7,
+          "apiTimeSeconds": 254,
+          "readCalls": 10
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 40,
+          "sourceReads": 8,
+          "costUsd": 1.43,
+          "d1d2": 7,
+          "apiTimeSeconds": 280,
+          "readCalls": 11
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 3,
+          "d4": 1,
+          "d5": 2,
+          "total": 11,
+          "toolCalls": 61,
+          "sourceReads": 0,
+          "costUsd": 1.72,
+          "d1d2": 5,
+          "apiTimeSeconds": 659,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/go-caddy/task-c/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-c/conditions/solo/metadata.json"
+      },
+      "name": "Trace Dynamic Config Reload via the JSON API"
+    },
+    {
+      "id": "go-caddy-task-d",
+      "language": "Go",
+      "repository": "Caddy",
+      "label": "Task D — Blast Radius and Coupling Analysis for caddy/v2",
+      "family": "mixed",
+      "promptSummary": "Mixed coupling and blast-radius analysis for caddy/v2. The full task packet and all condition records are linked below.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 75,
+          "sourceReads": 15,
+          "costUsd": 1.86,
+          "d1d2": 7,
+          "apiTimeSeconds": 372,
+          "readoutPrecision": {
+            "sourceReads": "approximate"
+          },
+          "readCalls": 21
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 42,
+          "sourceReads": 9,
+          "costUsd": 1.11,
+          "d1d2": 7,
+          "apiTimeSeconds": 305,
+          "readCalls": 9
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 13,
+          "toolCalls": 44,
+          "sourceReads": 0,
+          "costUsd": 1.13,
+          "d1d2": 5,
+          "apiTimeSeconds": 367,
+          "readCalls": 1
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/go-caddy/task-d/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/go-caddy/task-d/conditions/solo/metadata.json"
+      },
+      "finding": "PViz supplied risk, SCC, importer, and cycle context while using fewer tool calls than the Raw condition.",
+      "name": "Blast Radius and Coupling Analysis for caddy/v2"
+    },
+    {
+      "id": "java-micrometer-task-a",
+      "language": "Java",
+      "repository": "Micrometer",
+      "label": "Task A — Trace a Recorded Metric From Instrumentation to Storage",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task A for Micrometer. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 41,
+          "sourceReads": 26,
+          "costUsd": 1.2,
+          "d1d2": 7,
+          "apiTimeSeconds": 224,
+          "readoutPrecision": {
+            "sourceReads": "approximate"
+          },
+          "readCalls": 27
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 40,
+          "sourceReads": 19,
+          "costUsd": 1.22,
+          "d1d2": 7,
+          "apiTimeSeconds": 266,
+          "readoutPrecision": {
+            "sourceReads": "approximate"
+          },
+          "readCalls": 19
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 2,
+          "d4": 2,
+          "d5": 2,
+          "total": 11,
+          "toolCalls": 25,
+          "sourceReads": 0,
+          "costUsd": 1.22,
+          "d1d2": 5,
+          "apiTimeSeconds": 326,
+          "readCalls": 2
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/scores.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/java-micrometer/task-a/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-a/conditions/solo/metadata.json"
+      },
+      "name": "Trace a Recorded Metric From Instrumentation to Storage"
+    },
+    {
+      "id": "java-micrometer-task-b",
+      "language": "Java",
+      "repository": "Micrometer",
+      "label": "Task B — Trace Backend Registry Configuration and Wiring",
+      "family": "mixed",
+      "promptSummary": "Mixed structural and behavioral analysis task B for Micrometer. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 43,
+          "sourceReads": 21,
+          "costUsd": 1.27,
+          "d1d2": 7,
+          "apiTimeSeconds": 208,
+          "readCalls": 26
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 33,
+          "sourceReads": 15,
+          "costUsd": 1.08,
+          "d1d2": 7,
+          "apiTimeSeconds": 228,
+          "readCalls": 15
+        },
+        "solo": {
+          "d1": 4,
+          "d2": 2,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 13,
+          "toolCalls": 75,
+          "sourceReads": 0,
+          "costUsd": 2.02,
+          "d1d2": 6,
+          "apiTimeSeconds": 420,
+          "readCalls": 1
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/java-micrometer/task-b/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-b/conditions/solo/metadata.json"
+      },
+      "name": "Trace Backend Registry Configuration and Wiring"
+    },
+    {
+      "id": "java-micrometer-task-c",
+      "language": "Java",
+      "repository": "Micrometer",
+      "label": "Task C — Trace Scheduled Metric Publishing",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task C for Micrometer. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 25,
+          "sourceReads": 18,
+          "costUsd": 0.71,
+          "d1d2": 7,
+          "apiTimeSeconds": 204,
+          "readCalls": 18
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 30,
+          "sourceReads": 13,
+          "costUsd": 0.84,
+          "d1d2": 7,
+          "apiTimeSeconds": 251,
+          "readCalls": 14
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 2,
+          "d4": 2,
+          "d5": 2,
+          "total": 11,
+          "toolCalls": 52,
+          "sourceReads": 0,
+          "costUsd": 1.18,
+          "d1d2": 5,
+          "apiTimeSeconds": 366,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/scores.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/java-micrometer/task-c/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-c/conditions/solo/metadata.json"
+      },
+      "name": "Trace Scheduled Metric Publishing"
+    },
+    {
+      "id": "java-micrometer-task-d",
+      "language": "Java",
+      "repository": "Micrometer",
+      "label": "Task D — Blast Radius and Coupling Analysis for MeterRegistry.java",
+      "family": "mixed",
+      "promptSummary": "Mixed structural analysis of MeterRegistry and its coupling profile. The full task packet and all condition records are linked below.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 34,
+          "sourceReads": 13,
+          "costUsd": 1.31,
+          "d1d2": 7,
+          "apiTimeSeconds": 317,
+          "readCalls": 14
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 2,
+          "d4": 2,
+          "d5": 2,
+          "total": 13,
+          "toolCalls": 43,
+          "sourceReads": 5,
+          "costUsd": 1.42,
+          "d1d2": 7,
+          "apiTimeSeconds": 389,
+          "readoutPrecision": {
+            "sourceReads": "unique files inferred from assessment list"
+          },
+          "readCalls": 12
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 13,
+          "toolCalls": 40,
+          "sourceReads": 0,
+          "costUsd": 1.05,
+          "d1d2": 5,
+          "apiTimeSeconds": 296,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/java-micrometer/task-d/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/java-micrometer/task-d/conditions/solo/metadata.json"
+      },
+      "finding": "PViz provided SCC membership, risk ranking, and importer-count context that source browsing could not directly reproduce.",
+      "name": "Blast Radius and Coupling Analysis for MeterRegistry.java"
+    },
+    {
+      "id": "kotlin-kotlinx-task-a",
+      "language": "Kotlin",
+      "repository": "kotlinx.coroutines",
+      "label": "Task A — Trace Coroutine Launch and Dispatch",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task A for kotlinx.coroutines. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 35,
+          "sourceReads": 15,
+          "costUsd": 1.72,
+          "d1d2": 7,
+          "apiTimeSeconds": 276,
+          "readCalls": 24
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 45,
+          "sourceReads": 20,
+          "costUsd": 1.5,
+          "d1d2": 7,
+          "apiTimeSeconds": 335,
+          "readCalls": 25
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 12,
+          "toolCalls": 61,
+          "sourceReads": 0,
+          "costUsd": 1.56,
+          "d1d2": 5,
+          "apiTimeSeconds": 615,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/scores.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/kotlin-kotlinx/task-a/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-a/conditions/solo/metadata.json"
+      },
+      "name": "Trace Coroutine Launch and Dispatch"
+    },
+    {
+      "id": "kotlin-kotlinx-task-b",
+      "language": "Kotlin",
+      "repository": "kotlinx.coroutines",
+      "label": "Task B — Trace Bridging an External Future/Callback Into a Coroutine",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task B for kotlinx.coroutines. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 18,
+          "sourceReads": 11,
+          "costUsd": 0.68,
+          "d1d2": 7,
+          "apiTimeSeconds": 177,
+          "readCalls": 11
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 24,
+          "sourceReads": 6,
+          "costUsd": 0.64,
+          "d1d2": 7,
+          "apiTimeSeconds": 190,
+          "readCalls": 6
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 12,
+          "toolCalls": 51,
+          "sourceReads": 0,
+          "costUsd": 1.13,
+          "d1d2": 5,
+          "apiTimeSeconds": 308,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/kotlin-kotlinx/task-b/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-b/conditions/solo/metadata.json"
+      },
+      "name": "Trace Bridging an External Future/Callback Into a Coroutine"
+    },
+    {
+      "id": "kotlin-kotlinx-task-c",
+      "language": "Kotlin",
+      "repository": "kotlinx.coroutines",
+      "label": "Task C — Trace Delay and Timeout Scheduling",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral analysis of delay and timeout handling. The full prompt, ground truth, and condition records are linked below.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 2,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 13,
+          "toolCalls": 41,
+          "sourceReads": 17,
+          "costUsd": 0.95,
+          "d1d2": 6,
+          "apiTimeSeconds": 284,
+          "readoutPrecision": {
+            "sourceReads": "assessment lists 16 source files but enumerates 17 including tests"
+          },
+          "readCalls": 16
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 27,
+          "sourceReads": 12,
+          "costUsd": 0.74,
+          "d1d2": 7,
+          "apiTimeSeconds": 247,
+          "readCalls": 10
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 12,
+          "toolCalls": 33,
+          "sourceReads": 0,
+          "costUsd": 0.98,
+          "d1d2": 5,
+          "apiTimeSeconds": 337,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/kotlin-kotlinx/task-c/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-c/conditions/solo/metadata.json"
+      },
+      "finding": "PViz surfaced selects/OnTimeout.kt, a decisive source file the Raw condition did not reach through its keyword inventory.",
+      "name": "Trace Delay and Timeout Scheduling"
+    },
+    {
+      "id": "kotlin-kotlinx-task-d",
+      "language": "Kotlin",
+      "repository": "kotlinx.coroutines",
+      "label": "Task D — Blast Radius and Coupling Analysis for Job.kt",
+      "family": "structural_native",
+      "promptSummary": "Structural blast-radius analysis centered on Job.kt. The full task packet and all condition records are linked below.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 2,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 13,
+          "toolCalls": 56,
+          "sourceReads": 21,
+          "costUsd": 1.22,
+          "d1d2": 6,
+          "apiTimeSeconds": 330,
+          "readCalls": 2
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 55,
+          "sourceReads": 14,
+          "costUsd": 1.21,
+          "d1d2": 7,
+          "apiTimeSeconds": 339,
+          "readCalls": 11
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 13,
+          "toolCalls": 43,
+          "sourceReads": 0,
+          "costUsd": 1.2,
+          "d1d2": 5,
+          "apiTimeSeconds": 358,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/scores.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/kotlin-kotlinx/task-d/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/kotlin-kotlinx/task-d/conditions/solo/metadata.json"
+      },
+      "finding": "The bundle exposed the distinction between scc_runtime = 0 and scc_size = 112, separating runtime coupling from broader conceptual entanglement.",
+      "name": "Blast Radius and Coupling Analysis for Job.kt"
+    },
+    {
+      "id": "python-textual-task-a",
+      "language": "Python",
+      "repository": "Textual",
+      "label": "Task A — Trace a Key Press From Input to Widget Re-render",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task A for Textual. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 2,
+          "d4": 2,
+          "d5": 2,
+          "total": 13,
+          "toolCalls": 94,
+          "sourceReads": 20,
+          "costUsd": 2.77,
+          "d1d2": 7,
+          "apiTimeSeconds": 564,
+          "readCalls": 37
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 57,
+          "sourceReads": 14,
+          "costUsd": 1.83,
+          "d1d2": 7,
+          "apiTimeSeconds": 476,
+          "readCalls": 26
+        },
+        "solo": {
+          "d1": 2,
+          "d2": 1,
+          "d3": 2,
+          "d4": 3,
+          "d5": 2,
+          "total": 10,
+          "toolCalls": 35,
+          "sourceReads": 0,
+          "costUsd": 1.34,
+          "d1d2": 3,
+          "apiTimeSeconds": 365,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/python-textual/task-a/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-a/conditions/solo/metadata.json"
+      },
+      "name": "Trace a Key Press From Input to Widget Re-render"
+    },
+    {
+      "id": "python-textual-task-b",
+      "language": "Python",
+      "repository": "Textual",
+      "label": "Task B — Trace CSS-like Styling From Declaration to Applied Rendering",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task B for Textual. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 54,
+          "sourceReads": 19,
+          "costUsd": 1.72,
+          "d1d2": 7,
+          "apiTimeSeconds": 280,
+          "readCalls": 31
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 48,
+          "sourceReads": 15,
+          "costUsd": 1.65,
+          "d1d2": 7,
+          "apiTimeSeconds": 313,
+          "readCalls": 28
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 12,
+          "toolCalls": 47,
+          "sourceReads": 0,
+          "costUsd": 1.53,
+          "d1d2": 5,
+          "apiTimeSeconds": 538,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/scores.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/python-textual/task-b/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-b/conditions/solo/metadata.json"
+      },
+      "name": "Trace CSS-like Styling From Declaration to Applied Rendering"
+    },
+    {
+      "id": "python-textual-task-c",
+      "language": "Python",
+      "repository": "Textual",
+      "label": "Task C — Trace Timer-Based Scheduled Callbacks",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task C for Textual. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 27,
+          "sourceReads": 11,
+          "costUsd": 0.58,
+          "d1d2": 7,
+          "apiTimeSeconds": 136,
+          "readCalls": 12
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 43,
+          "sourceReads": 9,
+          "costUsd": 0.87,
+          "d1d2": 7,
+          "apiTimeSeconds": 240,
+          "readCalls": 20
+        },
+        "solo": {
+          "d1": 2,
+          "d2": 1,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 10,
+          "toolCalls": 56,
+          "sourceReads": 0,
+          "costUsd": 1.47,
+          "d1d2": 3,
+          "apiTimeSeconds": 437,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/python-textual/task-c/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-c/conditions/solo/metadata.json"
+      },
+      "name": "Trace Timer-Based Scheduled Callbacks"
+    },
+    {
+      "id": "python-textual-task-d",
+      "language": "Python",
+      "repository": "Textual",
+      "label": "Task D — Blast Radius and Coupling Analysis for app.py",
+      "family": "mixed",
+      "promptSummary": "Mixed structural and behavioral analysis centered on Textual's app.py. The full task packet and all condition records are linked below.",
+      "scores": {
+        "raw": {
+          "d1": 3,
+          "d2": 3,
+          "d3": 2,
+          "d4": 3,
+          "d5": 2,
+          "total": 13,
+          "toolCalls": 61,
+          "sourceReads": 15,
+          "costUsd": 1.6,
+          "d1d2": 6,
+          "apiTimeSeconds": 374,
+          "readCalls": 34
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 58,
+          "sourceReads": 4,
+          "costUsd": 1.85,
+          "d1d2": 7,
+          "apiTimeSeconds": 460,
+          "readCalls": 15
+        },
+        "solo": {
+          "d1": 2,
+          "d2": 2,
+          "d3": 2,
+          "d4": 2,
+          "d5": 2,
+          "total": 10,
+          "toolCalls": 43,
+          "sourceReads": 0,
+          "costUsd": 1.17,
+          "d1d2": 4,
+          "apiTimeSeconds": 418,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/python-textual/task-d/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/python-textual/task-d/conditions/solo/metadata.json"
+      },
+      "finding": "PViz provided the correct 679-importer count; the Raw condition substantially undercounted via a narrower grep scope.",
+      "name": "Blast Radius and Coupling Analysis for app.py"
+    },
+    {
+      "id": "ruby-huginn-task-a",
+      "language": "Ruby",
+      "repository": "Huginn",
+      "label": "Task A — Trace Event Propagation Between Agents",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task A for Huginn. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 29,
+          "sourceReads": 15,
+          "costUsd": 0.58,
+          "d1d2": 7,
+          "apiTimeSeconds": 201,
+          "readCalls": 15
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 34,
+          "sourceReads": 12,
+          "costUsd": 0.75,
+          "d1d2": 7,
+          "apiTimeSeconds": 210,
+          "readoutPrecision": {
+            "sourceReads": "approximate"
+          },
+          "readCalls": 10
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 12,
+          "toolCalls": 69,
+          "sourceReads": 0,
+          "costUsd": 1.75,
+          "d1d2": 5,
+          "apiTimeSeconds": 437,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/ruby-huginn/task-a/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-a/conditions/solo/metadata.json"
+      },
+      "name": "Trace Event Propagation Between Agents"
+    },
+    {
+      "id": "ruby-huginn-task-b",
+      "language": "Ruby",
+      "repository": "Huginn",
+      "label": "Task B — Trace Inbound WebHook Handling",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task B for Huginn. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 34,
+          "sourceReads": 12,
+          "costUsd": 0.72,
+          "d1d2": 7,
+          "apiTimeSeconds": 239,
+          "readCalls": 13
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 37,
+          "sourceReads": 10,
+          "costUsd": 0.83,
+          "d1d2": 7,
+          "apiTimeSeconds": 245,
+          "readCalls": 13
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 12,
+          "toolCalls": 45,
+          "sourceReads": 0,
+          "costUsd": 1.28,
+          "d1d2": 5,
+          "apiTimeSeconds": 388,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/ruby-huginn/task-b/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-b/conditions/solo/metadata.json"
+      },
+      "name": "Trace Inbound WebHook Handling"
+    },
+    {
+      "id": "ruby-huginn-task-c",
+      "language": "Ruby",
+      "repository": "Huginn",
+      "label": "Task C — Trace Scheduled Agent Execution",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task C for Huginn. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 52,
+          "sourceReads": 22,
+          "costUsd": 0.87,
+          "d1d2": 7,
+          "apiTimeSeconds": 215,
+          "readCalls": 25
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 1,
+          "d5": 2,
+          "total": 13,
+          "toolCalls": 63,
+          "sourceReads": 20,
+          "costUsd": 1.3,
+          "d1d2": 7,
+          "apiTimeSeconds": 371,
+          "readoutPrecision": {
+            "sourceReads": "approximate"
+          },
+          "readCalls": 26
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 12,
+          "toolCalls": 52,
+          "sourceReads": 0,
+          "costUsd": 1.56,
+          "d1d2": 5,
+          "apiTimeSeconds": 392,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/ruby-huginn/task-c/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-c/conditions/solo/metadata.json"
+      },
+      "name": "Trace Scheduled Agent Execution"
+    },
+    {
+      "id": "ruby-huginn-task-d",
+      "language": "Ruby",
+      "repository": "Huginn",
+      "label": "Task D — Blast Radius and Coupling Analysis for agent.rb",
+      "family": "mixed",
+      "promptSummary": "Mixed structural and behavioral analysis task D for Huginn. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 55,
+          "sourceReads": 25,
+          "costUsd": 1.19,
+          "d1d2": 7,
+          "apiTimeSeconds": 298,
+          "readoutPrecision": {
+            "sourceReads": "approximate"
+          },
+          "readCalls": 25
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 35,
+          "sourceReads": 14,
+          "costUsd": 0.93,
+          "d1d2": 7,
+          "apiTimeSeconds": 271,
+          "readCalls": 18
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 13,
+          "toolCalls": 33,
+          "sourceReads": 0,
+          "costUsd": 0.87,
+          "d1d2": 5,
+          "apiTimeSeconds": 291,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/ruby-huginn/task-d/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/ruby-huginn/task-d/conditions/solo/metadata.json"
+      },
+      "name": "Blast Radius and Coupling Analysis for agent.rb"
+    },
+    {
+      "id": "rust-ripgrep-task-a",
+      "language": "Rust",
+      "repository": "ripgrep",
+      "label": "Task A — Trace Pattern Search End-to-End",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task A for ripgrep. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 39,
+          "sourceReads": 19,
+          "costUsd": 1.6,
+          "d1d2": 7,
+          "apiTimeSeconds": 217,
+          "readCalls": 28
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 43,
+          "sourceReads": 15,
+          "costUsd": 1.42,
+          "d1d2": 7,
+          "apiTimeSeconds": 257,
+          "readCalls": 28
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 1,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 12,
+          "toolCalls": 39,
+          "sourceReads": 0,
+          "costUsd": 1.15,
+          "d1d2": 4,
+          "apiTimeSeconds": 350,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/scores.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/rust-ripgrep/task-a/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-a/conditions/solo/metadata.json"
+      },
+      "name": "Trace Pattern Search End-to-End"
+    },
+    {
+      "id": "rust-ripgrep-task-b",
+      "language": "Rust",
+      "repository": "ripgrep",
+      "label": "Task B — Trace a CLI Flag Through to Search Behavior",
+      "family": "mixed",
+      "promptSummary": "Mixed structural and behavioral analysis task B for ripgrep. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 3,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 32,
+          "sourceReads": 11,
+          "costUsd": 1.19,
+          "d1d2": 6,
+          "apiTimeSeconds": 249,
+          "readCalls": 21
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 37,
+          "sourceReads": 10,
+          "costUsd": 1.23,
+          "d1d2": 7,
+          "apiTimeSeconds": 229,
+          "readCalls": 19
+        },
+        "solo": {
+          "d1": 2,
+          "d2": 1,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 10,
+          "toolCalls": 52,
+          "sourceReads": 0,
+          "costUsd": 1.3,
+          "d1d2": 3,
+          "apiTimeSeconds": 372,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/scores.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/rust-ripgrep/task-b/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-b/conditions/solo/metadata.json"
+      },
+      "name": "Trace a CLI Flag Through to Search Behavior"
+    },
+    {
+      "id": "rust-ripgrep-task-c",
+      "language": "Rust",
+      "repository": "ripgrep",
+      "label": "Task C — Trace Parallel Directory Traversal and Work Distribution",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task C for ripgrep. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 38,
+          "sourceReads": 6,
+          "costUsd": 0.85,
+          "d1d2": 7,
+          "apiTimeSeconds": 205,
+          "readCalls": 16
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 35,
+          "sourceReads": 6,
+          "costUsd": 1.08,
+          "d1d2": 7,
+          "apiTimeSeconds": 225,
+          "readCalls": 8
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 12,
+          "toolCalls": 36,
+          "sourceReads": 0,
+          "costUsd": 1.13,
+          "d1d2": 5,
+          "apiTimeSeconds": 370,
+          "readCalls": 1
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/scores.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/rust-ripgrep/task-c/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-c/conditions/solo/metadata.json"
+      },
+      "name": "Trace Parallel Directory Traversal and Work Distribution"
+    },
+    {
+      "id": "rust-ripgrep-task-d",
+      "language": "Rust",
+      "repository": "ripgrep",
+      "label": "Task D — Blast Radius and Coupling Analysis for crates/ignore/src/lib.rs",
+      "family": "mixed",
+      "promptSummary": "Mixed blast-radius analysis of ripgrep's lib.rs, including a comparison between bundle representation and source evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 52,
+          "sourceReads": 17,
+          "costUsd": 1.22,
+          "d1d2": 7,
+          "apiTimeSeconds": 253,
+          "readCalls": 28
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 39,
+          "sourceReads": 13,
+          "costUsd": 1.17,
+          "d1d2": 7,
+          "apiTimeSeconds": 406,
+          "readCalls": 13
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 2,
+          "d4": 2,
+          "d5": 2,
+          "total": 11,
+          "toolCalls": 29,
+          "sourceReads": 0,
+          "costUsd": 0.77,
+          "d1d2": 5,
+          "apiTimeSeconds": 274,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/rust-ripgrep/task-d/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/rust-ripgrep/task-d/conditions/solo/metadata.json"
+      },
+      "finding": "PViz self-audited the bundle against source, identifying three missing inter-crate edges and one false-positive edge.",
+      "name": "Blast Radius and Coupling Analysis for crates/ignore/src/lib.rs"
+    },
+    {
+      "id": "typescript-vite-task-a",
+      "language": "TypeScript",
+      "repository": "Vite",
+      "label": "Task A — Trace Module Resolution and Transform in the Dev Server",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task A for Vite. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 27,
+          "sourceReads": 16,
+          "costUsd": 1.04,
+          "d1d2": 7,
+          "apiTimeSeconds": 237,
+          "readCalls": 20
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 30,
+          "sourceReads": 11,
+          "costUsd": 0.9,
+          "d1d2": 7,
+          "apiTimeSeconds": 234,
+          "readCalls": 12
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 12,
+          "toolCalls": 46,
+          "sourceReads": 0,
+          "costUsd": 1.09,
+          "d1d2": 5,
+          "apiTimeSeconds": 315,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/scores.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/typescript-vite/task-a/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-a/conditions/solo/metadata.json"
+      },
+      "name": "Trace Module Resolution and Transform in the Dev Server"
+    },
+    {
+      "id": "typescript-vite-task-b",
+      "language": "TypeScript",
+      "repository": "Vite",
+      "label": "Task B — Trace Plugin Hook Integration Into the Build Pipeline",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task B for Vite. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 28,
+          "sourceReads": 11,
+          "costUsd": 1,
+          "d1d2": 7,
+          "apiTimeSeconds": 173,
+          "readCalls": 15
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 31,
+          "sourceReads": 10,
+          "costUsd": 1.34,
+          "d1d2": 7,
+          "apiTimeSeconds": 255,
+          "readCalls": 18
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 2,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 12,
+          "toolCalls": 47,
+          "sourceReads": 0,
+          "costUsd": 1.06,
+          "d1d2": 5,
+          "apiTimeSeconds": 329,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/scores.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/typescript-vite/task-b/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-b/conditions/solo/metadata.json"
+      },
+      "name": "Trace Plugin Hook Integration Into the Build Pipeline"
+    },
+    {
+      "id": "typescript-vite-task-c",
+      "language": "TypeScript",
+      "repository": "Vite",
+      "label": "Task C — Trace Hot Module Replacement (HMR) on File Change",
+      "family": "behavioral_semantic",
+      "promptSummary": "Behavioral and semantic analysis task C for Vite. Open the full task packet for the exact question, ground truth, and condition evidence.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 26,
+          "sourceReads": 16,
+          "costUsd": 1.18,
+          "d1d2": 7,
+          "apiTimeSeconds": 264,
+          "readCalls": 19
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 29,
+          "sourceReads": 10,
+          "costUsd": 1.06,
+          "d1d2": 7,
+          "apiTimeSeconds": 272,
+          "readCalls": 14
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 1,
+          "d3": 3,
+          "d4": 1,
+          "d5": 2,
+          "total": 10,
+          "toolCalls": 67,
+          "sourceReads": 0,
+          "costUsd": 1.66,
+          "d1d2": 4,
+          "apiTimeSeconds": 575,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/typescript-vite/task-c/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-c/conditions/solo/metadata.json"
+      },
+      "name": "Trace Hot Module Replacement (HMR) on File Change"
+    },
+    {
+      "id": "typescript-vite-task-d",
+      "language": "TypeScript",
+      "repository": "Vite",
+      "label": "Task D — Blast Radius and Coupling Analysis for packages/vite/src/node/config.ts",
+      "family": "mixed",
+      "promptSummary": "Mixed blast-radius and coupling analysis for Vite's config.ts. The full task packet and all condition records are linked below.",
+      "scores": {
+        "raw": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 15,
+          "toolCalls": 56,
+          "sourceReads": 18,
+          "costUsd": 1.63,
+          "d1d2": 7,
+          "apiTimeSeconds": 363,
+          "readCalls": 34
+        },
+        "pviz": {
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "d4": 2,
+          "d5": 2,
+          "total": 14,
+          "toolCalls": 64,
+          "sourceReads": 11,
+          "costUsd": 1.9,
+          "d1d2": 7,
+          "apiTimeSeconds": 594,
+          "readCalls": 20
+        },
+        "solo": {
+          "d1": 3,
+          "d2": 1,
+          "d3": 3,
+          "d4": 3,
+          "d5": 2,
+          "total": 12,
+          "toolCalls": 45,
+          "sourceReads": 0,
+          "costUsd": 1.03,
+          "d1d2": 4,
+          "apiTimeSeconds": 305,
+          "readCalls": 0
+        }
+      },
+      "artifacts": {
+        "Prompt": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/prompt.md",
+        "Ground truth": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/ground-truth.md",
+        "Assessment": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/assessment.md",
+        "Scores": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/scores.md",
+        "Anomalies": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/anomalies.md",
+        "Task methodology": "/showcases/2026-06-repository-context-strategies/methodology/task-wide/typescript-vite/task-d/CLAUDE.md",
+        "Raw transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/conditions/raw/transcript.jsonl",
+        "Raw metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/conditions/raw/metadata.json",
+        "PViz transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/conditions/pviz/transcript.jsonl",
+        "PViz metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/conditions/pviz/metadata.json",
+        "Solo transcript": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/conditions/solo/transcript.jsonl",
+        "Solo metadata": "/showcases/2026-06-repository-context-strategies/evidence/tasks/typescript-vite/task-d/conditions/solo/metadata.json"
+      },
+      "finding": "PViz added SCC and transitive-dependent context, but repeated bundle parsing imposed known efficiency overhead.",
+      "name": "Blast Radius and Coupling Analysis for packages/vite/src/node/config.ts"
+    }
+  ],
+  "downloads": [
+      {
+        "label": "Evaluation evidence manifest",
+        "href": "/showcases/2026-06-repository-context-strategies/evidence/evidence-manifest.json",
+        "description": "Index of the 28 task packets, 84 condition transcripts, metadata, and associated archive artifacts.",
+        "format": "JSON",
+        "category": "analysis"
+      },
+      {
+        "label": "Cross-language summary",
+        "href": "/showcases/2026-06-repository-context-strategies/summaries/cross-language-summary.pdf",
+        "description": "Aggregate scoring, task-family analysis, contribution patterns, anomalies, and methodology notes.",
+        "format": "PDF",
+        "category": "analysis"
+      },
+      {
+        "label": "Go summary",
+        "href": "/showcases/2026-06-repository-context-strategies/summaries/go-caddy.pdf",
+        "description": "Per-language findings, task-family breakdown, and anomaly notes for Caddy.",
+        "format": "PDF",
+        "category": "analysis"
+      },
+      {
+        "label": "Java summary",
+        "href": "/showcases/2026-06-repository-context-strategies/summaries/java-micrometer.pdf",
+        "description": "Per-language findings, task-family breakdown, and anomaly notes for Micrometer.",
+        "format": "PDF",
+        "category": "analysis"
+      },
+      {
+        "label": "Kotlin summary",
+        "href": "/showcases/2026-06-repository-context-strategies/summaries/kotlin-kotlinx.pdf",
+        "description": "Per-language findings, task-family breakdown, and anomaly notes for kotlinx.coroutines.",
+        "format": "PDF",
+        "category": "analysis"
+      },
+      {
+        "label": "Python summary",
+        "href": "/showcases/2026-06-repository-context-strategies/summaries/python-textual.pdf",
+        "description": "Per-language findings, task-family breakdown, and anomaly notes for Textual.",
+        "format": "PDF",
+        "category": "analysis"
+      },
+      {
+        "label": "Ruby summary",
+        "href": "/showcases/2026-06-repository-context-strategies/summaries/ruby-huginn.pdf",
+        "description": "Per-language findings, task-family breakdown, and anomaly notes for Huginn.",
+        "format": "PDF",
+        "category": "analysis"
+      },
+      {
+        "label": "Rust summary",
+        "href": "/showcases/2026-06-repository-context-strategies/summaries/rust-ripgrep.pdf",
+        "description": "Per-language findings, task-family breakdown, and anomaly notes for ripgrep.",
+        "format": "PDF",
+        "category": "analysis"
+      },
+      {
+        "label": "TypeScript summary",
+        "href": "/showcases/2026-06-repository-context-strategies/summaries/typescript-vite.pdf",
+        "description": "Per-language findings, task-family breakdown, and anomaly notes for Vite.",
+        "format": "PDF",
+        "category": "analysis"
+      },
+      {
+        "label": "Showcase methodology",
+        "href": "/showcases/2026-06-repository-context-strategies/methodology/showcase-wide/CLAUDE.md",
+        "description": "Shared instructions and methodological context for the evaluation.",
+        "format": "Markdown",
+        "category": "methodology"
+      },
+      {
+        "label": "Assessment skill",
+        "href": "/showcases/2026-06-repository-context-strategies/methodology/showcase-wide/skills/assess-task.md",
+        "description": "The skill file used to assess each condition answer against the ground-truth card.",
+        "format": "Markdown",
+        "category": "methodology"
+      },
+      {
+        "label": "Scoring skill",
+        "href": "/showcases/2026-06-repository-context-strategies/methodology/showcase-wide/skills/score-task.md",
+        "description": "The skill file used to assign D1–D5 scores to each assessed condition.",
+        "format": "Markdown",
+        "category": "methodology"
+      },
+      {
+        "label": "Language synthesis skill",
+        "href": "/showcases/2026-06-repository-context-strategies/methodology/showcase-wide/skills/synthesize-language.md",
+        "description": "The skill file used to synthesize per-language findings across the four tasks.",
+        "format": "Markdown",
+        "category": "methodology"
+      },
+      {
+        "label": "Go methodology",
+        "href": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/go-caddy/CLAUDE.md",
+        "description": "Language-wide instructions and task context for the Caddy repository.",
+        "format": "Markdown",
+        "category": "methodology"
+      },
+      {
+        "label": "Java methodology",
+        "href": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/java-micrometer/CLAUDE.md",
+        "description": "Language-wide instructions and task context for the Micrometer repository.",
+        "format": "Markdown",
+        "category": "methodology"
+      },
+      {
+        "label": "Kotlin methodology",
+        "href": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/kotlin-kotlinx/CLAUDE.md",
+        "description": "Language-wide instructions and task context for the kotlinx.coroutines repository.",
+        "format": "Markdown",
+        "category": "methodology"
+      },
+      {
+        "label": "Python methodology",
+        "href": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/python-textual/CLAUDE.md",
+        "description": "Language-wide instructions and task context for the Textual repository.",
+        "format": "Markdown",
+        "category": "methodology"
+      },
+      {
+        "label": "Ruby methodology",
+        "href": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/ruby-huginn/CLAUDE.md",
+        "description": "Language-wide instructions and task context for the Huginn repository.",
+        "format": "Markdown",
+        "category": "methodology"
+      },
+      {
+        "label": "Rust methodology",
+        "href": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/rust-ripgrep/CLAUDE.md",
+        "description": "Language-wide instructions and task context for the ripgrep repository.",
+        "format": "Markdown",
+        "category": "methodology"
+      },
+      {
+        "label": "TypeScript methodology",
+        "href": "/showcases/2026-06-repository-context-strategies/methodology/language-wide/typescript-vite/CLAUDE.md",
+        "description": "Language-wide instructions and task context for the Vite repository.",
+        "format": "Markdown",
+        "category": "methodology"
+      },
+      {
+        "label": "Go bundle",
+        "href": "/showcases/2026-06-repository-context-strategies/inputs/go-caddy/caddy_bundle_standard.json",
+        "description": "PViz dependency bundle for caddyserver/caddy.",
+        "format": "JSON",
+        "category": "bundles"
+      },
+      {
+        "label": "Java bundle",
+        "href": "/showcases/2026-06-repository-context-strategies/inputs/java-micrometer/micrometer_bundle_standard.json",
+        "description": "PViz dependency bundle for micrometer-metrics/micrometer.",
+        "format": "JSON",
+        "category": "bundles"
+      },
+      {
+        "label": "Kotlin bundle",
+        "href": "/showcases/2026-06-repository-context-strategies/inputs/kotlin-kotlinx/kotlinx_bundle_standard.json",
+        "description": "PViz dependency bundle for Kotlin/kotlinx.coroutines.",
+        "format": "JSON",
+        "category": "bundles"
+      },
+      {
+        "label": "Python bundle",
+        "href": "/showcases/2026-06-repository-context-strategies/inputs/python-textual/textual_bundle_standard.json",
+        "description": "PViz dependency bundle for Textualize/textual.",
+        "format": "JSON",
+        "category": "bundles"
+      },
+      {
+        "label": "Ruby bundle",
+        "href": "/showcases/2026-06-repository-context-strategies/inputs/ruby-huginn/huginn_bundle_standard.json",
+        "description": "PViz dependency bundle for huginn/huginn.",
+        "format": "JSON",
+        "category": "bundles"
+      },
+      {
+        "label": "Rust bundle",
+        "href": "/showcases/2026-06-repository-context-strategies/inputs/rust-ripgrep/ripgrep_bundle_standard.json",
+        "description": "PViz dependency bundle for BurntSushi/ripgrep.",
+        "format": "JSON",
+        "category": "bundles"
+      },
+      {
+        "label": "TypeScript bundle",
+        "href": "/showcases/2026-06-repository-context-strategies/inputs/typescript-vite/vite_bundle_standard.json",
+        "description": "PViz dependency bundle for vitejs/vite.",
+        "format": "JSON",
+        "category": "bundles"
+      }
+  ],
+  "scoreDataStatus": {
+    "level": "complete-dimensions",
+    "description": "All 28 task-condition score cards now include canonical D1-D5, D1+D2, and total values from the task-level SCORES.md records. Tool calls, source reads, and cost remain populated only where explicitly available in the score card.",
+    "aggregateReconciliation": "Task-level score cards sum to Raw D1+D2 = 192/196, PViz = 196/196, and Solo = 131/196. This corrects the earlier cross-language-summary Raw D1+D2 value of 191/196, which conflicts with the individual Kotlin task score cards (A=7, B=7, C=6, D=6; 26 total).",
+    "operationalReadouts": {
+      "status": "complete-with-metric-distinction",
+      "coveredSessions": {
+        "toolCalls": 84,
+        "readCalls": 84,
+        "sourceReads": 84,
+        "costUsd": 84,
+        "apiTimeSeconds": 84
+      },
+      "totalSessions": 84,
+      "source": "Canonical transcripts and metadata for toolCalls, readCalls, costUsd, and apiTimeSeconds; existing task-level assessment records for deduplicated sourceReads.",
+      "notes": [
+        "API time is a readout, not an evaluation dimension and not an input to D4 scoring.",
+        "readCalls is not interchangeable with sourceReads: it is a non-deduplicated transcript tool metric.",
+        "The previous partial operational-readout coverage block has been superseded by the canonical extraction."
+      ]
+    }
+  },
+  "operationalReadoutDefinitions": {
+    "toolCalls": "Total recorded session tool invocations from the canonical JSONL transcript, including failed attempts and retries.",
+    "readCalls": "Recorded Read-tool invocations from the canonical JSONL transcript. This includes non-repository reads when they occurred and is not deduplicated.",
+    "sourceReads": "Distinct repository source or test files opened during the session; repeated reads of the same file count once. This is a separately maintained, deduplicated metric and is not derived from readCalls.",
+    "costUsd": "Harness-reported API cost in USD from canonical session metadata.",
+    "apiTimeSeconds": "Harness-reported API processing duration in seconds from canonical session metadata. Wall-clock duration is intentionally excluded."
+  },
+  "operationalReadoutStatus": {
+    "status": "complete-with-metric-distinction",
+    "source": "Canonical JSONL transcripts and session metadata for toolCalls, readCalls, costUsd, and apiTimeSeconds; task-level assessment data for deduplicated sourceReads.",
+    "scope": {
+      "tasks": 28,
+      "conditions": 3,
+      "sessionRows": 84
+    },
+    "coverage": {
+      "toolCalls": 84,
+      "readCalls": 84,
+      "sourceReads": 84,
+      "costUsd": 84,
+      "apiTimeSeconds": 84
+    },
+    "notes": [
+      "readCalls is the transcript-derived count of Read tool invocations and may include bundle, cache, or other non-repository reads.",
+      "sourceReads remains the separately maintained count of distinct repository source or test files opened; do not substitute readCalls for sourceReads.",
+      "API time excludes wall-clock idle time.",
+      "Go/Caddy Tasks A and B were collected in the pre-fix harness era; their cost figures may be affected by the documented cache-read token accounting issue, while their API-time values are not."
+    ]
+  }
+}

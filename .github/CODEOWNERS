@@ -1,0 +1,23 @@
+# Placeholder replaced when the repository is exported: @mikebmac86 is the maintainer's GitHub account.
+# Every change needs the owner's review; the paths below name the code whose failure would be a security problem.
+*                                   @mikebmac86
+/LICENSE                            @mikebmac86
+/NOTICE                             @mikebmac86
+/CLA.md                             @mikebmac86
+/SECURITY.md                        @mikebmac86
+/.github/                           @mikebmac86
+/deploy/                            @mikebmac86
+/backend/Dockerfile                 @mikebmac86
+/frontend/Dockerfile                @mikebmac86
+/backend/security.py                @mikebmac86
+/backend/deps.py                    @mikebmac86
+/backend/api/auth.py                @mikebmac86
+/backend/api/admin.py               @mikebmac86
+/backend/services/git_safe.py       @mikebmac86
+/backend/services/repo_clone.py     @mikebmac86
+/backend/services/repo_providers.py @mikebmac86
+/backend/services/job_secrets.py    @mikebmac86
+/backend/services/sandbox_launcher.py @mikebmac86
+/backend/services/analyzer_sandbox.py @mikebmac86
+/backend/services/origin_check.py   @mikebmac86
+/backend/services/rate_limit.py     @mikebmac86

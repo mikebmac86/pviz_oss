@@ -1,0 +1,3782 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "call_diagnostics",
+  "generated_at": "2026-12-12T13:16:52.605873+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "tokio",
+    "node_count": 814,
+    "edge_count": 4134
+  },
+  "params": {
+    "command": "call-diagnostics",
+    "language": null,
+    "status": [
+      "RESOLVED_INTERNAL"
+    ],
+    "reason": null,
+    "symbol": "tokio/src/task/spawn.rs#spawn",
+    "match": "exact",
+    "identity_only": false,
+    "max_rows": 200,
+    "diagnostics_source": "auto"
+  },
+  "result": {
+    "schema": "pviz.slice.call_diagnostics.v1",
+    "format": {
+      "encoding": "call-diagnostics",
+      "notes": [
+        "UNRESOLVED/AMBIGUOUS/EXTERNAL rows are call_graph.diagnostics samples; RESOLVED_INTERNAL rows are aggregated caller->callee call_graph.edges (summary.count_units; opt-in: --status all).",
+        "dispatch_owner names the interface/owner of a dynamic-dispatch site; possible_callee_symbols are POSSIBLE targets, never resolved edges; external_symbol/external_source give a proven external callee identity.",
+        "Symbol matching (shared with symbol-detail): identity fields match on the full id, the qualified name after '<file>#', or -- for unqualified queries only -- the trailing member leaf; callee_name matches only as 'spelling'. rows[].match_basis names each matching field and its basis.",
+        "PVIZ-236: Go package-level initializers call as '<file>#<pkgvar:NAME>'; query the exact qualified '<pkgvar:NAME>' (query_suggestions offers it for a bare name).",
+        "bundle_coverage.*.bundle_sampled / bundle_truncated: the bundle itself is bounded; summary.rows_truncated: this output is bounded by --max-rows.",
+        "PVIZ-231: with the bundle's full-population sidecar present (diagnostics_population.state 'used'), UNRESOLVED/AMBIGUOUS/EXTERNAL rows are EVERY call site (bundle_coverage.*.rows_source 'sidecar', rows_complete); otherwise they are the bundle samples (rows_source 'bundle_sample')."
+      ]
+    },
+    "filters": {
+      "language": [],
+      "status": [
+        "RESOLVED_INTERNAL"
+      ],
+      "reason": [],
+      "symbol": "tokio/src/task/spawn.rs#spawn",
+      "match": "exact",
+      "identity_only": false,
+      "diagnostics_source": "auto"
+    },
+    "summary": {
+      "rows_source": "bundle",
+      "rows_in_bundle_scope": 11736,
+      "rows_in_source_scope": 11736,
+      "rows_matched": 285,
+      "rows_emitted": 200,
+      "rows_total": 285,
+      "rows_truncated": true,
+      "max_rows": 200,
+      "resolved_internal_rows": 285,
+      "resolved_internal_call_sites_total": 367,
+      "resolved_internal_incoming_rows": 283,
+      "resolved_internal_incoming_call_sites_total": 363,
+      "count_units": "*_rows: aggregated caller->callee rows; *_call_sites_total: concrete call sites = sum(call_site_count), not len(lines)",
+      "rows_with_external_symbol": 0,
+      "rows_with_dispatch_owner": 0,
+      "rows_with_possible_callees": 0
+    },
+    "bundle_coverage": {
+      "RESOLVED_INTERNAL": {
+        "call_sites_total": 14893,
+        "edge_rows_in_bundle": 11736,
+        "bundle_truncated": false
+      }
+    },
+    "diagnostics_population": {
+      "state": "not_published"
+    },
+    "by_status": {
+      "RESOLVED_INTERNAL": 285
+    },
+    "by_status_total": 1,
+    "by_status_truncated": false,
+    "by_language": {
+      "rust": 285
+    },
+    "by_language_total": 1,
+    "by_language_truncated": false,
+    "by_reason": {
+      "rust_reexported_function_call": 283,
+      "rust_reexported_type_assoc_fn_call": 1,
+      "rust_same_file_function_call": 1
+    },
+    "by_reason_total": 3,
+    "by_reason_truncated": false,
+    "rows": [
+      {
+        "language": "rust",
+        "caller_file": "benches/net_accept.rs",
+        "caller_symbol": "benches/net_accept.rs#spawned",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          104
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/net_accept.rs",
+        "caller_symbol": "benches/net_accept.rs#task_per_conn",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          124
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/net_accept.rs",
+        "caller_symbol": "benches/net_accept.rs#live",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 3,
+        "lines": [
+          234,
+          239,
+          258
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/rt_current_thread.rs",
+        "caller_symbol": "benches/rt_current_thread.rs#rt_curr_spawn_many_local",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          19
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/rt_current_thread.rs",
+        "caller_symbol": "benches/rt_current_thread.rs#{fn rt_curr_spawn_many_remote_busy}.iter",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          57
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/rt_multi_threaded.rs",
+        "caller_symbol": "benches/rt_multi_threaded.rs#rt_multi_spawn_many_local",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          34
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/rt_multi_threaded.rs",
+        "caller_symbol": "benches/rt_multi_threaded.rs#{fn rt_multi_spawn_many_remote_busy2}.iter",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          117
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/rt_multi_threaded.rs",
+        "caller_symbol": "benches/rt_multi_threaded.rs#rt_multi_ping_pong",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 3,
+        "lines": [
+          189,
+          194,
+          198
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/rt_multi_threaded.rs",
+        "caller_symbol": "benches/rt_multi_threaded.rs#{fn rt_multi_chained_spawn}.iter",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          226
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/rt_multi_threaded.rs",
+        "caller_symbol": "benches/rt_multi_threaded.rs#rt_multi_chained_spawn",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          240
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/spawn.rs",
+        "caller_symbol": "benches/spawn.rs#basic_scheduler_spawn",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          32
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/spawn.rs",
+        "caller_symbol": "benches/spawn.rs#basic_scheduler_spawn10",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          47
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/spawn.rs",
+        "caller_symbol": "benches/spawn.rs#threaded_scheduler_spawn",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          63
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/spawn.rs",
+        "caller_symbol": "benches/spawn.rs#threaded_scheduler_spawn10",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          78
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/sync_mpsc.rs",
+        "caller_symbol": "benches/sync_mpsc.rs#contention_bounded",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          61
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/sync_mpsc.rs",
+        "caller_symbol": "benches/sync_mpsc.rs#contention_bounded_recv_many",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          86
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/sync_mpsc.rs",
+        "caller_symbol": "benches/sync_mpsc.rs#contention_bounded_full",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          113
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/sync_mpsc.rs",
+        "caller_symbol": "benches/sync_mpsc.rs#contention_bounded_full_recv_many",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          138
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/sync_mpsc.rs",
+        "caller_symbol": "benches/sync_mpsc.rs#contention_unbounded",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          165
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/sync_mpsc.rs",
+        "caller_symbol": "benches/sync_mpsc.rs#contention_unbounded_recv_many",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          190
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/sync_mpsc_oneshot.rs",
+        "caller_symbol": "benches/sync_mpsc_oneshot.rs#request_reply",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          28
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/sync_watch.rs",
+        "caller_symbol": "benches/sync_watch.rs#contention_resubscribe",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          57
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/time_timeout.rs",
+        "caller_symbol": "benches/time_timeout.rs#spawn_timeout_job",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          53
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "benches/time_timeout.rs",
+        "caller_symbol": "benches/time_timeout.rs#spawn_sleep_job",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          90
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "examples/chat.rs",
+        "caller_symbol": "examples/chat.rs#main",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          92
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "examples/dump.rs",
+        "caller_symbol": "examples/dump.rs#main",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          75,
+          76
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "examples/echo-tcp.rs",
+        "caller_symbol": "examples/echo-tcp.rs#main",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          60
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "examples/named-pipe-multi-client.rs",
+        "caller_symbol": "examples/named-pipe-multi-client.rs#windows_main",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 3,
+        "lines": [
+          23,
+          39,
+          53
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "examples/named-pipe-ready.rs",
+        "caller_symbol": "examples/named-pipe-ready.rs#windows_main",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          12,
+          75
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "examples/named-pipe.rs",
+        "caller_symbol": "examples/named-pipe.rs#windows_main",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          13,
+          25
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "examples/print_each_packet.rs",
+        "caller_symbol": "examples/print_each_packet.rs#main",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          91
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "examples/proxy.rs",
+        "caller_symbol": "examples/proxy.rs#main",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          48
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "examples/tinydb.rs",
+        "caller_symbol": "examples/tinydb.rs#main",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          117
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "examples/tinyhttp.rs",
+        "caller_symbol": "examples/tinyhttp.rs#main",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          38
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tests-integration/src/bin/test-mem.rs",
+        "caller_symbol": "tests-integration/src/bin/test-mem.rs#main",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tests-integration/tests/macros_main.rs",
+        "caller_symbol": "tests-integration/tests/macros_main.rs#spawning",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tests-integration/tests/rt_yield.rs",
+        "caller_symbol": "tests-integration/tests/rt_yield.rs#spawn_send",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          7
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio-stream/tests/watch.rs",
+        "caller_symbol": "tokio-stream/tests/watch.rs#watch_stream_message_not_twice",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          24
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio-util/src/task/join_queue.rs",
+        "caller_symbol": "tokio-util/src/task/join_queue.rs#JoinQueue < T >.spawn",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          69
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio-util/src/task/task_tracker.rs",
+        "caller_symbol": "tokio-util/src/task/task_tracker.rs#TaskTracker.spawn",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          386
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio-util/tests/abort_on_drop.rs",
+        "caller_symbol": "tokio-util/tests/abort_on_drop.rs#aborts_task_on_drop",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          7
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio-util/tests/abort_on_drop.rs",
+        "caller_symbol": "tokio-util/tests/abort_on_drop.rs#aborts_task_directly",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          19
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio-util/tests/abort_on_drop.rs",
+        "caller_symbol": "tokio-util/tests/abort_on_drop.rs#does_not_abort_after_detach",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          32
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio-util/tests/abort_on_drop.rs",
+        "caller_symbol": "tokio-util/tests/abort_on_drop.rs#handle_aborts_task_on_drop",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          44
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio-util/tests/abort_on_drop.rs",
+        "caller_symbol": "tokio-util/tests/abort_on_drop.rs#handle_aborts_task_directly",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          56
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio-util/tests/abort_on_drop.rs",
+        "caller_symbol": "tokio-util/tests/abort_on_drop.rs#handle_does_not_abort_after_detach",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          69
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/fs/file.rs",
+        "caller_symbol": "tokio/src/fs/file.rs#Inner.poll_read_inner",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          1082,
+          1088
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/runtime/tests/loom_multi_thread.rs",
+        "caller_symbol": "tokio/src/runtime/tests/loom_multi_thread.rs#pool_multi_spawn",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          115,
+          124
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/runtime/tests/loom_multi_thread.rs",
+        "caller_symbol": "tokio/src/runtime/tests/loom_multi_thread.rs#join_output",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          221
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/runtime/tests/loom_multi_thread.rs",
+        "caller_symbol": "tokio/src/runtime/tests/loom_multi_thread.rs#poll_drop_handle_then_drop",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          235
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/runtime/tests/loom_multi_thread.rs",
+        "caller_symbol": "tokio/src/runtime/tests/loom_multi_thread.rs#complete_block_on_under_load",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          253
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/runtime/tests/loom_multi_thread.rs",
+        "caller_symbol": "tokio/src/runtime/tests/loom_multi_thread.rs#shutdown_with_notification",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          275
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/runtime/tests/loom_multi_thread.rs",
+        "caller_symbol": "tokio/src/runtime/tests/loom_multi_thread.rs#gated2",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          377
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/runtime/tests/loom_multi_thread.rs",
+        "caller_symbol": "tokio/src/runtime/tests/loom_multi_thread.rs#multi_gated",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          409
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/signal/registry.rs",
+        "caller_symbol": "tokio/src/signal/registry.rs#smoke",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          178
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/sync/tests/notify.rs",
+        "caller_symbol": "tokio/src/sync/tests/notify.rs#watch_test",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          115
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "caller_symbol": "tokio/src/sync/tests/semaphore_batch.rs#poll_acquire_one_unavailable",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          64
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "caller_symbol": "tokio/src/sync/tests/semaphore_batch.rs#poll_acquire_many_unavailable",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          89,
+          94
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "caller_symbol": "tokio/src/sync/tests/semaphore_batch.rs#poll_acquire_one_zero_permits",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          164
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "caller_symbol": "tokio/src/sync/tests/semaphore_batch.rs#acquire_validates_max_permits",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          196
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "caller_symbol": "tokio/src/sync/tests/semaphore_batch.rs#acquire_validates_top_bit_permits",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          203
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "caller_symbol": "tokio/src/sync/tests/semaphore_batch.rs#close_semaphore_notifies_permit1",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          223
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "caller_symbol": "tokio/src/sync/tests/semaphore_batch.rs#close_semaphore_notifies_permit2",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          241,
+          242
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "caller_symbol": "tokio/src/sync/tests/semaphore_batch.rs#cancel_acquire_releases_permits",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          273
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "caller_symbol": "tokio/src/sync/tests/semaphore_batch.rs#update_permits_many_times",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          324
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/task/coop/mod.rs",
+        "caller_symbol": "tokio/src/task/coop/mod.rs#budgeting",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          565
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/task/join_set.rs",
+        "caller_symbol": "tokio/src/task/join_set.rs#JoinSet < T >.spawn",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          148
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/task/spawn.rs",
+        "caller_symbol": "tokio/src/task/spawn.rs#spawn",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn_inner",
+        "confidence": 0.95,
+        "reason": "rust_same_file_function_call",
+        "call_site_count": 2,
+        "lines": [
+          181,
+          183
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/src/task/spawn.rs",
+        "caller_symbol": "tokio/src/task/spawn.rs#spawn",
+        "callee_file": "tokio/src/util/trace.rs",
+        "callee_symbol": "tokio/src/util/trace.rs#SpawnMeta < 'a >.new_unnamed",
+        "confidence": 0.8,
+        "reason": "rust_reexported_type_assoc_fn_call",
+        "call_site_count": 2,
+        "lines": [
+          181,
+          183
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "caller_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/coop_budget.rs",
+        "caller_symbol": "tokio/tests/coop_budget.rs#coop_budget_udp_send_recv",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          54
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/fs_uring.rs",
+        "caller_symbol": "tokio/tests/fs_uring.rs#{fn shutdown_runtime_while_performing_io_uring_ops}.run",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          71,
+          75
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/fs_uring.rs",
+        "caller_symbol": "tokio/tests/fs_uring.rs#cancel_op_future",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          130
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/fs_uring_cancel_open.rs",
+        "caller_symbol": "tokio/tests/fs_uring_cancel_open.rs#file_descriptors_are_closed_when_cancelling_open_op",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          40
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/fs_uring_completed_then_dropped_before_repoll.rs",
+        "caller_symbol": "tokio/tests/fs_uring_completed_then_dropped_before_repoll.rs#completed_then_dropped_before_repoll",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          84
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/fs_uring_file_read.rs",
+        "caller_symbol": "tokio/tests/fs_uring_file_read.rs#test_file_read_cancel",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          229
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/fs_uring_file_read.rs",
+        "caller_symbol": "tokio/tests/fs_uring_file_read.rs#shutdown_runtime_with_pending_reads",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          314
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/fs_uring_read.rs",
+        "caller_symbol": "tokio/tests/fs_uring_read.rs#{fn shutdown_runtime_while_performing_io_uring_ops}.run",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          83
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/fs_uring_read.rs",
+        "caller_symbol": "tokio/tests/fs_uring_read.rs#cancel_op_future",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          154
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/fs_uring_rename.rs",
+        "caller_symbol": "tokio/tests/fs_uring_rename.rs#{fn shutdown_runtime_while_performing_io_uring_ops}.run",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          83
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/fs_uring_rename.rs",
+        "caller_symbol": "tokio/tests/fs_uring_rename.rs#cancel_op_future",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          222
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/fs_uring_runtime_shutdown.rs",
+        "caller_symbol": "tokio/tests/fs_uring_runtime_shutdown.rs#shutdown_runtime_while_performing_io_uring_ops",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          45
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/fs_uring_statx.rs",
+        "caller_symbol": "tokio/tests/fs_uring_statx.rs#{fn shutdown_runtime_while_performing_io_uring_ops}.run",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          84
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/fs_uring_statx.rs",
+        "caller_symbol": "tokio/tests/fs_uring_statx.rs#cancel_op_future",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          248
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/fs_uring_statx_fd_leak_test.rs",
+        "caller_symbol": "tokio/tests/fs_uring_statx_fd_leak_test.rs#completed_then_dropped_before_repoll",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          99
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/io_async_fd.rs",
+        "caller_symbol": "tokio/tests/io_async_fd.rs#multiple_waiters",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          464
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/io_async_fd.rs",
+        "caller_symbol": "tokio/tests/io_async_fd.rs#poll_fns",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          502,
+          516
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/io_async_fd.rs",
+        "caller_symbol": "tokio/tests/io_async_fd.rs#await_error_readiness_invalid_address",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          888
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/io_copy_bidirectional.rs",
+        "caller_symbol": "tokio/tests/io_copy_bidirectional.rs#symmetric",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          53,
+          59
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/io_mem_stream.rs",
+        "caller_symbol": "tokio/tests/io_mem_stream.rs#across_tasks",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          42,
+          49
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/io_mem_stream.rs",
+        "caller_symbol": "tokio/tests/io_mem_stream.rs#disconnect",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          64,
+          69
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/io_mem_stream.rs",
+        "caller_symbol": "tokio/tests/io_mem_stream.rs#disconnect_reader",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          86,
+          91
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/io_mem_stream.rs",
+        "caller_symbol": "tokio/tests/io_mem_stream.rs#max_write_size",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          105
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/join_handle_panic.rs",
+        "caller_symbol": "tokio/tests/join_handle_panic.rs#test_panics_do_not_propagate_when_dropping_join_handle",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          18
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/macros_rename_test.rs",
+        "caller_symbol": "tokio/tests/macros_rename_test.rs#compute",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          13
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/macros_select.rs",
+        "caller_symbol": "tokio/tests/macros_select.rs#select_streams",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          155
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/macros_select.rs",
+        "caller_symbol": "tokio/tests/macros_select.rs#deterministic_select_multi_thread",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          1032,
+          1050
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/macros_test.rs",
+        "caller_symbol": "tokio/tests/macros_test.rs#test_macro_can_be_used_via_use",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          7
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/macros_test.rs",
+        "caller_symbol": "tokio/tests/macros_test.rs#test_macro_is_resilient_to_shadowing",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          12
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/macros_test.rs",
+        "caller_symbol": "tokio/tests/macros_test.rs#unhandled_panic_shutdown_runtime",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          110
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/macros_test.rs",
+        "caller_symbol": "tokio/tests/macros_test.rs#unhandled_panic_ignore",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          118
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/net_named_pipe.rs",
+        "caller_symbol": "tokio/tests/net_named_pipe.rs#test_named_pipe_single_client",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          39,
+          51
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/net_named_pipe.rs",
+        "caller_symbol": "tokio/tests/net_named_pipe.rs#test_named_pipe_multi_client",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 3,
+        "lines": [
+          82,
+          95,
+          110
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/net_named_pipe.rs",
+        "caller_symbol": "tokio/tests/net_named_pipe.rs#test_named_pipe_multi_client_ready",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 3,
+        "lines": [
+          159,
+          173,
+          239
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/net_named_pipe.rs",
+        "caller_symbol": "tokio/tests/net_named_pipe.rs#test_named_pipe_access",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          381
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/net_quickack.rs",
+        "caller_symbol": "tokio/tests/net_quickack.rs#socket_works_with_quickack",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          24,
+          49
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/process_issue_2174.rs",
+        "caller_symbol": "tokio/tests/process_issue_2174.rs#issue_2174",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          32
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/process_issue_42.rs",
+        "caller_symbol": "tokio/tests/process_issue_42.rs#issue_42",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          20
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/process_issue_7144.rs",
+        "caller_symbol": "tokio/tests/process_issue_7144.rs#issue_7144",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          13
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_basic.rs",
+        "caller_symbol": "tokio/tests/rt_basic.rs#spawn_two",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          230,
+          231
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_basic.rs",
+        "caller_symbol": "tokio/tests/rt_basic.rs#spawn_remote",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          266
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_basic.rs",
+        "caller_symbol": "tokio/tests/rt_basic.rs#shutdown_on_panic",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          346
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_basic.rs",
+        "caller_symbol": "tokio/tests/rt_basic.rs#spawns_do_nothing",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          372
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_busy_tick.rs",
+        "caller_symbol": "tokio/tests/rt_busy_tick.rs#busy_runtime_gets_every_event",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 3,
+        "lines": [
+          33,
+          36,
+          46
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#spawn_one_bg",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          132
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#spawn_one_join",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          149
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#spawn_two",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          173,
+          177
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#spawn_many_from_block_on",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          206
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#spawn_many_from_task",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          251,
+          259
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#spawn_one_from_block_on_called_on_handle",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          301
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#outstanding_tasks_dropped",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          343
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#complete_block_on_under_load",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          383
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#complete_task_under_load",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          408,
+          419
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#spawn_from_other_thread_under_load",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          465
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#sleep_in_spawn",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          499
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#block_on_socket",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          521
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#io_driver_called_when_under_load",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          678,
+          683
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#yield_defers_until_park_inner",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          761,
+          774
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#enter_and_spawn",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          902
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#eagerly_drops_futures_on_shutdown",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          936
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#io_notify_while_shutting_down",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          1015,
+          1023
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#client_server",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1126
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common.rs",
+        "caller_symbol": "tokio/tests/rt_common.rs#ping_pong_saturation",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 3,
+        "lines": [
+          1308,
+          1322,
+          1334
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_common_before_park.rs",
+        "caller_symbol": "tokio/tests/rt_common_before_park.rs#before_park_spawns_task",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          53
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_emscripten_block_on.rs",
+        "caller_symbol": "tokio/tests/rt_emscripten_block_on.rs#block_on_drives_ready_spawned_tasks",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          63,
+          64
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_emscripten_block_on.rs",
+        "caller_symbol": "tokio/tests/rt_emscripten_block_on.rs#block_on_drives_many_ready_spawned_tasks",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          76
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_emscripten_jspi.rs",
+        "caller_symbol": "tokio/tests/rt_emscripten_jspi.rs#root_spawned_tasks_with_timers",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          94,
+          98
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_emscripten_jspi.rs",
+        "caller_symbol": "tokio/tests/rt_emscripten_jspi.rs#root_park_resumes_on_timer_driven_wake",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          126
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_emscripten_jspi.rs",
+        "caller_symbol": "tokio/tests/rt_emscripten_jspi.rs#host_activation_wakes_spawned_task",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          191
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_emscripten_jspi.rs",
+        "caller_symbol": "tokio/tests/rt_emscripten_jspi.rs#greedy_task_does_not_starve_host_timer",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          206
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_emscripten_jspi.rs",
+        "caller_symbol": "tokio/tests/rt_emscripten_jspi.rs#farther_timer_survives_nearer_timer_firing",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          223,
+          227
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_emscripten_jspi.rs",
+        "caller_symbol": "tokio/tests/rt_emscripten_jspi.rs#host_activation_spawns_onto_parked_runtime",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          251
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_handle.rs",
+        "caller_symbol": "tokio/tests/rt_handle.rs#drop_tasks_with_reference_cycle",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          82,
+          92
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_local.rs",
+        "caller_symbol": "tokio/tests/rt_local.rs#test_spawn_from_guard_other_thread",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          93
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_metrics.rs",
+        "caller_symbol": "tokio/tests/rt_metrics.rs#worker_total_busy_duration",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          97,
+          114
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_multi_thread_emscripten.rs",
+        "caller_symbol": "tokio/tests/rt_multi_thread_emscripten.rs#block_on_multi_thread",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          24
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_multi_thread_emscripten.rs",
+        "caller_symbol": "tokio/tests/rt_multi_thread_emscripten.rs#macro_multi_thread",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          63
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_panic.rs",
+        "caller_symbol": "tokio/tests/rt_panic.rs#into_panic_panic_caller",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          37
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_threaded.rs",
+        "caller_symbol": "tokio/tests/rt_threaded.rs#spawn_two",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          75,
+          76
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_threaded.rs",
+        "caller_symbol": "tokio/tests/rt_threaded.rs#{fn lifo_slot_budget}.spawn_another",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          172
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_threaded.rs",
+        "caller_symbol": "tokio/tests/rt_threaded.rs#lifo_slot_budget",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          184
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_threaded.rs",
+        "caller_symbol": "tokio/tests/rt_threaded.rs#spawn_shutdown",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          197
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_threaded.rs",
+        "caller_symbol": "tokio/tests/rt_threaded.rs#client_server",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          217
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_threaded.rs",
+        "caller_symbol": "tokio/tests/rt_threaded.rs#coop_and_block_in_place",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          420
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_threaded.rs",
+        "caller_symbol": "tokio/tests/rt_threaded.rs#yield_after_block_in_place",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          456
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_threaded.rs",
+        "caller_symbol": "tokio/tests/rt_threaded.rs#hang_on_shutdown",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          523,
+          527
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_threaded.rs",
+        "caller_symbol": "tokio/tests/rt_threaded.rs#test_nested_block_in_place_with_block_on_between",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          637
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_threaded.rs",
+        "caller_symbol": "tokio/tests/rt_threaded.rs#yield_now_in_block_in_place",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          658
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_threaded.rs",
+        "caller_symbol": "tokio/tests/rt_threaded.rs#mutex_in_block_in_place",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          680
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_threaded.rs",
+        "caller_symbol": "tokio/tests/rt_threaded.rs#{fn test_tuning}.iter",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          767
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_threaded.rs",
+        "caller_symbol": "tokio/tests/rt_threaded.rs#test_disable_lifo_slot",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          924,
+          927
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_unstable_eager_driver_handoff.rs",
+        "caller_symbol": "tokio/tests/rt_unstable_eager_driver_handoff.rs#do_test",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          104,
+          121
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_unstable_metrics.rs",
+        "caller_symbol": "tokio/tests/rt_unstable_metrics.rs#worker_poll_count_and_time",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          314,
+          332
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_unstable_metrics.rs",
+        "caller_symbol": "tokio/tests/rt_unstable_metrics.rs#log_histogram",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          377
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_unstable_metrics.rs",
+        "caller_symbol": "tokio/tests/rt_unstable_metrics.rs#worker_poll_count_histogram",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          487
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_unstable_metrics.rs",
+        "caller_symbol": "tokio/tests/rt_unstable_metrics.rs#worker_local_schedule_count",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 3,
+        "lines": [
+          575,
+          586,
+          587
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_unstable_metrics.rs",
+        "caller_symbol": "tokio/tests/rt_unstable_metrics.rs#worker_overflow_count",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 3,
+        "lines": [
+          609,
+          620,
+          630
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_unstable_metrics.rs",
+        "caller_symbol": "tokio/tests/rt_unstable_metrics.rs#worker_local_queue_depth",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 5,
+        "lines": [
+          655,
+          665,
+          671,
+          677,
+          683
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_unstable_metrics.rs",
+        "caller_symbol": "tokio/tests/rt_unstable_metrics.rs#schedule_latency_counts",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          833
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_unstable_metrics.rs",
+        "caller_symbol": "tokio/tests/rt_unstable_metrics.rs#{fn poll_time_histogram_records_each_lifo_poll}.spawn_chain",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          857
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_unstable_metrics.rs",
+        "caller_symbol": "tokio/tests/rt_unstable_metrics.rs#schedule_latency_lifo_polls_are_recorded_individually",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          916,
+          917
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_unstable_metrics.rs",
+        "caller_symbol": "tokio/tests/rt_unstable_metrics.rs#try_spawn_stealable_task",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          956,
+          961
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/rt_worker_index.rs",
+        "caller_symbol": "tokio/tests/rt_worker_index.rs#worker_index_matches_metrics_worker_thread_id",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          87
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/signal_ctrl_c.rs",
+        "caller_symbol": "tokio/tests/signal_ctrl_c.rs#ctrl_c",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          18
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/signal_info.rs",
+        "caller_symbol": "tokio/tests/signal_info.rs#siginfo",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          26
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_broadcast_weak.rs",
+        "caller_symbol": "tokio/tests/sync_broadcast_weak.rs#weak_sender",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          14
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_mpsc.rs",
+        "caller_symbol": "tokio/tests/sync_mpsc.rs#send_recv_stream_with_buffer",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          119
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_mpsc.rs",
+        "caller_symbol": "tokio/tests/sync_mpsc.rs#async_send_recv_with_buffer",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          134
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_mpsc.rs",
+        "caller_symbol": "tokio/tests/sync_mpsc.rs#async_send_recv_many_with_buffer",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          153
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_mpsc.rs",
+        "caller_symbol": "tokio/tests/sync_mpsc.rs#send_recv_many_bounded_capacity",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          305
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_mpsc.rs",
+        "caller_symbol": "tokio/tests/sync_mpsc.rs#send_recv_many_unbounded_capacity",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          347
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_mpsc.rs",
+        "caller_symbol": "tokio/tests/sync_mpsc.rs#async_send_recv_unbounded",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          390
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_mpsc.rs",
+        "caller_symbol": "tokio/tests/sync_mpsc.rs#send_recv_stream_unbounded",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          409
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_mpsc.rs",
+        "caller_symbol": "tokio/tests/sync_mpsc.rs#test_rx_is_closed_when_dropping_all_senders",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1329
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_mpsc.rs",
+        "caller_symbol": "tokio/tests/sync_mpsc.rs#test_rx_unbounded_is_closed_when_dropping_all_senders",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          1544
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_mpsc_weak.rs",
+        "caller_symbol": "tokio/tests/sync_mpsc_weak.rs#weak_sender",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          17
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_mpsc_weak.rs",
+        "caller_symbol": "tokio/tests/sync_mpsc_weak.rs#actor_weak_sender",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          157,
+          159
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_mpsc_weak.rs",
+        "caller_symbol": "tokio/tests/sync_mpsc_weak.rs#weak_unbounded_sender",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          278
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_mpsc_weak.rs",
+        "caller_symbol": "tokio/tests/sync_mpsc_weak.rs#actor_weak_unbounded_sender",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          418,
+          420
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_oneshot.rs",
+        "caller_symbol": "tokio/tests/sync_oneshot.rs#send_recv",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          42
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_oneshot.rs",
+        "caller_symbol": "tokio/tests/sync_oneshot.rs#close_tx",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          65
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_oneshot.rs",
+        "caller_symbol": "tokio/tests/sync_oneshot.rs#close_rx",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          86
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_oneshot.rs",
+        "caller_symbol": "tokio/tests/sync_oneshot.rs#async_rx_closed",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          104
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_oneshot.rs",
+        "caller_symbol": "tokio/tests/sync_oneshot.rs#explicit_close_poll",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 5,
+        "lines": [
+          115,
+          126,
+          127,
+          142,
+          143
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_oneshot.rs",
+        "caller_symbol": "tokio/tests/sync_oneshot.rs#explicit_close_try_recv",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          170
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_oneshot.rs",
+        "caller_symbol": "tokio/tests/sync_oneshot.rs#close_try_recv_poll",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          188
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_oneshot.rs",
+        "caller_symbol": "tokio/tests/sync_oneshot.rs#try_recv_after_completion_await",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          221
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_oneshot.rs",
+        "caller_symbol": "tokio/tests/sync_oneshot.rs#drops_tasks",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          233,
+          234
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_oneshot.rs",
+        "caller_symbol": "tokio/tests/sync_oneshot.rs#receiver_changes_task",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          250,
+          251
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_oneshot.rs",
+        "caller_symbol": "tokio/tests/sync_oneshot.rs#sender_changes_task",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 2,
+        "lines": [
+          275,
+          276
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "rust",
+        "caller_file": "tokio/tests/sync_oneshot.rs",
+        "caller_symbol": "tokio/tests/sync_oneshot.rs#receiver_is_terminated_send",
+        "callee_file": "tokio/src/task/spawn.rs",
+        "callee_symbol": "tokio/src/task/spawn.rs#spawn",
+        "confidence": 0.8,
+        "reason": "rust_reexported_function_call",
+        "call_site_count": 1,
+        "lines": [
+          310
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      }
+    ],
+    "warnings": [],
+    "match_resolution": {
+      "query_qualified": true,
+      "identities_matched": 1,
+      "leaf_only_identities_matched": 0,
+      "name_level_union": false,
+      "identities": [
+        "tokio/src/task/spawn.rs#spawn"
+      ],
+      "identities_total": 1,
+      "identities_truncated": false,
+      "leaf_only_identities": [],
+      "leaf_only_identities_total": 0,
+      "leaf_only_identities_truncated": false,
+      "rows_matched_by_callee_spelling_only": 0
+    },
+    "query_suggestions": []
+  }
+}

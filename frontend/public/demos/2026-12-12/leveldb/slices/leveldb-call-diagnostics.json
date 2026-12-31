@@ -1,0 +1,3982 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "call_diagnostics",
+  "generated_at": "2026-12-12T13:17:29.298559+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "leveldb",
+    "node_count": 133,
+    "edge_count": 1187
+  },
+  "params": {
+    "command": "call-diagnostics",
+    "language": null,
+    "status": [
+      "RESOLVED_INTERNAL"
+    ],
+    "reason": null,
+    "symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+    "match": "exact",
+    "identity_only": false,
+    "max_rows": 200,
+    "diagnostics_source": "auto"
+  },
+  "result": {
+    "schema": "pviz.slice.call_diagnostics.v1",
+    "format": {
+      "encoding": "call-diagnostics",
+      "notes": [
+        "UNRESOLVED/AMBIGUOUS/EXTERNAL rows are call_graph.diagnostics samples; RESOLVED_INTERNAL rows are aggregated caller->callee call_graph.edges (summary.count_units; opt-in: --status all).",
+        "dispatch_owner names the interface/owner of a dynamic-dispatch site; possible_callee_symbols are POSSIBLE targets, never resolved edges; external_symbol/external_source give a proven external callee identity.",
+        "Symbol matching (shared with symbol-detail): identity fields match on the full id, the qualified name after '<file>#', or -- for unqualified queries only -- the trailing member leaf; callee_name matches only as 'spelling'. rows[].match_basis names each matching field and its basis.",
+        "PVIZ-236: Go package-level initializers call as '<file>#<pkgvar:NAME>'; query the exact qualified '<pkgvar:NAME>' (query_suggestions offers it for a bare name).",
+        "bundle_coverage.*.bundle_sampled / bundle_truncated: the bundle itself is bounded; summary.rows_truncated: this output is bounded by --max-rows.",
+        "PVIZ-231: with the bundle's full-population sidecar present (diagnostics_population.state 'used'), UNRESOLVED/AMBIGUOUS/EXTERNAL rows are EVERY call site (bundle_coverage.*.rows_source 'sidecar', rows_complete); otherwise they are the bundle samples (rows_source 'bundle_sample')."
+      ]
+    },
+    "filters": {
+      "language": [],
+      "status": [
+        "RESOLVED_INTERNAL"
+      ],
+      "reason": [],
+      "symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+      "match": "exact",
+      "identity_only": false,
+      "diagnostics_source": "auto"
+    },
+    "summary": {
+      "rows_source": "bundle",
+      "rows_in_bundle_scope": 4457,
+      "rows_in_source_scope": 4457,
+      "rows_matched": 285,
+      "rows_emitted": 200,
+      "rows_total": 285,
+      "rows_truncated": true,
+      "max_rows": 200,
+      "resolved_internal_rows": 285,
+      "resolved_internal_call_sites_total": 681,
+      "resolved_internal_incoming_rows": 285,
+      "resolved_internal_incoming_call_sites_total": 681,
+      "count_units": "*_rows: aggregated caller->callee rows; *_call_sites_total: concrete call sites = sum(call_site_count), not len(lines)",
+      "rows_with_external_symbol": 0,
+      "rows_with_dispatch_owner": 0,
+      "rows_with_possible_callees": 0
+    },
+    "bundle_coverage": {
+      "RESOLVED_INTERNAL": {
+        "call_sites_total": 7027,
+        "edge_rows_in_bundle": 4457,
+        "bundle_truncated": false
+      }
+    },
+    "diagnostics_population": {
+      "state": "not_published"
+    },
+    "by_status": {
+      "RESOLVED_INTERNAL": 285
+    },
+    "by_status_total": 1,
+    "by_status_truncated": false,
+    "by_language": {
+      "cpp": 285
+    },
+    "by_language_total": 1,
+    "by_language_truncated": false,
+    "by_reason": {
+      "cpp_semantic_target": 284,
+      "cpp_constructed_receiver_call": 1
+    },
+    "by_reason_total": 2,
+    "by_reason_truncated": false,
+    "rows": [
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::RandomGenerator@benchmarks/db_bench.cc::Generate",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          192
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::KeyBuffer::slice",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          210
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::TrimSpace@benchmarks/db_bench.cc",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          226
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::Stats::AddMessage",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          280
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::Stats::Report",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          332
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::Compress",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          392,
+          397
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::Uncompress",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          420
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::Benchmark@benchmarks/db_bench.cc::PrintEnvironment",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          504,
+          505,
+          506,
+          509
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::Benchmark@benchmarks/db_bench.cc::Benchmark",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          537
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::Benchmark@benchmarks/db_bench.cc::Run",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 31,
+        "lines": [
+          559,
+          561,
+          564,
+          579,
+          583,
+          586,
+          590,
+          593,
+          596,
+          601,
+          606,
+          608,
+          610,
+          612,
+          614,
+          616,
+          618,
+          620,
+          623,
+          625,
+          627,
+          630,
+          632,
+          634,
+          636,
+          638,
+          640,
+          642,
+          644,
+          646,
+          669
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::Benchmark@benchmarks/db_bench.cc::Crc32c",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          772
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::Benchmark@benchmarks/db_bench.cc::DoWrite",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          842
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::Benchmark@benchmarks/db_bench.cc::ReadRandom",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          909
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::Benchmark@benchmarks/db_bench.cc::ReadMissing",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          919
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::Benchmark@benchmarks/db_bench.cc::SeekRandom",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          953
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::Benchmark@benchmarks/db_bench.cc::SeekOrdered",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          972
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::Benchmark@benchmarks/db_bench.cc::PrintStats",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1035
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#leveldb::Benchmark@benchmarks/db_bench.cc::WriteToFile",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1042
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench.cc",
+        "caller_symbol": "benchmarks/db_bench.cc#main@benchmarks/db_bench.cc",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1077
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench_log.cc",
+        "caller_symbol": "benchmarks/db_bench_log.cc#leveldb::BM_LogAndApply",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          59,
+          60
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench_sqlite3.cc",
+        "caller_symbol": "benchmarks/db_bench_sqlite3.cc#leveldb::RandomGenerator@benchmarks/db_bench_sqlite3.cc::Generate",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          146
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench_sqlite3.cc",
+        "caller_symbol": "benchmarks/db_bench_sqlite3.cc#leveldb::TrimSpace@benchmarks/db_bench_sqlite3.cc",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          159
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench_sqlite3.cc",
+        "caller_symbol": "benchmarks/db_bench_sqlite3.cc#leveldb::Benchmark@benchmarks/db_bench_sqlite3.cc::PrintEnvironment",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          227,
+          228,
+          229,
+          232
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench_sqlite3.cc",
+        "caller_symbol": "benchmarks/db_bench_sqlite3.cc#leveldb::Benchmark@benchmarks/db_bench_sqlite3.cc::Benchmark",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          331
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench_sqlite3.cc",
+        "caller_symbol": "benchmarks/db_bench_sqlite3.cc#leveldb::Benchmark@benchmarks/db_bench_sqlite3.cc::Run",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 17,
+        "lines": [
+          353,
+          355,
+          358,
+          367,
+          370,
+          373,
+          376,
+          379,
+          382,
+          385,
+          389,
+          393,
+          396,
+          399,
+          401,
+          403,
+          410
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench_sqlite3.cc",
+        "caller_symbol": "benchmarks/db_bench_sqlite3.cc#main@benchmarks/db_bench_sqlite3.cc",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          680,
+          699
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench_tree_db.cc",
+        "caller_symbol": "benchmarks/db_bench_tree_db.cc#leveldb::RandomGenerator@benchmarks/db_bench_tree_db.cc::Generate",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          113
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench_tree_db.cc",
+        "caller_symbol": "benchmarks/db_bench_tree_db.cc#leveldb::TrimSpace@benchmarks/db_bench_tree_db.cc",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          126
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench_tree_db.cc",
+        "caller_symbol": "benchmarks/db_bench_tree_db.cc#leveldb::Benchmark@benchmarks/db_bench_tree_db.cc::PrintEnvironment",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          204,
+          205,
+          206,
+          209
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench_tree_db.cc",
+        "caller_symbol": "benchmarks/db_bench_tree_db.cc#leveldb::Benchmark@benchmarks/db_bench_tree_db.cc::Benchmark",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          308
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench_tree_db.cc",
+        "caller_symbol": "benchmarks/db_bench_tree_db.cc#leveldb::Benchmark@benchmarks/db_bench_tree_db.cc::Run",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 15,
+        "lines": [
+          331,
+          333,
+          336,
+          344,
+          347,
+          350,
+          353,
+          357,
+          361,
+          364,
+          367,
+          369,
+          371,
+          376,
+          383
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "benchmarks/db_bench_tree_db.cc",
+        "caller_symbol": "benchmarks/db_bench_tree_db.cc#main@benchmarks/db_bench_tree_db.cc",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          493
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/autocompact_test.cc",
+        "caller_symbol": "db/autocompact_test.cc#leveldb::AutoCompactTest::DoReads",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 5,
+        "lines": [
+          76,
+          77,
+          91,
+          93,
+          101
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/builder.cc",
+        "caller_symbol": "db/builder.cc#leveldb::BuildTable",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          33
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/c.cc",
+        "caller_symbol": "db/c.cc#leveldb_put",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          188
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/c.cc",
+        "caller_symbol": "db/c.cc#leveldb_delete",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          193
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/c.cc",
+        "caller_symbol": "db/c.cc#leveldb_get",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          206
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/c.cc",
+        "caller_symbol": "db/c.cc#leveldb_property_value",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          240
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/c.cc",
+        "caller_symbol": "db/c.cc#leveldb_approximate_sizes",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          256,
+          257
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/c.cc",
+        "caller_symbol": "db/c.cc#leveldb_compact_range",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          266,
+          269,
+          270
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/c.cc",
+        "caller_symbol": "db/c.cc#leveldb_iter_seek",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          301
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/c.cc",
+        "caller_symbol": "db/c.cc#leveldb_writebatch_put",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          334
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/c.cc",
+        "caller_symbol": "db/c.cc#leveldb_writebatch_delete",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          339
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/corruption_test.cc",
+        "caller_symbol": "db/corruption_test.cc#leveldb::CorruptionTest::Check",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          86
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/corruption_test.cc",
+        "caller_symbol": "db/corruption_test.cc#leveldb::CorruptionTest::Corrupt",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          155
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/corruption_test.cc",
+        "caller_symbol": "db/corruption_test.cc#leveldb::CorruptionTest::Property",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          162
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/corruption_test.cc",
+        "caller_symbol": "db/corruption_test.cc#leveldb::CorruptionTest::Key",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          175
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/corruption_test.cc",
+        "caller_symbol": "db/corruption_test.cc#leveldb::CorruptionTest::NewFileErrorDuringWrite_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          218
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_impl.cc",
+        "caller_symbol": "db/db_impl.cc#leveldb::DBImpl::NewDB",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          183,
+          198
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_impl.cc",
+        "caller_symbol": "db/db_impl.cc#leveldb::DBImpl::Recover",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          315,
+          319,
+          320,
+          360
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_impl.cc",
+        "caller_symbol": "db/db_impl.cc#leveldb::DBImpl::RecoverLogFile",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          428,
+          435
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_impl.cc",
+        "caller_symbol": "db/db_impl.cc#leveldb::DBImpl::CompactMemTable",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          561
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_impl.cc",
+        "caller_symbol": "db/db_impl.cc#leveldb::DBImpl::DoCompactionWork",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          959,
+          1023
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_impl.cc",
+        "caller_symbol": "db/db_impl.cc#leveldb::DBImpl::RecordReadSample",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1182
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_impl.cc",
+        "caller_symbol": "db/db_impl.cc#leveldb::DBImpl::GetProperty",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 6,
+        "lines": [
+          1411,
+          1412,
+          1416,
+          1429,
+          1448,
+          1451
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_iter.cc",
+        "caller_symbol": "db/db_iter.cc#leveldb::DBIter::key",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          66
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_iter.cc",
+        "caller_symbol": "db/db_iter.cc#leveldb::DBIter::value",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          70
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_iter.cc",
+        "caller_symbol": "db/db_iter.cc#leveldb::DBIter::ParseKey",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          128,
+          134
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_iter.cc",
+        "caller_symbol": "db/db_iter.cc#leveldb::DBIter::FindNextUserEntry",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          193
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_iter.cc",
+        "caller_symbol": "db/db_iter.cc#leveldb::DBIter::Prev",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          225
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_iter.cc",
+        "caller_symbol": "db/db_iter.cc#leveldb::DBIter::FindPrevUserEntry",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          245
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_iter.cc",
+        "caller_symbol": "db/db_iter.cc#leveldb::DBIter::Seek",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          284
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::SpecialEnv::NewWritableFile",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 5,
+        "lines": [
+          179,
+          186,
+          204,
+          213,
+          221
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::Put",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          349
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::Delete",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          352
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::Get",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          358
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::NumTableFilesAtLevel",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          439
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::DumpSSTableList",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          517
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::GetMemUsage_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          652
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::GetOrderedByLevels_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          744
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::GetPicksCorrectFile_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          757,
+          759,
+          761
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::IterEmpty_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          815
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::IterSingle_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          843,
+          848,
+          853
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::IterMulti_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 5,
+        "lines": [
+          891,
+          893,
+          895,
+          897,
+          899
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::IterMultiWithDelete_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          989
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::IterMultiWithDeleteAndCompaction_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          1007,
+          1011
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::ApproximateSizes_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 11,
+        "lines": [
+          1233,
+          1235,
+          1248,
+          1254,
+          1264,
+          1265,
+          1267,
+          1269,
+          1270,
+          1274,
+          1275
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::ApproximateSizes_MixOfSmallAndLarge_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 10,
+        "lines": [
+          1311,
+          1312,
+          1313,
+          1314,
+          1315,
+          1316,
+          1317,
+          1318,
+          1319,
+          1321
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::HiddenValuesAreRemoved_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 6,
+        "lines": [
+          1396,
+          1398,
+          1399,
+          1401,
+          1405,
+          1407
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::DeletionMarkers1_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 5,
+        "lines": [
+          1426,
+          1428,
+          1429,
+          1433,
+          1437
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::DeletionMarkers2_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          1454,
+          1456,
+          1459,
+          1463
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::CustomComparator_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          1591,
+          1595,
+          1626,
+          1635
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::ManualCompaction_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          1647,
+          1651,
+          1655,
+          1663
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::NoSpace_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1784
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::WriteSyncError_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          1834,
+          1843
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::FilesDeletedAfterCompaction_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          1924,
+          1928
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::BloomFilter_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1946
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::MTThreadBody",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          2047,
+          2050
+        ],
+        "container_key": null,
+        "reasons": [
+          "cpp_constructed_receiver_call",
+          "cpp_semantic_target"
+        ],
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::ModelDB::ModelIter::key",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          2194
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::ModelDB::ModelIter::value",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          2195
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::CompareIterators",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          2258,
+          2259
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/db_test.cc",
+        "caller_symbol": "db/db_test.cc#leveldb::DBTest::Randomized_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          2330,
+          2332
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dbformat.cc",
+        "caller_symbol": "db/dbformat.cc#leveldb::ParsedInternalKey::DebugString",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          28
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dbformat.cc",
+        "caller_symbol": "db/dbformat.cc#leveldb::InternalKey::DebugString",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          35,
+          39
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dbformat.cc",
+        "caller_symbol": "db/dbformat.cc#leveldb::InternalKeyComparator::FindShortestSeparator",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          68,
+          73,
+          78,
+          79
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dbformat.cc",
+        "caller_symbol": "db/dbformat.cc#leveldb::InternalKeyComparator::FindShortSuccessor",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          85,
+          89,
+          94
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dbformat.h",
+        "caller_symbol": "db/dbformat.h#leveldb::ParsedInternalKey::ParsedInternalKey",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          76
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dbformat.h",
+        "caller_symbol": "db/dbformat.h#leveldb::ExtractUserKey",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          97
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dbformat.h",
+        "caller_symbol": "db/dbformat.h#leveldb::InternalKey::Encode",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          151
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dbformat.h",
+        "caller_symbol": "db/dbformat.h#leveldb::InternalKey::user_key",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          154
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dbformat.h",
+        "caller_symbol": "db/dbformat.h#leveldb::ParseInternalKey",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          179
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dbformat.h",
+        "caller_symbol": "db/dbformat.h#leveldb::LookupKey::memtable_key",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          196
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dbformat.h",
+        "caller_symbol": "db/dbformat.h#leveldb::LookupKey::internal_key",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          199
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dbformat.h",
+        "caller_symbol": "db/dbformat.h#leveldb::LookupKey::user_key",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          202
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dbformat_test.cc",
+        "caller_symbol": "db/dbformat_test.cc#leveldb::IKey",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dbformat_test.cc",
+        "caller_symbol": "db/dbformat_test.cc#leveldb::Shorten",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          21
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dbformat_test.cc",
+        "caller_symbol": "db/dbformat_test.cc#leveldb::TestKey",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          34,
+          35,
+          42
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dbformat_test.cc",
+        "caller_symbol": "db/dbformat_test.cc#leveldb::TEST@db/dbformat_test.cc",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          70,
+          115,
+          121
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dumpfile.cc",
+        "caller_symbol": "db/dumpfile.cc#leveldb::CorruptionReporter::Corruption",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          47
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dumpfile.cc",
+        "caller_symbol": "db/dumpfile.cc#leveldb::PrintLogContents",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          65,
+          68
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dumpfile.cc",
+        "caller_symbol": "db/dumpfile.cc#leveldb::WriteBatchItemPrinter::Put",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          83
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dumpfile.cc",
+        "caller_symbol": "db/dumpfile.cc#leveldb::WriteBatchItemPrinter::Delete",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          89
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dumpfile.cc",
+        "caller_symbol": "db/dumpfile.cc#leveldb::WriteBatchPrinter",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          105,
+          113,
+          118
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dumpfile.cc",
+        "caller_symbol": "db/dumpfile.cc#leveldb::VersionEditPrinter",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          140
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dumpfile.cc",
+        "caller_symbol": "db/dumpfile.cc#leveldb::DumpTable",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          181,
+          198,
+          203
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/dumpfile.cc",
+        "caller_symbol": "db/dumpfile.cc#leveldb::DumpFile",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          217,
+          229
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/fault_injection_test.cc",
+        "caller_symbol": "db/fault_injection_test.cc#leveldb::Truncate",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          62
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/fault_injection_test.cc",
+        "caller_symbol": "db/fault_injection_test.cc#leveldb::FaultInjectionTest::Verify",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          431
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/fault_injection_test.cc",
+        "caller_symbol": "db/fault_injection_test.cc#leveldb::FaultInjectionTest::Key",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          444
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/filename.cc",
+        "caller_symbol": "db/filename.cc#leveldb::ParseFileName",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 10,
+        "lines": [
+          80,
+          81,
+          84,
+          87,
+          90,
+          108,
+          109,
+          111,
+          113
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/filename.cc",
+        "caller_symbol": "db/filename.cc#leveldb::SetCurrentFile",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          127,
+          128,
+          131
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/filename_test.cc",
+        "caller_symbol": "db/filename_test.cc#leveldb::TEST@db/filename_test.cc",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/log_reader.cc",
+        "caller_symbol": "db/log_reader.cc#leveldb::log::Reader::Reader",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          24
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/log_reader.cc",
+        "caller_symbol": "db/log_reader.cc#leveldb::log::Reader::ReadRecord",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          70,
+          138
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/log_reader.cc",
+        "caller_symbol": "db/log_reader.cc#leveldb::log::Reader::ReportCorruption",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          179
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/log_reader.cc",
+        "caller_symbol": "db/log_reader.cc#leveldb::log::Reader::ReadPhysicalRecord",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          268
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/log_test.cc",
+        "caller_symbol": "db/log_test.cc#leveldb::log::LogTest::Write",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          59
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/log_test.cc",
+        "caller_symbol": "db/log_test.cc#leveldb::log::LogTest::Read",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          67,
+          70
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/log_test.cc",
+        "caller_symbol": "db/log_test.cc#leveldb::log::LogTest::CheckOffsetPastEndReturnsNoRecords",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          128,
+          131
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/log_test.cc",
+        "caller_symbol": "db/log_test.cc#leveldb::log::LogTest::CheckInitialOffsetRecord",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          141,
+          149
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/log_test.cc",
+        "caller_symbol": "db/log_test.cc#leveldb::log::LogTest::StringSource::Read",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          185,
+          192
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/log_test.cc",
+        "caller_symbol": "db/log_test.cc#leveldb::log::LogTest::StringSource::Skip",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          200
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/log_writer.cc",
+        "caller_symbol": "db/log_writer.cc#leveldb::log::Writer::AddRecord",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          51
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/log_writer.cc",
+        "caller_symbol": "db/log_writer.cc#leveldb::log::Writer::EmitPhysicalRecord",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          99,
+          101
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/memtable.cc",
+        "caller_symbol": "db/memtable.cc#leveldb::GetLengthPrefixedSlice@db/memtable.cc",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          18
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/memtable.cc",
+        "caller_symbol": "db/memtable.cc#leveldb::MemTable::Get",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          120,
+          130
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/recovery_test.cc",
+        "caller_symbol": "db/recovery_test.cc#leveldb::RecoveryTest::Put",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          71
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/recovery_test.cc",
+        "caller_symbol": "db/recovery_test.cc#leveldb::RecoveryTest::Get",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          76
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/recovery_test.cc",
+        "caller_symbol": "db/recovery_test.cc#leveldb::RecoveryTest::MultipleLogFiles_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          286,
+          287,
+          288,
+          313
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/repair.cc",
+        "caller_symbol": "db/repair.cc#leveldb::Repairer::FindFiles",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          105
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/repair.cc",
+        "caller_symbol": "db/repair.cc#leveldb::Repairer::ConvertLogToTable",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          178,
+          186
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/repair.cc",
+        "caller_symbol": "db/repair.cc#leveldb::Repairer::WriteDescriptor",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          363,
+          381
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/table_cache.cc",
+        "caller_symbol": "db/table_cache.cc#leveldb::TableCache::FindTable",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          46
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/table_cache.cc",
+        "caller_symbol": "db/table_cache.cc#leveldb::TableCache::Evict",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          117
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_edit.cc",
+        "caller_symbol": "db/version_edit.cc#leveldb::VersionEdit::EncodeTo",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          45
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_edit.cc",
+        "caller_symbol": "db/version_edit.cc#leveldb::GetInternalKey",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          88
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_edit.cc",
+        "caller_symbol": "db/version_edit.cc#leveldb::VersionEdit::DecodeFrom",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          108,
+          116,
+          201
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_edit_test.cc",
+        "caller_symbol": "db/version_edit_test.cc#leveldb::TestEncodeDecode",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          15
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_edit_test.cc",
+        "caller_symbol": "db/version_edit_test.cc#leveldb::TEST@db/version_edit_test.cc",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          28,
+          29,
+          31,
+          34
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set.cc",
+        "caller_symbol": "db/version_set.cc#leveldb::Version::LevelFileNumIterator::value",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          197
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set.cc",
+        "caller_symbol": "db/version_set.cc#leveldb::GetFileIterator",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          215
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set.cc",
+        "caller_symbol": "db/version_set.cc#leveldb::Version::Get",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          371,
+          397,
+          399
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set.cc",
+        "caller_symbol": "db/version_set.cc#leveldb::Version::RecordReadSample",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          440
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set.cc",
+        "caller_symbol": "db/version_set.cc#leveldb::Version::GetOverlappingInputs",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          504
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set.cc",
+        "caller_symbol": "db/version_set.cc#leveldb::VersionSet::LogAndApply",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          824
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set.cc",
+        "caller_symbol": "db/version_set.cc#leveldb::VersionSet::Recover",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 9,
+        "lines": [
+          876,
+          885,
+          886,
+          907,
+          917,
+          918,
+          952,
+          954,
+          956
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set.cc",
+        "caller_symbol": "db/version_set.cc#leveldb::VersionSet::WriteSnapshot",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          1074,
+          1080,
+          1096
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set.cc",
+        "caller_symbol": "db/version_set.cc#leveldb::VersionSet::PickCompaction",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          1270
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set_test.cc",
+        "caller_symbol": "db/version_set_test.cc#leveldb::FindFileTest::Add",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          28,
+          29
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set_test.cc",
+        "caller_symbol": "db/version_set_test.cc#leveldb::FindFileTest::Find",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          34
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set_test.cc",
+        "caller_symbol": "db/version_set_test.cc#leveldb::FindFileTest::Overlaps",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          41,
+          42
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set_test.cc",
+        "caller_symbol": "db/version_set_test.cc#leveldb::AddBoundaryInputsTest::TestEmptyLevelFiles_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          216,
+          217
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set_test.cc",
+        "caller_symbol": "db/version_set_test.cc#leveldb::AddBoundaryInputsTest::TestEmptyCompactionFiles_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          228,
+          229
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set_test.cc",
+        "caller_symbol": "db/version_set_test.cc#leveldb::AddBoundaryInputsTest::TestNoBoundaryFiles_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 6,
+        "lines": [
+          240,
+          241,
+          243,
+          244,
+          246,
+          247
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set_test.cc",
+        "caller_symbol": "db/version_set_test.cc#leveldb::AddBoundaryInputsTest::TestOneBoundaryFiles_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 6,
+        "lines": [
+          261,
+          262,
+          264,
+          265,
+          267,
+          268
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set_test.cc",
+        "caller_symbol": "db/version_set_test.cc#leveldb::AddBoundaryInputsTest::TestTwoBoundaryFiles_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 6,
+        "lines": [
+          283,
+          284,
+          286,
+          287,
+          289,
+          290
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/version_set_test.cc",
+        "caller_symbol": "db/version_set_test.cc#leveldb::AddBoundaryInputsTest::TestDisjoinFilePointers_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 8,
+        "lines": [
+          306,
+          307,
+          309,
+          310,
+          312,
+          313,
+          315,
+          316
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/write_batch.cc",
+        "caller_symbol": "db/write_batch.cc#leveldb::WriteBatch::Iterate",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 7,
+        "lines": [
+          43,
+          45,
+          49,
+          61,
+          68,
+          72,
+          76
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/write_batch.cc",
+        "caller_symbol": "db/write_batch.cc#leveldb::MemTableInserter::Delete",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          126
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/write_batch_internal.h",
+        "caller_symbol": "db/write_batch_internal.h#leveldb::WriteBatchInternal::Contents",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          32
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "db/write_batch_test.cc",
+        "caller_symbol": "db/write_batch_test.cc#leveldb::TEST@db/write_batch_test.cc",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 17,
+        "lines": [
+          62,
+          63,
+          64,
+          77,
+          78,
+          82,
+          95,
+          99,
+          105,
+          119,
+          123,
+          127
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "helpers/memenv/memenv.cc",
+        "caller_symbol": "helpers/memenv/memenv.cc#leveldb::FileState@helpers/memenv/memenv.cc::Read",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          74,
+          81,
+          104
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "helpers/memenv/memenv.cc",
+        "caller_symbol": "helpers/memenv/memenv.cc#leveldb::SequentialFileImpl::Skip",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          170
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "helpers/memenv/memenv.cc",
+        "caller_symbol": "helpers/memenv/memenv.cc#leveldb::InMemoryEnv::NewSequentialFile",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          237
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "helpers/memenv/memenv.cc",
+        "caller_symbol": "helpers/memenv/memenv.cc#leveldb::InMemoryEnv::NewRandomAccessFile",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          249
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "helpers/memenv/memenv.cc",
+        "caller_symbol": "helpers/memenv/memenv.cc#leveldb::InMemoryEnv::GetChildren",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          303
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "helpers/memenv/memenv.cc",
+        "caller_symbol": "helpers/memenv/memenv.cc#leveldb::InMemoryEnv::RemoveFile",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          324
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "helpers/memenv/memenv.cc",
+        "caller_symbol": "helpers/memenv/memenv.cc#leveldb::InMemoryEnv::GetFileSize",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          338
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "helpers/memenv/memenv.cc",
+        "caller_symbol": "helpers/memenv/memenv.cc#leveldb::InMemoryEnv::RenameFile",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          349
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "helpers/memenv/memenv_test.cc",
+        "caller_symbol": "helpers/memenv/memenv_test.cc#leveldb::MemEnvTest::ReadWrite_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 6,
+        "lines": [
+          98,
+          111,
+          114,
+          126,
+          128,
+          130
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "helpers/memenv/memenv_test.cc",
+        "caller_symbol": "helpers/memenv/memenv_test.cc#leveldb::MemEnvTest::LargeWrite_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          176,
+          179
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "helpers/memenv/memenv_test.cc",
+        "caller_symbol": "helpers/memenv/memenv_test.cc#leveldb::MemEnvTest::OverwriteOpenFile_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 2,
+        "lines": [
+          208,
+          211
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "helpers/memenv/memenv_test.cc",
+        "caller_symbol": "helpers/memenv/memenv_test.cc#leveldb::MemEnvTest::DBTest_Test",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 8,
+        "lines": [
+          222,
+          223,
+          233,
+          253
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "include/leveldb/db.h",
+        "caller_symbol": "include/leveldb/db.h#leveldb::Range::Range",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          37
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "include/leveldb/status.h",
+        "caller_symbol": "include/leveldb/status.h#leveldb::Status::NotFound",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          40
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "include/leveldb/status.h",
+        "caller_symbol": "include/leveldb/status.h#leveldb::Status::Corruption",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          43
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "include/leveldb/status.h",
+        "caller_symbol": "include/leveldb/status.h#leveldb::Status::NotSupported",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          46
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "include/leveldb/status.h",
+        "caller_symbol": "include/leveldb/status.h#leveldb::Status::InvalidArgument",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          49
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "include/leveldb/status.h",
+        "caller_symbol": "include/leveldb/status.h#leveldb::Status::IOError",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          52
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "issues/issue178_test.cc",
+        "caller_symbol": "issues/issue178_test.cc#TEST",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 5,
+        "lines": [
+          44,
+          51,
+          58,
+          65,
+          66
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "issues/issue200_test.cc",
+        "caller_symbol": "issues/issue200_test.cc#leveldb::TEST@issues/issue200_test.cc",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          38
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "issues/issue320_test.cc",
+        "caller_symbol": "issues/issue320_test.cc#leveldb::TEST@issues/issue320_test.cc",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 4,
+        "lines": [
+          78,
+          95,
+          100,
+          101
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "table/block.cc",
+        "caller_symbol": "table/block.cc#leveldb::Block::Iter::SeekToRestartPoint",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          113
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "table/block.cc",
+        "caller_symbol": "table/block.cc#leveldb::Block::Iter::key",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          132
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "table/block.cc",
+        "caller_symbol": "table/block.cc#leveldb::Block::Iter::value",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          136
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "table/block.cc",
+        "caller_symbol": "table/block.cc#leveldb::Block::Iter::Seek",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 3,
+        "lines": [
+          176,
+          199,
+          224
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "table/block.cc",
+        "caller_symbol": "table/block.cc#leveldb::Block::Iter::CorruptionError",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          246
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "table/block.cc",
+        "caller_symbol": "table/block.cc#leveldb::Block::Iter::ParseNextKey",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          271
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "table/block.cc",
+        "caller_symbol": "table/block.cc#leveldb::Block::NewIterator",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          283
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      },
+      {
+        "language": "cpp",
+        "caller_file": "table/block_builder.cc",
+        "caller_symbol": "table/block_builder.cc#leveldb::BlockBuilder::Finish",
+        "callee_file": "include/leveldb/slice.h",
+        "callee_symbol": "include/leveldb/slice.h#leveldb::Slice::Slice",
+        "confidence": 0.95,
+        "reason": "cpp_semantic_target",
+        "call_site_count": 1,
+        "lines": [
+          68
+        ],
+        "container_key": null,
+        "status": "RESOLVED_INTERNAL",
+        "match_basis": {
+          "callee_symbol": "id"
+        }
+      }
+    ],
+    "warnings": [],
+    "match_resolution": {
+      "query_qualified": true,
+      "identities_matched": 1,
+      "leaf_only_identities_matched": 0,
+      "name_level_union": false,
+      "identities": [
+        "include/leveldb/slice.h#leveldb::Slice::Slice"
+      ],
+      "identities_total": 1,
+      "identities_truncated": false,
+      "leaf_only_identities": [],
+      "leaf_only_identities_total": 0,
+      "leaf_only_identities_truncated": false,
+      "rows_matched_by_callee_spelling_only": 0
+    },
+    "query_suggestions": []
+  }
+}

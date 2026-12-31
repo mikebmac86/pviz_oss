@@ -1,0 +1,131 @@
+{
+ "mode": "cpp",
+ "files": 133,
+ "include_path": [
+  ".",
+  "include"
+ ],
+ "files_on_disk": 133,
+ "files_on_disk_only": 0,
+ "files_on_disk_only_examples": [],
+ "includes": {
+  "files_identical": 133,
+  "files_different": 0,
+  "source_total": 499,
+  "analyzer_total": 499,
+  "only_in_source": 0,
+  "only_in_analyzer": 0,
+  "differences": [],
+  "differences_truncated": false
+ },
+ "types": {
+  "files_identical": 124,
+  "files_different": 9,
+  "source_total": 238,
+  "analyzer_total": 223,
+  "only_in_source": 16,
+  "only_in_analyzer": 1,
+  "differences": [
+   [
+    "db/c.cc",
+    [
+     "H",
+     "Wrapper"
+    ],
+    []
+   ],
+   [
+    "db/db_impl.cc",
+    [
+     "LogReporter"
+    ],
+    []
+   ],
+   [
+    "db/db_test.cc",
+    [
+     "CountingFile",
+     "DataFile",
+     "Handler",
+     "ManifestFile",
+     "NewComparator",
+     "NumberComparator"
+    ],
+    []
+   ],
+   [
+    "db/repair.cc",
+    [
+     "LogReporter"
+    ],
+    []
+   ],
+   [
+    "db/skiplist.h",
+    [],
+    [
+     "Node"
+    ]
+   ],
+   [
+    "db/version_set.cc",
+    [
+     "LogReporter",
+     "State"
+    ],
+    []
+   ],
+   [
+    "port/port_example.h",
+    [
+     "Mutex"
+    ],
+    []
+   ],
+   [
+    "port/port_stdcxx.h",
+    [
+     "Mutex"
+    ],
+    []
+   ],
+   [
+    "util/env_test.cc",
+    [
+     "Callback",
+     "RunState"
+    ],
+    []
+   ]
+  ],
+  "differences_truncated": false
+ },
+ "function_macros": [
+  "ACQUIRED_AFTER",
+  "ACQUIRED_BEFORE",
+  "ASSERT_EXCLUSIVE_LOCK",
+  "ASSERT_LEVELDB_OK",
+  "ASSERT_SHARED_LOCK",
+  "CheckCondition",
+  "CheckNoError",
+  "EXCLUSIVE_LOCKS_REQUIRED",
+  "EXCLUSIVE_LOCK_FUNCTION",
+  "EXCLUSIVE_TRYLOCK_FUNCTION",
+  "EXPECT_LEVELDB_OK",
+  "GUARDED_BY",
+  "LOCKS_EXCLUDED",
+  "LOCK_RETURNED",
+  "PT_GUARDED_BY",
+  "SHARED_LOCKS_REQUIRED",
+  "SHARED_LOCK_FUNCTION",
+  "SHARED_TRYLOCK_FUNCTION",
+  "STEP4",
+  "STEP4W",
+  "THREAD_ANNOTATION_ATTRIBUTE__",
+  "UNLOCK_FUNCTION"
+ ],
+ "parse_status": {
+  "recovered": 19,
+  "ok": 114
+ }
+}

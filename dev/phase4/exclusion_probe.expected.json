@@ -1,0 +1,277 @@
+{
+  ".bundle/ruby/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  ".cache/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  ".eggs/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  ".gradle/caches/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  ".m2/repository/pkg": {
+    "engine": 8,
+    "files": 8,
+    "prescan": 8
+  },
+  ".next/server": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  ".nuxt/dist": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  ".pnpm-store/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  ".svelte-kit/output": {
+    "engine": 8,
+    "files": 8,
+    "prescan": 8
+  },
+  ".tox/py312/lib/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  ".turbo/cache": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  ".venv/lib/python3.12/site-packages/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  ".yarn/cache/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "Carthage/Checkouts/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "Pods/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "app/build/generated/source": {
+    "engine": 8,
+    "files": 8,
+    "prescan": 8
+  },
+  "bin/pkg": {
+    "engine": 8,
+    "files": 8,
+    "prescan": 8
+  },
+  "bower_components/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "build/lib/pkg": {
+    "engine": 8,
+    "files": 8,
+    "prescan": 8
+  },
+  "builder": {
+    "engine": 8,
+    "files": 8,
+    "prescan": 8
+  },
+  "coverage/lcov": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "deps/pkg": {
+    "engine": 8,
+    "files": 8,
+    "prescan": 8
+  },
+  "dist-packages/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "dist/pkg": {
+    "engine": 8,
+    "files": 8,
+    "prescan": 8
+  },
+  "env/lib/python3.12/site-packages/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "env_config": {
+    "engine": 8,
+    "files": 8,
+    "prescan": 8
+  },
+  "external/pkg": {
+    "engine": 8,
+    "files": 8,
+    "prescan": 8
+  },
+  "gen/pkg": {
+    "engine": 8,
+    "files": 8,
+    "prescan": 8
+  },
+  "generated/pkg": {
+    "engine": 8,
+    "files": 8,
+    "prescan": 8
+  },
+  "jspm_packages/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "lib/core": {
+    "engine": 8,
+    "files": 8,
+    "prescan": 8
+  },
+  "lib/python3.12/site-packages/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "node_modules/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "obj/pkg": {
+    "engine": 8,
+    "files": 8,
+    "prescan": 8
+  },
+  "out/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "packages/app/src": {
+    "engine": 8,
+    "files": 8,
+    "prescan": 8
+  },
+  "py311/lib/python3.11/site-packages/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "site-packages/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "src/__generated__": {
+    "engine": 8,
+    "files": 8,
+    "prescan": 8
+  },
+  "src/app": {
+    "engine": 13,
+    "files": 14,
+    "prescan": 12
+  },
+  "src/app/bundle.min.js": {
+    "engine": 0,
+    "files": 1,
+    "prescan": 0
+  },
+  "src/app/messages.pb.go": {
+    "engine": 1,
+    "files": 1,
+    "prescan": 1
+  },
+  "src/app/messages_pb2.py": {
+    "engine": 1,
+    "files": 1,
+    "prescan": 1
+  },
+  "src/app/schema_generated.ts": {
+    "engine": 1,
+    "files": 1,
+    "prescan": 1
+  },
+  "src/app/types.d.ts": {
+    "engine": 1,
+    "files": 1,
+    "prescan": 0
+  },
+  "src/app/zz_generated.deepcopy.go": {
+    "engine": 1,
+    "files": 1,
+    "prescan": 1
+  },
+  "target/classes/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "target/debug/build/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "target/generated-sources/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "third_party/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "tmp/pkg": {
+    "engine": 8,
+    "files": 8,
+    "prescan": 8
+  },
+  "vendor/bundle/ruby/3.3.0/gems/x": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "vendor/github.com/x/y": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "venv/lib/python3.12/site-packages/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  },
+  "web/node_modules/pkg": {
+    "engine": 0,
+    "files": 8,
+    "prescan": 0
+  }
+}

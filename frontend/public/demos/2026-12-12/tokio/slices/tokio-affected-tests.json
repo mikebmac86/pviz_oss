@@ -1,0 +1,2175 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "affected_tests",
+  "generated_at": "2026-12-12T13:16:50.964896+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "tokio",
+    "node_count": 814,
+    "edge_count": 4134
+  },
+  "params": {
+    "command": "affected-tests",
+    "symbol": "tokio/src/task/spawn.rs#spawn",
+    "file": null,
+    "match": "exact",
+    "depth": 8,
+    "max_nodes": 5000,
+    "max_rows": 100,
+    "include_candidates": false
+  },
+  "result": {
+    "schema": "pviz.slice.affected_tests.v1",
+    "query": {
+      "symbol": "tokio/src/task/spawn.rs#spawn",
+      "file": null,
+      "match": "exact",
+      "resolved_as": "symbol",
+      "depth": 8,
+      "include_candidates": false
+    },
+    "framework": {
+      "rows_source": "sidecar",
+      "population": {
+        "state": "used",
+        "location": "bundle",
+        "rows_total": 3
+      },
+      "rows_complete": true
+    },
+    "call_graph_complete": true,
+    "call_diagnostics": {
+      "rows_source": "bundle_sample",
+      "population": {
+        "state": "not_published"
+      }
+    },
+    "seeds": [
+      "tokio/src/task/spawn.rs#spawn"
+    ],
+    "seeds_total": 1,
+    "seeds_truncated": false,
+    "reach_tests": [],
+    "reach_tests_total": 0,
+    "reach_tests_truncated": false,
+    "reach_test_files": [],
+    "reach_test_files_total": 0,
+    "reach_test_files_truncated": false,
+    "tests": [
+      {
+        "test": "tests-integration/tests/macros_main.rs#spawning",
+        "test_file": "tests-integration/tests/macros_main.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tests-integration/tests/macros_main.rs#spawning",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tests-integration/tests/rt_yield.rs#spawn_send",
+        "test_file": "tests-integration/tests/rt_yield.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tests-integration/tests/rt_yield.rs#spawn_send",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio-stream/tests/watch.rs#watch_stream_message_not_twice",
+        "test_file": "tokio-stream/tests/watch.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio-stream/tests/watch.rs#watch_stream_message_not_twice",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio-util/tests/abort_on_drop.rs#aborts_task_directly",
+        "test_file": "tokio-util/tests/abort_on_drop.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio-util/tests/abort_on_drop.rs#aborts_task_directly",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio-util/tests/abort_on_drop.rs#aborts_task_on_drop",
+        "test_file": "tokio-util/tests/abort_on_drop.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio-util/tests/abort_on_drop.rs#aborts_task_on_drop",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio-util/tests/abort_on_drop.rs#does_not_abort_after_detach",
+        "test_file": "tokio-util/tests/abort_on_drop.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio-util/tests/abort_on_drop.rs#does_not_abort_after_detach",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio-util/tests/abort_on_drop.rs#handle_aborts_task_directly",
+        "test_file": "tokio-util/tests/abort_on_drop.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio-util/tests/abort_on_drop.rs#handle_aborts_task_directly",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio-util/tests/abort_on_drop.rs#handle_aborts_task_on_drop",
+        "test_file": "tokio-util/tests/abort_on_drop.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio-util/tests/abort_on_drop.rs#handle_aborts_task_on_drop",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio-util/tests/abort_on_drop.rs#handle_does_not_abort_after_detach",
+        "test_file": "tokio-util/tests/abort_on_drop.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio-util/tests/abort_on_drop.rs#handle_does_not_abort_after_detach",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/src/runtime/tests/loom_multi_thread.rs#complete_block_on_under_load",
+        "test_file": "tokio/src/runtime/tests/loom_multi_thread.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/src/runtime/tests/loom_multi_thread.rs#complete_block_on_under_load",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/src/runtime/tests/loom_multi_thread.rs#gated2",
+        "test_file": "tokio/src/runtime/tests/loom_multi_thread.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/src/runtime/tests/loom_multi_thread.rs#gated2",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/src/runtime/tests/loom_multi_thread.rs#join_output",
+        "test_file": "tokio/src/runtime/tests/loom_multi_thread.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/src/runtime/tests/loom_multi_thread.rs#join_output",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/src/runtime/tests/loom_multi_thread.rs#multi_gated",
+        "test_file": "tokio/src/runtime/tests/loom_multi_thread.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/src/runtime/tests/loom_multi_thread.rs#multi_gated",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/src/runtime/tests/loom_multi_thread.rs#poll_drop_handle_then_drop",
+        "test_file": "tokio/src/runtime/tests/loom_multi_thread.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/src/runtime/tests/loom_multi_thread.rs#poll_drop_handle_then_drop",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/src/runtime/tests/loom_multi_thread.rs#pool_multi_spawn",
+        "test_file": "tokio/src/runtime/tests/loom_multi_thread.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/src/runtime/tests/loom_multi_thread.rs#pool_multi_spawn",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/src/runtime/tests/loom_multi_thread.rs#shutdown_with_notification",
+        "test_file": "tokio/src/runtime/tests/loom_multi_thread.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/src/runtime/tests/loom_multi_thread.rs#shutdown_with_notification",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/src/sync/tests/notify.rs#watch_test",
+        "test_file": "tokio/src/sync/tests/notify.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/src/sync/tests/notify.rs#watch_test",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/src/sync/tests/semaphore_batch.rs#acquire_validates_max_permits",
+        "test_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/src/sync/tests/semaphore_batch.rs#acquire_validates_max_permits",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/src/sync/tests/semaphore_batch.rs#acquire_validates_top_bit_permits",
+        "test_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/src/sync/tests/semaphore_batch.rs#acquire_validates_top_bit_permits",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/src/sync/tests/semaphore_batch.rs#cancel_acquire_releases_permits",
+        "test_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/src/sync/tests/semaphore_batch.rs#cancel_acquire_releases_permits",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/src/sync/tests/semaphore_batch.rs#close_semaphore_notifies_permit1",
+        "test_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/src/sync/tests/semaphore_batch.rs#close_semaphore_notifies_permit1",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/src/sync/tests/semaphore_batch.rs#close_semaphore_notifies_permit2",
+        "test_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/src/sync/tests/semaphore_batch.rs#close_semaphore_notifies_permit2",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/src/sync/tests/semaphore_batch.rs#poll_acquire_many_unavailable",
+        "test_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/src/sync/tests/semaphore_batch.rs#poll_acquire_many_unavailable",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/src/sync/tests/semaphore_batch.rs#poll_acquire_one_unavailable",
+        "test_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/src/sync/tests/semaphore_batch.rs#poll_acquire_one_unavailable",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/src/sync/tests/semaphore_batch.rs#poll_acquire_one_zero_permits",
+        "test_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/src/sync/tests/semaphore_batch.rs#poll_acquire_one_zero_permits",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/src/sync/tests/semaphore_batch.rs#update_permits_many_times",
+        "test_file": "tokio/src/sync/tests/semaphore_batch.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/src/sync/tests/semaphore_batch.rs#update_permits_many_times",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/coop_budget.rs#coop_budget_udp_send_recv",
+        "test_file": "tokio/tests/coop_budget.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/coop_budget.rs#coop_budget_udp_send_recv",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/fs_uring.rs#cancel_op_future",
+        "test_file": "tokio/tests/fs_uring.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/fs_uring.rs#cancel_op_future",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/fs_uring.rs#{fn shutdown_runtime_while_performing_io_uring_ops}.run",
+        "test_file": "tokio/tests/fs_uring.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/fs_uring.rs#{fn shutdown_runtime_while_performing_io_uring_ops}.run",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/fs_uring_cancel_open.rs#file_descriptors_are_closed_when_cancelling_open_op",
+        "test_file": "tokio/tests/fs_uring_cancel_open.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/fs_uring_cancel_open.rs#file_descriptors_are_closed_when_cancelling_open_op",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/fs_uring_completed_then_dropped_before_repoll.rs#completed_then_dropped_before_repoll",
+        "test_file": "tokio/tests/fs_uring_completed_then_dropped_before_repoll.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/fs_uring_completed_then_dropped_before_repoll.rs#completed_then_dropped_before_repoll",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/fs_uring_file_read.rs#shutdown_runtime_with_pending_reads",
+        "test_file": "tokio/tests/fs_uring_file_read.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/fs_uring_file_read.rs#shutdown_runtime_with_pending_reads",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/fs_uring_file_read.rs#test_file_read_cancel",
+        "test_file": "tokio/tests/fs_uring_file_read.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/fs_uring_file_read.rs#test_file_read_cancel",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/fs_uring_read.rs#cancel_op_future",
+        "test_file": "tokio/tests/fs_uring_read.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/fs_uring_read.rs#cancel_op_future",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/fs_uring_read.rs#{fn shutdown_runtime_while_performing_io_uring_ops}.run",
+        "test_file": "tokio/tests/fs_uring_read.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/fs_uring_read.rs#{fn shutdown_runtime_while_performing_io_uring_ops}.run",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/fs_uring_rename.rs#cancel_op_future",
+        "test_file": "tokio/tests/fs_uring_rename.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/fs_uring_rename.rs#cancel_op_future",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/fs_uring_rename.rs#{fn shutdown_runtime_while_performing_io_uring_ops}.run",
+        "test_file": "tokio/tests/fs_uring_rename.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/fs_uring_rename.rs#{fn shutdown_runtime_while_performing_io_uring_ops}.run",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/fs_uring_runtime_shutdown.rs#shutdown_runtime_while_performing_io_uring_ops",
+        "test_file": "tokio/tests/fs_uring_runtime_shutdown.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/fs_uring_runtime_shutdown.rs#shutdown_runtime_while_performing_io_uring_ops",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/fs_uring_statx.rs#cancel_op_future",
+        "test_file": "tokio/tests/fs_uring_statx.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/fs_uring_statx.rs#cancel_op_future",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/fs_uring_statx.rs#{fn shutdown_runtime_while_performing_io_uring_ops}.run",
+        "test_file": "tokio/tests/fs_uring_statx.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/fs_uring_statx.rs#{fn shutdown_runtime_while_performing_io_uring_ops}.run",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/fs_uring_statx_fd_leak_test.rs#completed_then_dropped_before_repoll",
+        "test_file": "tokio/tests/fs_uring_statx_fd_leak_test.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/fs_uring_statx_fd_leak_test.rs#completed_then_dropped_before_repoll",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/io_async_fd.rs#await_error_readiness_invalid_address",
+        "test_file": "tokio/tests/io_async_fd.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/io_async_fd.rs#await_error_readiness_invalid_address",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/io_async_fd.rs#multiple_waiters",
+        "test_file": "tokio/tests/io_async_fd.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/io_async_fd.rs#multiple_waiters",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/io_async_fd.rs#poll_fns",
+        "test_file": "tokio/tests/io_async_fd.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/io_async_fd.rs#poll_fns",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/io_copy_bidirectional.rs#symmetric",
+        "test_file": "tokio/tests/io_copy_bidirectional.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/io_copy_bidirectional.rs#symmetric",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/io_mem_stream.rs#across_tasks",
+        "test_file": "tokio/tests/io_mem_stream.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/io_mem_stream.rs#across_tasks",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/io_mem_stream.rs#disconnect",
+        "test_file": "tokio/tests/io_mem_stream.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/io_mem_stream.rs#disconnect",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/io_mem_stream.rs#disconnect_reader",
+        "test_file": "tokio/tests/io_mem_stream.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/io_mem_stream.rs#disconnect_reader",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/io_mem_stream.rs#max_write_size",
+        "test_file": "tokio/tests/io_mem_stream.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/io_mem_stream.rs#max_write_size",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/join_handle_panic.rs#test_panics_do_not_propagate_when_dropping_join_handle",
+        "test_file": "tokio/tests/join_handle_panic.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/join_handle_panic.rs#test_panics_do_not_propagate_when_dropping_join_handle",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/macros_rename_test.rs#compute",
+        "test_file": "tokio/tests/macros_rename_test.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/macros_rename_test.rs#compute",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/macros_select.rs#deterministic_select_multi_thread",
+        "test_file": "tokio/tests/macros_select.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/macros_select.rs#deterministic_select_multi_thread",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/macros_select.rs#select_streams",
+        "test_file": "tokio/tests/macros_select.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/macros_select.rs#select_streams",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/macros_test.rs#test_macro_can_be_used_via_use",
+        "test_file": "tokio/tests/macros_test.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/macros_test.rs#test_macro_can_be_used_via_use",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/macros_test.rs#test_macro_is_resilient_to_shadowing",
+        "test_file": "tokio/tests/macros_test.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/macros_test.rs#test_macro_is_resilient_to_shadowing",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/macros_test.rs#unhandled_panic_ignore",
+        "test_file": "tokio/tests/macros_test.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/macros_test.rs#unhandled_panic_ignore",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/macros_test.rs#unhandled_panic_shutdown_runtime",
+        "test_file": "tokio/tests/macros_test.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/macros_test.rs#unhandled_panic_shutdown_runtime",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/net_named_pipe.rs#test_named_pipe_access",
+        "test_file": "tokio/tests/net_named_pipe.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/net_named_pipe.rs#test_named_pipe_access",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/net_named_pipe.rs#test_named_pipe_multi_client",
+        "test_file": "tokio/tests/net_named_pipe.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/net_named_pipe.rs#test_named_pipe_multi_client",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/net_named_pipe.rs#test_named_pipe_multi_client_ready",
+        "test_file": "tokio/tests/net_named_pipe.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/net_named_pipe.rs#test_named_pipe_multi_client_ready",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/net_named_pipe.rs#test_named_pipe_single_client",
+        "test_file": "tokio/tests/net_named_pipe.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/net_named_pipe.rs#test_named_pipe_single_client",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/net_quickack.rs#socket_works_with_quickack",
+        "test_file": "tokio/tests/net_quickack.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/net_quickack.rs#socket_works_with_quickack",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/process_issue_2174.rs#issue_2174",
+        "test_file": "tokio/tests/process_issue_2174.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/process_issue_2174.rs#issue_2174",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/process_issue_42.rs#issue_42",
+        "test_file": "tokio/tests/process_issue_42.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/process_issue_42.rs#issue_42",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/process_issue_7144.rs#issue_7144",
+        "test_file": "tokio/tests/process_issue_7144.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/process_issue_7144.rs#issue_7144",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_basic.rs#shutdown_on_panic",
+        "test_file": "tokio/tests/rt_basic.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_basic.rs#shutdown_on_panic",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_basic.rs#spawn_remote",
+        "test_file": "tokio/tests/rt_basic.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_basic.rs#spawn_remote",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_basic.rs#spawn_two",
+        "test_file": "tokio/tests/rt_basic.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_basic.rs#spawn_two",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_basic.rs#spawns_do_nothing",
+        "test_file": "tokio/tests/rt_basic.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_basic.rs#spawns_do_nothing",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_busy_tick.rs#busy_runtime_gets_every_event",
+        "test_file": "tokio/tests/rt_busy_tick.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_busy_tick.rs#busy_runtime_gets_every_event",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#block_on_socket",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#block_on_socket",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#client_server",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#client_server",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#complete_block_on_under_load",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#complete_block_on_under_load",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#complete_task_under_load",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#complete_task_under_load",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#eagerly_drops_futures_on_shutdown",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#eagerly_drops_futures_on_shutdown",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#enter_and_spawn",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#enter_and_spawn",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#io_driver_called_when_under_load",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#io_driver_called_when_under_load",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#io_notify_while_shutting_down",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#io_notify_while_shutting_down",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#outstanding_tasks_dropped",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#outstanding_tasks_dropped",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#ping_pong_saturation",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#ping_pong_saturation",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#sleep_in_spawn",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#sleep_in_spawn",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#spawn_from_other_thread_under_load",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#spawn_from_other_thread_under_load",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#spawn_many_from_block_on",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#spawn_many_from_block_on",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#spawn_many_from_task",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#spawn_many_from_task",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#spawn_one_bg",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#spawn_one_bg",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#spawn_one_from_block_on_called_on_handle",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#spawn_one_from_block_on_called_on_handle",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#spawn_one_join",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#spawn_one_join",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#spawn_two",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#spawn_two",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common.rs#yield_defers_until_park_inner",
+        "test_file": "tokio/tests/rt_common.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common.rs#yield_defers_until_park_inner",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_common_before_park.rs#before_park_spawns_task",
+        "test_file": "tokio/tests/rt_common_before_park.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_common_before_park.rs#before_park_spawns_task",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_emscripten_block_on.rs#block_on_drives_many_ready_spawned_tasks",
+        "test_file": "tokio/tests/rt_emscripten_block_on.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_emscripten_block_on.rs#block_on_drives_many_ready_spawned_tasks",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_emscripten_block_on.rs#block_on_drives_ready_spawned_tasks",
+        "test_file": "tokio/tests/rt_emscripten_block_on.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_emscripten_block_on.rs#block_on_drives_ready_spawned_tasks",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_emscripten_jspi.rs#farther_timer_survives_nearer_timer_firing",
+        "test_file": "tokio/tests/rt_emscripten_jspi.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_emscripten_jspi.rs#farther_timer_survives_nearer_timer_firing",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_emscripten_jspi.rs#greedy_task_does_not_starve_host_timer",
+        "test_file": "tokio/tests/rt_emscripten_jspi.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_emscripten_jspi.rs#greedy_task_does_not_starve_host_timer",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_emscripten_jspi.rs#host_activation_spawns_onto_parked_runtime",
+        "test_file": "tokio/tests/rt_emscripten_jspi.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_emscripten_jspi.rs#host_activation_spawns_onto_parked_runtime",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_emscripten_jspi.rs#host_activation_wakes_spawned_task",
+        "test_file": "tokio/tests/rt_emscripten_jspi.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_emscripten_jspi.rs#host_activation_wakes_spawned_task",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_emscripten_jspi.rs#root_park_resumes_on_timer_driven_wake",
+        "test_file": "tokio/tests/rt_emscripten_jspi.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_emscripten_jspi.rs#root_park_resumes_on_timer_driven_wake",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_emscripten_jspi.rs#root_spawned_tasks_with_timers",
+        "test_file": "tokio/tests/rt_emscripten_jspi.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_emscripten_jspi.rs#root_spawned_tasks_with_timers",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_handle.rs#drop_tasks_with_reference_cycle",
+        "test_file": "tokio/tests/rt_handle.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_handle.rs#drop_tasks_with_reference_cycle",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      },
+      {
+        "test": "tokio/tests/rt_local.rs#test_spawn_from_guard_other_thread",
+        "test_file": "tokio/tests/rt_local.rs",
+        "basis": "call_graph",
+        "depth": 1,
+        "seed": "tokio/src/task/spawn.rs#spawn",
+        "chain": [
+          {
+            "node": "tokio/tests/rt_local.rs#test_spawn_from_guard_other_thread",
+            "hop": "call",
+            "reason": "rust_reexported_function_call"
+          },
+          {
+            "node": "tokio/src/task/spawn.rs#spawn",
+            "hop": "seed"
+          }
+        ],
+        "scope": "handler"
+      }
+    ],
+    "tests_total": 337,
+    "tests_truncated": true,
+    "test_import_bindings": [],
+    "test_import_bindings_total": 0,
+    "test_import_bindings_truncated": false,
+    "test_files": [
+      "tests-integration/tests/macros_main.rs",
+      "tests-integration/tests/rt_yield.rs",
+      "tokio-stream/tests/stream_fused.rs",
+      "tokio-stream/tests/watch.rs",
+      "tokio-util/tests/abort_on_drop.rs",
+      "tokio-util/tests/task_join_map.rs",
+      "tokio-util/tests/task_join_queue.rs",
+      "tokio-util/tests/task_tracker.rs",
+      "tokio/src/runtime/tests/loom_join_set.rs",
+      "tokio/src/runtime/tests/loom_multi_thread.rs",
+      "tokio/src/sync/tests/notify.rs",
+      "tokio/src/sync/tests/semaphore_batch.rs",
+      "tokio/tests/coop_budget.rs",
+      "tokio/tests/fs_uring.rs",
+      "tokio/tests/fs_uring_cancel_open.rs",
+      "tokio/tests/fs_uring_completed_then_dropped_before_repoll.rs",
+      "tokio/tests/fs_uring_file_read.rs",
+      "tokio/tests/fs_uring_read.rs",
+      "tokio/tests/fs_uring_rename.rs",
+      "tokio/tests/fs_uring_runtime_shutdown.rs",
+      "tokio/tests/fs_uring_statx.rs",
+      "tokio/tests/fs_uring_statx_fd_leak_test.rs",
+      "tokio/tests/io_async_fd.rs",
+      "tokio/tests/io_copy_bidirectional.rs",
+      "tokio/tests/io_mem_stream.rs",
+      "tokio/tests/join_handle_panic.rs",
+      "tokio/tests/macros_rename_test.rs",
+      "tokio/tests/macros_select.rs",
+      "tokio/tests/macros_test.rs",
+      "tokio/tests/net_named_pipe.rs",
+      "tokio/tests/net_quickack.rs",
+      "tokio/tests/process_issue_2174.rs",
+      "tokio/tests/process_issue_42.rs",
+      "tokio/tests/process_issue_7144.rs",
+      "tokio/tests/rt_basic.rs",
+      "tokio/tests/rt_busy_tick.rs",
+      "tokio/tests/rt_common.rs",
+      "tokio/tests/rt_common_before_park.rs",
+      "tokio/tests/rt_emscripten_block_on.rs",
+      "tokio/tests/rt_emscripten_jspi.rs",
+      "tokio/tests/rt_handle.rs",
+      "tokio/tests/rt_local.rs",
+      "tokio/tests/rt_metrics.rs",
+      "tokio/tests/rt_multi_thread_emscripten.rs",
+      "tokio/tests/rt_panic.rs",
+      "tokio/tests/rt_threaded.rs",
+      "tokio/tests/rt_unstable_eager_driver_handoff.rs",
+      "tokio/tests/rt_unstable_metrics.rs",
+      "tokio/tests/rt_worker_index.rs",
+      "tokio/tests/signal_ctrl_c.rs",
+      "tokio/tests/signal_info.rs",
+      "tokio/tests/sync_broadcast_weak.rs",
+      "tokio/tests/sync_mpsc.rs",
+      "tokio/tests/sync_mpsc_weak.rs",
+      "tokio/tests/sync_oneshot.rs",
+      "tokio/tests/sync_rwlock.rs",
+      "tokio/tests/sync_semaphore.rs",
+      "tokio/tests/sync_semaphore_owned.rs",
+      "tokio/tests/sync_set_once.rs",
+      "tokio/tests/task_abort.rs",
+      "tokio/tests/task_blocking.rs",
+      "tokio/tests/task_hooks.rs",
+      "tokio/tests/task_id.rs",
+      "tokio/tests/task_join_set.rs",
+      "tokio/tests/task_local.rs",
+      "tokio/tests/task_local_set.rs",
+      "tokio/tests/task_panic.rs",
+      "tokio/tests/task_trace_wake.rs",
+      "tokio/tests/task_yield_now.rs",
+      "tokio/tests/tcp_accept.rs",
+      "tokio/tests/tcp_connect.rs",
+      "tokio/tests/tcp_echo.rs",
+      "tokio/tests/tcp_into_std.rs",
+      "tokio/tests/tcp_shutdown.rs",
+      "tokio/tests/time_alt.rs",
+      "tokio/tests/time_interval.rs",
+      "tokio/tests/time_pause.rs",
+      "tokio/tests/time_sleep.rs",
+      "tokio/tests/time_timeout.rs",
+      "tokio/tests/tracing_task.rs",
+      "tokio/tests/udp.rs",
+      "tokio/tests/uds_datagram.rs",
+      "tokio/tests/uds_socket.rs",
+      "tokio/tests/unix_shutdown.rs"
+    ],
+    "test_files_total": 84,
+    "test_files_truncated": false,
+    "file_level_test_importers": [],
+    "file_level_test_importers_total": 0,
+    "file_level_test_importers_truncated": false,
+    "tests_with_unproven_call_sites": {
+      "tokio/tests/sync_mpsc.rs": 234,
+      "tokio/tests/rt_common.rs": 209,
+      "tokio-util/tests/time_delay_queue.rs": 160,
+      "tokio-stream/tests/stream_fused.rs": 141,
+      "tokio/tests/sync_mpsc_weak.rs": 132,
+      "tokio/src/runtime/time/tests/mod.rs": 125,
+      "tokio-util/tests/length_delimited.rs": 118,
+      "tokio/tests/io_async_fd.rs": 114,
+      "tokio-util/tests/sync_cancellation_token.rs": 107,
+      "tokio-stream/tests/stream_stream_map.rs": 105,
+      "tokio/src/sync/tests/loom_notify.rs": 99,
+      "tokio/tests/fs_uring_file_read.rs": 96,
+      "tokio/tests/rt_handle_block_on.rs": 87,
+      "tokio-util/tests/codecs.rs": 86,
+      "tokio/tests/rt_unstable_metrics.rs": 81,
+      "tokio/tests/task_local_set.rs": 81,
+      "tokio/tests/tracing_sync.rs": 80,
+      "tokio/tests/sync_semaphore_owned.rs": 78,
+      "tokio/tests/io_buf_writer.rs": 77,
+      "tokio/src/sync/tests/loom_semaphore_batch.rs": 76,
+      "tokio/tests/task_trace_wake.rs": 76,
+      "tokio/tests/io_buf_reader.rs": 72,
+      "tokio/tests/sync_notify_owned.rs": 72,
+      "tokio-stream/tests/stream_accessors.rs": 70,
+      "tokio-stream/tests/stream_peekable.rs": 69,
+      "tokio/tests/sync_oneshot.rs": 67,
+      "tokio/src/sync/tests/loom_mpsc.rs": 65,
+      "tokio/tests/net_unix_pipe.rs": 64,
+      "tokio/tests/sync_semaphore.rs": 63,
+      "tokio/tests/uds_stream.rs": 61,
+      "tokio/tests/uds_datagram.rs": 59,
+      "tokio/tests/rt_threaded.rs": 57,
+      "tokio/src/runtime/tests/loom_multi_thread.rs": 53,
+      "tokio/tests/sync_broadcast_weak.rs": 51,
+      "tokio-stream/tests/time_throttle.rs": 49,
+      "tokio-stream/tests/stream_collect.rs": 48,
+      "tokio-util/tests/future.rs": 46,
+      "tokio/src/runtime/tests/task_combinations.rs": 46,
+      "tokio/tests/task_trace_self.rs": 45,
+      "tokio/src/runtime/tests/loom_multi_thread/queue.rs": 43,
+      "tokio/src/runtime/tests/task.rs": 43,
+      "tokio/tests/dump.rs": 43,
+      "tokio/tests/sync_broadcast.rs": 43,
+      "tokio/tests/io_poll_aio.rs": 42,
+      "tokio/src/sync/tests/loom_watch.rs": 41,
+      "tokio/tests/fs_uring_rename.rs": 41,
+      "tokio/src/sync/tests/loom_oneshot.rs": 39,
+      "tokio/tests/io_mem_stream.rs": 39,
+      "tokio-util/tests/spawn_pinned.rs": 37,
+      "tokio/tests/sync_watch.rs": 37,
+      "tokio/tests/task_hooks.rs": 37,
+      "tokio/tests/fs_file.rs": 35,
+      "tokio/tests/rt_basic.rs": 35,
+      "tokio/tests/task_local.rs": 35,
+      "tokio/tests/tcp_accept_ready.rs": 35,
+      "tokio/src/sync/tests/loom_rwlock.rs": 34,
+      "tokio/tests/fs_uring_statx.rs": 34,
+      "tokio/tests/sync_rwlock.rs": 33,
+      "tests-integration/tests/process_stdio.rs": 31,
+      "tokio/tests/fs_dir.rs": 31,
+      "tokio/tests/net_named_pipe.rs": 30,
+      "tokio-stream/tests/chunks_timeout.rs": 29,
+      "tokio/src/runtime/tests/loom_blocking.rs": 29,
+      "tokio-util/tests/compat.rs": 28,
+      "tokio-util/tests/io_inspect.rs": 28,
+      "tokio/src/sync/tests/loom_broadcast.rs": 28,
+      "tokio/tests/rt_poll_callbacks.rs": 28,
+      "tokio-util/tests/io_simplex.rs": 27,
+      "tokio/src/runtime/tests/loom_current_thread.rs": 27,
+      "tokio/tests/fs_link.rs": 27,
+      "tokio-util/src/sync/tests/loom_cancellation_token.rs": 26,
+      "tokio/tests/tcp_stream.rs": 26,
+      "tokio/tests/io_lines.rs": 25,
+      "tokio/tests/tracing_time.rs": 25,
+      "tokio-util/tests/poll_semaphore.rs": 24,
+      "tokio/src/runtime/tests/queue.rs": 24,
+      "tokio/tests/uds_socket.rs": 24,
+      "tokio/tests/time_sleep.rs": 23,
+      "tokio-stream/tests/stream_chain.rs": 22,
+      "tokio-test/tests/io.rs": 22,
+      "tokio-util/tests/framed_write.rs": 22,
+      "tokio-util/tests/task_join_map.rs": 22,
+      "tokio-util/tests/udp.rs": 21,
+      "tokio/tests/time_rt.rs": 21,
+      "tokio/tests/fs_uring_read.rs": 20,
+      "tokio/tests/rt_common_before_park.rs": 20,
+      "tokio/tests/process_issue_8042.rs": 18,
+      "tokio/src/sync/tests/loom_atomic_waker.rs": 17,
+      "tokio/tests/io_copy_bidirectional.rs": 17,
+      "tokio-stream/tests/mpsc_bounded_stream.rs": 16,
+      "tokio-stream/tests/stream_fuse.rs": 16,
+      "tokio/src/sync/tests/loom_set_once.rs": 16,
+      "tokio/src/sync/tests/semaphore_batch.rs": 16,
+      "tokio/tests/fs_uring_no_io.rs": 16,
+      "tokio/tests/sync_emscripten_blocking.rs": 16,
+      "tokio-util/tests/panic.rs": 15,
+      "tokio/tests/rt_handle.rs": 15,
+      "tokio/tests/task_id.rs": 15,
+      "tokio/src/sync/tests/notify.rs": 14,
+      "tokio/tests/macros_select.rs": 14
+    },
+    "tests_with_unproven_call_sites_total": 242,
+    "tests_with_unproven_call_sites_truncated": true,
+    "reverse_reach_truncated": false,
+    "test_visibility": {
+      "rust": {
+        "files": 814,
+        "test_files": 305
+      }
+    },
+    "warnings": [],
+    "notes": [
+      "A test is a symbol whose file is a test path (directory markers, Go *_test.go, pytest test_*.py / *_test.py, __tests__/). basis call_graph: every hop is a resolved call; framework_relation: the chain crosses REGISTERS / CROSS_RUNTIME_CALL / EVENT_PUBLISHES / GENERATED_BINDING / ORM_ACCESS / MIDDLEWARE hops.",
+      "tests_with_unproven_call_sites counts UNRESOLVED/AMBIGUOUS call sites inside test files: those tests may also be affected but the bundle cannot prove it.",
+      "With include_candidates, chains may also cross candidate edges (call_graph.candidate_edges: the one method of the repository with the called name, receiver type unknown); such tests have basis candidate."
+    ]
+  }
+}

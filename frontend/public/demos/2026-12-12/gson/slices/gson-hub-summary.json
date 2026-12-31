@@ -1,0 +1,2463 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "hub_summary",
+  "generated_at": "2026-12-12T13:16:42.964366+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "gson",
+    "node_count": 264,
+    "edge_count": 3416
+  },
+  "params": {
+    "command": "hub-summary",
+    "top_n": 15,
+    "top_reason_n": 5
+  },
+  "result": {
+    "schema": "pviz.slice.hub_summary.v1",
+    "totals": {
+      "nodes_seen": 461,
+      "nodes_with_edges": 460,
+      "nodes_with_language_facts": 262,
+      "edges_seen": 3416,
+      "edges_counted": 3416,
+      "edges_skipped_missing_endpoint": 0,
+      "directories_with_edges": 38,
+      "languages_with_edges": 2,
+      "rails_roles_with_edges": 0,
+      "language_role_groups_with_edges": 2,
+      "reasons": 11
+    },
+    "node_hubs": {
+      "by_outgoing_edges": [
+        {
+          "node": "gson/src/main/java/com/google/gson/Gson.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 444,
+          "incoming": 307,
+          "outgoing": 58,
+          "total": 365,
+          "reasons": {
+            "java_type_ref_resolved": 154,
+            "java_import_internal": 129,
+            "java_constructs_resolved": 77,
+            "java:annotation": 3,
+            "java_extends_resolved": 1
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 2,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/internal/bind/ReflectiveTypeAdapterFactory.java",
+          "directory": "gson/src/main/java/com/google/gson/internal/bind",
+          "loc": 512,
+          "incoming": 7,
+          "outgoing": 58,
+          "total": 65,
+          "reasons": {
+            "java_type_ref_resolved": 27,
+            "java_import_internal": 25,
+            "java_constructs_resolved": 6,
+            "java_extends_unresolved": 3,
+            "java:annotation": 2
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 6,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 456,
+          "incoming": 209,
+          "outgoing": 54,
+          "total": 263,
+          "reasons": {
+            "java_type_ref_resolved": 100,
+            "java_import_internal": 85,
+            "java_constructs_resolved": 77,
+            "java:annotation": 1
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnFieldsTest.java",
+          "directory": "gson/src/test/java/com/google/gson/functional",
+          "loc": 569,
+          "incoming": 0,
+          "outgoing": 50,
+          "total": 50,
+          "reasons": {
+            "java_import_internal": 17,
+            "java_type_ref_resolved": 15,
+            "java_constructs_resolved": 6,
+            "java:annotation": 3,
+            "java_extends_unresolved": 3
+          },
+          "reasons_total": 8,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 32,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java",
+          "directory": "gson/src/test/java/com/google/gson/functional",
+          "loc": 581,
+          "incoming": 0,
+          "outgoing": 49,
+          "total": 49,
+          "reasons": {
+            "java_import_internal": 15,
+            "java_type_ref_resolved": 14,
+            "java_constructs_resolved": 5,
+            "java_extends_unresolved": 4,
+            "java_implements_unresolved": 4
+          },
+          "reasons_total": 8,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 30,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/test/java/com/google/gson/functional/MapTest.java",
+          "directory": "gson/src/test/java/com/google/gson/functional",
+          "loc": 661,
+          "incoming": 0,
+          "outgoing": 48,
+          "total": 48,
+          "reasons": {
+            "java_import_internal": 17,
+            "java_type_ref_resolved": 17,
+            "java_constructs_resolved": 7,
+            "java_extends_unresolved": 5,
+            "java:annotation": 2
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 8,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java",
+          "directory": "gson/src/test/java/com/google/gson/functional",
+          "loc": 440,
+          "incoming": 0,
+          "outgoing": 46,
+          "total": 46,
+          "reasons": {
+            "java_import_internal": 13,
+            "java_type_ref_resolved": 13,
+            "java_implements_unresolved": 9,
+            "java_constructs_resolved": 6,
+            "java_implements_resolved": 3
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 12,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/test/java/com/google/gson/functional/Java17RecordTest.java",
+          "directory": "gson/src/test/java/com/google/gson/functional",
+          "loc": 361,
+          "incoming": 0,
+          "outgoing": 43,
+          "total": 43,
+          "reasons": {
+            "java_import_internal": 19,
+            "java_type_ref_resolved": 16,
+            "java_constructs_resolved": 5,
+            "java:annotation": 3
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 6,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+          "directory": "gson/src/test/java/com/google/gson/functional",
+          "loc": 947,
+          "incoming": 2,
+          "outgoing": 42,
+          "total": 44,
+          "reasons": {
+            "java_import_internal": 16,
+            "java_type_ref_resolved": 16,
+            "java_constructs_resolved": 7,
+            "java:annotation": 2,
+            "java_extends_unresolved": 2
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 6,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/test/java/com/google/gson/functional/JsonAdapterSerializerDeserializerTest.java",
+          "directory": "gson/src/test/java/com/google/gson/functional",
+          "loc": 203,
+          "incoming": 0,
+          "outgoing": 40,
+          "total": 40,
+          "reasons": {
+            "java_import_internal": 13,
+            "java_type_ref_resolved": 12,
+            "java_implements_unresolved": 6,
+            "java_constructs_resolved": 4,
+            "java:annotation": 3
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 14,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/test/java/com/google/gson/functional/ObjectTest.java",
+          "directory": "gson/src/test/java/com/google/gson/functional",
+          "loc": 621,
+          "incoming": 0,
+          "outgoing": 40,
+          "total": 40,
+          "reasons": {
+            "java_import_internal": 15,
+            "java_type_ref_resolved": 15,
+            "java_constructs_resolved": 8,
+            "java:annotation": 2
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 18,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "test-shrinker/src/main/java/com/example/ClassWithJsonAdapterAnnotation.java",
+          "directory": "test-shrinker/src/main/java/com/example",
+          "loc": 107,
+          "incoming": 2,
+          "outgoing": 40,
+          "total": 42,
+          "reasons": {
+            "java_import_internal": 15,
+            "java_type_ref_resolved": 14,
+            "java:annotation": 3,
+            "java_constructs_resolved": 3,
+            "java_implements_resolved": 3
+          },
+          "reasons_total": 8,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 6,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java",
+          "directory": "gson/src/main/java/com/google/gson/internal/bind",
+          "loc": 169,
+          "incoming": 3,
+          "outgoing": 38,
+          "total": 41,
+          "reasons": {
+            "java_type_ref_resolved": 18,
+            "java_import_internal": 16,
+            "java_constructs_resolved": 3,
+            "java:annotation": 1,
+            "java_extends_resolved": 1
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 2,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/internal/bind/TypeAdapters.java",
+          "directory": "gson/src/main/java/com/google/gson/internal/bind",
+          "loc": 953,
+          "incoming": 10,
+          "outgoing": 35,
+          "total": 45,
+          "reasons": {
+            "java_type_ref_resolved": 19,
+            "java_import_internal": 15,
+            "java_constructs_resolved": 5,
+            "java:annotation": 2,
+            "java_extends_unresolved": 2
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 5,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/internal/bind/TreeTypeAdapter.java",
+          "directory": "gson/src/main/java/com/google/gson/internal/bind",
+          "loc": 147,
+          "incoming": 4,
+          "outgoing": 34,
+          "total": 38,
+          "reasons": {
+            "java_type_ref_resolved": 16,
+            "java_import_internal": 14,
+            "java_implements_resolved": 3,
+            "java:annotation": 2,
+            "java_constructs_resolved": 1
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 3,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        }
+      ],
+      "by_incoming_edges": [
+        {
+          "node": "gson/src/main/java/com/google/gson/Gson.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 444,
+          "incoming": 307,
+          "outgoing": 58,
+          "total": 365,
+          "reasons": {
+            "java_type_ref_resolved": 154,
+            "java_import_internal": 129,
+            "java_constructs_resolved": 77,
+            "java:annotation": 3,
+            "java_extends_resolved": 1
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 2,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 456,
+          "incoming": 209,
+          "outgoing": 54,
+          "total": 263,
+          "reasons": {
+            "java_type_ref_resolved": 100,
+            "java_import_internal": 85,
+            "java_constructs_resolved": 77,
+            "java:annotation": 1
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/reflect/TypeToken.java",
+          "directory": "gson/src/main/java/com/google/gson/reflect",
+          "loc": 275,
+          "incoming": 180,
+          "outgoing": 7,
+          "total": 187,
+          "reasons": {
+            "java_type_ref_resolved": 72,
+            "java_import_internal": 71,
+            "java_constructs_resolved": 40,
+            "java:annotation": 3,
+            "java_extends_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/TypeAdapter.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 81,
+          "incoming": 167,
+          "outgoing": 21,
+          "total": 188,
+          "reasons": {
+            "java_type_ref_resolved": 68,
+            "java_import_internal": 56,
+            "java_constructs_resolved": 32,
+            "java_extends_resolved": 30,
+            "java:annotation": 1
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 2,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/stream/JsonReader.java",
+          "directory": "gson/src/main/java/com/google/gson/stream",
+          "loc": 1325,
+          "incoming": 159,
+          "outgoing": 17,
+          "total": 176,
+          "reasons": {
+            "java_type_ref_resolved": 78,
+            "java_import_internal": 75,
+            "java_constructs_resolved": 18,
+            "java:annotation": 3,
+            "java_extends_resolved": 1
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/JsonPrimitive.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 169,
+          "incoming": 126,
+          "outgoing": 10,
+          "total": 136,
+          "reasons": {
+            "java_type_ref_resolved": 52,
+            "java_constructs_resolved": 47,
+            "java_import_internal": 33,
+            "java:annotation": 3,
+            "java_extends_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/stream/JsonWriter.java",
+          "directory": "gson/src/main/java/com/google/gson/stream",
+          "loc": 395,
+          "incoming": 120,
+          "outgoing": 10,
+          "total": 130,
+          "reasons": {
+            "java_import_internal": 61,
+            "java_type_ref_resolved": 58,
+            "java_constructs_resolved": 5,
+            "java:annotation": 3,
+            "java_implements_unresolved": 2
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/JsonElement.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 98,
+          "incoming": 119,
+          "outgoing": 12,
+          "total": 131,
+          "reasons": {
+            "java_type_ref_resolved": 81,
+            "java_import_internal": 42,
+            "java_extends_resolved": 5,
+            "java:annotation": 2,
+            "java_constructs_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "java.lang.Override",
+          "directory": "",
+          "loc": 0,
+          "incoming": 115,
+          "outgoing": 0,
+          "total": 115,
+          "reasons": {
+            "java:annotation": 115
+          },
+          "reasons_total": 1,
+          "reasons_truncated": false
+        },
+        {
+          "node": "java.lang.SuppressWarnings",
+          "directory": "",
+          "loc": 0,
+          "incoming": 114,
+          "outgoing": 0,
+          "total": 114,
+          "reasons": {
+            "java:annotation": 114
+          },
+          "reasons_total": 1,
+          "reasons_truncated": false
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/JsonObject.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 75,
+          "incoming": 93,
+          "outgoing": 11,
+          "total": 104,
+          "reasons": {
+            "java_type_ref_resolved": 44,
+            "java_import_internal": 29,
+            "java_constructs_resolved": 28,
+            "java:annotation": 2,
+            "java_extends_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/JsonParseException.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 13,
+          "incoming": 87,
+          "outgoing": 1,
+          "total": 88,
+          "reasons": {
+            "java_type_ref_resolved": 42,
+            "java_import_internal": 30,
+            "java_constructs_resolved": 13,
+            "java_extends_resolved": 2,
+            "java_extends_unresolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/TypeAdapterFactory.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 5,
+          "incoming": 86,
+          "outgoing": 4,
+          "total": 90,
+          "reasons": {
+            "java_type_ref_resolved": 34,
+            "java_import_internal": 30,
+            "java_implements_resolved": 15,
+            "java_constructs_resolved": 11
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "imports",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/test/java/com/google/gson/common/TestTypes.java",
+          "directory": "gson/src/test/java/com/google/gson/common",
+          "loc": 339,
+          "incoming": 72,
+          "outgoing": 28,
+          "total": 100,
+          "reasons": {
+            "java_import_internal": 33,
+            "java_type_ref_resolved": 32,
+            "java_constructs_resolved": 24,
+            "java_implements_unresolved": 4,
+            "java:annotation": 3
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 22,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/JsonSyntaxException.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 13,
+          "incoming": 66,
+          "outgoing": 2,
+          "total": 68,
+          "reasons": {
+            "java_type_ref_resolved": 30,
+            "java_import_internal": 23,
+            "java_constructs_resolved": 14,
+            "java_extends_resolved": 1
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        }
+      ],
+      "by_total_edges": [
+        {
+          "node": "gson/src/main/java/com/google/gson/Gson.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 444,
+          "incoming": 307,
+          "outgoing": 58,
+          "total": 365,
+          "reasons": {
+            "java_type_ref_resolved": 154,
+            "java_import_internal": 129,
+            "java_constructs_resolved": 77,
+            "java:annotation": 3,
+            "java_extends_resolved": 1
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 2,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/GsonBuilder.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 456,
+          "incoming": 209,
+          "outgoing": 54,
+          "total": 263,
+          "reasons": {
+            "java_type_ref_resolved": 100,
+            "java_import_internal": 85,
+            "java_constructs_resolved": 77,
+            "java:annotation": 1
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/TypeAdapter.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 81,
+          "incoming": 167,
+          "outgoing": 21,
+          "total": 188,
+          "reasons": {
+            "java_type_ref_resolved": 68,
+            "java_import_internal": 56,
+            "java_constructs_resolved": 32,
+            "java_extends_resolved": 30,
+            "java:annotation": 1
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 2,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/reflect/TypeToken.java",
+          "directory": "gson/src/main/java/com/google/gson/reflect",
+          "loc": 275,
+          "incoming": 180,
+          "outgoing": 7,
+          "total": 187,
+          "reasons": {
+            "java_type_ref_resolved": 72,
+            "java_import_internal": 71,
+            "java_constructs_resolved": 40,
+            "java:annotation": 3,
+            "java_extends_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/stream/JsonReader.java",
+          "directory": "gson/src/main/java/com/google/gson/stream",
+          "loc": 1325,
+          "incoming": 159,
+          "outgoing": 17,
+          "total": 176,
+          "reasons": {
+            "java_type_ref_resolved": 78,
+            "java_import_internal": 75,
+            "java_constructs_resolved": 18,
+            "java:annotation": 3,
+            "java_extends_resolved": 1
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/JsonPrimitive.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 169,
+          "incoming": 126,
+          "outgoing": 10,
+          "total": 136,
+          "reasons": {
+            "java_type_ref_resolved": 52,
+            "java_constructs_resolved": 47,
+            "java_import_internal": 33,
+            "java:annotation": 3,
+            "java_extends_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/JsonElement.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 98,
+          "incoming": 119,
+          "outgoing": 12,
+          "total": 131,
+          "reasons": {
+            "java_type_ref_resolved": 81,
+            "java_import_internal": 42,
+            "java_extends_resolved": 5,
+            "java:annotation": 2,
+            "java_constructs_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/stream/JsonWriter.java",
+          "directory": "gson/src/main/java/com/google/gson/stream",
+          "loc": 395,
+          "incoming": 120,
+          "outgoing": 10,
+          "total": 130,
+          "reasons": {
+            "java_import_internal": 61,
+            "java_type_ref_resolved": 58,
+            "java_constructs_resolved": 5,
+            "java:annotation": 3,
+            "java_implements_unresolved": 2
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "java.lang.Override",
+          "directory": "",
+          "loc": 0,
+          "incoming": 115,
+          "outgoing": 0,
+          "total": 115,
+          "reasons": {
+            "java:annotation": 115
+          },
+          "reasons_total": 1,
+          "reasons_truncated": false
+        },
+        {
+          "node": "java.lang.SuppressWarnings",
+          "directory": "",
+          "loc": 0,
+          "incoming": 114,
+          "outgoing": 0,
+          "total": 114,
+          "reasons": {
+            "java:annotation": 114
+          },
+          "reasons_total": 1,
+          "reasons_truncated": false
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/JsonObject.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 75,
+          "incoming": 93,
+          "outgoing": 11,
+          "total": 104,
+          "reasons": {
+            "java_type_ref_resolved": 44,
+            "java_import_internal": 29,
+            "java_constructs_resolved": 28,
+            "java:annotation": 2,
+            "java_extends_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/test/java/com/google/gson/common/TestTypes.java",
+          "directory": "gson/src/test/java/com/google/gson/common",
+          "loc": 339,
+          "incoming": 72,
+          "outgoing": 28,
+          "total": 100,
+          "reasons": {
+            "java_import_internal": 33,
+            "java_type_ref_resolved": 32,
+            "java_constructs_resolved": 24,
+            "java_implements_unresolved": 4,
+            "java:annotation": 3
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 22,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "is_test_file",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/TypeAdapterFactory.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 5,
+          "incoming": 86,
+          "outgoing": 4,
+          "total": 90,
+          "reasons": {
+            "java_type_ref_resolved": 34,
+            "java_import_internal": 30,
+            "java_implements_resolved": 15,
+            "java_constructs_resolved": 11
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "imports",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/JsonParseException.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 13,
+          "incoming": 87,
+          "outgoing": 1,
+          "total": 88,
+          "reasons": {
+            "java_type_ref_resolved": 42,
+            "java_import_internal": 30,
+            "java_constructs_resolved": 13,
+            "java_extends_resolved": 2,
+            "java_extends_unresolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        },
+        {
+          "node": "gson/src/main/java/com/google/gson/JsonArray.java",
+          "directory": "gson/src/main/java/com/google/gson",
+          "loc": 146,
+          "incoming": 59,
+          "outgoing": 13,
+          "total": 72,
+          "reasons": {
+            "java_type_ref_resolved": 31,
+            "java_constructs_resolved": 19,
+            "java_import_internal": 16,
+            "java:annotation": 3,
+            "java_implements_unresolved": 2
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "language": "java",
+          "declared_type_count": 1,
+          "language_fact_keys": [
+            "annotations",
+            "classes",
+            "declared_types",
+            "declared_types_fq",
+            "exports",
+            "globals",
+            "imports",
+            "imports_external",
+            "method_symbols",
+            "package",
+            "public_exports"
+          ]
+        }
+      ]
+    },
+    "node_hubs_bounds": {
+      "by_outgoing_edges_total": 460,
+      "by_outgoing_edges_truncated": true,
+      "by_incoming_edges_total": 460,
+      "by_incoming_edges_truncated": true,
+      "by_total_edges_total": 460,
+      "by_total_edges_truncated": true
+    },
+    "directory_hubs": {
+      "by_outgoing_edges": [
+        {
+          "directory": "gson/src/test/java/com/google/gson/functional",
+          "incoming": 2,
+          "outgoing": 1254,
+          "total": 1256,
+          "internal_edges": 0,
+          "external_edges": 1256,
+          "reasons": {
+            "java_import_internal": 425,
+            "java_type_ref_resolved": 412,
+            "java_constructs_resolved": 209,
+            "java:annotation": 114,
+            "java_implements_unresolved": 38
+          },
+          "reasons_total": 8,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 61
+          }
+        },
+        {
+          "directory": "gson/src/main/java/com/google/gson/internal/bind",
+          "incoming": 91,
+          "outgoing": 447,
+          "total": 538,
+          "internal_edges": 24,
+          "external_edges": 490,
+          "reasons": {
+            "java_type_ref_resolved": 221,
+            "java_import_internal": 191,
+            "java_constructs_resolved": 54,
+            "java:annotation": 29,
+            "java_extends_resolved": 17
+          },
+          "reasons_total": 8,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 18
+          }
+        },
+        {
+          "directory": "gson/src/test/java/com/google/gson",
+          "incoming": 5,
+          "outgoing": 361,
+          "total": 366,
+          "internal_edges": 2,
+          "external_edges": 362,
+          "reasons": {
+            "java_type_ref_resolved": 172,
+            "java_constructs_resolved": 69,
+            "java:annotation": 57,
+            "java_import_internal": 48,
+            "java_implements_unresolved": 9
+          },
+          "reasons_total": 8,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 35
+          }
+        },
+        {
+          "directory": "gson/src/main/java/com/google/gson",
+          "incoming": 1767,
+          "outgoing": 276,
+          "total": 2043,
+          "internal_edges": 97,
+          "external_edges": 1849,
+          "reasons": {
+            "java_type_ref_resolved": 909,
+            "java_import_internal": 649,
+            "java_constructs_resolved": 359,
+            "java_implements_resolved": 48,
+            "java_extends_resolved": 44
+          },
+          "reasons_total": 8,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 30
+          }
+        },
+        {
+          "directory": "test-shrinker/src/main/java/com/example",
+          "incoming": 28,
+          "outgoing": 128,
+          "total": 156,
+          "internal_edges": 26,
+          "external_edges": 104,
+          "reasons": {
+            "java_type_ref_resolved": 55,
+            "java_import_internal": 47,
+            "java_constructs_resolved": 23,
+            "java:annotation": 20,
+            "java_extends_resolved": 3
+          },
+          "reasons_total": 8,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 18
+          }
+        },
+        {
+          "directory": "gson/src/main/java/com/google/gson/internal",
+          "incoming": 174,
+          "outgoing": 113,
+          "total": 287,
+          "internal_edges": 8,
+          "external_edges": 271,
+          "reasons": {
+            "java_type_ref_resolved": 120,
+            "java_import_internal": 98,
+            "java_constructs_resolved": 25,
+            "java:annotation": 18,
+            "java_implements_unresolved": 14
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 17
+          }
+        },
+        {
+          "directory": "gson/src/test/java/com/google/gson/internal/bind",
+          "incoming": 0,
+          "outgoing": 97,
+          "total": 97,
+          "internal_edges": 0,
+          "external_edges": 97,
+          "reasons": {
+            "java_type_ref_resolved": 38,
+            "java_import_internal": 35,
+            "java_constructs_resolved": 13,
+            "java:annotation": 8,
+            "java_extends_resolved": 2
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 6
+          }
+        },
+        {
+          "directory": "proto/src/test/java/com/google/gson/protobuf/functional",
+          "incoming": 1,
+          "outgoing": 82,
+          "total": 83,
+          "internal_edges": 1,
+          "external_edges": 81,
+          "reasons": {
+            "java_type_ref_resolved": 34,
+            "java_import_internal": 28,
+            "java:annotation": 10,
+            "java_constructs_resolved": 8,
+            "java_extends_unresolved": 2
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 7
+          }
+        },
+        {
+          "directory": "gson/src/main/java/com/google/gson/internal/sql",
+          "incoming": 6,
+          "outgoing": 71,
+          "total": 77,
+          "internal_edges": 3,
+          "external_edges": 71,
+          "reasons": {
+            "java_type_ref_resolved": 32,
+            "java_import_internal": 25,
+            "java:annotation": 8,
+            "java_constructs_resolved": 6,
+            "java_extends_resolved": 3
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 4
+          }
+        },
+        {
+          "directory": "gson/src/test/java/com/google/gson/internal",
+          "incoming": 0,
+          "outgoing": 59,
+          "total": 59,
+          "internal_edges": 0,
+          "external_edges": 59,
+          "reasons": {
+            "java_extends_unresolved": 28,
+            "java_type_ref_resolved": 12,
+            "java:annotation": 9,
+            "java_constructs_resolved": 5,
+            "java_implements_unresolved": 3
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 9
+          }
+        },
+        {
+          "directory": "proto/src/main/java/com/google/gson/protobuf",
+          "incoming": 12,
+          "outgoing": 59,
+          "total": 71,
+          "internal_edges": 0,
+          "external_edges": 71,
+          "reasons": {
+            "java_import_internal": 29,
+            "java_type_ref_resolved": 27,
+            "java_constructs_resolved": 8,
+            "java:annotation": 2,
+            "java_extends_unresolved": 2
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 3
+          }
+        },
+        {
+          "directory": "extras/src/main/java/com/google/gson/typeadapters",
+          "incoming": 5,
+          "outgoing": 56,
+          "total": 61,
+          "internal_edges": 0,
+          "external_edges": 61,
+          "reasons": {
+            "java_type_ref_resolved": 24,
+            "java_import_internal": 21,
+            "java_constructs_resolved": 7,
+            "java:annotation": 3,
+            "java_extends_resolved": 2
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 3
+          }
+        },
+        {
+          "directory": "metrics/src/main/java/com/google/gson/metrics",
+          "incoming": 10,
+          "outgoing": 55,
+          "total": 65,
+          "internal_edges": 10,
+          "external_edges": 45,
+          "reasons": {
+            "java_type_ref_resolved": 27,
+            "java_constructs_resolved": 16,
+            "java_import_internal": 14,
+            "java:annotation": 8
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "java": 6
+          }
+        },
+        {
+          "directory": "test-graal-native-image/src/test/java/com/google/gson/native_test",
+          "incoming": 0,
+          "outgoing": 48,
+          "total": 48,
+          "internal_edges": 0,
+          "external_edges": 48,
+          "reasons": {
+            "java_import_internal": 16,
+            "java_type_ref_resolved": 12,
+            "java_constructs_resolved": 8,
+            "java:annotation": 6,
+            "java_extends_unresolved": 4
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 2
+          }
+        },
+        {
+          "directory": "gson/src/test/java/com/google/gson/stream",
+          "incoming": 0,
+          "outgoing": 36,
+          "total": 36,
+          "internal_edges": 0,
+          "external_edges": 36,
+          "reasons": {
+            "java_type_ref_resolved": 15,
+            "java_import_internal": 10,
+            "java:annotation": 5,
+            "java_constructs_resolved": 5,
+            "java_extends_unresolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "java": 3
+          }
+        }
+      ],
+      "by_incoming_edges": [
+        {
+          "directory": "gson/src/main/java/com/google/gson",
+          "incoming": 1767,
+          "outgoing": 276,
+          "total": 2043,
+          "internal_edges": 97,
+          "external_edges": 1849,
+          "reasons": {
+            "java_type_ref_resolved": 909,
+            "java_import_internal": 649,
+            "java_constructs_resolved": 359,
+            "java_implements_resolved": 48,
+            "java_extends_resolved": 44
+          },
+          "reasons_total": 8,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 30
+          }
+        },
+        {
+          "directory": "",
+          "incoming": 593,
+          "outgoing": 0,
+          "total": 593,
+          "internal_edges": 0,
+          "external_edges": 593,
+          "reasons": {
+            "java:annotation": 384,
+            "java_extends_unresolved": 112,
+            "java_implements_unresolved": 85,
+            "java:module:requires": 6,
+            "java:module:exports": 4
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true
+        },
+        {
+          "directory": "gson/src/main/java/com/google/gson/stream",
+          "incoming": 362,
+          "outgoing": 30,
+          "total": 392,
+          "internal_edges": 5,
+          "external_edges": 382,
+          "reasons": {
+            "java_type_ref_resolved": 178,
+            "java_import_internal": 175,
+            "java_constructs_resolved": 26,
+            "java:annotation": 7,
+            "java_implements_unresolved": 3
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 6
+          }
+        },
+        {
+          "directory": "gson/src/main/java/com/google/gson/reflect",
+          "incoming": 180,
+          "outgoing": 8,
+          "total": 188,
+          "internal_edges": 0,
+          "external_edges": 188,
+          "reasons": {
+            "java_type_ref_resolved": 72,
+            "java_import_internal": 71,
+            "java_constructs_resolved": 40,
+            "java:annotation": 4,
+            "java_extends_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "java": 2
+          }
+        },
+        {
+          "directory": "gson/src/main/java/com/google/gson/internal",
+          "incoming": 174,
+          "outgoing": 113,
+          "total": 287,
+          "internal_edges": 8,
+          "external_edges": 271,
+          "reasons": {
+            "java_type_ref_resolved": 120,
+            "java_import_internal": 98,
+            "java_constructs_resolved": 25,
+            "java:annotation": 18,
+            "java_implements_unresolved": 14
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 17
+          }
+        },
+        {
+          "directory": "gson/src/test/java/com/google/gson/common",
+          "incoming": 92,
+          "outgoing": 28,
+          "total": 120,
+          "internal_edges": 0,
+          "external_edges": 120,
+          "reasons": {
+            "java_import_internal": 43,
+            "java_type_ref_resolved": 42,
+            "java_constructs_resolved": 24,
+            "java_implements_unresolved": 4,
+            "java:annotation": 3
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 2
+          }
+        },
+        {
+          "directory": "gson/src/main/java/com/google/gson/internal/bind",
+          "incoming": 91,
+          "outgoing": 447,
+          "total": 538,
+          "internal_edges": 24,
+          "external_edges": 490,
+          "reasons": {
+            "java_type_ref_resolved": 221,
+            "java_import_internal": 191,
+            "java_constructs_resolved": 54,
+            "java:annotation": 29,
+            "java_extends_resolved": 17
+          },
+          "reasons_total": 8,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 18
+          }
+        },
+        {
+          "directory": "gson/src/main/java/com/google/gson/annotations",
+          "incoming": 61,
+          "outgoing": 24,
+          "total": 85,
+          "internal_edges": 0,
+          "external_edges": 85,
+          "reasons": {
+            "java_import_internal": 62,
+            "java:annotation": 15,
+            "java_type_ref_resolved": 8
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "languages": {
+            "java": 6
+          }
+        },
+        {
+          "directory": "test-shrinker/src/main/java/com/example",
+          "incoming": 28,
+          "outgoing": 128,
+          "total": 156,
+          "internal_edges": 26,
+          "external_edges": 104,
+          "reasons": {
+            "java_type_ref_resolved": 55,
+            "java_import_internal": 47,
+            "java_constructs_resolved": 23,
+            "java:annotation": 20,
+            "java_extends_resolved": 3
+          },
+          "reasons_total": 8,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 18
+          }
+        },
+        {
+          "directory": "proto/src/main/java/com/google/gson/protobuf",
+          "incoming": 12,
+          "outgoing": 59,
+          "total": 71,
+          "internal_edges": 0,
+          "external_edges": 71,
+          "reasons": {
+            "java_import_internal": 29,
+            "java_type_ref_resolved": 27,
+            "java_constructs_resolved": 8,
+            "java:annotation": 2,
+            "java_extends_unresolved": 2
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 3
+          }
+        },
+        {
+          "directory": "metrics/src/main/java/com/google/gson/metrics",
+          "incoming": 10,
+          "outgoing": 55,
+          "total": 65,
+          "internal_edges": 10,
+          "external_edges": 45,
+          "reasons": {
+            "java_type_ref_resolved": 27,
+            "java_constructs_resolved": 16,
+            "java_import_internal": 14,
+            "java:annotation": 8
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "java": 6
+          }
+        },
+        {
+          "directory": "extras/src/main/java/com/google/gson/interceptors",
+          "incoming": 7,
+          "outgoing": 23,
+          "total": 30,
+          "internal_edges": 3,
+          "external_edges": 24,
+          "reasons": {
+            "java_type_ref_resolved": 14,
+            "java_import_internal": 7,
+            "java:annotation": 4,
+            "java_implements_resolved": 2,
+            "java_constructs_resolved": 1
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 3
+          }
+        },
+        {
+          "directory": "gson/src/main/java-templates/com/google/gson/internal",
+          "incoming": 7,
+          "outgoing": 0,
+          "total": 7,
+          "internal_edges": 0,
+          "external_edges": 7,
+          "reasons": {
+            "java_type_ref_resolved": 4,
+            "java_import_internal": 3
+          },
+          "reasons_total": 2,
+          "reasons_truncated": false,
+          "languages": {
+            "java": 1
+          }
+        },
+        {
+          "directory": "gson/src/main/java/com/google/gson/internal/reflect",
+          "incoming": 7,
+          "outgoing": 8,
+          "total": 15,
+          "internal_edges": 0,
+          "external_edges": 15,
+          "reasons": {
+            "java_type_ref_resolved": 7,
+            "java_import_internal": 6,
+            "java:annotation": 1,
+            "java_constructs_resolved": 1
+          },
+          "reasons_total": 4,
+          "reasons_truncated": false,
+          "languages": {
+            "java": 1
+          }
+        },
+        {
+          "directory": "gson/src/main/java/com/google/gson/internal/sql",
+          "incoming": 6,
+          "outgoing": 71,
+          "total": 77,
+          "internal_edges": 3,
+          "external_edges": 71,
+          "reasons": {
+            "java_type_ref_resolved": 32,
+            "java_import_internal": 25,
+            "java:annotation": 8,
+            "java_constructs_resolved": 6,
+            "java_extends_resolved": 3
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 4
+          }
+        }
+      ],
+      "by_total_edges": [
+        {
+          "directory": "gson/src/main/java/com/google/gson",
+          "incoming": 1767,
+          "outgoing": 276,
+          "total": 2043,
+          "internal_edges": 97,
+          "external_edges": 1849,
+          "reasons": {
+            "java_type_ref_resolved": 909,
+            "java_import_internal": 649,
+            "java_constructs_resolved": 359,
+            "java_implements_resolved": 48,
+            "java_extends_resolved": 44
+          },
+          "reasons_total": 8,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 30
+          }
+        },
+        {
+          "directory": "gson/src/test/java/com/google/gson/functional",
+          "incoming": 2,
+          "outgoing": 1254,
+          "total": 1256,
+          "internal_edges": 0,
+          "external_edges": 1256,
+          "reasons": {
+            "java_import_internal": 425,
+            "java_type_ref_resolved": 412,
+            "java_constructs_resolved": 209,
+            "java:annotation": 114,
+            "java_implements_unresolved": 38
+          },
+          "reasons_total": 8,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 61
+          }
+        },
+        {
+          "directory": "",
+          "incoming": 593,
+          "outgoing": 0,
+          "total": 593,
+          "internal_edges": 0,
+          "external_edges": 593,
+          "reasons": {
+            "java:annotation": 384,
+            "java_extends_unresolved": 112,
+            "java_implements_unresolved": 85,
+            "java:module:requires": 6,
+            "java:module:exports": 4
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true
+        },
+        {
+          "directory": "gson/src/main/java/com/google/gson/internal/bind",
+          "incoming": 91,
+          "outgoing": 447,
+          "total": 538,
+          "internal_edges": 24,
+          "external_edges": 490,
+          "reasons": {
+            "java_type_ref_resolved": 221,
+            "java_import_internal": 191,
+            "java_constructs_resolved": 54,
+            "java:annotation": 29,
+            "java_extends_resolved": 17
+          },
+          "reasons_total": 8,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 18
+          }
+        },
+        {
+          "directory": "gson/src/main/java/com/google/gson/stream",
+          "incoming": 362,
+          "outgoing": 30,
+          "total": 392,
+          "internal_edges": 5,
+          "external_edges": 382,
+          "reasons": {
+            "java_type_ref_resolved": 178,
+            "java_import_internal": 175,
+            "java_constructs_resolved": 26,
+            "java:annotation": 7,
+            "java_implements_unresolved": 3
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 6
+          }
+        },
+        {
+          "directory": "gson/src/test/java/com/google/gson",
+          "incoming": 5,
+          "outgoing": 361,
+          "total": 366,
+          "internal_edges": 2,
+          "external_edges": 362,
+          "reasons": {
+            "java_type_ref_resolved": 172,
+            "java_constructs_resolved": 69,
+            "java:annotation": 57,
+            "java_import_internal": 48,
+            "java_implements_unresolved": 9
+          },
+          "reasons_total": 8,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 35
+          }
+        },
+        {
+          "directory": "gson/src/main/java/com/google/gson/internal",
+          "incoming": 174,
+          "outgoing": 113,
+          "total": 287,
+          "internal_edges": 8,
+          "external_edges": 271,
+          "reasons": {
+            "java_type_ref_resolved": 120,
+            "java_import_internal": 98,
+            "java_constructs_resolved": 25,
+            "java:annotation": 18,
+            "java_implements_unresolved": 14
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 17
+          }
+        },
+        {
+          "directory": "gson/src/main/java/com/google/gson/reflect",
+          "incoming": 180,
+          "outgoing": 8,
+          "total": 188,
+          "internal_edges": 0,
+          "external_edges": 188,
+          "reasons": {
+            "java_type_ref_resolved": 72,
+            "java_import_internal": 71,
+            "java_constructs_resolved": 40,
+            "java:annotation": 4,
+            "java_extends_resolved": 1
+          },
+          "reasons_total": 5,
+          "reasons_truncated": false,
+          "languages": {
+            "java": 2
+          }
+        },
+        {
+          "directory": "test-shrinker/src/main/java/com/example",
+          "incoming": 28,
+          "outgoing": 128,
+          "total": 156,
+          "internal_edges": 26,
+          "external_edges": 104,
+          "reasons": {
+            "java_type_ref_resolved": 55,
+            "java_import_internal": 47,
+            "java_constructs_resolved": 23,
+            "java:annotation": 20,
+            "java_extends_resolved": 3
+          },
+          "reasons_total": 8,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 18
+          }
+        },
+        {
+          "directory": "gson/src/test/java/com/google/gson/common",
+          "incoming": 92,
+          "outgoing": 28,
+          "total": 120,
+          "internal_edges": 0,
+          "external_edges": 120,
+          "reasons": {
+            "java_import_internal": 43,
+            "java_type_ref_resolved": 42,
+            "java_constructs_resolved": 24,
+            "java_implements_unresolved": 4,
+            "java:annotation": 3
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 2
+          }
+        },
+        {
+          "directory": "gson/src/test/java/com/google/gson/internal/bind",
+          "incoming": 0,
+          "outgoing": 97,
+          "total": 97,
+          "internal_edges": 0,
+          "external_edges": 97,
+          "reasons": {
+            "java_type_ref_resolved": 38,
+            "java_import_internal": 35,
+            "java_constructs_resolved": 13,
+            "java:annotation": 8,
+            "java_extends_resolved": 2
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 6
+          }
+        },
+        {
+          "directory": "gson/src/main/java/com/google/gson/annotations",
+          "incoming": 61,
+          "outgoing": 24,
+          "total": 85,
+          "internal_edges": 0,
+          "external_edges": 85,
+          "reasons": {
+            "java_import_internal": 62,
+            "java:annotation": 15,
+            "java_type_ref_resolved": 8
+          },
+          "reasons_total": 3,
+          "reasons_truncated": false,
+          "languages": {
+            "java": 6
+          }
+        },
+        {
+          "directory": "proto/src/test/java/com/google/gson/protobuf/functional",
+          "incoming": 1,
+          "outgoing": 82,
+          "total": 83,
+          "internal_edges": 1,
+          "external_edges": 81,
+          "reasons": {
+            "java_type_ref_resolved": 34,
+            "java_import_internal": 28,
+            "java:annotation": 10,
+            "java_constructs_resolved": 8,
+            "java_extends_unresolved": 2
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 7
+          }
+        },
+        {
+          "directory": "gson/src/main/java/com/google/gson/internal/sql",
+          "incoming": 6,
+          "outgoing": 71,
+          "total": 77,
+          "internal_edges": 3,
+          "external_edges": 71,
+          "reasons": {
+            "java_type_ref_resolved": 32,
+            "java_import_internal": 25,
+            "java:annotation": 8,
+            "java_constructs_resolved": 6,
+            "java_extends_resolved": 3
+          },
+          "reasons_total": 6,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 4
+          }
+        },
+        {
+          "directory": "proto/src/main/java/com/google/gson/protobuf",
+          "incoming": 12,
+          "outgoing": 59,
+          "total": 71,
+          "internal_edges": 0,
+          "external_edges": 71,
+          "reasons": {
+            "java_import_internal": 29,
+            "java_type_ref_resolved": 27,
+            "java_constructs_resolved": 8,
+            "java:annotation": 2,
+            "java_extends_unresolved": 2
+          },
+          "reasons_total": 7,
+          "reasons_truncated": true,
+          "languages": {
+            "java": 3
+          }
+        }
+      ]
+    },
+    "directory_hubs_bounds": {
+      "by_outgoing_edges_total": 38,
+      "by_outgoing_edges_truncated": true,
+      "by_incoming_edges_total": 38,
+      "by_incoming_edges_truncated": true,
+      "by_total_edges_total": 38,
+      "by_total_edges_truncated": true
+    },
+    "language_hubs": {
+      "by_language_nodes": [
+        {
+          "value": "java",
+          "count": 264
+        }
+      ],
+      "by_language_outgoing_edges": [
+        {
+          "value": "java",
+          "count": 3416
+        }
+      ],
+      "by_language_incoming_edges": [
+        {
+          "value": "java",
+          "count": 2823
+        },
+        {
+          "value": "unknown",
+          "count": 593
+        }
+      ],
+      "by_rails_role_nodes": [],
+      "by_rails_role_outgoing_edges": [],
+      "by_rails_role_incoming_edges": [],
+      "by_language_role_nodes": [],
+      "by_language_role_outgoing_edges": [
+        {
+          "value": "java",
+          "count": 3416
+        }
+      ],
+      "by_language_role_incoming_edges": [
+        {
+          "value": "java",
+          "count": 2823
+        },
+        {
+          "value": "unknown",
+          "count": 593
+        }
+      ],
+      "language_reasons": {
+        "java": {
+          "java_type_ref_resolved": 2484,
+          "java_import_internal": 2044,
+          "java_constructs_resolved": 928,
+          "java:annotation": 384,
+          "java_extends_unresolved": 112
+        },
+        "unknown": {
+          "java:annotation": 384,
+          "java_extends_unresolved": 112,
+          "java_implements_unresolved": 85,
+          "java:module:requires": 6,
+          "java:module:exports": 4
+        }
+      },
+      "rails_role_reasons": {},
+      "language_role_reasons": {
+        "java": {
+          "java_type_ref_resolved": 2484,
+          "java_import_internal": 2044,
+          "java_constructs_resolved": 928,
+          "java:annotation": 384,
+          "java_extends_unresolved": 112
+        },
+        "unknown": {
+          "java:annotation": 384,
+          "java_extends_unresolved": 112,
+          "java_implements_unresolved": 85,
+          "java:module:requires": 6,
+          "java:module:exports": 4
+        }
+      }
+    },
+    "language_hubs_bounds": {
+      "by_language_nodes_total": 1,
+      "by_language_nodes_truncated": false,
+      "by_language_outgoing_edges_total": 1,
+      "by_language_outgoing_edges_truncated": false,
+      "by_language_incoming_edges_total": 2,
+      "by_language_incoming_edges_truncated": false,
+      "by_rails_role_nodes_total": 0,
+      "by_rails_role_nodes_truncated": false,
+      "by_rails_role_outgoing_edges_total": 0,
+      "by_rails_role_outgoing_edges_truncated": false,
+      "by_rails_role_incoming_edges_total": 0,
+      "by_rails_role_incoming_edges_truncated": false,
+      "by_language_role_nodes_total": 0,
+      "by_language_role_nodes_truncated": false,
+      "by_language_role_outgoing_edges_total": 1,
+      "by_language_role_outgoing_edges_truncated": false,
+      "by_language_role_incoming_edges_total": 2,
+      "by_language_role_incoming_edges_truncated": false,
+      "language_reasons_total": {
+        "java": 11,
+        "unknown": 6
+      },
+      "language_reasons_truncated": {
+        "java": true,
+        "unknown": true
+      },
+      "rails_role_reasons_total": {},
+      "rails_role_reasons_truncated": {},
+      "language_role_reasons_total": {
+        "java": 11,
+        "unknown": 6
+      },
+      "language_role_reasons_truncated": {
+        "java": true,
+        "unknown": true
+      }
+    },
+    "reason_hubs": {
+      "by_reason": [
+        {
+          "value": "java_type_ref_resolved",
+          "count": 1242
+        },
+        {
+          "value": "java_import_internal",
+          "count": 1022
+        },
+        {
+          "value": "java_constructs_resolved",
+          "count": 464
+        },
+        {
+          "value": "java:annotation",
+          "count": 384
+        },
+        {
+          "value": "java_extends_unresolved",
+          "count": 112
+        },
+        {
+          "value": "java_implements_unresolved",
+          "count": 85
+        },
+        {
+          "value": "java_implements_resolved",
+          "count": 51
+        },
+        {
+          "value": "java_extends_resolved",
+          "count": 44
+        },
+        {
+          "value": "java:module:requires",
+          "count": 6
+        },
+        {
+          "value": "java:module:exports",
+          "count": 4
+        },
+        {
+          "value": "java:module:opens",
+          "count": 2
+        }
+      ]
+    },
+    "reason_hubs_bounds": {
+      "by_reason_total": 11,
+      "by_reason_truncated": false
+    }
+  }
+}

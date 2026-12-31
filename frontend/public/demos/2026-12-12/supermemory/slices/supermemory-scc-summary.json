@@ -1,0 +1,56 @@
+{
+  "pviz_slice": true,
+  "schema_version": "pviz-slice@v1",
+  "tool": "scc_summary",
+  "generated_at": "2026-12-12T13:16:20.397366+00:00",
+  "bundle": {
+    "path": "/b/bundle.json",
+    "repo": "supermemory",
+    "node_count": 403,
+    "edge_count": 651
+  },
+  "params": {
+    "command": "scc-summary"
+  },
+  "result": {
+    "summary": {
+      "total_nodes": 403,
+      "total_edges": 651,
+      "total_sccs": 1,
+      "nontrivial_sccs": 1,
+      "cycle_nodes": 3,
+      "largest_scc_size": 3
+    },
+    "size_distribution": {
+      "2": 0,
+      "3-5": 1,
+      "6-10": 0,
+      "11-25": 0,
+      "26-50": 0,
+      "51+": 0
+    },
+    "largest_sccs": [
+      {
+        "scc_id": "packages/memory-graph/src/canvas/simulation.ts",
+        "size": 3,
+        "common_prefix": "packages/memory-graph/src",
+        "top_directories": {
+          "": 2,
+          "canvas": 1
+        },
+        "top_directories_total": 2,
+        "top_directories_truncated": false,
+        "sample_nodes": [
+          "packages/memory-graph/src/canvas/simulation.ts",
+          "packages/memory-graph/src/constants.ts",
+          "packages/memory-graph/src/types.ts"
+        ],
+        "sample_nodes_total": 3,
+        "sample_nodes_truncated": false
+      }
+    ],
+    "largest_sccs_total": 1,
+    "largest_sccs_truncated": false,
+    "warnings": []
+  }
+}

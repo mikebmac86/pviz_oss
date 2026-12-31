@@ -1,0 +1,302 @@
+# ============================================================================
+# SENSITIVE - NEVER COMMIT THESE
+# ============================================================================
+
+# Environment variables and secrets
+.env
+.env.local
+.env.production
+.env.*.local
+*.env
+.env.prod
+
+# API keys and credentials
+secrets/
+credentials/
+*.key
+*.pem
+*.crt
+*.p12
+
+# Stripe keys (just in case)
+stripe_*.txt
+*_secret_key*
+*_api_key*
+
+# Database files (if using SQLite)
+*.db
+*.sqlite
+*.sqlite3
+
+
+# ============================================================================
+# PYTHON
+# ============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Keep project source lib folders that are not Python packaging output.
+!frontend/lib/
+!frontend/lib/**
+!backend/tools/rubyextract/lib/
+!backend/tools/rubyextract/lib/**
+
+# If your frontend uses src/lib instead:
+#!frontend/src/lib/
+#!frontend/src/lib/**
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+
+# ============================================================================
+# TYPESCRIPT / JAVASCRIPT / NODE
+# ============================================================================
+
+# Dependencies
+node_modules/
+jspm_packages/
+bower_components/
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+
+# ============================================================================
+# ARTIFACTS / OUTPUT
+# ============================================================================
+
+# Analyzer artifacts
+artifacts/
+.pviz/
+*.artifacts/
+
+# Generated bundles
+bundle.json
+**/bundle*.json
+
+# Nodefacts and edges
+nodefacts.json
+edges.json
+folder_index.json
+reachable.json
+
+# Analysis results
+results/
+output/
+analysis/
+
+# User data / cloned repos
+user-repos/
+temp-repos/
+cloned-repos/
+
+
+# ============================================================================
+# DEVELOPMENT
+# ============================================================================
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# VS Code workspace settings
+.vscode/settings.json
+.vscode/launch.json
+
+# JetBrains
+*.iml
+.idea/
+
+
+# ============================================================================
+# SYSTEM FILES
+# ============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+
+# Linux
+*~
+.directory
+.Trash-*
+
+
+# ============================================================================
+# DEPLOYMENT / INFRASTRUCTURE
+# ============================================================================
+
+# Docker
+*.dockerfile.local
+docker-compose.override.yml
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+
+# ============================================================================
+# CUSTOM
+# ============================================================================
+
+# Test repositories
+test-repos/
+sample-repos/
+
+# Large files
+*.zip
+*.tar.gz
+*.rar
+
+# Backups
+*.bak
+*.backup
+backup/
+
+
+# ============================================================================
+# OPTIONAL - Uncomment if needed
+# ============================================================================
+
+# If you want to ignore ALL JSON files except specific ones:
+# *.json
+# !package.json
+# !tsconfig.json
+
+# If you want to ignore specific large dependencies:
+# tree-sitter-*/
+# node_modules/*/
+
+# If you have user uploads:
+# uploads/
+# user-data/
+
+
+# ============================================================================
+# JAVA / GRADLE
+# ============================================================================
+
+# Gradle caches
+.gradle/
+
+# Gradle build output
+**/build/
+
+# Java compilation artifacts
+*.class
+
+# JVM crash logs
+hs_err_pid*
+
+# Maven, if used later
+**/target/
+# Test fixtures are data: keep any lib/ directories inside them (the Ruby fixture lives in ruby/lib)
+!tests/engine/fixtures/**/lib/
+# written by the image build (services/engine_identity.py); never from a host tree
+backend/pviz_engine/ENGINE_DIGEST

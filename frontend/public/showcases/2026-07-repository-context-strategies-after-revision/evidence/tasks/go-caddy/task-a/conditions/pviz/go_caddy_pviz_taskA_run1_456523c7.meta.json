@@ -1,0 +1,15 @@
+﻿{
+    "session_id":  "456523c7-a967-4339-a8b4-5e5baa7884f3",
+    "lang":  "go",
+    "repo":  "caddy",
+    "condition":  "pviz",
+    "task":  "A",
+    "run":  1,
+    "size_bytes":  628485,
+    "timestamp":  "2026-07-22T00:20:27",
+    "cost":  "$1.28",
+    "duration_api":  "5m 0s",
+    "duration_wall":  "5m 25s",
+    "has_subagents":  false,
+    "status":  "valid"
+}
