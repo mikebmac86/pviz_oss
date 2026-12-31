@@ -14,8 +14,10 @@ images, so production was restored without a pull.
   (namespace `GHCR_USERNAME`) and `pviz-frontend:main` / `:latest` (namespace = repository
   owner). `pviz-mcp-server` is published by its own repository's workflow with
   `GITHUB_TOKEN`.
-- `release-gates.yml` keeps the same login for publishing, so nothing changes on the
-  push side.
+- `release-gates.yml` publishes with the job's own `GITHUB_TOKEN` (`packages: write`), logging in as
+  the workflow actor; there is no personal access token and no `GHCR_*` secret. One-time setup: in each
+  package's settings (`pviz-api`, `pviz-worker`, `pviz-frontend`), "Manage Actions access" must list this
+  repository with the Write role.
 - The droplet pulls with whatever `docker login ghcr.io` the deploy user (`pviz`) or root
   stored in `~/.docker/config.json` (or a credential helper).
 
@@ -55,7 +57,7 @@ Profile → Packages → each package → Package settings: visibility and who h
 
 1. Create a **dedicated, read-only** token for the droplet: classic PAT with only
    `read:packages`, an expiry you track (calendar reminder), note "pviz droplet pull".
-   Do not reuse the CI push token (`GHCR_TOKEN` has write access).
+   Do not use a token that can write packages.
 2. On the droplet, as the deploy user, log in without the token touching the shell
    history or the process list:
    `docker login ghcr.io -u <github-user> --password-stdin < /path/to/token-file`

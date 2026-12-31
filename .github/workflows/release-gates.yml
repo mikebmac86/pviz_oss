@@ -369,8 +369,10 @@ jobs:
         uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
         with:
           registry: ghcr.io
-          username: ${{ secrets.GHCR_USERNAME }}
-          password: ${{ secrets.GHCR_TOKEN }}
+          # The job's own token (packages: write above), not a personal access token. For it to push, each package
+          # must give this repository Write access once: package settings, "Manage Actions access".
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
       - name: OS package refresh key (the one the gated build used today)
         id: os
         run: echo "key=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
