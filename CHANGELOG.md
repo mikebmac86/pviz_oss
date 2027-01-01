@@ -9,6 +9,11 @@ entries before s2-13 are shorter than later ones.
 
 Nothing yet.
 
+## s2-19, 2027-01-01
+
+The top navigation lists the Explorer and the 3D viewer (they were only in the footer). With eight links the bar no longer
+fits on a tablet-width screen, so the links move into the menu below 1024 px instead of below 768 px. No backend change.
+
 ## s2-18, 2027-01-01
 
 A 3D slice viewer (prototype). `/slice-viewer` is public and shows 43 sample slices of the showcase projects (and a

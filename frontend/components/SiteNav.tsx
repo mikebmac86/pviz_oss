@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 // components/SiteNav.tsx — the one top navigation of the public site (home, blog, demos,
-// showcase, FAQ, about, contact, legal). Below md the links move into a menu panel (V-02);
+// showcase, explorer, 3D viewer, FAQ, about, contact, legal). Below lg the links move into a menu panel (V-02);
 // every public page uses this component (V-05: there were five separate copies).
 "use client";
 
@@ -16,6 +16,8 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 const LINKS = [
   { href: "/demos", label: "Demos" },
   { href: "/showcase/archive", label: "Showcase" },
+  { href: "/explorer", label: "Explorer" },
+  { href: "/slice-viewer", label: "3D viewer" },
   { href: "/blog", label: "Blog" },
   { href: "/faq", label: "FAQ" },
   { href: "/about", label: "About" },
@@ -71,14 +73,14 @@ export function SiteNav() {
             <span className="text-xl font-bold tracking-tight text-slate-50">PViz</span>
           </Link>
 
-          <ul className="hidden items-center gap-4 text-sm md:flex lg:gap-6">
+          <ul className="hidden items-center gap-4 text-sm lg:flex xl:gap-6">
             {LINKS.map((l) => (
               <li key={l.href}>
                 <Link
                   href={l.href}
                   aria-current={isActive(pathname, l.href) ? "page" : undefined}
                   className={clsx(
-                    "transition-colors hover:text-emerald-300",
+                    "whitespace-nowrap transition-colors hover:text-emerald-300",
                     isActive(pathname, l.href) ? "font-medium text-slate-50" : "text-slate-300",
                   )}
                 >
@@ -105,7 +107,7 @@ export function SiteNav() {
               aria-expanded={open}
               aria-controls={panelId}
               aria-label={open ? "Close menu" : "Open menu"}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-700 text-slate-200 hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-emerald-400 md:hidden"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-700 text-slate-200 hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-emerald-400 lg:hidden"
             >
               {open ? <X aria-hidden className="h-5 w-5" /> : <Menu aria-hidden className="h-5 w-5" />}
             </button>
@@ -113,7 +115,7 @@ export function SiteNav() {
         </div>
 
         {open && (
-          <div ref={panelRef} id={panelId} className="border-t border-slate-800 bg-slate-900 px-4 pb-4 md:hidden">
+          <div ref={panelRef} id={panelId} className="border-t border-slate-800 bg-slate-900 px-4 pb-4 lg:hidden">
             <ul className="py-2">
               {LINKS.map((l) => (
                 <li key={l.href}>
