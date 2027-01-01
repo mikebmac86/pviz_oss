@@ -22,6 +22,7 @@ const LINKS: Record<Variant, { href: string; label: string }[]> = {
     { href: "/demos", label: "Demos" },
     { href: "/demos/archive", label: "Past demo sets" },
     { href: "/explorer", label: "Explorer" },
+    { href: "/slice-viewer", label: "3D viewer" },
     { href: "/contact", label: "Feedback" },
     { href: "/terms", label: "Terms" },
     { href: "/privacy", label: "Privacy" },

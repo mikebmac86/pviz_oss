@@ -7,7 +7,11 @@ entries before s2-13 are shorter than later ones.
 
 ## Unreleased (on `main`, not yet deployed)
 
-Nothing yet.
+- A 3D slice viewer (prototype). `/slice-viewer` is public and shows 43 sample slices of the showcase projects (and a
+  full, untrimmed version of the 14 the slicer had capped) as 3D graphs in the browser: blast radius, neighborhood,
+  repository map, shortest path, affected tests, duplicated code and external dependencies. `/slices/viewer`, behind
+  sign-in like the rest of `/slices`, also loads a slice file of your own; the file is read in the browser and nothing is
+  uploaded. Both pages carry a card saying it is a prototype. No backend change.
 
 ## s2-17, 2026-12-31
 

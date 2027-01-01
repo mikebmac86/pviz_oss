@@ -19,6 +19,7 @@ const PUBLIC: [string, () => Promise<{ metadata: Meta }>, string][] = [
   ["/demos", () => import("@/app/demos/page"), "Demos"],
   ["/demos/archive", () => import("@/app/demos/archive/page"), "Demo archive"],
   ["/explorer", () => import("@/app/explorer/page"), "Explorer"],
+  ["/slice-viewer", () => import("@/app/slice-viewer/page"), "3D slice viewer"],
   ["/showcase/archive", () => import("@/app/showcase/archive/page"), "Showcase archive"],
   ["/login", () => import("@/app/(auth)/login/page"), "Log in"],
   ["/signup", () => import("@/app/(auth)/signup/page"), "Sign up"],
@@ -111,6 +112,7 @@ describe("the signed-in app", () => {
       [() => import("@/app/(dashboard)/jobs/new/layout"), "New analysis"],
       [() => import("@/app/(dashboard)/jobs/[id]/layout"), "Analysis"],
       [() => import("@/app/(dashboard)/slices/layout"), "Slicer"],
+      [() => import("@/app/(dashboard)/slices/viewer/layout"), "3D slice viewer"],
     ] as [() => Promise<{ metadata: Meta }>, string][]) {
       expect((await load()).metadata.title).toBe(title);
     }
