@@ -2,6 +2,7 @@
 // app/(dashboard)/slices/page.tsx — the slicer: focused views of a completed analysis.
 "use client";
 
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Suspense } from "react";
 import { SliceDropzone } from "@/components/slicing/SliceDropzone";
@@ -24,6 +25,13 @@ function SlicesInner() {
           Choose one of your completed analyses, pick a slice family, and generate smaller artifacts: nodes, edges,
           cycles, directories, tests, hubs, entrypoints, blast radius, language facts, symbols, frameworks, call
           diagnostics or affected tests.
+        </p>
+        <p className="mt-2 max-w-3xl text-sm text-slate-400">
+          To see a slice as a 3D graph, open the{" "}
+          <Link href="/slices/viewer" className="text-emerald-400 underline underline-offset-2 hover:text-emerald-300">
+            3D slice viewer
+          </Link>{" "}
+          (a prototype) and load the file you generated.
         </p>
       </div>
       <SliceDropzone initialJobId={job} />

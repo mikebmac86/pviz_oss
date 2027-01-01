@@ -1,0 +1,331 @@
+[
+ {
+  "file": "alamofire-blast-radius.json",
+  "type": "blast-radius",
+  "typeTitle": "Blast radius: what depends on a file",
+  "label": "alamofire · Session.swift (31 files)",
+  "nodes": 31
+ },
+ {
+  "file": "arrow-blast-radius.json",
+  "type": "blast-radius",
+  "typeTitle": "Blast radius: what depends on a file",
+  "label": "arrow · Either.kt (300 files, truncated)",
+  "nodes": 300,
+  "full": "arrow-blast-radius.full.json",
+  "fullNodes": 329
+ },
+ {
+  "file": "bookstack-blast-radius.json",
+  "type": "blast-radius",
+  "typeTitle": "Blast radius: what depends on a file",
+  "label": "bookstack · User.php (300 files, truncated)",
+  "nodes": 300,
+  "full": "bookstack-blast-radius.full.json",
+  "fullNodes": 429
+ },
+ {
+  "file": "eshop-blast-radius.json",
+  "type": "blast-radius",
+  "typeTitle": "Blast radius: what depends on a file",
+  "label": "eshop · Order.cs (46 files)",
+  "nodes": 46
+ },
+ {
+  "file": "fastify-blast-radius.json",
+  "type": "blast-radius",
+  "typeTitle": "Blast radius: what depends on a file",
+  "label": "fastify · fastify.js (226 files)",
+  "nodes": 226
+ },
+ {
+  "file": "flask-blast-radius.json",
+  "type": "blast-radius",
+  "typeTitle": "Blast radius: what depends on a file",
+  "label": "flask · flask (55 files)",
+  "nodes": 55
+ },
+ {
+  "file": "gitbucket-blast-radius.json",
+  "type": "blast-radius",
+  "typeTitle": "Blast radius: what depends on a file",
+  "label": "gitbucket · RepositoryService.scala (131 files)",
+  "nodes": 131
+ },
+ {
+  "file": "gson-blast-radius.json",
+  "type": "blast-radius",
+  "typeTitle": "Blast radius: what depends on a file",
+  "label": "gson · Gson.java (137 files)",
+  "nodes": 137
+ },
+ {
+  "file": "jq-blast-radius.json",
+  "type": "blast-radius",
+  "typeTitle": "Blast radius: what depends on a file",
+  "label": "jq · jv.h (34 files)",
+  "nodes": 34
+ },
+ {
+  "file": "leveldb-blast-radius.json",
+  "type": "blast-radius",
+  "typeTitle": "Blast radius: what depends on a file",
+  "label": "leveldb · slice.h (101 files)",
+  "nodes": 101
+ },
+ {
+  "file": "lobsters-blast-radius.json",
+  "type": "blast-radius",
+  "typeTitle": "Blast radius: what depends on a file",
+  "label": "lobsters · user.rb (237 files)",
+  "nodes": 237
+ },
+ {
+  "file": "prometheus-blast-radius.json",
+  "type": "blast-radius",
+  "typeTitle": "Blast radius: what depends on a file",
+  "label": "prometheus · targetgroup (50 files)",
+  "nodes": 50
+ },
+ {
+  "file": "supermemory-blast-radius.json",
+  "type": "blast-radius",
+  "typeTitle": "Blast radius: what depends on a file",
+  "label": "supermemory · utils.ts (58 files)",
+  "nodes": 58
+ },
+ {
+  "file": "tokio-blast-radius.json",
+  "type": "blast-radius",
+  "typeTitle": "Blast radius: what depends on a file",
+  "label": "tokio · mod.rs (239 files)",
+  "nodes": 239
+ },
+ {
+  "file": "bookstack-neighborhood.json",
+  "type": "neighborhood",
+  "typeTitle": "Neighborhood: both directions of a file",
+  "label": "bookstack · User.php (300 files, truncated)",
+  "nodes": 300,
+  "full": "bookstack-neighborhood.full.json",
+  "fullNodes": 544
+ },
+ {
+  "file": "flask-neighborhood.json",
+  "type": "neighborhood",
+  "typeTitle": "Neighborhood: both directions of a file",
+  "label": "flask · app (72 files)",
+  "nodes": 72
+ },
+ {
+  "file": "gitbucket-neighborhood.json",
+  "type": "neighborhood",
+  "typeTitle": "Neighborhood: both directions of a file",
+  "label": "gitbucket · RepositoryService.scala (196 files)",
+  "nodes": 196
+ },
+ {
+  "file": "jq-neighborhood.json",
+  "type": "neighborhood",
+  "typeTitle": "Neighborhood: both directions of a file",
+  "label": "jq · jv.h (46 files, one side only)",
+  "nodes": 46
+ },
+ {
+  "file": "leveldb-neighborhood.json",
+  "type": "neighborhood",
+  "typeTitle": "Neighborhood: both directions of a file",
+  "label": "leveldb · db_impl.cc (123 files)",
+  "nodes": 123
+ },
+ {
+  "file": "lobsters-neighborhood.json",
+  "type": "neighborhood",
+  "typeTitle": "Neighborhood: both directions of a file",
+  "label": "lobsters · user.rb (279 files)",
+  "nodes": 279
+ },
+ {
+  "file": "bookstack-map.json",
+  "type": "map",
+  "typeTitle": "Repository map: the whole graph",
+  "label": "bookstack · 1085 files, 8479 dependencies",
+  "nodes": 1085
+ },
+ {
+  "file": "flask-map.json",
+  "type": "map",
+  "typeTitle": "Repository map: the whole graph",
+  "label": "flask · 77 files, 272 dependencies",
+  "nodes": 77
+ },
+ {
+  "file": "gitbucket-map.json",
+  "type": "map",
+  "typeTitle": "Repository map: the whole graph",
+  "label": "gitbucket · 234 files, 1581 dependencies",
+  "nodes": 234
+ },
+ {
+  "file": "jq-map.json",
+  "type": "map",
+  "typeTitle": "Repository map: the whole graph",
+  "label": "jq · 49 files, 233 dependencies",
+  "nodes": 49
+ },
+ {
+  "file": "leveldb-map.json",
+  "type": "map",
+  "typeTitle": "Repository map: the whole graph",
+  "label": "leveldb · 133 files, 1187 dependencies",
+  "nodes": 133
+ },
+ {
+  "file": "lobsters-map.json",
+  "type": "map",
+  "typeTitle": "Repository map: the whole graph",
+  "label": "lobsters · 307 files, 836 dependencies",
+  "nodes": 307
+ },
+ {
+  "file": "flask-path.json",
+  "type": "shortest-path",
+  "typeTitle": "Shortest path: how one file reaches another",
+  "label": "flask · test_json_tag.py → __init__.py (6 steps)",
+  "nodes": 7
+ },
+ {
+  "file": "gitbucket-path.json",
+  "type": "shortest-path",
+  "typeTitle": "Shortest path: how one file reaches another",
+  "label": "gitbucket · PublicKeyAuthenticator.scala → RepositoryService.scala (4 steps)",
+  "nodes": 9
+ },
+ {
+  "file": "leveldb-path.json",
+  "type": "shortest-path",
+  "typeTitle": "Shortest path: how one file reaches another",
+  "label": "leveldb · windows_logger.h → slice.h (3 steps)",
+  "nodes": 5
+ },
+ {
+  "file": "flask-tests-app.json",
+  "type": "affected-tests",
+  "typeTitle": "Affected tests: what to run for a change",
+  "label": "flask · tests for app.py (30 test files)",
+  "nodes": 32,
+  "full": "flask-tests-app.full.json",
+  "fullNodes": 37
+ },
+ {
+  "file": "flask-tests-helpers.json",
+  "type": "affected-tests",
+  "typeTitle": "Affected tests: what to run for a change",
+  "label": "flask · tests for helpers.py (16 test files)",
+  "nodes": 24,
+  "full": "flask-tests-helpers.full.json",
+  "fullNodes": 27
+ },
+ {
+  "file": "leveldb-tests-slice.json",
+  "type": "affected-tests",
+  "typeTitle": "Affected tests: what to run for a change",
+  "label": "leveldb · tests for slice.h (25 test files)",
+  "nodes": 26,
+  "full": "leveldb-tests-slice.full.json",
+  "fullNodes": 43
+ },
+ {
+  "file": "lobsters-tests-user.json",
+  "type": "affected-tests",
+  "typeTitle": "Affected tests: what to run for a change",
+  "label": "lobsters · tests for user.rb (11 test files)",
+  "nodes": 13
+ },
+ {
+  "file": "bookstack-dups.json",
+  "type": "duplicates",
+  "typeTitle": "Duplicated code: groups of copies",
+  "label": "bookstack · 60 duplicate groups",
+  "nodes": 590,
+  "full": "bookstack-dups.full.json",
+  "fullNodes": 1169
+ },
+ {
+  "file": "flask-dups.json",
+  "type": "duplicates",
+  "typeTitle": "Duplicated code: groups of copies",
+  "label": "flask · 60 duplicate groups",
+  "nodes": 81,
+  "full": "flask-dups.full.json",
+  "fullNodes": 137
+ },
+ {
+  "file": "gitbucket-dups.json",
+  "type": "duplicates",
+  "typeTitle": "Duplicated code: groups of copies",
+  "label": "gitbucket · 60 duplicate groups",
+  "nodes": 173,
+  "full": "gitbucket-dups.full.json",
+  "fullNodes": 424
+ },
+ {
+  "file": "leveldb-dups.json",
+  "type": "duplicates",
+  "typeTitle": "Duplicated code: groups of copies",
+  "label": "leveldb · 60 duplicate groups",
+  "nodes": 150,
+  "full": "leveldb-dups.full.json",
+  "fullNodes": 386
+ },
+ {
+  "file": "lobsters-dups.json",
+  "type": "duplicates",
+  "typeTitle": "Duplicated code: groups of copies",
+  "label": "lobsters · 60 duplicate groups",
+  "nodes": 161,
+  "full": "lobsters-dups.full.json",
+  "fullNodes": 437
+ },
+ {
+  "file": "bookstack-deps.json",
+  "type": "external-deps",
+  "typeTitle": "External dependencies: packages and their users",
+  "label": "bookstack · 40 packages",
+  "nodes": 383,
+  "full": "bookstack-deps.full.json",
+  "fullNodes": 719
+ },
+ {
+  "file": "flask-deps.json",
+  "type": "external-deps",
+  "typeTitle": "External dependencies: packages and their users",
+  "label": "flask · 26 packages",
+  "nodes": 78
+ },
+ {
+  "file": "gitbucket-deps.json",
+  "type": "external-deps",
+  "typeTitle": "External dependencies: packages and their users",
+  "label": "gitbucket · 40 packages",
+  "nodes": 181,
+  "full": "gitbucket-deps.full.json",
+  "fullNodes": 251
+ },
+ {
+  "file": "leveldb-deps.json",
+  "type": "external-deps",
+  "typeTitle": "External dependencies: packages and their users",
+  "label": "leveldb · 5 packages",
+  "nodes": 39
+ },
+ {
+  "file": "lobsters-deps.json",
+  "type": "external-deps",
+  "typeTitle": "External dependencies: packages and their users",
+  "label": "lobsters · 40 packages",
+  "nodes": 61,
+  "full": "lobsters-deps.full.json",
+  "fullNodes": 100
+ }
+]

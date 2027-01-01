@@ -1,0 +1,117 @@
+/* components/sliceviewer/sliceviewer.css - the 3D slice viewer's styles, all under .sv so nothing leaks into the site (and the
+   site's Tailwind reset does not reach in unnoticed). GENERATED from the prototype's ui/style.css by the port, then tuned. */
+/* ui/style.css - the standalone page only. When the viewer moves into the site, this is replaced by the site's own styles. */
+.sv {
+  --bg: #020617;
+  --panel: #0f172a;
+  --line: #1e293b;
+  --fg: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #34d399;
+  --warn: #fbbf24;
+  --bad: #f87171;
+  color-scheme: dark;
+}
+.sv, .sv * { box-sizing: border-box; }
+/* a class that sets `display` must not defeat the hidden attribute (the empty-state overlay once did, and covered the canvas) */
+.sv [hidden] { display: none !important; }
+.sv { position: relative; margin: 0; overflow: hidden; background: var(--bg); color: var(--fg); font-family: inherit; font-size: 14px; line-height: 1.45; border: 1px solid var(--line); border-radius: 12px; }
+/* a fixed-height frame in the page: the side panel scrolls inside it, and the canvas does not change size with the controls */
+.sv { display: grid; grid-template-columns: minmax(0, 1fr) 340px; height: clamp(560px, 84vh, 900px); }
+.sv .stage { position: relative; min-width: 0; min-height: 0; overflow: hidden; }
+.sv canvas { display: block; width: 100%; height: 100%; cursor: grab; outline: none; touch-action: none; }
+.sv canvas:focus-visible { box-shadow: inset 0 0 0 2px var(--accent); }
+.sv canvas.dragging { cursor: grabbing; }
+.sv canvas.over { cursor: pointer; }
+.sv .hud { position: absolute; left: 16px; top: 12px; right: 16px; pointer-events: none; }
+.sv .hud h1 { margin: 0; font-size: 18px; font-weight: 600; }
+.sv .hud p { margin: 2px 0 0; color: var(--muted); }
+.sv .badge { color: var(--warn) !important; max-width: 60ch; }
+.sv .empty { position: absolute; inset: 0; pointer-events: none; display: grid; place-content: center; text-align: center; color: var(--muted); padding: 24px; }
+.sv .empty strong { color: var(--fg); font-size: 18px; }
+.sv .stage.drop::after { content: "Drop the slice to load it"; position: absolute; inset: 12px; border: 2px dashed var(--accent); border-radius: 12px; display: grid; place-content: center; font-size: 18px; background: rgba(2, 6, 23, 0.7); }
+.sv .hint { position: absolute; left: 16px; bottom: 10px; margin: 0; color: var(--muted); font-size: 12px; pointer-events: none; }
+
+/* the key drawn over the view: short, and never for the long zone legends (see ui/key.js) */
+.sv .key { position: absolute; left: 16px; bottom: 34px; max-width: 290px; padding: 7px 10px; background: rgba(2, 6, 23, 0.78); border: 1px solid var(--line); border-radius: 8px; font-size: 12px; pointer-events: none; }
+.sv .keyrow { display: flex; align-items: center; gap: 8px; padding: 1.5px 0; }
+.sv .keydot { flex: none; width: 9px; height: 9px; margin: 2px 3px; border-radius: 50%; background: transparent; }
+.sv .keydot.ring-light { box-shadow: 0 0 0 1.5px #e2e8f0; }
+.sv .keydot.ring-amber { box-shadow: 0 0 0 2px #f59e0b; background: #94a3b8; }
+.sv .keydot.ring-white { box-shadow: 0 0 0 1.5px #f8fafc; background: #94a3b8; }
+.sv .keydot.ring-red { box-shadow: 0 0 0 1.5px #f87171; background: #94a3b8; }
+@media (max-width: 760px) { .sv .key { display: none; } }
+
+.sv .panel { background: var(--panel); border-left: 1px solid var(--line); overflow-y: auto; padding: 4px 16px 24px; }
+.sv .panel section { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.sv .panel h2 { margin: 0 0 8px; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.sv label { display: block; margin: 8px 0 3px; color: var(--muted); font-size: 12px; }
+.sv select, .sv input[type="file"], .sv input[type="search"] { width: 100%; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; font: inherit; }
+.sv input[type="range"] { width: 100%; accent-color: var(--accent); }
+.sv .row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.sv .checks label { display: flex; gap: 8px; align-items: center; color: var(--fg); font-size: 13px; margin: 6px 0; }
+.sv .buttons { margin-top: 10px; }
+.sv button { background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; font: inherit; cursor: pointer; }
+.sv button:hover { border-color: var(--accent); }
+.sv button:focus-visible, .sv select:focus-visible, .sv input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.sv .message { margin: 8px 0 0; color: var(--bad); }
+.sv .muted { color: var(--muted); font-size: 12px; }
+
+.sv .legend, .sv .list { list-style: none; margin: 0; padding: 0; }
+.sv .legend li { display: flex; align-items: center; gap: 8px; padding: 2px 0; font-size: 13px; }
+.sv .swatch { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.sv .legend .count { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
+.sv .legend .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sv .list { max-height: 280px; overflow-y: auto; margin-top: 8px; border: 1px solid var(--line); border-radius: 6px; }
+.sv .list button { display: flex; width: 100%; gap: 8px; text-align: left; border: 0; border-radius: 0; border-bottom: 1px solid var(--line); padding: 5px 8px; font-size: 12px; }
+.sv .list button[aria-current="true"] { background: rgba(52, 211, 153, 0.16); }
+.sv .list .d { color: var(--muted); width: 1.6em; flex: none; font-variant-numeric: tabular-nums; }
+.sv .list .p { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+
+@media (max-width: 860px) {
+  .sv .card { position: fixed; left: 12px; right: 12px; top: auto; bottom: 12px; width: auto; max-height: 55vh; }
+  .sv { grid-template-columns: 1fr; grid-template-rows: 62vh auto; height: auto; min-height: 0; }
+  .sv .panel { border-left: 0; border-top: 1px solid var(--line); }
+}
+@media (prefers-reduced-motion: reduce) { .sv, .sv * { scroll-behavior: auto !important; } }
+
+/* hover tooltip */
+.sv .tip { position: absolute; z-index: 5; max-width: 420px; pointer-events: none; background: rgba(15, 23, 42, 0.96); border: 1px solid var(--line); border-radius: 6px; padding: 6px 9px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5); }
+.sv .tip-id { font: 12px/1.35 ui-monospace, Consolas, monospace; word-break: break-all; }
+.sv .tip-sub { margin-top: 2px; color: var(--muted); font-size: 12px; }
+
+/* info card (opens on click) */
+.sv .card { position: absolute; z-index: 4; top: 12px; right: 12px; width: 330px; max-width: calc(100% - 24px); max-height: calc(100% - 24px); overflow-y: auto; background: rgba(15, 23, 42, 0.97); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px 14px; box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55); }
+.sv .card .close { position: absolute; top: 6px; right: 6px; width: 26px; height: 26px; padding: 0; line-height: 1; font-size: 18px; }
+.sv .card h2 { margin: 0 28px 2px 0; font-size: 16px; font-weight: 600; word-break: break-word; }
+.sv .card .path { margin: 0 0 8px; color: var(--muted); font: 12px/1.35 ui-monospace, Consolas, monospace; word-break: break-all; }
+.sv .card .badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.sv .card .badge-pill { font-size: 11px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); }
+.sv .card .badge-pill.target { color: var(--warn); border-color: var(--warn); }
+.sv .card .badge-pill.bad { color: var(--bad); border-color: var(--bad); }
+.sv .card dl { display: grid; grid-template-columns: max-content 1fr; gap: 3px 12px; margin: 0 0 6px; font-size: 13px; }
+.sv .card dt { color: var(--muted); }
+.sv .card dd { margin: 0; word-break: break-word; }
+.sv .card h3 { margin: 12px 0 4px; font-size: 12px; font-weight: 600; }
+.sv .card h3.out { color: #38bdf8; }
+.sv .card h3.in { color: #34d399; }
+.sv .card ul { list-style: none; margin: 0; padding: 0; max-height: 220px; overflow-y: auto; border: 1px solid var(--line); border-radius: 6px; }
+.sv .card li button { display: block; width: 100%; text-align: left; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: 4px 8px; font-size: 12px; }
+.sv .card li:last-child button { border-bottom: 0; }
+.sv .card li .why { display: block; color: var(--muted); font-size: 11px; }
+.sv .card .snippet-label { margin: 12px 0 0; font-size: 12px; }
+.sv .card .snippet { margin: 10px 0 0; padding: 8px 10px; max-height: 200px; overflow: auto; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; font: 12px/1.4 ui-monospace, Consolas, monospace; white-space: pre; }
+.sv .card .note { margin: 10px 0 0; color: var(--warn); font-size: 12px; }
+
+/* the packages of the minefield: a tick box each, the mine's file count on the right */
+.sv .pkgs { max-height: 240px; overflow: auto; }
+.sv .pkgs label { display: flex; align-items: center; gap: 8px; padding: 2px 4px; font-size: 13px; cursor: pointer; }
+.sv .pkgs .name { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sv .pkgs .count { color: var(--muted); font-size: 12px; }
+.sv .pkgs input:not(:checked) ~ .name { color: var(--muted); text-decoration: line-through; }
+
+/* the groups list */
+.sv .groups button { display: flex; width: 100%; align-items: center; gap: 8px; border: 0; background: transparent; text-align: left; padding: 2px 4px; border-radius: 4px; font-size: 13px; }
+.sv .groups button[aria-pressed="true"] { background: rgba(52, 211, 153, 0.16); }
+.sv .groups .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

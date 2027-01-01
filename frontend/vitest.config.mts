@@ -11,7 +11,7 @@ export default defineConfig({
   test: {
     environment: "jsdom",
     setupFiles: ["./tests/setup.ts"],
-    include: ["tests/**/*.test.{ts,tsx}"],
+    include: ["tests/**/*.test.{ts,tsx}", "tests/sliceviewer/*.test.js"], // the 3D viewer's tests are plain JS, like the code they test
     restoreMocks: true,
     unstubGlobals: true,
     unstubEnvs: true,
