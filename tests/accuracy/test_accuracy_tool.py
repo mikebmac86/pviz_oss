@@ -96,7 +96,7 @@ def test_score_precision_external_and_recall(tmp_path):
     _label(sheet, label)
     meta, rows = accuracy.read_sheet(sheet)
     r = accuracy.score_language("python", rows, meta["strata"]["python"])
-    assert r["labelled"] == {"RESOLVED_INTERNAL": 4, "EXTERNAL": 4, "AMBIGUOUS": 0, "UNRESOLVED": 4}
+    assert r["labelled"] == {"RESOLVED_INTERNAL": 4, "EXTERNAL": 4, "AMBIGUOUS": 0, "UNRESOLVED": 4, "DYNAMIC": 0}
     assert r["precision_resolved"] == 0.75 and r["external_correct"] == 0.75
     assert r["unresolved_internal_share"] == 0.0
     # edges have 1, 2, 3, 1 call sites (i % 3 + 1); edge 0 (1 site) is wrong: 6 of 7 sites correct
