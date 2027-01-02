@@ -15,6 +15,10 @@ const MAX_STR = 400;
 const EXT = /\.(py|js|jsx|mjs|cjs|ts|tsx|go|rs|rb|java|kt|kts|scala|c|cc|cpp|cxx|h|hh|hpp|php|swift|cs|m|mm|sh|vue|svelte)$/i;
 const LANG = { py: "python", js: "javascript", jsx: "javascript", mjs: "javascript", cjs: "javascript", ts: "typescript", tsx: "typescript", go: "go", rs: "rust", rb: "ruby", java: "java", kt: "kotlin", kts: "kotlin", scala: "scala", c: "c", cc: "cpp", cpp: "cpp", cxx: "cpp", h: "c/c++ header", hh: "c/c++ header", hpp: "c/c++ header", php: "php", swift: "swift", cs: "csharp", m: "objective-c", mm: "objective-c", sh: "shell", vue: "vue", svelte: "svelte" };
 
+/** A map starts with every link drawn unless it has more than this many (then only the selected file's links). Measured: 8.5k links
+ *  (BookStack) still turn at 40 frames a second with software rendering; the viewer accepts 20k at most. */
+export const MAP_ALL_LINKS_MAX = 12000;
+
 export const SHELL_LABELS = { 1: "hubs: the most depended-on files", 2: "in between", 3: "leaves: little or nothing depends on them" };
 
 export function languageOf(path) {
@@ -110,7 +114,7 @@ export function edgeList(doc, limits) {
     target: -1,
     nodes,
     edges,
-    meta: { defaults: { edges: edges.length > 1500 ? "focus" : "all" }, direction: "map", depth: 3, truncated: false, totalNodes: nodes.length, totalEdges: edges.length, skippedEdges: dropped, twoSided: false, shellLabels: SHELL_LABELS, droppedExternal: dropped, hasCycles: false, ...cyclesMeta(cycles) },
+    meta: { defaults: { edges: edges.length > MAP_ALL_LINKS_MAX ? "focus" : "all" }, direction: "map", depth: 3, truncated: false, totalNodes: nodes.length, totalEdges: edges.length, skippedEdges: dropped, twoSided: false, shellLabels: SHELL_LABELS, droppedExternal: dropped, hasCycles: false, ...cyclesMeta(cycles) },
   };
 }
 
