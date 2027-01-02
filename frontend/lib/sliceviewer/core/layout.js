@@ -245,6 +245,84 @@ function bipartiteLayout(graph, opts) {
 }
 
 /**
+ * The calls layout (meta.layout === "calls": one function and its callers and callees). The symbol is at the origin, the
+ * functions that call it are on a disc at x = -gap (the left) and the functions it calls on a disc at x = +gap (the right),
+ * so the links run left to right, the way a call does. Functions of one group (a file, by default) are one pie sector of
+ * their disc, the heavier (more call sites) nearer the centre. More than one symbol (a name several share) sit together at
+ * the origin. Returns the sectors and where to name each group (on the rim of its disc), for drawing and for tests.
+ */
+function callsLayout(graph, opts) {
+  const gap = opts.planeGap ?? 240;
+  const { nodes } = graph;
+  const grouping = groupNodes(graph, opts);
+  const { groups } = grouping;
+  const sideOf = (i) => (nodes[i].side === "out" ? 1 : -1); // callees on the right, callers on the left
+  const members = groups.map((g) => g.members.filter((i) => nodes[i].depth > 0));
+  const perSide = { "-1": 0, 1: 0 };
+  members.forEach((m) => m.forEach((i) => (perSide[sideOf(i)] += 1)));
+  const radiusOf = (count) => (count ? Math.max(100, Math.min(340, 60 + 16 * Math.sqrt(count))) : 0);
+  const R = { "-1": radiusOf(perSide[-1]), 1: radiusOf(perSide[1]) };
+
+  // each group is a pie sector of its side's disc, as wide as its share of that side's functions
+  const sectors = new Array(groups.length).fill(null);
+  const groupSide = groups.map((g, gi) => (members[gi].length ? sideOf(members[gi][0]) : 0));
+  for (const side of [-1, 1]) {
+    const live = groups.map((g, gi) => gi).filter((gi) => groupSide[gi] === side);
+    const total = live.reduce((a, gi) => a + members[gi].length, 0) || 1;
+    const gapAngle = live.length > 1 ? 0.04 : 0;
+    let angle = -Math.PI / 2;
+    for (const gi of live.sort((a, b) => members[b].length - members[a].length || a - b)) {
+      const span = (members[gi].length / total) * (Math.PI * 2 - gapAngle * live.length);
+      sectors[gi] = { a0: angle + gapAngle / 2, a1: angle + span + gapAngle / 2 };
+      angle += span + gapAngle;
+    }
+  }
+  const pos = new Float32Array(nodes.length * 3);
+  const CONJ = 0.6180339887498949;
+  groups.forEach((g, gi) => {
+    const s = sectors[gi];
+    if (!s) return;
+    const side = groupSide[gi];
+    const order = members[gi].slice().sort((p, q) => nodes[q].weight - nodes[p].weight || (nodes[p].id < nodes[q].id ? -1 : 1));
+    order.forEach((idx, k) => {
+      const u = (k + 0.5) / order.length;
+      const r = R[side] * (0.14 + 0.86 * Math.sqrt(u));
+      const a = s.a0 + (s.a1 - s.a0) * (0.07 + 0.86 * (((k + 0.5) * CONJ) % 1));
+      pos.set([side * gap, Math.cos(a) * r, Math.sin(a) * r], idx * 3);
+    });
+  });
+  // the symbol (or the symbols a name matched) at the origin, on a tiny ring when there are several
+  const centre = nodes.map((n, i) => i).filter((i) => nodes[i].depth === 0);
+  centre.forEach((idx, k) => {
+    const rho = centre.length === 1 ? 0 : (opts.spacing ?? 14) * Math.sqrt(k + 0.5);
+    pos.set([0, Math.cos(k * GOLDEN) * rho, Math.sin(k * GOLDEN) * rho], idx * 3);
+  });
+  const groupPoints = groups.map((g, gi) => {
+    const s = sectors[gi];
+    if (!s) return null;
+    const mid = (s.a0 + s.a1) / 2;
+    return [groupSide[gi] * gap, Math.cos(mid) * (R[groupSide[gi]] + 22), Math.sin(mid) * (R[groupSide[gi]] + 22)];
+  });
+  const shells = [];
+  if (R[-1]) shells.push({ depth: 1, radius: 0, x: -gap, ring: R[-1] + 26, label: "callers: they call it" });
+  shells.push({ depth: 0, radius: 0, x: 0, ring: centre.length > 1 ? 40 + 8 * Math.sqrt(centre.length) : 34, label: centre.length > 1 ? "the symbols" : "the symbol" });
+  if (R[1]) shells.push({ depth: 1, radius: 0, x: gap, ring: R[1] + 26, label: "callees: it calls them" });
+  return {
+    positions: pos,
+    maxRadius: Math.hypot(gap * 0.9, Math.max(R[-1], R[1], 40)) + 30,
+    shells,
+    groups: groups.map((g, gi) => ({ key: g.key, label: g.label, count: g.count, outer: members[gi].length, anchor: [0, 1, 0], alpha: 0, side: null })),
+    groupOf: grouping.groupOf,
+    grouping: { description: grouping.description, pathDepth: grouping.pathDepth, mode: grouping.mode, groups: groups.length, calls: true },
+    twoSided: false,
+    calls: true,
+    sectors,
+    groupPoints,
+    gap,
+  };
+}
+
+/**
  * The minefield layout (meta.layout === "field", used for external packages): one round floor with a rim, the packages
  * on it as mines, and each mine's importing files on a dome (a blast zone) over it. The floor circle of a dome grows
  * with its file count and the circles never overlap. A file that imports several packages sits in the dome of the
@@ -491,6 +569,7 @@ export function layout(graph, options = {}) {
   if (kind === "cycles" && graph.meta.cycles?.components?.length) return cyclesLayout(graph, options);
   if (kind === "field") return fieldLayout(graph, options);
   if (kind === "bipartite") return { ...bipartiteLayout(graph, { planeGap: 250, ...options }), kind };
+  if (kind === "calls") return { ...callsLayout(graph, { planeGap: 240, ...options }), kind };
   if (kind === "line") return { ...lineLayout(graph, { stepSpacing: 170, ...options }), kind };
   const opts = { firstShell: 120, shellGap: 110, fill: 0.6, spacing: 11, ...options };
   const { nodes } = graph;

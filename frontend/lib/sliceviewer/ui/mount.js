@@ -61,7 +61,7 @@ export function mountSliceViewer(root, options = {}) {
     m.hidden = !text;
   }
 
-  const STANDARD = { colorBy: "group", nodeScale: 1, edgeBoldness: 1, halos: true, groupLabels: true, labelAll: false, edges: "all" };
+  const STANDARD = { colorBy: "group", groupBy: "directory", nodeScale: 1, edgeBoldness: 1, halos: true, groupLabels: true, labelAll: false, edges: "all" };
   let lastKind = null;
   /** When the kind of slice changes, start from that kind's own settings (a path wants big bold dots, a map does not). */
   function applyDefaults(g) {
@@ -98,6 +98,11 @@ export function mountSliceViewer(root, options = {}) {
       sel.replaceChildren(...views.map((v) => el("option", { value: v.id }, v.label)));
       sel.value = chooseView(g, viewer.grouping.view) || views[0].id; // a map has no layout name of its own: its first view is the map
     }
+    // whether every node is named follows the slice's size (a short slice names them all), until the user chooses
+    if (!namesTouched) {
+      $("names").value = g.meta.defaults?.labelAll ? "all" : "auto";
+      viewer.setStyle({ names: $("names").value, labelAll: Boolean(g.meta.defaults?.labelAll) });
+    }
     const kind = g.kind;
     if (kind === lastKind) return; // the same kind of slice: keep what the user chose
     lastKind = kind;
@@ -109,7 +114,11 @@ export function mountSliceViewer(root, options = {}) {
     $("edgeBoldOut").textContent = `${Number(d.edgeBoldness).toFixed(1)}×`;
     $("halos").checked = d.halos;
     $("edges").value = d.edges;
-    viewer.setStyle({ colorBy: d.colorBy, nodeScale: d.nodeScale, edgeBoldness: d.edgeBoldness, halos: d.halos, groupLabels: d.groupLabels, labelAll: d.labelAll, edges: d.edges });
+    $("names").value = d.labelAll ? "all" : "auto";
+    $("groupBy").value = d.groupBy;
+    $("levels").disabled = d.groupBy !== "directory";
+    viewer.setGrouping({ groupBy: d.groupBy });
+    viewer.setStyle({ colorBy: d.colorBy, nodeScale: d.nodeScale, edgeBoldness: d.edgeBoldness, halos: d.halos, groupLabels: d.groupLabels, labelAll: d.labelAll, names: $("names").value, edges: d.edges });
   }
 
   /** Read a slice the user or a sample gives: a picture of its own is shown; an overlay goes on the map on show. */
@@ -348,6 +357,11 @@ export function mountSliceViewer(root, options = {}) {
     viewer.setStyle({ maxDepth: Number(e.target.value) });
   });
   $("labels").addEventListener("change", (e) => viewer.setStyle({ labels: e.target.checked }));
+  let namesTouched = false;
+  $("names").addEventListener("change", (e) => {
+    namesTouched = true;
+    viewer.setStyle({ names: e.target.value });
+  });
   $("nodeScale").addEventListener("input", (e) => {
     $("nodeScaleOut").textContent = `${Number(e.target.value).toFixed(1)}×`;
     viewer.setStyle({ nodeScale: Number(e.target.value) });

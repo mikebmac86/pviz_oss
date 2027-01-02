@@ -3,7 +3,7 @@
 // what "together" means has to be explicit and chosen by the user. What a slice can offer depends on what its nodes
 // carry; a blast-radius node has a directory, a language and a cycle, but no zone or module.
 
-export const GROUP_MODES = ["directory", "language", "cycle", "none"];
+export const GROUP_MODES = ["directory", "file", "language", "cycle", "none"];
 
 const segments = (dir) => (dir ? dir.split("/").filter(Boolean) : []);
 const keyAt = (dir, levels) => {
@@ -66,6 +66,9 @@ export function groupNodes(graph, options = {}) {
   if (mode === "language") {
     keyOf = (n) => n.lang;
     description = "language";
+  } else if (mode === "file") {
+    keyOf = (n) => n.file || "(no file)";
+    description = "file";
   } else if (mode === "cycle") {
     keyOf = (n) => (n.sccSize > 1 ? `scc:${n.scc}` : "no cycle");
     const size = new Map(nodes.filter((n) => n.sccSize > 1).map((n) => [`scc:${n.scc}`, n.sccSize]));

@@ -12,6 +12,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
 import { buildCard } from "@/lib/sliceviewer/core/cards.js";
+import { GROUP_MODES, groupNodes } from "@/lib/sliceviewer/core/group.js";
 import { layout } from "@/lib/sliceviewer/core/layout.js";
 import { applyOverlay } from "@/lib/sliceviewer/core/overlays.js";
 import { SliceError, parseDocument, parseSlice } from "@/lib/sliceviewer/core/slice.js";
@@ -402,6 +403,82 @@ test("symbol detail: the card lists calls with their lines and confidence", () =
   assert.ok(all.length > 0 && all.every((it) => /confidence/.test(it.note)));
   assert.ok(all.some((it) => /lines? \d+/.test(it.note)));
   assert.ok(card.notes.some((x) => /one step only/.test(x)));
+});
+
+test("symbol detail: callers are a disc on the left, callees a disc on the right, the symbol at the origin, and the links run left to right", () => {
+  for (const f of symbols()) {
+    const g = graphOf(f);
+    assert.equal(g.meta.layout, "calls", f);
+    const L = layout(g);
+    assert.equal(L.kind, "calls");
+    assert.ok(Array.from(L.positions).every(Number.isFinite), f);
+    const at = (i) => [L.positions[i * 3], L.positions[i * 3 + 1], L.positions[i * 3 + 2]];
+    g.nodes.forEach((n, i) => {
+      const [x, y, z] = at(i);
+      if (n.depth === 0) assert.ok(Math.abs(x) < 1e-6 && Math.hypot(y, z) < 60, `${f}: the symbol is at the origin`);
+      else if (n.side === "in") assert.ok(Math.abs(x + L.gap) < 1e-3 && Math.hypot(y, z) <= 345, `${f}: a caller is on the left disc`);
+      else assert.ok(Math.abs(x - L.gap) < 1e-3 && Math.hypot(y, z) <= 345, `${f}: a callee is on the right disc`);
+    });
+    // a call runs from the caller's side to the callee's side: never right to left
+    for (const e of g.edges) assert.ok(at(e.s)[0] <= at(e.t)[0] + 1e-6, `${f}: ${g.nodes[e.s].label} -> ${g.nodes[e.t].label} runs left to right`);
+    // a file is one sector of its disc: its functions do not share room with another file's
+    const groupOf = L.groupOf;
+    L.sectors.forEach((a, ga) => {
+      if (!a) return;
+      L.sectors.forEach((b, gb) => {
+        if (!b || gb <= ga) return;
+        const sameDisc = L.groups[ga].label.charAt(0) === L.groups[gb].label.charAt(0);
+        if (!sameDisc) return;
+        assert.ok(a.a1 <= b.a0 + 1e-9 || b.a1 <= a.a0 + 1e-9, `${f}: sectors ${ga} and ${gb} do not overlap`);
+      });
+    });
+    g.nodes.forEach((n, i) => {
+      const s = L.sectors[groupOf[i]];
+      if (n.depth === 0 || !s) return;
+      const [, y, z] = at(i);
+      let a = Math.atan2(z, y);
+      while (a < s.a0 - 1e-9) a += Math.PI * 2;
+      assert.ok(a >= s.a0 - 1e-6 && a <= s.a1 + 1e-6, `${f}: ${n.label} is inside its file's sector`);
+    });
+    assert.ok(L.groupPoints.some(Boolean), "the files are named on the rims");
+    assert.deepEqual(L.shells.map((sh) => sh.x), g.nodes.some((n) => n.side === "in") ? [-L.gap, 0, L.gap] : [0, L.gap]);
+  }
+  // a name several symbols share: all of them at the centre, on a small ring, none on top of another
+  const u = graphOf("flask-symbol-make_response-union.json");
+  const Lu = layout(u);
+  const centre = u.nodes.map((n, i) => i).filter((i) => u.nodes[i].depth === 0);
+  assert.ok(centre.length > 1);
+  const pts = centre.map((i) => [Lu.positions[i * 3 + 1], Lu.positions[i * 3 + 2]]);
+  for (let a = 0; a < pts.length; a++) for (let b = a + 1; b < pts.length; b++) assert.ok(Math.hypot(pts[a][0] - pts[b][0], pts[a][1] - pts[b][1]) > 5, "the matched symbols do not overlap");
+});
+
+test("symbol detail: files are the groups, and the grouping is on offer and remembered in the page's defaults", () => {
+  const g = graphOf("flask-symbol-flask-run.json");
+  assert.equal(g.meta.defaults.groupBy, "file");
+  const grouping = groupNodes(g, { groupBy: "file" });
+  assert.equal(grouping.mode, "file");
+  const files = new Set(g.nodes.filter((n) => n.depth > 0).map((n) => n.file));
+  const groupFiles = new Set(grouping.groups.flatMap((gr) => gr.members.filter((i) => g.nodes[i].depth > 0).map((i) => g.nodes[i].file)));
+  assert.deepEqual([...groupFiles].sort(), [...files].sort());
+  for (const gr of grouping.groups) assert.equal(new Set(gr.members.map((i) => g.nodes[i].file)).size, 1, "a group is one file");
+  assert.ok(GROUP_MODES.includes("file"));
+});
+
+test("node names: auto names the selection, every node names all of them, none names nothing (the group names are a separate choice)", () => {
+  const g = graphOf("flask-symbol-flask-run.json");
+  const L = layout(g);
+  const labels = new Set(g.nodes.map((n) => n.label));
+  const named = (names) => {
+    const texts = [];
+    const ctx = new Proxy({}, { get: (_t, name) => (name === "measureText" ? (s) => ({ width: String(s).length * 6 }) : name === "fillText" ? (s) => texts.push(String(s)) : () => {}), set: () => true });
+    createRenderer({ getContext: () => ctx }).draw(stateFrom(g, L, { names, groupLabels: false, labels: true }));
+    return texts.filter((x) => labels.has(x)); // the layout's own captions ("the symbol", "callers: they call it") are not node names
+  };
+  assert.equal(named("none").length, 0, "none: no node is named");
+  const auto = named("auto");
+  assert.ok(auto.length >= 1 && auto.length <= 2, "auto: the symbol itself");
+  const all = named("all");
+  for (const n of g.nodes) assert.ok(all.includes(n.label), `every node names ${n.label}`);
 });
 
 // ---- overlays ---------------------------------------------------------------------------------------------------------------------

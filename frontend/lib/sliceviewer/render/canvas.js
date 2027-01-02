@@ -174,7 +174,7 @@ export function createRenderer(canvas) {
       tipPt[2] = 0;
       project(tipPt, 1, cam, width, height, tipProj);
       if (!tipProj.v[0]) continue;
-      const name = sh.depth === 0 ? "start" : (state.shellLabels || state.graph.meta?.shellLabels)?.[sh.depth] ?? `step ${sh.depth}`;
+      const name = sh.label ?? (sh.depth === 0 ? "start" : (state.shellLabels || state.graph.meta?.shellLabels)?.[sh.depth] ?? `step ${sh.depth}`);
       const w = ctx.measureText(name).width;
       ctx.fillText(name, Math.max(4, Math.min(width - w - 4, tipProj.x[0] - w / 2)), tipProj.y[0]);
     }
@@ -486,7 +486,8 @@ export function createRenderer(canvas) {
     }
     const linear = kind === "line";
     const minefield = kind === "field";
-    const planar = linear || minefield || kind === "bipartite"; // a layout with guides of its own, not spheres
+    const calls = kind === "calls"; // one function between its callers (left) and its callees (right)
+    const planar = linear || minefield || calls || kind === "bipartite"; // a layout with guides of its own, not spheres
     if (minefield) drawField(state);
     else if (planar) {
       if (style.rings) drawSteps(state);
@@ -569,7 +570,7 @@ export function createRenderer(canvas) {
     }
 
     // a path runs one way: an arrow at the dependency end of each edge
-    if (linear) {
+    if (linear || calls) {
       ctx.fillStyle = "#cbd5e1";
       ctx.globalAlpha = 0.9;
       for (const e of edges) {
@@ -679,12 +680,15 @@ export function createRenderer(canvas) {
       ctx.fillStyle = i === graph.target ? "#fbbf24" : "#e2e8f0";
       ctx.fillText(text, choice[0] + 4, choice[1]);
     };
-    const always = new Set([graph.target, state.selected, state.hover].filter((i) => i >= 0));
+    // Node names: "auto" names the target, the selection and the hover (and a short slice's every node, see labelAll), "all"
+    // names every node that fits, "none" names none (the tooltip and the card still say what a node is).
+    const names = style.names || (style.labelAll ? "all" : "auto");
+    const always = new Set(names === "none" ? [] : [graph.target, state.selected, state.hover].filter((i) => i >= 0));
     for (const i of always) place(i, true);
     // name every mine (unless switched off; a hovered or selected package is named either way)
     if (minefield && style.mineLabels !== false) for (const i of order.slice().reverse()) if (nodes[i].isPackage && !always.has(i)) place(i, false, true);
-    if (style.labelAll && n <= 60) for (const i of order.slice().reverse()) if (!always.has(i)) place(i, false, true); // a short chain: name every file
-    if (style.labels && (state.selected >= 0 || state.hover >= 0)) {
+    if (names === "all" && n <= 160) for (const i of order.slice().reverse()) if (!always.has(i)) place(i, false, true); // name every node that fits
+    if (names !== "none" && style.labels && (state.selected >= 0 || state.hover >= 0)) {
       let k = 0;
       for (const i of order.slice().reverse()) {
         if (k >= 40) break;
