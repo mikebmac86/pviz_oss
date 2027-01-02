@@ -9,6 +9,13 @@ entries before s2-13 are shorter than later ones.
 
 Nothing yet.
 
+## s2-21, 2027-01-02
+
+In the 3D viewer, a repository map now opens with every link drawn (it hid them on maps of more than 1,500 links, and
+only the first map opened in a visit decided that for the rest; the limit is now 12,000, and BookStack's 8,479 links
+still turn at 40 frames a second without a graphics card). It also fixes the View choice, which opened blank on a map
+that has an import loop (from s2-20). Frontend only; the backend image was rebuilt with no code change; no migration.
+
 ## s2-20, 2027-01-02
 
 The 3D viewer reads five more kinds of slice. On a repository map, an **Import loop** view draws one import cycle as a

@@ -434,7 +434,21 @@ test("map: files only, shells by how many files depend on them, sizes follow tha
   }
   assert.equal(parseSlice(load("gitbucket-map.json")).meta.droppedExternal, 3, "gitbucket's three external names are counted, not drawn");
   assert.equal(parseSlice(load("flask-map.json")).meta.defaults.edges, "all");
-  assert.equal(parseSlice(load("bookstack-map.json")).meta.defaults.edges, "focus", "a very dense map starts with connections shown for the selection only");
+  // every sample map starts with all its links drawn, the densest included (8.5k links turn at 40 fps with software rendering)
+  for (const f of byKind("-map.json")) assert.equal(parseSlice(load(f)).meta.defaults.edges, "all", f);
+  // only a map past the limit starts with the selected file's links alone
+  const dense = JSON.parse(load("flask-map.json"));
+  const n = dense.result.node_ids.length;
+  const more = {};
+  for (let s = 0; s < n; s++) more[String(s)] = { "imp|py": Array.from({ length: n }, (_, t) => t).filter((t) => t !== s) };
+  dense.result.grouped_edges = more; // every file imports every other: n * (n - 1) links
+  assert.ok(n * (n - 1) > 5000 && n * (n - 1) <= 12000, "the test map sits below the limit");
+  assert.equal(parseSlice(JSON.stringify(dense)).meta.defaults.edges, "all");
+  dense.result.node_ids = dense.result.node_ids.concat(Array.from({ length: 40 }, (_, i) => `extra/f${i}.py`));
+  const m = dense.result.node_ids.length;
+  dense.result.grouped_edges = Object.fromEntries(Array.from({ length: m }, (_, s) => [String(s), { "imp|py": Array.from({ length: m }, (_, t) => t).filter((t) => t !== s) }]));
+  assert.ok(m * (m - 1) > 12000 && m * (m - 1) <= LIMITS.maxEdges, "the dense map is over the limit and under the viewer's cap");
+  assert.equal(parseSlice(JSON.stringify(dense)).meta.defaults.edges, "focus", "a map past 12,000 links starts with the selection's links only");
 });
 
 test("map: the card says how many files depend on a file, and lists both directions", () => {

@@ -96,7 +96,7 @@ export function mountSliceViewer(root, options = {}) {
     if (views.length > 1) {
       const sel = $("view");
       sel.replaceChildren(...views.map((v) => el("option", { value: v.id }, v.label)));
-      sel.value = chooseView(g, viewer.grouping.view);
+      sel.value = chooseView(g, viewer.grouping.view) || views[0].id; // a map has no layout name of its own: its first view is the map
     }
     const kind = g.kind;
     if (kind === lastKind) return; // the same kind of slice: keep what the user chose
