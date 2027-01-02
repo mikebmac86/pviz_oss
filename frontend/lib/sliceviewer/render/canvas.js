@@ -180,6 +180,47 @@ export function createRenderer(canvas) {
     }
   }
 
+  // The layers layout's guides: one horizontal ring per band, stacked, and the name of each band (with its file count) at its rim.
+  function drawLayers(state) {
+    const { shells, cam, width, height, style } = state;
+    const bands = shells.filter((s) => s.depth <= style.maxDepth);
+    ctx.lineWidth = 1;
+    ctx.strokeStyle = "rgba(148,163,184,0.16)";
+    for (const sh of bands) {
+      for (let k = 0; k <= RING_SEGMENTS; k++) {
+        const t = (k / RING_SEGMENTS) * Math.PI * 2;
+        ringPts[k * 3] = Math.cos(t) * sh.ring;
+        ringPts[k * 3 + 1] = sh.y;
+        ringPts[k * 3 + 2] = Math.sin(t) * sh.ring;
+      }
+      project(ringPts, RING_SEGMENTS + 1, cam, width, height, ringProj);
+      ctx.beginPath();
+      let pen = false;
+      for (let k = 0; k <= RING_SEGMENTS; k++) {
+        if (!ringProj.v[k]) {
+          pen = false;
+          continue;
+        }
+        if (pen) ctx.lineTo(ringProj.x[k], ringProj.y[k]);
+        else ctx.moveTo(ringProj.x[k], ringProj.y[k]);
+        pen = true;
+      }
+      ctx.stroke();
+    }
+    ctx.font = "11px system-ui, sans-serif";
+    ctx.textBaseline = "middle";
+    ctx.fillStyle = "rgba(148,163,184,0.9)";
+    for (const sh of bands) {
+      tipPt[0] = sh.ring + 6;
+      tipPt[1] = sh.y;
+      tipPt[2] = 0;
+      project(tipPt, 1, cam, width, height, tipProj);
+      if (!tipProj.v[0]) continue;
+      const w = ctx.measureText(sh.label).width;
+      ctx.fillText(sh.label, Math.max(4, Math.min(width - w - 4, tipProj.x[0] + 6)), tipProj.y[0]);
+    }
+  }
+
   /** A small filled triangle at the end (x2, y2) of an edge, pointing along it, stopping short of the dot. */
   function arrowhead(x1, y1, x2, y2, gap, size) {
     const dx = x2 - x1;
@@ -468,7 +509,7 @@ export function createRenderer(canvas) {
     let zmax = -Infinity;
     let shown = 0;
     for (let i = 0; i < n; i++) {
-      visible[i] = proj.v[i] && nodes[i].depth <= style.maxDepth && !(state.hidden && state.hidden[i]) ? 1 : 0;
+      visible[i] = proj.v[i] && (state.nodeDepth ? state.nodeDepth[i] : nodes[i].depth) <= style.maxDepth && !(state.hidden && state.hidden[i]) ? 1 : 0;
       if (visible[i]) {
         shown++;
         if (proj.z[i] < zmin) zmin = proj.z[i];
@@ -487,10 +528,11 @@ export function createRenderer(canvas) {
     const linear = kind === "line";
     const minefield = kind === "field";
     const calls = kind === "calls"; // one function between its callers (left) and its callees (right)
-    const planar = linear || minefield || calls || kind === "bipartite"; // a layout with guides of its own, not spheres
+    const layers = kind === "layers"; // the files in bands from the entry points down
+    const planar = linear || minefield || calls || layers || kind === "bipartite"; // a layout with guides of its own, not spheres
     if (minefield) drawField(state);
     else if (planar) {
-      if (style.rings) drawSteps(state);
+      if (style.rings) (layers ? drawLayers : drawSteps)(state);
     } else {
       if (style.rings) drawRings(state);
       drawCaps(state);
@@ -570,11 +612,12 @@ export function createRenderer(canvas) {
     }
 
     // a path runs one way: an arrow at the dependency end of each edge
-    if (linear || calls) {
+    if (linear || calls || layers) {
       ctx.fillStyle = "#cbd5e1";
       ctx.globalAlpha = 0.9;
       for (const e of edges) {
         if (!visible[e.s] || !visible[e.t]) continue;
+        if (layers && e.s !== focus && e.t !== focus) continue; // thousands of links: an arrow on each would hide the files
         arrowhead(proj.x[e.s], proj.y[e.s], proj.x[e.t], proj.y[e.t], Math.max(4, cache.radii[e.t] * proj.s[e.t]) + 3, Math.max(6, 8 * Math.sqrt(bold)));
       }
     }

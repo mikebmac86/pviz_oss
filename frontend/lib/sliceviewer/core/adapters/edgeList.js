@@ -159,18 +159,19 @@ function readCycles(block, index, edges) {
 const NOT_COUNTED = { test_only: "only used by test code", non_structural: "a declaration or reference, not an import" };
 export const notCountedText = (why) => NOT_COUNTED[why] || "not counted";
 
+// The views of a map: the map itself, the files in layers from the entry points down (always: it needs only the links), and,
+// where the slicer recorded an import loop, that loop.
+const MAP_VIEWS = [
+  { id: "map", label: "Repository map" },
+  { id: "layers", label: "Top-down from the entry points" },
+];
+
 function cyclesMeta(cycles) {
   if (!cycles) {
-    return { notice: "This map has no cycle information: it was made before the slicer recorded cycles. Make the edge-list slice again to get the Cycles view." };
+    return { views: MAP_VIEWS, notice: "This map has no cycle information: it was made before the slicer recorded cycles. Make the edge-list slice again to get the Import loop view; the top-down view does not collapse loops without it." };
   }
-  if (!cycles.components.length) return { cycles };
-  return {
-    cycles,
-    views: [
-      { id: "map", label: "Repository map" },
-      { id: "cycles", label: "Import loop" },
-    ],
-  };
+  if (!cycles.components.length) return { cycles, views: MAP_VIEWS };
+  return { cycles, views: [...MAP_VIEWS, { id: "cycles", label: "Import loop" }] };
 }
 
 /** What the slicer's cycle block says about one file: the loop it is in, and its links that do not count toward it. */
@@ -204,6 +205,7 @@ export function mapCard(graph, i, ctx = {}) {
       { label: "Role", value: SHELL_LABELS[n.depth] },
       { label: "Depended on by", value: `${n.inN} file${n.inN === 1 ? "" : "s"}` },
       { label: "Depends on", value: `${n.outN} file${n.outN === 1 ? "" : "s"}` },
+      ...(ctx.layer ? [{ label: "Layer", value: ctx.layer }] : []),
       ...cycleFacts(graph, i),
     ],
     relations,

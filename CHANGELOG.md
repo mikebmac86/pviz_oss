@@ -9,6 +9,17 @@ entries before s2-13 are shorter than later ones.
 
 Nothing yet.
 
+## s2-23, 2027-01-02
+
+A third view on the 3D viewer's repository map, **Top-down from the entry points**. Files are stacked in layers, one disc
+per layer: tests on a band at the top (they depend on the code), then the entry points (non-test files nothing else
+depends on), then each file at the length of its longest dependency chain from an entry point. Longest rather than
+shortest, because with shortest distances 40 to 60% of the links on the sample maps pointed up or sideways; with longest
+chains every link that counts points down on all twelve, once each import loop is treated as one unit. A directory keeps
+the same sector on every disc, so it reads as a column; arrowheads show on the selected file's links; the depth slider
+counts layers and the file card names the layer. Entry points are inferred from the links, so some are noise (example
+programs, response classes). Frontend only; the backend image was rebuilt with no code change; no migration.
+
 ## s2-22, 2027-01-02
 
 The 3D viewer's symbol-calls view has its own layout: the functions that call the symbol are a disc on the left, the

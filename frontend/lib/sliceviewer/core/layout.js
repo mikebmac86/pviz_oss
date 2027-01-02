@@ -14,6 +14,7 @@
 // Returns the positions, the shells, and the groups with their patches (for drawing the circles).
 
 import { groupNodes } from "./group.js";
+import { computeLayers } from "./layers.js";
 
 const GOLDEN = Math.PI * (3 - Math.sqrt(5));
 
@@ -544,6 +545,77 @@ export function chooseView(graph, view) {
 }
 
 /**
+ * The layers view (a map's "layers" view): the files in bands from the entry points down (see core/layers.js). Each band is a
+ * horizontal disc, the test band and then the entry points at the top and the deeper layers below, so the links run downward.
+ * A directory keeps the same pie sector on every disc (its share of all the files), so a directory is a column through the
+ * discs and the flow between directories can be followed; inside a sector the most depended-on files sit nearest the centre.
+ * `nodeDepth` is the band of every node, counted from 1, for the layers slider.
+ */
+function layersLayout(graph, opts) {
+  const gapY = opts.layerGap ?? 120;
+  const { nodes } = graph;
+  const layers = computeLayers(graph);
+  const nb = layers.bands.length;
+  const grouping = groupNodes(graph, opts);
+  const { groups } = grouping;
+  const yOf = (b) => ((nb - 1) / 2 - b) * gapY; // band 0 at the top
+  const byBand = groups.map(() => Array.from({ length: nb }, () => []));
+  groups.forEach((g, gi) => g.members.forEach((i) => byBand[gi][layers.layerOf[i]].push(i)));
+  const radiusOf = (count) => (count ? Math.max(130, Math.min(340, 90 + 12 * Math.sqrt(count))) : 110);
+  const R = layers.bands.map((b) => radiusOf(b.count));
+  // one pie sector per group, the same on every disc, as wide as the group's share of all the files
+  const live = groups.map((g, gi) => gi).filter((gi) => groups[gi].count > 0).sort((a, b) => groups[b].count - groups[a].count || a - b);
+  const total = live.reduce((a, gi) => a + groups[gi].count, 0) || 1;
+  const sectors = new Array(groups.length).fill(null);
+  const gapAngle = live.length > 1 ? 0.03 : 0;
+  let angle = -Math.PI / 2;
+  for (const gi of live) {
+    const span = (groups[gi].count / total) * (Math.PI * 2 - gapAngle * live.length);
+    sectors[gi] = { a0: angle + gapAngle / 2, a1: angle + span + gapAngle / 2 };
+    angle += span + gapAngle;
+  }
+  const pos = new Float32Array(nodes.length * 3);
+  const CONJ = 0.6180339887498949;
+  groups.forEach((g, gi) => {
+    const s = sectors[gi];
+    if (!s) return;
+    for (let b = 0; b < nb; b++) {
+      const order = byBand[gi][b].slice().sort((p, q) => nodes[q].weight - nodes[p].weight || (nodes[p].file < nodes[q].file ? -1 : 1));
+      order.forEach((idx, k) => {
+        const u = (k + 0.5) / order.length;
+        const r = R[b] * (0.12 + 0.88 * Math.sqrt(u));
+        const a = s.a0 + (s.a1 - s.a0) * (0.07 + 0.86 * (((k + 0.5) * CONJ) % 1));
+        pos.set([Math.cos(a) * r, yOf(b), Math.sin(a) * r], idx * 3);
+      });
+    }
+  });
+  // name each group at the rim of the disc where it has the most files
+  const groupPoints = groups.map((g, gi) => {
+    const s = sectors[gi];
+    if (!s) return null;
+    let best = 0;
+    for (let b = 1; b < nb; b++) if (byBand[gi][b].length > byBand[gi][best].length) best = b;
+    const mid = (s.a0 + s.a1) / 2;
+    return [Math.cos(mid) * (R[best] + 22), yOf(best), Math.sin(mid) * (R[best] + 22)];
+  });
+  const nodeDepth = Int32Array.from(layers.layerOf, (b) => b + 1);
+  return {
+    positions: pos,
+    maxRadius: Math.hypot(Math.max(...R), ((nb - 1) / 2) * gapY) + 40,
+    shells: layers.bands.map((b, k) => ({ depth: k + 1, radius: 0, y: yOf(k), ring: R[k] + 24, label: `${b.label} · ${b.count}` })),
+    groups: groups.map((g) => ({ key: g.key, label: g.label, count: g.count, outer: g.count, anchor: [0, 1, 0], alpha: 0, side: null })),
+    groupOf: grouping.groupOf,
+    grouping: { description: grouping.description, pathDepth: grouping.pathDepth, mode: grouping.mode, groups: groups.length, layers: true },
+    twoSided: false,
+    layers: true,
+    layerInfo: layers,
+    nodeDepth,
+    sectors,
+    groupPoints,
+  };
+}
+
+/**
  * The cycles view (a map's "cycles" view): one import loop, as the slicer recorded it (graph.meta.cycles). The files of
  * the loop are on the first shell and every other file of the repository on the second, where it is drawn faint, so
  * the loop reads as a knot in a larger whole. Directories keep their cones, so the loop shows which directories it is
@@ -567,6 +639,7 @@ function cyclesLayout(graph, options) {
 export function layout(graph, options = {}) {
   const kind = chooseView(graph, options.view);
   if (kind === "cycles" && graph.meta.cycles?.components?.length) return cyclesLayout(graph, options);
+  if (kind === "layers") return { ...layersLayout(graph, options), kind };
   if (kind === "field") return fieldLayout(graph, options);
   if (kind === "bipartite") return { ...bipartiteLayout(graph, { planeGap: 250, ...options }), kind };
   if (kind === "calls") return { ...callsLayout(graph, { planeGap: 240, ...options }), kind };
