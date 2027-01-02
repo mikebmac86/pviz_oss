@@ -2,7 +2,9 @@
 from __future__ import annotations
 
 from collections import Counter
-from typing import Any, Dict, List, Mapping, Optional
+from typing import Any, Dict, List, Mapping, Optional, Set, Tuple
+
+from .scc_list import _collect_precomputed_sccs
 
 
 _EDGE_KIND_ABBREV = {
@@ -144,6 +146,58 @@ def _node_index(node: str, node_ids: List[str], node_to_idx: Dict[str, int]) -> 
     return idx
 
 
+# The analyzer decides which edges count toward a cycle (core/artifact_sets_merge/scc.py, canonical view) and records
+# that decision only as node facts (scc_id / scc_size). The edges it leaves out are not in the cycle graph, so a reader
+# who recomputes cycles from the plain edge list gets more (tokio, Kotlin, Go) than the analyzer reports. This slice
+# therefore says, for every link, whether it counts. The rule below mirrors the analyzer's; a test pins the two together.
+CYCLE_BASIS = (
+    "A link counts toward a cycle unless every edge between the two files is marked test-only (scope production=false, "
+    "test=true) or non-structural (structural=false, e.g. a Rust `mod` declaration or a Kotlin symbol reference). "
+    "components is the analyzer's own cycle membership, not recomputed here."
+)
+
+
+def _edge_cycle_exclusion(raw_edge: Any) -> Optional[str]:
+    """Why the analyzer leaves this edge out of the cycle graph: "test_only", "non_structural", or None if it counts."""
+    raw = _edge_get(raw_edge, "_raw")
+    if not isinstance(raw, Mapping):
+        raw = raw_edge if isinstance(raw_edge, Mapping) else {}
+    scope = raw.get("scope")
+    if isinstance(scope, Mapping) and scope.get("production") is False and scope.get("test") is True:
+        return "test_only"
+    if raw.get("structural") is False:
+        return "non_structural"
+    return None
+
+
+def _not_cycle_links(graph: Any, raw_edges: List[Any]) -> Dict[Tuple[str, str], str]:
+    """(src, dst) -> reason, for each pair of files whose every edge is left out of the cycle graph."""
+    known = getattr(graph, "nodes", None)
+    known_ids: Optional[Set[str]] = set(map(str, known.keys())) if isinstance(known, Mapping) else None
+    counts: Dict[Tuple[str, str], bool] = {}
+    reasons: Dict[Tuple[str, str], Set[str]] = {}
+    for raw_edge in raw_edges:
+        src = _edge_get(raw_edge, "src") or _edge_get(raw_edge, "source")
+        dst = _edge_get(raw_edge, "dst") or _edge_get(raw_edge, "target")
+        if not src or not dst or str(src) == str(dst):
+            continue
+        pair = (str(src), str(dst))
+        if known_ids is not None and (pair[0] not in known_ids or pair[1] not in known_ids):
+            continue
+        why = _edge_cycle_exclusion(raw_edge)
+        if why is None:
+            counts[pair] = True
+        else:
+            counts.setdefault(pair, False)
+            reasons.setdefault(pair, set()).add(why)
+    # a pair is test-only only when all its edges are; a mix of reasons is non-structural
+    return {
+        pair: ("test_only" if reasons[pair] == {"test_only"} else "non_structural")
+        for pair, has_counting_edge in counts.items()
+        if not has_counting_edge
+    }
+
+
 def compute_edge_list(graph: Any, include_evidence: bool = False) -> Dict[str, Any]:
     """PVIZ-253 (campaign PVIZ-FRAMEWORK-20261020, pass F09): the grouped
     edge list; `include_evidence` adds `edge_evidence` -- one row per edge
@@ -259,6 +313,17 @@ def _compute_edge_list(graph: Any) -> Dict[str, Any]:
         by_kind[kind_s] += 1
         by_kind_abbrev[kind_abbrev] += 1
 
+    components = _collect_precomputed_sccs(graph)
+    component_rows: List[List[Any]] = []
+    for scc_id, members in sorted(components.items(), key=lambda item: (-len(item[1]), item[0])):
+        component_rows.append([scc_id, len(members), [_node_index(m, node_ids, node_to_idx) for m in members]])
+
+    not_cycle: Dict[str, Dict[str, List[int]]] = {"test_only": {}, "non_structural": {}}
+    for (src_s, dst_s), why in sorted(_not_cycle_links(graph, raw_edges).items()):
+        src_i = _node_index(src_s, node_ids, node_to_idx)
+        dst_i = _node_index(dst_s, node_ids, node_to_idx)
+        not_cycle[why].setdefault(str(src_i), []).append(dst_i)
+
     return {
         "format": {
             "encoding": "indexed-source-reason-grouped-edge-list",
@@ -276,6 +341,11 @@ def _compute_edge_list(graph: Any) -> Dict[str, Any]:
                 "token?",
                 "confidence?",
             ],
+            "cycles": (
+                "components: [scc_id, size, member_node_ids] per nontrivial cycle, straight from the analyzer; "
+                "not_cycle_links: {reason: {src_node_id: [dst_node_id]}} for links that do NOT count toward a cycle "
+                "(reason test_only or non_structural); any link not listed there counts"
+            ),
             "decode": {
                 "src": "node_ids[int(src_node_id)]",
                 "reason_group": "reason_key.split('|')",
@@ -300,6 +370,18 @@ def _compute_edge_list(graph: Any) -> Dict[str, Any]:
         },
         "node_ids": node_ids,
         "grouped_edges": grouped_edges,
+        "cycles": {
+            "basis": CYCLE_BASIS,
+            "components": component_rows,
+            "not_cycle_links": not_cycle,
+            "summary": {
+                "components": len(component_rows),
+                "cycle_nodes": sum(row[1] for row in component_rows),
+                "not_cycle_links": {
+                    why: sum(len(dsts) for dsts in by_src.values()) for why, by_src in not_cycle.items()
+                },
+            },
+        },
         "warnings": (
             [
                 {

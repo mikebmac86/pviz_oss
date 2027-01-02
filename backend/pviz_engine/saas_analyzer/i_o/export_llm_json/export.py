@@ -487,7 +487,7 @@ def _build_bundle_guide(
                     "purpose": "Exhaustive edge slice - every edge in compact indexed form.",
                     "use_when": "You need the full edge set for custom downstream analysis the other slices don't cover.",
                     "target_type": "none (whole graph)",
-                    "major_output": "Indexed src/dst/kind rows for every edge; --evidence adds edge_evidence rows (src, dst, kind, evidence, observation evidence) for every edge carrying evidence (PVIZ-253; keys in guide.schema_reference.edge_evidence_keys).",
+                    "major_output": "Indexed src/dst/kind rows for every edge; --evidence adds edge_evidence rows (src, dst, kind, evidence, observation evidence) for every edge carrying evidence (PVIZ-253; keys in guide.schema_reference.edge_evidence_keys). Its `cycles` block gives the analyzer's own cycle membership and the links that do not count toward a cycle (test-only or non-structural), so cycles can be drawn without being recomputed.",
                     "related_commands": ["edge-summary", "blast-radius"],
                 },
                 {
