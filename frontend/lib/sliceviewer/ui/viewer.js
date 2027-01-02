@@ -114,7 +114,7 @@ export function mountViewer(canvas, callbacks = {}) {
     restoreMines();
     // a both-directions slice has its sides left to right; a path (line layout) runs along x, seen from the side
     const kind = st.kind;
-    st.cam = makeCamera(kind === "line" ? { yaw: 0.05, pitch: 0.16 } : kind === "bipartite" ? { yaw: 0.85, pitch: 0.22 } : kind === "field" ? { yaw: 0.5, pitch: 0.7 } : st.graph?.meta?.twoSided ? { yaw: 0.25, pitch: 0.3 } : {});
+    st.cam = makeCamera(kind === "line" ? { yaw: 0.05, pitch: 0.16 } : kind === "bipartite" ? { yaw: 0.85, pitch: 0.22 } : kind === "calls" ? { yaw: 0.6, pitch: 0.18 } : kind === "field" ? { yaw: 0.5, pitch: 0.7 } : st.graph?.meta?.twoSided ? { yaw: 0.25, pitch: 0.3 } : {});
     st.cam.dist = kind === "line" ? fitLineDistance(halfLength, st.ringRadius, st.cam.fov, st.width, st.height) : fitDistance(maxRadius, st.cam.fov, st.width, st.height);
     request();
   }

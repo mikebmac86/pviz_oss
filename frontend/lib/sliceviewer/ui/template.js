@@ -74,6 +74,14 @@ export const TEMPLATE = `
           <div id="depthBox"><label for="depth">Show up to <output id="depthOut"></output> steps</label>
             <input id="depth" type="range" min="0" max="2" step="1" value="2"></div>
         </div>
+        <div class="row">
+          <div><label for="names">Node names</label>
+            <select id="names">
+              <option value="auto">Selection and neighbours</option>
+              <option value="all">Every node</option>
+              <option value="none">None</option>
+            </select></div>
+        </div>
         <div class="row" id="viewRow" hidden>
           <div><label for="view">View</label>
             <select id="view"></select></div>
@@ -87,6 +95,7 @@ export const TEMPLATE = `
           <div><label for="groupBy">Group files by</label>
             <select id="groupBy">
               <option value="directory">Directory</option>
+              <option value="file">File</option>
               <option value="language">Language</option>
               <option value="cycle">Import cycle</option>
               <option value="none">No grouping (spread evenly)</option>

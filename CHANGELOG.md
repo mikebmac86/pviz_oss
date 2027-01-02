@@ -9,6 +9,14 @@ entries before s2-13 are shorter than later ones.
 
 Nothing yet.
 
+## s2-22, 2027-01-02
+
+The 3D viewer's symbol-calls view has its own layout: the functions that call the symbol are a disc on the left, the
+symbol is in the middle and the functions it calls are a disc on the right, with arrows running left to right and the
+functions grouped by file (a new "File" grouping). Before, every caller and callee sat on one spherical shell. A new
+Node names choice (selection and neighbours, every node, or none) lets you turn node names off; by default a short slice
+names every node and a larger one does not. Frontend only; the backend image was rebuilt with no code change; no migration.
+
 ## s2-21, 2027-01-02
 
 In the 3D viewer, a repository map now opens with every link drawn (it hid them on maps of more than 1,500 links, and

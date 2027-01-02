@@ -135,10 +135,11 @@ export function symbolDetail(doc, limits) {
       stepsUsed: false,
       hasCycles: false,
       notice: multi && warnings.length ? warnings[0] : undefined,
+      layout: "calls",
       sideNames: { in: "calls it", out: "called by it", target: "the symbol" },
       sideCaptions: { in: "what calls it", out: "what it calls" },
       nodeNoun: "symbols",
-      defaults: { colorBy: "side", edges: "all", labelAll: nodes.length <= 40 },
+      defaults: { colorBy: "group", groupBy: "file", edges: "all", labelAll: nodes.length <= 40 },
       multi,
     },
   };
