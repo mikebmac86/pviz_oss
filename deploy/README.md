@@ -27,6 +27,7 @@ PostgreSQL 16, Valkey and the S3-compatible object store are external. Secrets l
 | `docker-compose.yml` | the services above; images and policy settings from a release manifest |
 | `releases/release.env.example`, `releases/s2-cutover-release.env.template` | one immutable manifest per release (`PVIZ_SCHEMA=s0`) |
 | `deploy.sh` | `--check`, deploy, `--rollback` (schema check only, no migration), `--with-edge`, `--retire-mcp` (see its header) |
+| `warm-cache.sh` | runs at the end of a deploy, after the Cloudflare purge: warms the sitemap's pages, and the demos, viewer samples, showcase downloads and JavaScript chunks that the running frontend image serves (read from the container, so the list follows the release). Copy it to `/home/pviz/pviz/deploy/` next to `deploy.sh` (it is not run from a checkout); `--list` prints what it would warm. Tested in `dev/ci/warm_cache_test.sh` |
 | `caddy/Caddyfile.model`, `caddy/api_edge.caddy`, `caddy/cloudflare-trusted.sh` | model of the live edge with the proposed edge changes (OPS-EDGE-1) |
 | `monitoring/` | read-only watchdog + systemd timer |
 | `ops/preserve_running_images.sh`, `ops/IMAGE_PRESERVATION.md` | exact copies of the running (pre-S2) images |

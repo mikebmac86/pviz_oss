@@ -97,6 +97,8 @@ jobs:
           bash -n deploy/ops/frontend_env_check.sh
           bash -n deploy/ops/make_frontend_env.sh
           bash dev/ci/frontend_env_test.sh
+          bash -n deploy/warm-cache.sh
+          bash dev/ci/warm_cache_test.sh
       # REMEDIATION Phase 3 item 3. Lint baseline for all Python (ruff.toml), ruff E + F and mypy on the
       # files of dev/ci/new_code.txt.
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
