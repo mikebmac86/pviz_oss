@@ -161,6 +161,7 @@
       },
       "edge-list": {
         "result_keys": [
+          "cycles",
           "format",
           "grouped_edges",
           "node_ids",
@@ -719,6 +720,7 @@
       },
       "edge-list": {
         "result_keys": [
+          "cycles",
           "format",
           "grouped_edges",
           "node_ids",
@@ -1233,6 +1235,7 @@
       },
       "edge-list": {
         "result_keys": [
+          "cycles",
           "format",
           "grouped_edges",
           "node_ids",

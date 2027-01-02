@@ -20,6 +20,18 @@ export function int(v, fallback = 0) {
   return Number.isFinite(v) ? Math.trunc(v) : fallback;
 }
 
+/** The file part of a symbol id (`path/to/file.py#Owner.method`), or the whole string when it has no `#`. */
+export function symbolFile(id) {
+  const i = id.indexOf("#");
+  return i > 0 ? id.slice(0, i) : id;
+}
+
+/** The name part of a symbol id (`Owner.method`), or the whole string when it has no `#`. */
+export function symbolName(id) {
+  const i = id.indexOf("#");
+  return i > 0 ? id.slice(i + 1) : id;
+}
+
 export function basename(p) {
   const i = Math.max(p.lastIndexOf("/"), p.lastIndexOf("\\"));
   return i >= 0 ? p.slice(i + 1) : p;

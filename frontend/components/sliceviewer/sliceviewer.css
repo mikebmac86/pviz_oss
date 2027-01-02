@@ -40,6 +40,11 @@
 .sv .keydot.ring-amber { box-shadow: 0 0 0 2px #f59e0b; background: #94a3b8; }
 .sv .keydot.ring-white { box-shadow: 0 0 0 1.5px #f8fafc; background: #94a3b8; }
 .sv .keydot.ring-red { box-shadow: 0 0 0 1.5px #f87171; background: #94a3b8; }
+.sv .keydot.ring-dashed { border: 1.5px dashed #cbd5e1; background: #94a3b8; width: 6px; height: 6px; margin: 3px 4px; }
+.sv .keyline { flex: none; width: 15px; height: 0; margin: 0 1px; border-top: 2px solid #94a3b8; }
+.sv .keyline.amber { border-top-color: #f59e0b; }
+.sv .keyline.teal { border-top-color: #2dd4bf; }
+.sv .keyline.dashed { border-top-style: dashed; }
 @media (max-width: 760px) { .sv .key { display: none; } }
 
 .sv .panel { background: var(--panel); border-left: 1px solid var(--line); overflow-y: auto; padding: 4px 16px 24px; }

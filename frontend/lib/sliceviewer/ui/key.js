@@ -10,7 +10,8 @@ const MAX_COLOR_ROWS = 6;
 const LONG_LEGENDS = ["group", "directory", "language"];
 
 /**
- * Rows for the key: { color (or null), ring ("light" | "amber" | "white" | "red" | null), text }.
+ * Rows for the key: { color (or null), ring ("light" | "amber" | "white" | "red" | "dashed" | null), line (a drawn link:
+ * "amber" | "teal" | "dashed" | null), text }.
  * `legend` is the side legend as the renderer reports it ({ label, color, count, hub }).
  */
 export function keyRows({ graph, colorBy, legend, kind }) {
@@ -26,7 +27,16 @@ export function keyRows({ graph, colorBy, legend, kind }) {
     rows.push({ color: null, ring: "amber", text: "package: a mine, with its importing files in the dome over it" });
     if (graph.nodes.some((n) => n.shared)) rows.push({ color: null, ring: "white", text: "file that imports other listed packages too" });
   }
-  if (colorBy !== "cycle" && graph.nodes.some((n) => n.sccSize > 1)) rows.push({ color: null, ring: "red", text: "in an import cycle" });
+  if (kind === "cycles") {
+    rows.push({ color: null, ring: null, line: "amber", text: "link that counts toward the loop" });
+    if (graph.edges.some((e) => e.soft)) rows.push({ color: null, ring: null, line: "dashed", text: "link that does not count (test-only code or a declaration)" });
+    rows.push({ color: "#475569", ring: null, text: "faint: files outside the loop" });
+  } else if (graph.edges.some((e) => e.soft && !e.ghost) && graph.kind === "symbol-calls") {
+    rows.push({ color: null, ring: null, line: "dashed", text: "a guess: the engine is under 70% sure of the call" });
+  }
+  if (graph.edges.some((e) => e.accent)) rows.push({ color: null, ring: null, line: "teal", text: "link that is new in this revision" });
+  if (graph.nodes.some((n) => n.ghost)) rows.push({ color: null, ring: "dashed", text: "dashed ring: removed in this revision" });
+  if (colorBy !== "cycle" && kind !== "cycles" && graph.nodes.some((n) => n.sccSize > 1)) rows.push({ color: null, ring: "red", text: "in an import cycle" });
   if (graph.meta?.twoSided && graph.nodes.some((n) => n.twoWay)) rows.push({ color: null, ring: "white", text: "has the other role too (both ways)" });
   return rows.length > MAX_ROWS ? [] : rows;
 }

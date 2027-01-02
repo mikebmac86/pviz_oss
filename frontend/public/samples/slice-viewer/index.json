@@ -150,42 +150,344 @@
   "type": "map",
   "typeTitle": "Repository map: the whole graph",
   "label": "bookstack · 1085 files, 8479 dependencies",
-  "nodes": 1085
+  "nodes": 1085,
+  "repo": "bookstack"
  },
  {
   "file": "flask-map.json",
   "type": "map",
   "typeTitle": "Repository map: the whole graph",
   "label": "flask · 77 files, 272 dependencies",
-  "nodes": 77
+  "nodes": 77,
+  "repo": "flask",
+  "overlays": [
+   {
+    "type": "dead-code",
+    "label": "Unused code",
+    "file": "flask-dead-code.json"
+   }
+  ]
  },
  {
   "file": "gitbucket-map.json",
   "type": "map",
   "typeTitle": "Repository map: the whole graph",
   "label": "gitbucket · 234 files, 1581 dependencies",
-  "nodes": 234
+  "nodes": 234,
+  "repo": "gitbucket",
+  "overlays": [
+   {
+    "type": "dead-code",
+    "label": "Unused code",
+    "file": "gitbucket-dead-code.json"
+   }
+  ]
+ },
+ {
+  "file": "gson-map.json",
+  "type": "map",
+  "typeTitle": "Repository map: the whole graph",
+  "label": "gson · 263 files, 2823 dependencies",
+  "nodes": 263,
+  "repo": "gson",
+  "overlays": [
+   {
+    "type": "dead-code",
+    "label": "Unused code",
+    "file": "gson-dead-code.json"
+   }
+  ]
  },
  {
   "file": "jq-map.json",
   "type": "map",
   "typeTitle": "Repository map: the whole graph",
   "label": "jq · 49 files, 233 dependencies",
-  "nodes": 49
+  "nodes": 49,
+  "repo": "jq"
  },
  {
   "file": "leveldb-map.json",
   "type": "map",
   "typeTitle": "Repository map: the whole graph",
   "label": "leveldb · 133 files, 1187 dependencies",
-  "nodes": 133
+  "nodes": 133,
+  "repo": "leveldb"
  },
  {
   "file": "lobsters-map.json",
   "type": "map",
   "typeTitle": "Repository map: the whole graph",
   "label": "lobsters · 307 files, 836 dependencies",
-  "nodes": 307
+  "nodes": 307,
+  "repo": "lobsters",
+  "overlays": [
+   {
+    "type": "dead-code",
+    "label": "Unused code",
+    "file": "lobsters-dead-code.json"
+   }
+  ]
+ },
+ {
+  "file": "pviz-map.json",
+  "type": "map",
+  "typeTitle": "Repository map: the whole graph",
+  "label": "pviz · 256 files, 600 dependencies (the 3D viewer commit and its parent)",
+  "nodes": 256,
+  "repo": "pviz",
+  "overlays": [
+   {
+    "type": "changes",
+    "label": "Changes (the 3D viewer commit and its parent)",
+    "file": "pviz-changes.json"
+   }
+  ]
+ },
+ {
+  "file": "pviz2-map.json",
+  "type": "map",
+  "typeTitle": "Repository map: the whole graph",
+  "label": "pviz2 · 223 files, 514 dependencies (one small real commit)",
+  "nodes": 223,
+  "repo": "pviz2",
+  "overlays": [
+   {
+    "type": "changes",
+    "label": "Changes (one small real commit)",
+    "file": "pviz2-changes.json"
+   }
+  ]
+ },
+ {
+  "file": "pvizrev-map.json",
+  "type": "map",
+  "typeTitle": "Repository map: the whole graph",
+  "label": "pvizrev · 223 files, 514 dependencies (that commit reversed, so it shows removals)",
+  "nodes": 223,
+  "repo": "pvizrev",
+  "overlays": [
+   {
+    "type": "changes",
+    "label": "Changes (that commit reversed, so it shows removals)",
+    "file": "pvizrev-changes.json"
+   }
+  ]
+ },
+ {
+  "file": "shopdemo-map.json",
+  "type": "map",
+  "typeTitle": "Repository map: the whole graph",
+  "label": "shopdemo · 6 files, 9 dependencies (a small synthetic app, written to show persistence and events)",
+  "nodes": 6,
+  "repo": "synth",
+  "synthetic": true
+ },
+ {
+  "file": "tokio-map.json",
+  "type": "map",
+  "typeTitle": "Repository map: the whole graph",
+  "label": "tokio · 790 files, 2587 dependencies",
+  "nodes": 790,
+  "repo": "tokio"
+ },
+ {
+  "file": "bookstack-route-oidc.json",
+  "type": "route-path",
+  "typeTitle": "Request path: one entry point, followed through the code",
+  "label": "bookstack · GET /oidc/callback → BookStack\\Access\\Controllers\\OidcController::callback (104 reached, 50 tests)",
+  "nodes": 156
+ },
+ {
+  "file": "bookstack-route-register.json",
+  "type": "route-path",
+  "typeTitle": "Request path: one entry point, followed through the code",
+  "label": "bookstack · POST /register → BookStack\\Access\\Controllers\\RegisterController::postRegister (67 reached, 50 tests)",
+  "nodes": 119
+ },
+ {
+  "file": "bookstack-route-user.json",
+  "type": "route-path",
+  "typeTitle": "Request path: one entry point, followed through the code",
+  "label": "bookstack · POST /settings/users/create → BookStack\\Users\\Controllers\\UserController::store (50 reached, 50 tests)",
+  "nodes": 102
+ },
+ {
+  "file": "eshop-route-basket-get.json",
+  "type": "route-path",
+  "typeTitle": "Request path: one entry point, followed through the code",
+  "label": "eshop · rpc implementation (grpc_dotnet) → eShop.Basket.API.Grpc.BasketService.GetBasket (4 reached, 3 tests)",
+  "nodes": 10
+ },
+ {
+  "file": "eshop-route-basket-update.json",
+  "type": "route-path",
+  "typeTitle": "Request path: one entry point, followed through the code",
+  "label": "eshop · rpc implementation (grpc_dotnet) → eShop.Basket.API.Grpc.BasketService.UpdateBasket (8 reached, 3 tests)",
+  "nodes": 14
+ },
+ {
+  "file": "flask-route-celery-add.json",
+  "type": "route-path",
+  "typeTitle": "Request path: one entry point, followed through the code",
+  "label": "flask · POST /add → add (0 reached, 0 tests)",
+  "nodes": 2
+ },
+ {
+  "file": "lobsters-route-comments-index.json",
+  "type": "route-path",
+  "typeTitle": "Request path: one entry point, followed through the code",
+  "label": "lobsters · GET /comments/page/:id → CommentsController#index (8 reached, 12 tests)",
+  "nodes": 23
+ },
+ {
+  "file": "lobsters-route-search-index.json",
+  "type": "route-path",
+  "typeTitle": "Request path: one entry point, followed through the code",
+  "label": "lobsters · GET /search → SearchController#index (24 reached, 17 tests)",
+  "nodes": 44
+ },
+ {
+  "file": "lobsters-route-stories-update.json",
+  "type": "route-path",
+  "typeTitle": "Request path: one entry point, followed through the code",
+  "label": "lobsters · PATCH /stories/:id → StoriesController#update (19 reached, 23 tests)",
+  "nodes": 46
+ },
+ {
+  "file": "lobsters-route-stories-create.json",
+  "type": "route-path",
+  "typeTitle": "Request path: one entry point, followed through the code",
+  "label": "lobsters · POST /stories → StoriesController#create (30 reached, 28 tests)",
+  "nodes": 61
+ },
+ {
+  "file": "prometheus-route-panel-mount.json",
+  "type": "route-path",
+  "typeTitle": "Request path: one entry point, followed through the code",
+  "label": "prometheus · lifecycle hook (react) → Panel.componentDidMount (4 reached, 1 tests)",
+  "nodes": 9
+ },
+ {
+  "file": "shopdemo-route-search.json",
+  "type": "route-path",
+  "typeTitle": "Request path: one entry point, followed through the code",
+  "label": "shopdemo · GET /customers → shop.CustomerController.search (2 reached, 0 tests; a small synthetic app, written to show persistence and events)",
+  "nodes": 5,
+  "synthetic": true
+ },
+ {
+  "file": "shopdemo-route-register.json",
+  "type": "route-path",
+  "typeTitle": "Request path: one entry point, followed through the code",
+  "label": "shopdemo · POST /customers → shop.CustomerController.register (7 reached, 0 tests; a small synthetic app, written to show persistence and events)",
+  "nodes": 12,
+  "synthetic": true
+ },
+ {
+  "file": "supermemory-route-graph-home.json",
+  "type": "route-path",
+  "typeTitle": "Request path: one entry point, followed through the code",
+  "label": "supermemory · GET / → Home (43 reached, 4 tests)",
+  "nodes": 51
+ },
+ {
+  "file": "supermemory-route-chat-post.json",
+  "type": "route-path",
+  "typeTitle": "Request path: one entry point, followed through the code",
+  "label": "supermemory · POST /api/chat → POST (91 reached, 29 tests)",
+  "nodes": 123
+ },
+ {
+  "file": "bookstack-symbol-pagecontent-render.json",
+  "type": "symbol-calls",
+  "typeTitle": "Symbol calls: one function's callers and callees",
+  "label": "bookstack · BookStack\\Entities\\Tools\\PageContent::render (15 callers, 12 callees)",
+  "nodes": 28
+ },
+ {
+  "file": "bookstack-symbol-elementnode-select.json",
+  "type": "symbol-calls",
+  "typeTitle": "Symbol calls: one function's callers and callees",
+  "label": "bookstack · ElementNode.select (40 callers, 11 callees)",
+  "nodes": 52
+ },
+ {
+  "file": "flask-symbol-appcontext-pop.json",
+  "type": "symbol-calls",
+  "typeTitle": "Symbol calls: one function's callers and callees",
+  "label": "flask · AppContext.pop (4 callers, 4 callees)",
+  "nodes": 9
+ },
+ {
+  "file": "flask-symbol-flask-run.json",
+  "type": "symbol-calls",
+  "typeTitle": "Symbol calls: one function's callers and callees",
+  "label": "flask · Flask.run (5 callers, 6 callees)",
+  "nodes": 12
+ },
+ {
+  "file": "flask-symbol-make_response-union.json",
+  "type": "symbol-calls",
+  "typeTitle": "Symbol calls: one function's callers and callees",
+  "label": "flask · make_response, every symbol of that name (3 callers, 5 callees)",
+  "nodes": 13
+ },
+ {
+  "file": "gitbucket-symbol-systemsettingsservice-loadsystemsettings.json",
+  "type": "symbol-calls",
+  "typeTitle": "Symbol calls: one function's callers and callees",
+  "label": "gitbucket · gitbucket.core.service.SystemSettingsService.loadSystemSettings (16 callers, 5 callees)",
+  "nodes": 22
+ },
+ {
+  "file": "gitbucket-symbol-webhookpullrequestservice-callissueswebhook.json",
+  "type": "symbol-calls",
+  "typeTitle": "Symbol calls: one function's callers and callees",
+  "label": "gitbucket · gitbucket.core.service.WebHookPullRequestService.callIssuesWebHook (6 callers, 10 callees)",
+  "nodes": 17
+ },
+ {
+  "file": "gson-symbol-jsontreereader-nextint.json",
+  "type": "symbol-calls",
+  "typeTitle": "Symbol calls: one function's callers and callees",
+  "label": "gson · com.google.gson.internal.bind.JsonTreeReader.nextInt (8 callers, 8 callees)",
+  "nodes": 17
+ },
+ {
+  "file": "gson-symbol-jsonreader-dopeek.json",
+  "type": "symbol-calls",
+  "typeTitle": "Symbol calls: one function's callers and callees",
+  "label": "gson · com.google.gson.stream.JsonReader.doPeek (15 callers, 8 callees)",
+  "nodes": 24
+ },
+ {
+  "file": "lobsters-symbol-commentscontroller-find_comment.json",
+  "type": "symbol-calls",
+  "typeTitle": "Symbol calls: one function's callers and callees",
+  "label": "lobsters · CommentsController#find_comment (11 callers, 4 callees)",
+  "nodes": 16
+ },
+ {
+  "file": "lobsters-symbol-homecontroller-paginate.json",
+  "type": "symbol-calls",
+  "typeTitle": "Symbol calls: one function's callers and callees",
+  "label": "lobsters · HomeController#paginate (14 callers, 4 callees)",
+  "nodes": 19
+ },
+ {
+  "file": "tokio-symbol-bounded-channel.json",
+  "type": "symbol-calls",
+  "typeTitle": "Symbol calls: one function's callers and callees",
+  "label": "tokio · channel (137 callers, 4 callees)",
+  "nodes": 142
+ },
+ {
+  "file": "tokio-symbol-file-create.json",
+  "type": "symbol-calls",
+  "typeTitle": "Symbol calls: one function's callers and callees",
+  "label": "tokio · File.create (14 callers, 5 callees)",
+  "nodes": 20
  },
  {
   "file": "flask-path.json",

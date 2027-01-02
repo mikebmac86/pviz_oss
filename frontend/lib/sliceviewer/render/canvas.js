@@ -21,6 +21,8 @@ const EDGE_DIM = "#94a3b8";
 const EDGE_OUT = "#38bdf8"; // the selected file depends on the other end
 const EDGE_IN = "#34d399"; //  the other end depends on the selected file
 const CYCLE_RIM = "#f87171";
+const CYCLE_LINK = "#f59e0b"; // a link that counts toward the selected import cycle
+const ACCENT_LINK = "#2dd4bf"; // a link that is new in a revision
 const RING_SEGMENTS = 96;
 const CAP_SEGMENTS = 44;
 const CAP_RINGS = 3; // the outline and two rings inside it
@@ -116,7 +118,7 @@ export function createRenderer(canvas) {
       tipPt[1] = sh.radius;
       tipPt[2] = 0;
       project(tipPt, 1, cam, width, height, tipProj);
-      const name = state.graph.meta?.shellLabels?.[sh.depth] ?? `${sh.depth} step${sh.depth === 1 ? "" : "s"}`;
+      const name = (state.shellLabels || state.graph.meta?.shellLabels)?.[sh.depth] ?? `${sh.depth} step${sh.depth === 1 ? "" : "s"}`;
       if (tipProj.v[0]) ctx.fillText(name, tipProj.x[0] + 6, tipProj.y[0]);
     }
   }
@@ -172,7 +174,7 @@ export function createRenderer(canvas) {
       tipPt[2] = 0;
       project(tipPt, 1, cam, width, height, tipProj);
       if (!tipProj.v[0]) continue;
-      const name = sh.depth === 0 ? "start" : state.graph.meta?.shellLabels?.[sh.depth] ?? `step ${sh.depth}`;
+      const name = sh.depth === 0 ? "start" : (state.shellLabels || state.graph.meta?.shellLabels)?.[sh.depth] ?? `step ${sh.depth}`;
       const w = ctx.measureText(name).width;
       ctx.fillText(name, Math.max(4, Math.min(width - w - 4, tipProj.x[0] - w / 2)), tipProj.y[0]);
     }
@@ -230,7 +232,8 @@ export function createRenderer(canvas) {
     ctx.textBaseline = "middle";
     ctx.fillStyle = "#fbbf24";
     ctx.globalAlpha = 0.9;
-    for (const [sign, text] of [[-1, "← files that depend on it"], [1, "files it depends on →"]]) {
+    const names = state.graph.meta?.sideCaptions || { in: "files that depend on it", out: "files it depends on" };
+    for (const [sign, text] of [[-1, `← ${names.in}`], [1, `${names.out} →`]]) {
       tipPt[0] = sign * outer * 1.22;
       tipPt[1] = 0;
       tipPt[2] = 0;
@@ -499,10 +502,15 @@ export function createRenderer(canvas) {
     const near = new Uint8Array(n); // focus and its direct neighbours
     if (focus >= 0) near[focus] = 1;
 
-    // edges
+    // edges. In the cycles view `edgeKind` says which links are drawn (2 counts toward the cycle, 1 does not, 0 is not
+    // drawn); a link the slice marks `soft` is drawn dashed, one marked `accent` (new in a revision) in teal, a `ghost`
+    // (removed in a revision) dashed and grey.
+    const ek = state.edgeKind || null;
+    const live = (e, k) => !ek || ek[k] === 2 || (ek[k] === 1 && (style.showSoft || e.s === focus || e.t === focus));
     let dimCount = 0;
-    for (const e of edges) {
-      if (!visible[e.s] || !visible[e.t]) continue;
+    for (let k = 0; k < edges.length; k++) {
+      const e = edges[k];
+      if (!visible[e.s] || !visible[e.t] || !live(e, k)) continue;
       if (e.s === focus || e.t === focus) {
         near[e.s] = 1;
         near[e.t] = 1;
@@ -516,23 +524,47 @@ export function createRenderer(canvas) {
     const gf = state.groupFocus ?? -1;
     const inGroup = (i) => gf < 0 || state.groupOf[i] === gf;
     if (style.edges === "all" && dimCount) {
-      ctx.globalAlpha = Math.min(0.9, Math.min(0.35, Math.max(focus >= 0 ? 0.04 : 0.07, 90 / dimCount)) * bold);
-      ctx.strokeStyle = EDGE_DIM;
-      ctx.lineWidth = Math.min(4, Math.max(0.5, bold));
-      ctx.beginPath();
-      for (const e of edges) if (visible[e.s] && visible[e.t] && e.s !== focus && e.t !== focus && (inGroup(e.s) || inGroup(e.t))) line(e.s, e.t);
-      ctx.stroke();
+      const base = Math.min(0.9, Math.min(0.35, Math.max(focus >= 0 ? 0.04 : 0.07, 90 / dimCount)) * bold);
+      const width1 = Math.min(4, Math.max(0.5, bold));
+      // one stroke per kind of link, so a kind is a single path
+      const pass = (pick, color, dash, alpha, w) => {
+        const chosen = [];
+        for (let k = 0; k < edges.length; k++) {
+          const e = edges[k];
+          if (visible[e.s] && visible[e.t] && e.s !== focus && e.t !== focus && (inGroup(e.s) || inGroup(e.t)) && live(e, k) && pick(e, k)) chosen.push(e);
+        }
+        if (!chosen.length) return; // nothing of this kind: no state to set
+        ctx.globalAlpha = alpha;
+        ctx.strokeStyle = color;
+        ctx.lineWidth = w;
+        ctx.setLineDash(dash);
+        ctx.beginPath();
+        for (const e of chosen) line(e.s, e.t);
+        ctx.stroke();
+        ctx.setLineDash([]);
+      };
+      pass((e, k) => !e.soft && !e.accent && !e.ghost && !(ek && ek[k] === 2), EDGE_DIM, [], base, width1);
+      if (ek) pass((e, k) => !e.soft && ek[k] === 2, CYCLE_LINK, [], Math.min(0.9, base * 2.5), width1);
+      pass((e) => e.soft && !e.ghost && !e.accent, EDGE_DIM, [4, 4], Math.min(0.9, base * 1.6), width1);
+      pass((e) => e.accent, ACCENT_LINK, [], Math.min(0.9, base * 3), Math.min(5, width1 * 1.4));
+      pass((e) => e.ghost, "#94a3b8", [3, 5], 0.45, 1);
     }
     if (focus >= 0) {
       ctx.globalAlpha = 0.9;
       ctx.lineWidth = Math.min(6, Math.max(0.8, 1.5 * bold));
       ctx.strokeStyle = EDGE_OUT;
       ctx.beginPath();
-      for (const e of edges) if (e.s === focus && visible[e.s] && visible[e.t]) line(e.s, e.t);
+      for (let k = 0; k < edges.length; k++) {
+        const e = edges[k];
+        if (e.s === focus && visible[e.s] && visible[e.t] && live(e, k)) line(e.s, e.t);
+      }
       ctx.stroke();
       ctx.strokeStyle = EDGE_IN;
       ctx.beginPath();
-      for (const e of edges) if (e.t === focus && visible[e.s] && visible[e.t]) line(e.s, e.t);
+      for (let k = 0; k < edges.length; k++) {
+        const e = edges[k];
+        if (e.t === focus && visible[e.s] && visible[e.t] && live(e, k)) line(e.s, e.t);
+      }
       ctx.stroke();
     }
 
@@ -554,11 +586,22 @@ export function createRenderer(canvas) {
     for (const i of order) {
       const r = Math.max(1.6, Math.min(80, cache.radii[i] * proj.s[i]));
       const fog = 1 - 0.5 * ((proj.z[i] - zmin) / zspan);
-      ctx.globalAlpha = (focus >= 0 && !near[i] ? fog * 0.25 : fog) * (inGroup(i) ? 1 : 0.12);
+      ctx.globalAlpha = (focus >= 0 && !near[i] ? fog * 0.25 : fog) * (inGroup(i) ? 1 : 0.12) * (state.faint && state.faint[i] ? 0.16 : 1) * (nodes[i].ghost ? 0.6 : 1);
       ctx.fillStyle = cache.colors[i];
       ctx.beginPath();
       ctx.arc(proj.x[i], proj.y[i], r, 0, Math.PI * 2);
       ctx.fill();
+      if (nodes[i].ghost) {
+        // removed in this revision: a dashed ring, so it reads as a ghost whatever its colour
+        ctx.globalAlpha = 0.9;
+        ctx.strokeStyle = "#cbd5e1";
+        ctx.lineWidth = 1.2;
+        ctx.setLineDash([3, 3]);
+        ctx.beginPath();
+        ctx.arc(proj.x[i], proj.y[i], r + 2, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.setLineDash([]);
+      }
       if (nodes[i].sccSize > 1 && style.colorBy !== "cycle") {
         ctx.strokeStyle = CYCLE_RIM;
         ctx.lineWidth = 1.5;

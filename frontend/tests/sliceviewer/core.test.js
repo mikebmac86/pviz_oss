@@ -19,6 +19,9 @@ import { ROLE_COLORS, nodeColors, nodeRadii, zoneColor } from "@/lib/sliceviewer
 const here = dirname(fileURLToPath(import.meta.url));
 const samples = join(here, "..", "..", "public", "samples", "slice-viewer");
 const load = (name) => readFileSync(join(samples, name), "utf8");
+// an overlay (unused code, changes) is not a picture of its own: it goes on a map
+const isOverlay = (f) => /-(dead-code|changes)\.json$/.test(f);
+const graphFiles = () => readdirSync(samples).filter((x) => x.endsWith(".json") && x !== "index.json" && !x.endsWith(".full.json") && !isOverlay(x));
 
 test("every sample parses, and the graph is consistent", () => {
   const files = readdirSync(samples).filter((f) => f.endsWith("-blast-radius.json"));
@@ -410,7 +413,7 @@ test("registry: an edge list has no schema tag but is recognised by its shape; o
 
 test("map: files only, shells by how many files depend on them, sizes follow that, every sample lays out", () => {
   const maps = byKind("-map.json");
-  assert.equal(maps.length, 6);
+  assert.equal(maps.length, 12);
   for (const f of maps) {
     const g = parseSlice(load(f));
     assert.equal(g.target, -1, "a map has no target");
@@ -557,7 +560,7 @@ test("affected tests: the changed file is the centre, test files are around it, 
 });
 
 test("import cycles are only on offer where a slice has them (a blast radius); every other kind says it has none", () => {
-  for (const f of readdirSync(samples).filter((x) => x.endsWith(".json") && x !== "index.json")) {
+  for (const f of graphFiles()) {
     const g = parseSlice(load(f));
     if (g.kind === "blast-radius") assert.notEqual(g.meta.hasCycles, false, f);
     else assert.equal(g.meta.hasCycles, false, `${f} (${g.kind})`);
@@ -791,7 +794,7 @@ test("test files: the slicer's path rule, so the viewer and the slicer agree", (
 });
 
 test("every node says whether it is a test: the adapter's word where it has one (affected tests), the path rule elsewhere; packages and groups never are", () => {
-  for (const f of readdirSync(samples).filter((x) => x.endsWith(".json") && x !== "index.json")) {
+  for (const f of graphFiles()) {
     const g = parseSlice(load(f));
     assert.ok(g.nodes.every((n) => typeof n.isTest === "boolean"), f);
     assert.equal(g.meta.hasTests, g.nodes.some((n) => n.isTest), f);
@@ -855,10 +858,11 @@ test("groundPoint is the inverse of project for points on the floor, and gives n
 });
 
 test("slices of hubs and their files have no steps to limit; every other kind keeps the choice", () => {
-  for (const f of readdirSync(samples).filter((x) => x.endsWith(".json") && x !== "index.json")) {
+  for (const f of graphFiles()) {
     const g = parseSlice(load(f));
     const hubs = g.kind === "duplicates" || g.kind === "external-deps";
-    assert.equal(g.meta.stepsUsed === false, hubs, `${f}: stepsUsed is false exactly for hub-and-file kinds`);
+    // a symbol's calls are one step by construction, so there is nothing to limit either
+    assert.equal(g.meta.stepsUsed === false, hubs || g.kind === "symbol-calls", `${f}: stepsUsed is false exactly for hub-and-file kinds and one-step call slices`);
     if (!hubs) continue;
     // the reason: with only step 1 (the hubs) drawn, not one connection is left
     const shown = new Set(g.nodes.map((n, i) => i).filter((i) => g.nodes[i].depth <= 1));
@@ -940,10 +944,14 @@ test("a duplicate card does not pass one line off as the whole duplicate: it say
 
 test("the sample list: one entry per file, grouped by slice type in a fixed order, with readable labels", () => {
   const idx = JSON.parse(readFileSync(join(samples, "index.json"), "utf8"));
-  const files = readdirSync(samples).filter((f) => f.endsWith(".json") && f !== "index.json" && !f.endsWith(".full.json"));
+  const files = graphFiles();
   assert.deepEqual(idx.map((e) => e.file).sort(), files.sort(), "every sample is listed exactly once");
+  // an overlay is listed under the map of its own repository, and every overlay file is on exactly one map
+  const listedOverlays = idx.flatMap((e) => (e.overlays || []).map((o) => o.file)).sort();
+  assert.deepEqual(listedOverlays, readdirSync(samples).filter(isOverlay).sort(), "every overlay is on a map");
+  for (const e of idx.filter((x) => x.overlays)) assert.equal(e.type, "map", `${e.file}: only a map has overlays`);
   const order = idx.map((e) => e.type).filter((t, i, a) => a.indexOf(t) === i);
-  assert.deepEqual(order, ["blast-radius", "neighborhood", "map", "shortest-path", "affected-tests", "duplicates", "external-deps"]);
+  assert.deepEqual(order, ["blast-radius", "neighborhood", "map", "route-path", "symbol-calls", "shortest-path", "affected-tests", "duplicates", "external-deps"]);
   const contiguous = idx.every((e, i) => i === 0 || e.type === idx[i - 1].type || !idx.slice(0, i).some((p) => p.type === e.type));
   assert.ok(contiguous, "a type is never split into two runs");
   assert.ok(idx.every((e) => e.typeTitle && e.label && e.label.length > 6));
@@ -988,7 +996,7 @@ test("each kind of slice says what its own truncation means; the blast-radius wo
   assert.match(say("gitbucket-deps.json").truncationNote, /sample of the files that import/);
   assert.match(say("flask-tests-helpers.json").truncationNote, /\d+ of \d+ tests/);
   assert.equal(say("bookstack-blast-radius.json").truncationNote, undefined, "a blast radius keeps the default wording");
-  for (const f of readdirSync(samples).filter((x) => x.endsWith(".json") && x !== "index.json")) {
+  for (const f of graphFiles()) {
     const m = say(f);
     if (m.truncated && !/-blast-radius|-neighborhood/.test(f)) assert.ok(m.truncationNote, `${f} has a truncation note`);
   }

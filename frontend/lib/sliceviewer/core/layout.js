@@ -465,8 +465,30 @@ export function chooseView(graph, view) {
   return Array.isArray(views) && views.some((v) => v.id === view) ? view : graph.meta?.layout;
 }
 
+/**
+ * The cycles view (a map's "cycles" view): one import loop, as the slicer recorded it (graph.meta.cycles). The files of
+ * the loop are on the first shell and every other file of the repository on the second, where it is drawn faint, so
+ * the loop reads as a knot in a larger whole. Directories keep their cones, so the loop shows which directories it is
+ * made of. Only links between two files of the loop are drawn (`edgeKind`: 2 counts toward the cycle, 1 does not, 0 is
+ * not drawn). Options: `component`, the loop's index (0 is the largest).
+ */
+function cyclesLayout(graph, options) {
+  const comps = graph.meta.cycles?.components || [];
+  const pick = comps.length ? Math.min(comps.length - 1, Math.max(0, Math.trunc(Number(options.component) || 0))) : 0;
+  const member = new Uint8Array(graph.nodes.length);
+  for (const m of comps[pick]?.members || []) member[m] = 1;
+  const nodes = graph.nodes.map((nd, i) => ({ ...nd, depth: member[i] ? 1 : 2 }));
+  const L = layout({ ...graph, target: -1, nodes, meta: { ...graph.meta, views: undefined, layout: undefined, twoSided: false } }, { ...options, view: undefined });
+  const edgeKind = new Uint8Array(graph.edges.length);
+  graph.edges.forEach((e, k) => (edgeKind[k] = member[e.s] && member[e.t] ? (e.soft ? 1 : 2) : 0));
+  const faint = new Uint8Array(graph.nodes.length);
+  for (let i = 0; i < faint.length; i++) faint[i] = member[i] ? 0 : 1;
+  return { ...L, kind: "cycles", faint, member, edgeKind, component: pick, components: comps.length };
+}
+
 export function layout(graph, options = {}) {
   const kind = chooseView(graph, options.view);
+  if (kind === "cycles" && graph.meta.cycles?.components?.length) return cyclesLayout(graph, options);
   if (kind === "field") return fieldLayout(graph, options);
   if (kind === "bipartite") return { ...bipartiteLayout(graph, { planeGap: 250, ...options }), kind };
   if (kind === "line") return { ...lineLayout(graph, { stepSpacing: 170, ...options }), kind };
