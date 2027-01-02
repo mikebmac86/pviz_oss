@@ -114,7 +114,7 @@ export function mountViewer(canvas, callbacks = {}) {
     restoreMines();
     // a both-directions slice has its sides left to right; a path (line layout) runs along x, seen from the side
     const kind = st.kind;
-    st.cam = makeCamera(kind === "line" ? { yaw: 0.05, pitch: 0.16 } : kind === "bipartite" ? { yaw: 0.85, pitch: 0.22 } : kind === "calls" ? { yaw: 0.6, pitch: 0.18 } : kind === "field" ? { yaw: 0.5, pitch: 0.7 } : st.graph?.meta?.twoSided ? { yaw: 0.25, pitch: 0.3 } : {});
+    st.cam = makeCamera(kind === "line" ? { yaw: 0.05, pitch: 0.16 } : kind === "bipartite" ? { yaw: 0.85, pitch: 0.22 } : kind === "calls" ? { yaw: 0.6, pitch: 0.18 } : kind === "layers" ? { yaw: 0.45, pitch: 0.62 } : kind === "field" ? { yaw: 0.5, pitch: 0.7 } : st.graph?.meta?.twoSided ? { yaw: 0.25, pitch: 0.3 } : {});
     st.cam.dist = kind === "line" ? fitLineDistance(halfLength, st.ringRadius, st.cam.fov, st.width, st.height) : fitDistance(maxRadius, st.cam.fov, st.width, st.height);
     request();
   }
@@ -155,6 +155,8 @@ export function mountViewer(canvas, callbacks = {}) {
     st.ringRadius = L.ringRadius || 0;
     // the cycles view: files outside the chosen loop are faint, only the links inside it are drawn
     st.faint = L.faint || null;
+    st.nodeDepth = L.nodeDepth || null; // the layout's own depth of each node (the bands of the layers view)
+    st.layerInfo = L.layers ? { bands: L.layerInfo.bands, layerOf: L.layerInfo.layerOf, entryPoints: L.layerInfo.entryPoints } : null;
     st.edgeKind = L.edgeKind || null;
     st.shellLabels = L.kind === "cycles" ? { 1: "the files of the chosen loop", 2: "the rest of the repository (faint)" } : null;
     st.cycle = L.kind === "cycles" ? { component: L.component, components: L.components, members: L.member } : null;
@@ -192,7 +194,8 @@ export function mountViewer(canvas, callbacks = {}) {
   function select(i, { face = false } = {}) {
     if (i >= 0 && st.hidden?.[i]) return; // a node that is not drawn cannot be chosen
     st.selected = i;
-    if (face && i >= 0) {
+    // turning to face a node suits a sphere; in the stacked-disc views (layers, calls) it would look along the discs
+    if (face && i >= 0 && st.kind !== "layers" && st.kind !== "calls") {
       const o = i * 3;
       const [x, y, z] = [st.positions[o], st.positions[o + 1], st.positions[o + 2]];
       const len = Math.hypot(x, y, z);
@@ -403,6 +406,10 @@ export function mountViewer(canvas, callbacks = {}) {
     },
     get followFiles() {
       return followFiles;
+    },
+    /** In the layers view, { bands: [{ label, count, kind }], layerOf (band of each node), entryPoints }; null elsewhere. */
+    get layers() {
+      return st.layerInfo;
     },
     /** In the cycles view, { component, components, members }: the loop on show, how many there are, and its files (1 per node). */
     get cycle() {

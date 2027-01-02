@@ -136,12 +136,32 @@ export function mountSliceViewer(root, options = {}) {
     }
   }
 
+  /** The steps slider: how far from the target a slice goes, or (in the layers view) how many layers are shown. */
+  function syncDepthSlider() {
+    if (!graph) return;
+    const layers = viewer.kind === "layers" ? viewer.layers : null;
+    const max = layers ? layers.bands.length : Math.max(...graph.nodes.map((n) => n.depth));
+    $("depthBox").hidden = graph.meta.stepsUsed === false;
+    $("depth").max = String(max);
+    $("depth").value = String(max);
+    $("depthOut").textContent = String(max);
+    $("depthUnit").textContent = layers ? "layers" : "steps";
+    viewer.setStyle({ maxDepth: max });
+  }
+
   /** The title and the line under it. The cycles view is about one loop, so it names the loop, not the whole map. */
   function setHeading(g) {
     const loop = viewer.kind === "cycles" && g.meta.cycles ? g.meta.cycles.components[viewer.cycle.component] : null;
     if (loop) {
       $("title").textContent = `Import loop: ${loop.size} files`;
       $("subtitle").textContent = `One import cycle of this repository, as the slicer recorded it · ${loop.size} of the ${g.nodes.length} files, grouped by directory`;
+      return;
+    }
+    if (viewer.kind === "layers" && viewer.layers) {
+      const lay = viewer.layers;
+      const code = lay.bands.filter((b) => b.kind !== "tests").length;
+      $("title").textContent = "Top-down from the entry points";
+      $("subtitle").textContent = `${lay.entryPoints} entry points (files nothing depends on), then ${Math.max(0, code - 1)} layers down: a file is as deep as the longest dependency chain that reaches it${lay.bands[0].kind === "tests" ? "; tests are above, since they depend on the code" : ""}`;
       return;
     }
     $("title").textContent = g.title;
@@ -159,13 +179,9 @@ export function mountSliceViewer(root, options = {}) {
       applyDefaults(g);
       viewer.setGraph(g);
       refreshKindUi();
-      const maxDepth = Math.max(...g.nodes.map((n) => n.depth));
       // a slice of hubs and the files that use them (duplicate groups, packages) has no steps to limit: step 1 alone would
       // show the hubs with none of their connections
-      $("depthBox").hidden = g.meta.stepsUsed === false;
-      $("depth").max = String(maxDepth);
-      $("depth").value = String(maxDepth);
-      $("depthOut").textContent = String(maxDepth);
+      syncDepthSlider();
       setHeading(g);
       const badge = $("badge");
       const notice = g.meta.truncated
@@ -474,7 +490,8 @@ export function mountSliceViewer(root, options = {}) {
     const box = $("card");
     const body = $("cardBody");
     body.replaceChildren();
-    const card = graph && i >= 0 ? buildCard(graph, i, { group: zoneLabel(i) }) : null;
+    const layers = viewer.kind === "layers" && i >= 0 ? viewer.layers : null;
+    const card = graph && i >= 0 ? buildCard(graph, i, { group: zoneLabel(i), layer: layers ? layers.bands[layers.layerOf[i]].label : "" }) : null;
     box.hidden = !card;
     if (!card) return;
     body.append(el("h2", {}, card.title), el("p", { className: "path" }, card.path));
@@ -596,6 +613,7 @@ export function mountSliceViewer(root, options = {}) {
   function refreshKindUi() {
     const field = viewer.kind === "field";
     renderKey();
+    syncDepthSlider();
     renderCycleControls();
     const tests = Boolean(graph?.meta.hasTests); // the choice exists only where there are test files to switch off
     $("sourceRow").hidden = !tests;

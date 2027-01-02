@@ -13,6 +13,7 @@ import { dirname, join } from "node:path";
 
 import { buildCard } from "@/lib/sliceviewer/core/cards.js";
 import { GROUP_MODES, groupNodes } from "@/lib/sliceviewer/core/group.js";
+import { computeLayers } from "@/lib/sliceviewer/core/layers.js";
 import { layout } from "@/lib/sliceviewer/core/layout.js";
 import { applyOverlay } from "@/lib/sliceviewer/core/overlays.js";
 import { SliceError, parseDocument, parseSlice } from "@/lib/sliceviewer/core/slice.js";
@@ -122,13 +123,13 @@ function doc184(f) {
 
 test("cycles: a map offers the Cycles view when it has a loop, says so when the slice has no cycle block, and is quiet when there is none", () => {
   const flask = graphOf("flask-map.json");
-  assert.deepEqual(flask.meta.views.map((v) => v.id), ["map", "cycles"]);
+  assert.deepEqual(flask.meta.views.map((v) => v.id), ["map", "layers", "cycles"]);
   assert.equal(flask.meta.notice, undefined);
   // a map made before the slicer recorded cycles: no view, and it says why (it never estimates)
   const old = raw("flask-map.json");
   delete old.result.cycles;
   const g = parseSlice(JSON.stringify(old));
-  assert.equal(g.meta.views, undefined);
+  assert.deepEqual(g.meta.views.map((v) => v.id), ["map", "layers"], "the top-down view needs only the links");
   assert.match(g.meta.notice, /no cycle information/);
   assert.equal(g.meta.cycles, undefined);
   assert.ok(g.edges.every((e) => !e.soft));
@@ -136,7 +137,7 @@ test("cycles: a map offers the Cycles view when it has a loop, says so when the 
   const none = raw("flask-map.json");
   none.result.cycles = { basis: "x", components: [], not_cycle_links: { test_only: {}, non_structural: {} } };
   const h = parseSlice(JSON.stringify(none));
-  assert.equal(h.meta.views, undefined);
+  assert.deepEqual(h.meta.views.map((v) => v.id), ["map", "layers"]);
   assert.equal(h.meta.notice, undefined);
   assert.equal(layout(h, { view: "cycles" }).kind, "sphere", "asking for the view where there is no loop gives the ordinary map");
 });
@@ -184,6 +185,120 @@ test("cycles: a file's card names its loop and the links that do not count; the 
   assert.ok(!flask.some((r) => r.line === "dashed"), "no dashed row when nothing is marked");
 });
 
+// ---- the top-down (layers) view -----------------------------------------------------------------------------------------------
+
+test("layers: tests are a band of their own, the entry points are files nothing depends on, and every link that counts runs to a deeper band", () => {
+  for (const f of maps()) {
+    const g = graphOf(f);
+    const L = computeLayers(g);
+    const n = g.nodes.length;
+    assert.equal(L.layerOf.length, n);
+    assert.deepEqual(L.bands.map((b) => b.index), L.bands.map((_, k) => k), `${f}: bands are consecutive`);
+    assert.equal(L.bands.reduce((a, b) => a + b.count, 0), n, `${f}: every file is in one band`);
+    const tests = g.nodes.map((x, i) => i).filter((i) => g.nodes[i].isTest);
+    assert.equal(L.bands[0].kind === "tests", tests.length > 0, `${f}: a tests band exactly when there are tests`);
+    for (const i of tests) assert.equal(L.layerOf[i], 0, `${f}: a test is in the top band`);
+    for (let i = 0; i < n; i++) if (!g.nodes[i].isTest) assert.ok(L.layerOf[i] >= (tests.length ? 1 : 0), `${f}: code is below the tests`);
+    assert.ok(!L.bands.some((b) => b.kind === "unreached"), `${f}: a slice with cycle information places every file`);
+    // a loop the slicer recorded is placed together
+    for (const c of g.meta.cycles.components) assert.equal(new Set(c.members.map((m) => L.layerOf[m])).size, 1, `${f}: a loop sits in one band`);
+    const loopOf = new Map();
+    for (const c of g.meta.cycles.components) for (const m of c.members) loopOf.set(m, c.members[0]);
+    const unit = (i) => loopOf.get(i) ?? i;
+    // every link that counts, between two different files or loops of code, points to a deeper band; and no file of code
+    // depends on an entry point (that is what makes it one)
+    const entry = L.bands.findIndex((b) => b.kind === "entry");
+    for (const e of g.edges) {
+      if (e.soft || unit(e.s) === unit(e.t)) continue;
+      if (g.nodes[e.s].isTest) {
+        assert.ok(L.layerOf[e.s] < L.layerOf[e.t] || g.nodes[e.t].isTest, `${f}: a test is above what it depends on`);
+        continue;
+      }
+      if (g.nodes[e.t].isTest) continue;
+      assert.ok(L.layerOf[e.s] < L.layerOf[e.t], `${f}: ${g.nodes[e.s].label} -> ${g.nodes[e.t].label} runs down`);
+      assert.notEqual(L.layerOf[e.t], entry, `${f}: nothing of the code depends on an entry point`);
+    }
+    // an entry point is a file nothing of the code depends on, and every deeper file has a dependent exactly one band up
+    // whose chain is the longest one (nothing is left floating)
+    for (let i = 0; i < n; i++) {
+      if (g.nodes[i].isTest || L.layerOf[i] <= entry) continue;
+      const above = g.edges.filter((e) => !e.soft && unit(e.t) === unit(i) && unit(e.s) !== unit(i) && !g.nodes[e.s].isTest).map((e) => L.layerOf[e.s]);
+      assert.equal(Math.max(...above), L.layerOf[i] - 1, `${f}: ${g.nodes[i].label} is one below its deepest dependent`);
+    }
+    assert.equal(L.entryPoints, L.bands[entry].count, `${f}: the entry point count`);
+  }
+  // one real number: Flask's 20-file loop is one unit, so 6 entry points sit above it
+  const flask = computeLayers(graphOf("flask-map.json"));
+  assert.equal(flask.bands.find((b) => b.kind === "entry").count, 6);
+  assert.ok(flask.bands.some((b) => b.count === 20), "the 20-file loop is a band of its own here");
+});
+
+test("layers: without cycle information a loop cannot be collapsed, and the files it keeps unplaced are named, not dropped", () => {
+  const old = raw("shopdemo-map.json");
+  delete old.result.cycles;
+  const g = parseSlice(JSON.stringify(old));
+  // two files that import each other and nothing else depends on them: a loop with no entry point
+  const doc = JSON.parse(JSON.stringify(old));
+  doc.result.node_ids = [...doc.result.node_ids, "loop/a.py", "loop/b.py"];
+  const a = doc.result.node_ids.length - 2;
+  doc.result.grouped_edges[String(a)] = { "imp|py": [a + 1] };
+  doc.result.grouped_edges[String(a + 1)] = { "imp|py": [a] };
+  const h = parseSlice(JSON.stringify(doc));
+  const L = computeLayers(h);
+  assert.equal(L.bands.at(-1).kind, "unreached");
+  assert.equal(L.bands.at(-1).count, 2);
+  assert.equal(computeLayers(g).bands.some((b) => b.kind === "unreached"), false);
+});
+
+test("layers: the layout is stacked discs, the top band at the top; a directory keeps one sector on every disc; links run downward", () => {
+  for (const f of maps()) {
+    const g = graphOf(f);
+    const L = layout(g, { view: "layers" });
+    assert.equal(L.kind, "layers", f);
+    assert.ok(Array.from(L.positions).every(Number.isFinite), f);
+    const lay = L.layerInfo;
+    const y = (i) => L.positions[i * 3 + 1];
+    const byBand = new Map();
+    g.nodes.forEach((_n, i) => (byBand.get(lay.layerOf[i]) || byBand.set(lay.layerOf[i], []).get(lay.layerOf[i])).push(i));
+    const ys = [...byBand.keys()].sort((a, b) => a - b).map((b) => y(byBand.get(b)[0]));
+    for (const [b, list] of byBand) for (const i of list) assert.ok(Math.abs(y(i) - y(byBand.get(b)[0])) < 1e-3, `${f}: one height per band`);
+    for (let k = 1; k < ys.length; k++) assert.ok(ys[k] < ys[k - 1], `${f}: each band is below the one above`);
+    assert.deepEqual(Array.from(L.nodeDepth), Array.from(lay.layerOf, (b) => b + 1));
+    assert.deepEqual(L.shells.map((s) => s.depth), L.shells.map((_s, k) => k + 1));
+    g.nodes.forEach((_n, i) => {
+      const s = L.sectors[L.groupOf[i]];
+      const [x, , z] = [L.positions[i * 3], 0, L.positions[i * 3 + 2]];
+      let a = Math.atan2(z, x);
+      while (a < s.a0 - 1e-9) a += Math.PI * 2;
+      assert.ok(a >= s.a0 - 1e-5 && a <= s.a1 + 1e-5, `${f}: a file stays in its directory's sector`);
+      assert.ok(Math.hypot(x, z) <= L.shells[lay.layerOf[i]].ring, `${f}: inside its disc`);
+    });
+    // a link that counts between two files of code runs downward on the screen too
+    const loopOf = new Map();
+    for (const c of g.meta.cycles.components) for (const m of c.members) loopOf.set(m, c.members[0]);
+    for (const e of g.edges) {
+      if (e.soft || g.nodes[e.s].isTest || g.nodes[e.t].isTest || (loopOf.get(e.s) ?? e.s) === (loopOf.get(e.t) ?? e.t)) continue;
+      assert.ok(y(e.s) > y(e.t), `${f}: ${g.nodes[e.s].label} is above ${g.nodes[e.t].label}`);
+    }
+  }
+});
+
+test("layers: the slider shows layers and hides the deepest first; the card names the band; the key and heading follow", () => {
+  const g = graphOf("flask-map.json");
+  const L = layout(g, { view: "layers" });
+  const rec = recorder();
+  const r = createRenderer(rec.canvas);
+  const all = r.draw(stateFrom(g, L, { maxDepth: L.layerInfo.bands.length })).shown;
+  assert.equal(all, g.nodes.length);
+  const first = r.draw(stateFrom(g, L, { maxDepth: 1 })).shown;
+  assert.equal(first, L.layerInfo.bands[0].count, "one layer shows that band only");
+  const two = r.draw(stateFrom(g, L, { maxDepth: 2 })).shown;
+  assert.equal(two, L.layerInfo.bands[0].count + L.layerInfo.bands[1].count);
+  const card = buildCard(g, 0, { layer: L.layerInfo.bands[L.layerInfo.layerOf[0]].label });
+  assert.ok(card.facts.some((f) => f.label === "Layer" && f.value.length > 3));
+  assert.ok(!buildCard(g, 0).facts.some((f) => f.label === "Layer"), "no layer line outside this view");
+});
+
 // ---- the renderer: what it does with the new per-node and per-link marks -----------------------------------------------
 
 function recorder() {
@@ -220,6 +335,7 @@ function stateFrom(graph, L, over = {}) {
     kind: L.kind,
     faint: L.faint || null,
     edgeKind: L.edgeKind || null,
+    nodeDepth: L.nodeDepth || null,
     hidden: null,
     cam: { yaw: 0.3, pitch: 0.3, dist: 900, fov: 0.8, target: [0, 0, 0] },
     width: 900,

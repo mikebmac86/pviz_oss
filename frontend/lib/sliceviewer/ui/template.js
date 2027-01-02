@@ -71,7 +71,7 @@ export const TEMPLATE = `
               <option value="focus">Selected only</option>
               <option value="none">Hide</option>
             </select></div>
-          <div id="depthBox"><label for="depth">Show up to <output id="depthOut"></output> steps</label>
+          <div id="depthBox"><label for="depth">Show up to <output id="depthOut"></output> <span id="depthUnit">steps</span></label>
             <input id="depth" type="range" min="0" max="2" step="1" value="2"></div>
         </div>
         <div class="row">
