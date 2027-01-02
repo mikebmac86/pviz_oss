@@ -478,7 +478,7 @@ else
   if [ -x "$DEPLOY_DIR/warm-cache.sh" ]; then
     "$DEPLOY_DIR/warm-cache.sh" >> "$LOG" 2>&1 || say "WARN: warm-cache.sh failed"
   else
-    say "cache warm skipped: $DEPLOY_DIR/warm-cache.sh is not present or not executable"   # host-local, not tracked in Git
+    say "cache warm skipped: $DEPLOY_DIR/warm-cache.sh is not present or not executable"   # deploy/warm-cache.sh, copied next to this script on the host (see deploy/README.md)
   fi
 fi
 
