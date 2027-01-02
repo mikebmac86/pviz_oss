@@ -64,6 +64,7 @@ export function edgeList(doc, limits) {
   const index = new Map(order.map((orig, k) => [orig, k]));
 
   const edges = raw.map(([s, t, reason]) => ({ s: index.get(s), t: index.get(t), reason, depth: 1 }));
+  const cycles = readCycles(r.cycles, index, edges);
   const dependents = order.map(() => new Set());
   const dependencies = order.map(() => new Set());
   for (const e of edges) {
@@ -109,8 +110,75 @@ export function edgeList(doc, limits) {
     target: -1,
     nodes,
     edges,
-    meta: { defaults: { edges: edges.length > 1500 ? "focus" : "all" }, direction: "map", depth: 3, truncated: false, totalNodes: nodes.length, totalEdges: edges.length, skippedEdges: dropped, twoSided: false, shellLabels: SHELL_LABELS, droppedExternal: dropped, hasCycles: false },
+    meta: { defaults: { edges: edges.length > 1500 ? "focus" : "all" }, direction: "map", depth: 3, truncated: false, totalNodes: nodes.length, totalEdges: edges.length, skippedEdges: dropped, twoSided: false, shellLabels: SHELL_LABELS, droppedExternal: dropped, hasCycles: false, ...cyclesMeta(cycles) },
   };
+}
+
+/**
+ * The slicer's `cycles` block: the analyzer's own cycle membership, and the links that do not count toward a cycle
+ * (test-only code, module declarations). Membership is never worked out here: recomputing it from the links finds
+ * larger cycles than the analyzer reports in Rust, Kotlin and Go. Each link the slicer says does not count gets
+ * `soft: true`. Returns null when the slice has no such block (a map made before the slicer recorded it).
+ */
+function readCycles(block, index, edges) {
+  if (!isObj(block) || !Array.isArray(block.components)) return null;
+  const components = [];
+  for (const row of block.components) {
+    if (!Array.isArray(row) || typeof row[0] !== "string" || !Array.isArray(row[2])) continue;
+    const members = row[2].map((m) => index.get(m)).filter((k) => k !== undefined);
+    if (members.length > 1) components.push({ id: clampStr(row[0], MAX_STR), size: members.length, members });
+  }
+  components.sort((a, b) => b.size - a.size || (a.id < b.id ? -1 : 1));
+  const notCounting = new Map();
+  const table = isObj(block.not_cycle_links) ? block.not_cycle_links : {};
+  for (const reason of ["test_only", "non_structural"]) {
+    const bySource = isObj(table[reason]) ? table[reason] : {};
+    for (const [src, dsts] of Object.entries(bySource)) {
+      if (!Array.isArray(dsts)) continue;
+      for (const d of dsts) {
+        const s = index.get(Number(src));
+        const t = index.get(d);
+        if (s !== undefined && t !== undefined) notCounting.set(`${s}>${t}`, reason);
+      }
+    }
+  }
+  for (const e of edges) {
+    const why = notCounting.get(`${e.s}>${e.t}`);
+    if (why) {
+      e.soft = true;
+      e.notCycle = why;
+    }
+  }
+  return { components, notCounting, basis: clampStr(block.basis, 600) };
+}
+
+const NOT_COUNTED = { test_only: "only used by test code", non_structural: "a declaration or reference, not an import" };
+export const notCountedText = (why) => NOT_COUNTED[why] || "not counted";
+
+function cyclesMeta(cycles) {
+  if (!cycles) {
+    return { notice: "This map has no cycle information: it was made before the slicer recorded cycles. Make the edge-list slice again to get the Cycles view." };
+  }
+  if (!cycles.components.length) return { cycles };
+  return {
+    cycles,
+    views: [
+      { id: "map", label: "Repository map" },
+      { id: "cycles", label: "Import loop" },
+    ],
+  };
+}
+
+/** What the slicer's cycle block says about one file: the loop it is in, and its links that do not count toward it. */
+function cycleFacts(graph, i) {
+  const c = graph.meta.cycles;
+  if (!c) return [];
+  const comp = c.components.find((x) => x.members.includes(i));
+  const facts = [{ label: "Import cycle", value: comp ? `in a loop of ${comp.size} files` : "none" }];
+  let skipped = 0;
+  for (const e of graph.edges) if (e.soft && (e.s === i || e.t === i)) skipped++;
+  if (skipped) facts.push({ label: "Links that do not count toward a cycle", value: `${skipped} (test-only code, or a declaration or reference that is not an import)` });
+  return facts;
 }
 
 export function mapCard(graph, i, ctx = {}) {
@@ -132,6 +200,7 @@ export function mapCard(graph, i, ctx = {}) {
       { label: "Role", value: SHELL_LABELS[n.depth] },
       { label: "Depended on by", value: `${n.inN} file${n.inN === 1 ? "" : "s"}` },
       { label: "Depends on", value: `${n.outN} file${n.outN === 1 ? "" : "s"}` },
+      ...cycleFacts(graph, i),
     ],
     relations,
     notes: graph.meta.droppedExternal ? [`${graph.meta.droppedExternal} connections to names that are not files in the repository (external libraries) are not drawn.`] : [],

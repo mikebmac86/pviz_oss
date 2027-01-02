@@ -153,6 +153,11 @@ export function mountViewer(canvas, callbacks = {}) {
     st.mines = L.mines || null;
     st.homeOf = L.homeOf || null;
     st.ringRadius = L.ringRadius || 0;
+    // the cycles view: files outside the chosen loop are faint, only the links inside it are drawn
+    st.faint = L.faint || null;
+    st.edgeKind = L.edgeKind || null;
+    st.shellLabels = L.kind === "cycles" ? { 1: "the files of the chosen loop", 2: "the rest of the repository (faint)" } : null;
+    st.cycle = L.kind === "cycles" ? { component: L.component, components: L.components, members: L.member } : null;
     halfLength = L.halfLength || 0;
     st.groupFocus = -1;
     maxRadius = L.maxRadius;
@@ -307,6 +312,7 @@ export function mountViewer(canvas, callbacks = {}) {
   return {
     setGraph(graph) {
       st.graph = graph;
+      layoutOpts = { ...layoutOpts, component: 0 }; // loops are numbered per map
       excluded = new Set(); // package indexes belong to one slice
       mineDirty = false;
       applyLayout();
@@ -319,11 +325,11 @@ export function mountViewer(canvas, callbacks = {}) {
     },
     /** Change how files are grouped ({ groupBy, pathDepth }); the camera stays where it is. */
     setGrouping(partial) {
-      const view = layoutOpts.view;
+      const { view, component } = layoutOpts;
       layoutOpts = { ...layoutOpts, ...partial };
       if (!st.graph) return;
       applyLayout();
-      if (layoutOpts.view !== view) resetView(); // another layout: the old camera would not fit it
+      if (layoutOpts.view !== view || layoutOpts.component !== component) resetView(); // another layout: the old camera would not fit it
       request();
     },
     /** Emphasise one group (index) and dim the rest; pass -1 or the same index again to clear. */
@@ -398,7 +404,11 @@ export function mountViewer(canvas, callbacks = {}) {
     get followFiles() {
       return followFiles;
     },
-    /** The layout in use: "sphere", "line", "bipartite" or "field". */
+    /** In the cycles view, { component, components, members }: the loop on show, how many there are, and its files (1 per node). */
+    get cycle() {
+      return st.cycle;
+    },
+    /** The layout in use: "sphere", "cycles", "line", "bipartite" or "field". */
     get kind() {
       return st.kind;
     },

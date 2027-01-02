@@ -10,7 +10,8 @@
 
 import { buildCard } from "../core/cards.js";
 import { chooseView } from "../core/layout.js";
-import { LIMITS, SliceError, parseSlice } from "../core/slice.js";
+import { applyOverlay } from "../core/overlays.js";
+import { LIMITS, SliceError, parseDocument } from "../core/slice.js";
 import { zoneColor } from "../core/style.js";
 import { shortName } from "../render/canvas.js";
 import { keyRows } from "./key.js";
@@ -82,6 +83,13 @@ export function mountSliceViewer(root, options = {}) {
       $("colorBy").value = "group";
       viewer.setStyle({ colorBy: "group" });
     }
+    // the overlay colours exist only while an overlay (unused code, changes) is on the map
+    const overlaid = Boolean(g.meta.hasOverlay);
+    $("colorBy").querySelector('option[value="overlay"]').disabled = !overlaid;
+    if (!overlaid && $("colorBy").value === "overlay") {
+      $("colorBy").value = "group";
+      viewer.setStyle({ colorBy: "group" });
+    }
     // a slice that can be laid out in more than one way offers the choice (the user's choice is kept between such slices)
     const views = g.meta.views || [];
     $("viewRow").hidden = views.length < 2;
@@ -104,9 +112,39 @@ export function mountSliceViewer(root, options = {}) {
     viewer.setStyle({ colorBy: d.colorBy, nodeScale: d.nodeScale, edgeBoldness: d.edgeBoldness, halos: d.halos, groupLabels: d.groupLabels, labelAll: d.labelAll, edges: d.edges });
   }
 
-  function load(text, label) {
+  /** Read a slice the user or a sample gives: a picture of its own is shown; an overlay goes on the map on show. */
+  function load(text, label, { own = false } = {}) {
     try {
-      const g = parseSlice(text);
+      const out = parseDocument(text);
+      if (out.overlay) return addOverlay(out.overlay, label);
+      if (own) leaveSamples(); // the sample list no longer describes what is shown
+      baseGraph = out.graph;
+      showOverlayRow(null);
+      show(out.graph);
+    } catch (err) {
+      showMessage(err instanceof SliceError ? err.message : `Could not read "${label}".`);
+      if (!(err instanceof SliceError)) console.error(err);
+    }
+  }
+
+  /** The title and the line under it. The cycles view is about one loop, so it names the loop, not the whole map. */
+  function setHeading(g) {
+    const loop = viewer.kind === "cycles" && g.meta.cycles ? g.meta.cycles.components[viewer.cycle.component] : null;
+    if (loop) {
+      $("title").textContent = `Import loop: ${loop.size} files`;
+      $("subtitle").textContent = `One import cycle of this repository, as the slicer recorded it · ${loop.size} of the ${g.nodes.length} files, grouped by directory`;
+      return;
+    }
+    $("title").textContent = g.title;
+    // packages and duplicate groups are nodes too: call the count files only when every node is one
+    const noun = g.meta.nodeNoun || (g.nodes.some((n) => n.isPackage || n.isGroup) ? "nodes" : "files");
+    $("subtitle").textContent = `${g.subtitle} · ${g.nodes.length} ${noun}, ${g.edges.length} connections`;
+  }
+
+  let baseGraph = null; // the slice on show without an overlay
+
+  function show(g) {
+    try {
       showMessage("");
       graph = g;
       applyDefaults(g);
@@ -119,18 +157,15 @@ export function mountSliceViewer(root, options = {}) {
       $("depth").max = String(maxDepth);
       $("depth").value = String(maxDepth);
       $("depthOut").textContent = String(maxDepth);
-      $("title").textContent = g.title;
-      // packages and duplicate groups are nodes too: call the count files only when every node is one
-      const noun = g.nodes.some((n) => n.isPackage || n.isGroup) ? "nodes" : "files";
-      $("subtitle").textContent = `${g.subtitle} · ${g.nodes.length} ${noun}, ${g.edges.length} connections`;
+      setHeading(g);
       const badge = $("badge");
-      badge.hidden = !g.meta.truncated;
-      if (g.meta.truncated) {
-        badge.textContent =
-          g.meta.truncationNote ||
+      const notice = g.meta.truncated
+        ? g.meta.truncationNote ||
           `The slicer cut this slice short: showing ${g.nodes.length} of ${g.meta.totalNodes} files. ` +
-            `${g.meta.skippedEdges} connections lead to files that are not shown.`;
-      }
+            `${g.meta.skippedEdges} connections lead to files that are not shown.`
+        : g.meta.notice;
+      badge.hidden = !notice;
+      badge.textContent = notice || "";
       for (const id of ["hud", "hint"]) $(id).hidden = false;
       for (const id of ["controls", "legendBox", "listBox", "groupsBox"]) $(id).hidden = false;
       $("empty").hidden = true;
@@ -138,14 +173,80 @@ export function mountSliceViewer(root, options = {}) {
       buildList();
       canvas.focus({ preventScroll: true });
     } catch (err) {
-      showMessage(err instanceof SliceError ? err.message : `Could not read "${label}".`);
+      showMessage(err instanceof SliceError ? err.message : "Could not show this slice.");
       if (!(err instanceof SliceError)) console.error(err);
     }
   }
 
+  // ---- overlays: unused code and changes go on the repository map on show ------------------------------------------
+  /** Put an overlay (already read) on the map on show, or take it off (null). */
+  function setOverlay(overlay, label) {
+    if (!baseGraph) return;
+    if (!overlay) {
+      show(baseGraph);
+      showOverlayRow(currentEntry, "");
+      return;
+    }
+    try {
+      const res = applyOverlay(baseGraph, overlay);
+      const note = `${res.graph.meta.overlay.summary}. ${res.matched} of the ${res.total} files it names are in this map (a map holds only files that have links).`;
+      if (res.mismatch) {
+        showMessage(`This overlay is probably for another repository or revision: only ${res.matched} of the ${res.total} files it names are in this map.`);
+        showOverlayRow(currentEntry, "");
+        return;
+      }
+      show(res.graph);
+      $("colorBy").value = "overlay";
+      viewer.setStyle({ colorBy: "overlay" });
+      showOverlayRow(currentEntry, `${label ? `${label}: ` : ""}${note}${res.graph.meta.overlay.truncated ? " The slicer cut the overlay short." : ""}`, overlay.id);
+    } catch (err) {
+      showMessage(err instanceof SliceError ? err.message : "Could not apply this overlay.");
+      if (!(err instanceof SliceError)) console.error(err);
+    }
+  }
+  /** A file the user loaded that is an overlay: it goes on the map on show (and is added to the Overlay list). */
+  function addOverlay(overlay, label) {
+    if (!baseGraph || baseGraph.kind !== "map") {
+      showMessage(`This is an overlay (${overlay.name}): it goes on a repository map. Open the map of the same repository first, then add this file.`);
+      return;
+    }
+    userOverlay = { overlay, label };
+    showOverlayRow(currentEntry, "", overlay.id);
+    setOverlay(overlay, label);
+  }
+  let userOverlay = null;
+  /** The Overlay menu: None, the overlays of the sample on show, and the user's own. `chosen` is the overlay type in use. */
+  function showOverlayRow(entry, note = "", chosen = "") {
+    const opts = [...(entry?.overlays || [])];
+    const own = userOverlay && baseGraph && !entry?.overlays?.some((o) => o.type === userOverlay.overlay.id);
+    $("overlayRow").hidden = !(opts.length || own);
+    $("overlayNote").hidden = !note;
+    $("overlayNote").textContent = note;
+    if ($("overlayRow").hidden) return;
+    $("overlay").replaceChildren(
+      el("option", { value: "" }, "None"),
+      ...opts.map((o) => el("option", { value: o.file }, o.label)),
+      ...(own ? [el("option", { value: "@file" }, `Your file: ${userOverlay.label}`)] : []),
+    );
+    $("overlay").value = chosen ? opts.find((o) => o.type === chosen)?.file ?? (own ? "@file" : "") : "";
+  }
+  $("overlay").addEventListener("change", async (e) => {
+    const v = e.target.value;
+    if (!v) return setOverlay(null);
+    if (v === "@file") return setOverlay(userOverlay.overlay, userOverlay.label);
+    const entry = currentEntry?.overlays?.find((o) => o.file === v);
+    try {
+      const out = parseDocument(await readSample(v));
+      if (!out.overlay) throw new SliceError("This file is not an overlay.");
+      setOverlay(out.overlay, entry?.label);
+    } catch (err) {
+      showMessage(err instanceof SliceError ? err.message : `Could not load "${v}".`);
+    }
+  });
+
   async function loadFile(file) {
     if (file.size > LIMITS.maxBytes) return showMessage("This file is too large to be a slice.");
-    load(await file.text(), file.name);
+    load(await file.text(), file.name, { own: true });
   }
 
   // ---- load: samples, file picker, drag and drop ----------------------------------------------------------------
@@ -186,14 +287,18 @@ export function mountSliceViewer(root, options = {}) {
     const entry = sampleIndex.find((x) => x.file === e.target.value);
     if (entry) openSample(entry, e.target);
   });
+  /** The text of a sample file (or of an overlay): from the page when it was built in, else fetched. */
+  async function readSample(name) {
+    const r = await fetch(`${base}/${encodeURIComponent(name)}`);
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    return r.text();
+  }
   async function openSample(entry, select) {
     const usedFull = wantFull && Boolean(entry.full);
     const name = usedFull ? entry.full : entry.file;
     let text;
     try {
-      const r = await fetch(`${base}/${encodeURIComponent(name)}`);
-      if (!r.ok) throw new Error(`HTTP ${r.status}`);
-      text = await r.text();
+      text = await readSample(name);
     } catch (err) {
       // say what failed, and clear the choice so picking the same sample again tries again
       select.value = "";
@@ -205,17 +310,23 @@ export function mountSliceViewer(root, options = {}) {
       return;
     }
     currentEntry = entry;
+    userOverlay = null;
     showDetail(entry, usedFull);
+    $("sampleNote").hidden = !entry.synthetic;
+    $("sampleNote").textContent = entry.synthetic ? "A synthetic example: a small app written to show what the slicer does with a database and events. It is not a real repository." : "";
     load(text, name);
+    showOverlayRow(entry);
   }
   function leaveSamples() {
     $("sample").value = ""; // the sample list no longer describes what is shown
     currentEntry = null;
+    userOverlay = null;
     showDetail(null);
+    $("sampleNote").hidden = true;
+    showOverlayRow(null);
   }
   $("file").addEventListener("change", (e) => {
     if (!fileLoading || !e.target.files[0]) return;
-    leaveSamples();
     loadFile(e.target.files[0]).finally(() => (e.target.value = "")); // so choosing the same file again loads it again
   });
   const stage = $("stage");
@@ -227,10 +338,7 @@ export function mountSliceViewer(root, options = {}) {
   stage.addEventListener("drop", (e) => {
     e.preventDefault();
     stage.classList.remove("drop");
-    if (fileLoading && e.dataTransfer.files[0]) {
-      leaveSamples();
-      loadFile(e.dataTransfer.files[0]);
-    }
+    if (fileLoading && e.dataTransfer.files[0]) loadFile(e.dataTransfer.files[0]);
   });
 
   // ---- controls -------------------------------------------------------------------------------------------------
@@ -294,7 +402,7 @@ export function mountSliceViewer(root, options = {}) {
     box.hidden = rows.length === 0;
     box.replaceChildren(
       ...rows.map((r) => {
-        const dot = el("span", { className: `keydot${r.ring ? ` ring-${r.ring}` : ""}` });
+        const dot = el("span", { className: r.line ? `keyline ${r.line}` : `keydot${r.ring ? ` ring-${r.ring}` : ""}` });
         if (r.color) dot.style.background = r.color;
         const row = el("div", { className: "keyrow" });
         row.append(dot, el("span", {}, r.text));
@@ -333,7 +441,8 @@ export function mountSliceViewer(root, options = {}) {
       el("div", { className: "tip-id" }, n.id),
       el("div", { className: "tip-sub" }, n.summary || `${n.lang} · ${n.sloc} lines of code · ${away}`),
       ...(zone ? [el("div", { className: "tip-sub" }, `zone: ${zone}`)] : []),
-      ...(graph.meta.twoSided && n.side ? [el("div", { className: "tip-sub" }, `${n.side === "in" ? "depends on the target" : "the target depends on it"}${n.twoWay ? " (both ways)" : ""}`)] : []),
+      ...(graph.meta.twoSided && n.side ? [el("div", { className: "tip-sub" }, `${n.side === "in" ? graph.meta.sideNames?.in || "depends on the target" : graph.meta.sideNames?.out || "the target depends on it"}${n.twoWay ? " (both ways)" : ""}`)] : []),
+      ...(n.ovl ? [el("div", { className: "tip-sub" }, n.ovl.label)] : []),
     );
     tip.hidden = false;
     const w = tip.offsetWidth;
@@ -473,6 +582,7 @@ export function mountSliceViewer(root, options = {}) {
   function refreshKindUi() {
     const field = viewer.kind === "field";
     renderKey();
+    renderCycleControls();
     const tests = Boolean(graph?.meta.hasTests); // the choice exists only where there are test files to switch off
     $("sourceRow").hidden = !tests;
     $("testRow").hidden = !tests;
@@ -482,6 +592,42 @@ export function mountSliceViewer(root, options = {}) {
     $("hint").textContent =
       "Drag to rotate · scroll to zoom · hover for the file · click for details · " + (field ? "drag a mine to move it · double-click to reset the view and the mines" : "double-click to reset");
   }
+
+  // ---- the cycles view: which loop, and whether to show the links that do not count --------------------------------
+  /** The most common first two path levels among the files, for naming a loop ("app/models"). */
+  function mainDirectory(indexes) {
+    const counts = new Map();
+    for (const i of indexes) {
+      const d = graph.nodes[i].dir.split("/").filter(Boolean).slice(0, 2).join("/") || "(root)";
+      counts.set(d, (counts.get(d) || 0) + 1);
+    }
+    return [...counts.entries()].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1))[0]?.[0] || "";
+  }
+  function renderCycleControls() {
+    const cycles = viewer.kind === "cycles" && graph?.meta.cycles ? graph.meta.cycles : null;
+    $("cycleRow").hidden = !cycles;
+    $("cycleNote").hidden = !cycles;
+    $("softRow").hidden = !(cycles && graph.edges.some((e) => e.soft));
+    if (graph) setHeading(graph);
+    if (!cycles) return;
+    const current = viewer.cycle.component;
+    $("cycle").replaceChildren(...cycles.components.map((c, k) => el("option", { value: String(k) }, `${c.size} files · ${mainDirectory(c.members)}`)));
+    $("cycle").value = String(current);
+    const members = viewer.cycle.members;
+    const counting = new Set();
+    const notCounting = new Set();
+    for (const e of graph.edges) if (members[e.s] && members[e.t]) (e.soft ? notCounting : counting).add(`${e.s}>${e.t}`);
+    for (const k of counting) notCounting.delete(k); // a pair with one counting import counts
+    $("cycleNote").textContent =
+      `${cycles.components[current].size} of the ${graph.nodes.length} files are in this loop; ${counting.size} imports tie them together` +
+      (notCounting.size ? `, and ${notCounting.size} more links inside it do not count (test-only code, or a declaration that is not an import)` : "") +
+      ". The faint dots are the other files of the repository.";
+  }
+  $("cycle").addEventListener("change", (e) => {
+    viewer.setGrouping({ component: Number(e.target.value) });
+    refreshKindUi();
+  });
+  $("showSoft").addEventListener("change", (e) => viewer.setStyle({ showSoft: e.target.checked }));
 
   // ---- the packages of the minefield: which mines are out -------------------------------------------------------
   /** One tick box per package, most imported first. Unticking one takes its mine out; its files go to their next package. */

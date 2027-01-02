@@ -27,9 +27,15 @@ export const TEMPLATE = `
         <h2>Slice</h2>
         <label for="sample">Sample</label>
         <select id="sample"><option value="">Choose a sample…</option></select>
+        <p id="sampleNote" class="muted" hidden></p>
         <div id="detailRow" hidden>
           <label for="detail">Detail</label>
           <select id="detail"></select>
+        </div>
+        <div id="overlayRow" hidden>
+          <label for="overlay">Overlay</label>
+          <select id="overlay"></select>
+          <p id="overlayNote" class="muted" hidden></p>
         </div>
         <div id="fileBlock">
           <label for="file">Or your own file</label>
@@ -49,7 +55,8 @@ export const TEMPLATE = `
               <option value="directory">Directory</option>
               <option value="cycle">Import cycle</option>
               <option value="depth">Distance</option>
-              <option value="role">What it is (packages, duplicate groups)</option>
+              <option value="role">What it is (node roles)</option>
+              <option value="overlay" disabled>Overlay</option>
             </select></div>
           <div><label for="sizeBy">Size by</label>
             <select id="sizeBy">
@@ -71,6 +78,11 @@ export const TEMPLATE = `
           <div><label for="view">View</label>
             <select id="view"></select></div>
         </div>
+        <div class="row" id="cycleRow" hidden>
+          <div><label for="cycle">Import loop</label>
+            <select id="cycle"></select></div>
+        </div>
+        <p id="cycleNote" class="muted" hidden></p>
         <div class="row">
           <div><label for="groupBy">Group files by</label>
             <select id="groupBy">
@@ -99,6 +111,7 @@ export const TEMPLATE = `
           <label><input id="spin" type="checkbox"> Turn slowly</label>
           <label><input id="showKey" type="checkbox" checked> Show the key on the view</label>
           <label id="sourceRow" hidden><input id="showSource" type="checkbox" checked> Show source files</label>
+          <label id="softRow" hidden><input id="showSoft" type="checkbox"> Also show links that do not count toward the loop</label>
           <label id="testRow" hidden><input id="showTests" type="checkbox" checked> Show test files</label>
           <label id="mineNamesRow" hidden><input id="mineNames" type="checkbox" checked> Name the packages</label>
           <label id="followRow" hidden><input id="follow" type="checkbox" checked> Files follow their mine when it is moved</label>

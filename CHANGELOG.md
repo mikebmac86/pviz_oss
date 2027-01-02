@@ -7,7 +7,16 @@ entries before s2-13 are shorter than later ones.
 
 ## Unreleased (on `main`, not yet deployed)
 
-Nothing yet.
+The 3D viewer reads five more kinds of slice. On a repository map, an **Import loop** view draws one import cycle as a
+knot inside the faint rest of the repository. A **request path** follows one route or entry point through the code it
+reaches, with the tests that reach it and what it touches (database tables, events, gRPC methods, jobs and calls to other
+services, where the slice has them). **Symbol calls** draws one function with its callers and callees. **Unused code** and
+**Changes** between two revisions are overlays on the map (added, changed and removed files, new and removed links). The
+slicer's edge-list slice now carries the analyzer's own cycle membership and says which links do not count toward a cycle
+(test-only code, module declarations), so a cycle can be drawn without recomputing it. **(results)** A reader that
+recomputed cycles from the plain edge list found larger ones than the analyzer reports in Rust, Kotlin and Go (tokio: 365
+files against 307). The samples grew from 43 to 77 (plus the full versions): two of the new ones are the project's own
+commits, and one is a small synthetic app written to show a database and events.
 
 ## s2-19, 2027-01-01
 

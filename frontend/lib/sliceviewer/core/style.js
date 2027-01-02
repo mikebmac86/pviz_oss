@@ -14,7 +14,7 @@ export function nodeRadii(graph, sizeBy = "sloc") {
   return r;
 }
 
-export const COLOR_MODES = ["group", "side", "language", "directory", "cycle", "depth", "role"];
+export const COLOR_MODES = ["group", "side", "language", "directory", "cycle", "depth", "role", "overlay"];
 
 /** What a node is, for slices whose nodes are of different kinds (`node.role`, set by the adapter). */
 export const ROLE_COLORS = {
@@ -24,6 +24,16 @@ export const ROLE_COLORS = {
   "file holding copies": "#94a3b8",
   "package": "#fbbf24",
   "file importing packages": "#94a3b8",
+  // a route or an entry point followed through the code (framework path)
+  "handler": "#fbbf24",
+  "function it reaches": "#38bdf8",
+  "route or entry point": "#34d399",
+  "test that reaches it": "#94a3b8",
+  "database table": "#a78bfa",
+  "event": "#f472b6",
+  "event subscriber": "#fb923c",
+  "gRPC method served": "#2dd4bf",
+  "call to another service or job": "#f87171",
 };
 
 /** A stable, well-spread colour for a name (same name, same colour, in every slice). */
@@ -61,8 +71,12 @@ export function nodeColors(graph, mode = "language", zones = null) {
       key = g.label;
       color = zoneColor(zones.groupOf[i]);
     } else if (mode === "side" && graph.meta?.twoSided) {
-      key = n.depth === 0 ? "the target" : n.side === "in" ? "depends on the target" : "the target depends on it";
+      const names = graph.meta.sideNames || { target: "the target", in: "depends on the target", out: "the target depends on it" };
+      key = n.depth === 0 ? names.target : n.side === "in" ? names.in : names.out;
       color = n.depth === 0 ? "#fbbf24" : n.side === "in" ? "#34d399" : "#38bdf8";
+    } else if (mode === "overlay") {
+      key = n.ovl?.label || "(no overlay on this slice)";
+      color = n.ovl?.color || "#334155";
     } else if (mode === "role") {
       key = n.role || "(no role in this slice)";
       color = ROLE_COLORS[key] || hashColor(key);

@@ -20,7 +20,8 @@ export function PrototypeCard({ variant, className = "" }: { variant: "public" |
       {variant === "public" ? (
         <>
           <p className="mt-2">
-            The samples below are slices of the public showcase repositories. Loading your own slice is built, and it is
+            The samples below are slices of the public showcase repositories (one, shopdemo, is a small synthetic app written to show a database and
+            events). Loading your own slice is built, and it is
             available when you are signed in:{" "}
             <Link href="/slices/viewer" className={LINK}>
               open the signed-in viewer
@@ -40,7 +41,8 @@ export function PrototypeCard({ variant, className = "" }: { variant: "public" |
             Slicer
           </Link>{" "}
           or the <code className="rounded bg-slate-800 px-1">pviz slice</code> command. It is read in your browser and nothing is uploaded. The samples
-          from the showcase repositories are here too. It is a prototype, so expect rough edges, and tell us what you would change.
+          from the showcase repositories are here too. A file of unused code or of changes between two revisions goes on the repository map that is
+          open. It is a prototype, so expect rough edges, and tell us what you would change.
         </p>
       )}
     </aside>

@@ -39,7 +39,9 @@ appear in the showcases and demos and in the session transcripts; that material 
 A. Third-party content contained in this repository
 ---------------------------------------------------
 The demo bundles under frontend/public/demos, the 3D viewer's sample slices under frontend/public/samples/slice-viewer
-(paths, relationships, counts, and for duplicated code the first line of each repeated block, with names replaced) and the
+(paths, relationships, counts, function and test names, the analyzer's one-line reasons for unused-code findings, and for
+duplicated code the first line of each repeated block, with names replaced; a few are slices of this repository's own
+commits, and one is of a small synthetic app written for the purpose) and the
 showcases under frontend/public/showcases are PViz output about the
 open-source projects below (names, paths, relationships, metrics, and short excerpts such as docstrings), and in the
 showcases, transcripts that may quote their source. Each project's own license applies to its code and text.
